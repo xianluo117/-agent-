@@ -1,0 +1,112 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "name": "档案",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "运行方式",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "headless"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "web"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "name": "模型配置",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "备注",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "table": {
+      "fields": [
+        {
+          "default_value": null,
+          "name": "档案",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "运行方式",
+          "options": [
+            {
+              "hue": "Blue",
+              "lightness": "Lighter",
+              "name": "headless"
+            },
+            {
+              "hue": "Purple",
+              "lightness": "Lighter",
+              "name": "web"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "name": "模型配置",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "备注",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        }
+      ],
+      "id": "tbl3KpsW7RJPngvO",
+      "name": "模型档案",
+      "views": [
+        {
+          "_meta": {
+            "filter": null,
+            "group": [],
+            "sort": [],
+            "visible_fields": "4 fields"
+          },
+          "id": "vewM0loK2z",
+          "name": "表格",
+          "type": "grid"
+        }
+      ]
+    }
+  }
+}
+

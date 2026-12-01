@@ -1,0 +1,152 @@
+﻿{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "KUGkbDyN6aJ84ksiiFQc4ptYnph",
+  "table_id": "事件",
+  "rev": 0,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 100,
+  "records_count": 0,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "D:\\agentcode\\多agent\\artifacts\\feishu-base-migration-20261201\\事件_20261201_114919_540.ndjson",
+  "record_file_size_bytes": 0,
+  "manifest_file": "D:\\agentcode\\多agent\\artifacts\\feishu-base-migration-20261201\\事件_20261201_114919_540.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "事件": {
+      "field_id": "fldkxai7z2",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "关联版本": {
+      "field_id": "fldNqj1qjA",
+      "field_type": "link",
+      "physical_type": "array\u003cstruct\u003cid string\u003e\u003e",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 0,
+        "avg_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "创建时间": {
+      "field_id": "fldTBT8Ug9",
+      "field_type": "created_at",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "发现方式": {
+      "field_id": "fldSwQsf9A",
+      "field_type": "select",
+      "physical_type": "array\u003cstring\u003e",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 0,
+        "avg_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "发生时间": {
+      "field_id": "fldLSppdX2",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "处理": {
+      "field_id": "fld3qYC8pL",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "影响": {
+      "field_id": "fld6vCbsca",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "日志摘要": {
+      "field_id": "fldcQJGm8C",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "状态": {
+      "field_id": "fld8910fTW",
+      "field_type": "select",
+      "physical_type": "array\u003cstring\u003e",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 0,
+        "avg_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "现象": {
+      "field_id": "fldpSeUK3P",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "级别": {
+      "field_id": "fldFzyKu1q",
+      "field_type": "select",
+      "physical_type": "array\u003cstring\u003e",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 0,
+        "avg_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "部署": {
+      "field_id": "fldOahNUQz",
+      "field_type": "link",
+      "physical_type": "array\u003cstruct\u003cid string\u003e\u003e",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 0,
+        "avg_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    }
+  }
+}
+

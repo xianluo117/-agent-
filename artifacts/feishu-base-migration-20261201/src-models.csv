@@ -1,0 +1,4 @@
+﻿[row=1] 运行方式,档案,模型配置
+[row=2] headless,A档案,GPT-默认
+[row=3] headless,B档案,GPT-官方API
+[row=4] headless,C档案,Claude

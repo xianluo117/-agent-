@@ -1,0 +1,220 @@
+﻿{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "KUGkbDyN6aJ84ksiiFQc4ptYnph",
+  "table_id": "部署",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 100,
+  "records_count": 14,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "D:\\agentcode\\多agent\\artifacts\\feishu-base-migration-20261201\\部署_20261201_114914_675.ndjson",
+  "record_file_size_bytes": 8091,
+  "manifest_file": "D:\\agentcode\\多agent\\artifacts\\feishu-base-migration-20261201\\部署_20261201_114914_675.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28g8rc2jvoJ"
+    },
+    "健康检查": {
+      "field_id": "fldulinf1o",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 14,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "分支": {
+      "field_id": "fld6EKg4wP",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 10,
+        "max_length": 16
+      },
+      "example": "main"
+    },
+    "域名": {
+      "field_id": "fldZ3uU2hp",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 11,
+        "max_length": 34
+      },
+      "example": "dianleida.fanxingai.vip（旧）"
+    },
+    "备注": {
+      "field_id": "fld8VnFjUT",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "max_length": 171
+      },
+      "example": "原登记“待验证”"
+    },
+    "当前版本": {
+      "field_id": "fldESi8vIw",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 10,
+        "max_length": 7
+      },
+      "example": "b72657b"
+    },
+    "更新时间": {
+      "field_id": "fldZWKT24a",
+      "field_type": "updated_at",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-12-01T11:48:47.000+08:00",
+        "max": "2026-12-01T11:48:47.000+08:00"
+      },
+      "example": "2026-12-01T11:48:47.000+08:00"
+    },
+    "最后核实": {
+      "field_id": "fldBpqXdlh",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-12-01T11:45:00.000+08:00",
+        "max": "2026-12-01T11:45:00.000+08:00"
+      },
+      "example": "2026-12-01T11:45:00.000+08:00"
+    },
+    "服务": {
+      "field_id": "fldm3zLwZ6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 9,
+        "max_length": 57
+      },
+      "example": "docker compose"
+    },
+    "机器": {
+      "field_id": "fldnMVvIO0",
+      "field_type": "link",
+      "physical_type": "array\u003cstruct\u003cid string\u003e\u003e",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        {
+          "id": "reczz28g8pOkgUJQ"
+        }
+      ]
+    },
+    "状态": {
+      "field_id": "fldfQgM2hU",
+      "field_type": "select",
+      "physical_type": "array\u003cstring\u003e",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "历史"
+      ]
+    },
+    "环境": {
+      "field_id": "fldDgw9XME",
+      "field_type": "select",
+      "physical_type": "array\u003cstring\u003e",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "开发"
+      ]
+    },
+    "监听规则文件": {
+      "field_id": "fld92c5fLp",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 14,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "目录": {
+      "field_id": "fldG1rhfuH",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "max_length": 51
+      },
+      "example": "D:\\Code\\xuanping"
+    },
+    "端口": {
+      "field_id": "fldeDvDUkv",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 7,
+        "max_length": 19
+      },
+      "example": "8000"
+    },
+    "部署名": {
+      "field_id": "fldr9IbVsm",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "autoimage@B-PC"
+    },
+    "部署方式": {
+      "field_id": "fldNluglOx",
+      "field_type": "select",
+      "physical_type": "array\u003cstring\u003e",
+      "stats": {
+        "empty_count": 1,
+        "max_length": 1,
+        "avg_length": 0.9285714285714286
+      },
+      "example": [
+        "Git"
+      ]
+    },
+    "项目": {
+      "field_id": "fldda0bYm8",
+      "field_type": "link",
+      "physical_type": "array\u003cstruct\u003cid string\u003e\u003e",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        {
+          "id": "reczz28g8pMKXnSY"
+        }
+      ]
+    }
+  }
+}
+

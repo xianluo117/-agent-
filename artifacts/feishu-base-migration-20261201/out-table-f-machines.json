@@ -1,0 +1,452 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "name": "机器ID",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "角色",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "开发/发布/监听"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "预发布"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "生产"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "转发"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "已停用"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "在线"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "SSH未开"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "待核实"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "停用"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "name": "主机名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "系统",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "SSH Alias",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "SSH地址",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "SSH端口",
+        "style": {
+          "percentage": false,
+          "precision": 0,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "name": "账号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "A 本机私钥文件路径，仅路径，不记内容",
+        "name": "私钥路径",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "主通道",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "Tailscale"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "EasyTier"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "局域网"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "公网"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "name": "Tailscale IP",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "EasyTier IP",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "局域网IP",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "公网IP",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "最后核实",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "name": "备注",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "name": "更新时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "updated_at"
+      }
+    ],
+    "table": {
+      "fields": [
+        {
+          "default_value": null,
+          "name": "机器ID",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "角色",
+          "options": [
+            {
+              "hue": "Blue",
+              "lightness": "Lighter",
+              "name": "开发/发布/监听"
+            },
+            {
+              "hue": "Purple",
+              "lightness": "Lighter",
+              "name": "预发布"
+            },
+            {
+              "hue": "Red",
+              "lightness": "Lighter",
+              "name": "生产"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "转发"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "已停用"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "状态",
+          "options": [
+            {
+              "hue": "Green",
+              "lightness": "Lighter",
+              "name": "在线"
+            },
+            {
+              "hue": "Orange",
+              "lightness": "Lighter",
+              "name": "SSH未开"
+            },
+            {
+              "hue": "Yellow",
+              "lightness": "Lighter",
+              "name": "待核实"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "停用"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "name": "主机名",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "系统",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "SSH Alias",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "SSH地址",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "SSH端口",
+          "style": {
+            "percentage": false,
+            "precision": 0,
+            "thousands_separator": false,
+            "type": "plain"
+          },
+          "type": "number"
+        },
+        {
+          "default_value": null,
+          "name": "账号",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "description": "A 本机私钥文件路径，仅路径，不记内容",
+          "name": "私钥路径",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "主通道",
+          "options": [
+            {
+              "hue": "Blue",
+              "lightness": "Lighter",
+              "name": "Tailscale"
+            },
+            {
+              "hue": "Turquoise",
+              "lightness": "Lighter",
+              "name": "EasyTier"
+            },
+            {
+              "hue": "Lime",
+              "lightness": "Lighter",
+              "name": "局域网"
+            },
+            {
+              "hue": "Orange",
+              "lightness": "Lighter",
+              "name": "公网"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "name": "Tailscale IP",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "EasyTier IP",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "局域网IP",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "公网IP",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "最后核实",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "datetime"
+        },
+        {
+          "default_value": null,
+          "name": "备注",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "name": "更新时间",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "updated_at"
+        }
+      ],
+      "id": "tblMFJ0MB9f6PF3e",
+      "name": "机器",
+      "views": [
+        {
+          "_meta": {
+            "filter": null,
+            "group": [],
+            "sort": [],
+            "visible_fields": "18 fields"
+          },
+          "id": "vew4EZmDSW",
+          "name": "表格",
+          "type": "grid"
+        }
+      ]
+    }
+  }
+}
+

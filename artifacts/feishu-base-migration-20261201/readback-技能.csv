@@ -1,0 +1,12 @@
+﻿{
+  "ok": false,
+  "identity": "user",
+  "error": {
+    "type": "validation",
+    "subtype": "invalid_argument",
+    "message": "--format must be ndjson or json",
+    "hint": "Use --format ndjson or --format json.",
+    "param": "--format"
+  }
+}
+

@@ -1,0 +1,416 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "description": "vYYYY.MM.DD-N",
+        "name": "标签",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fld5tNPae7",
+        "link_table": "tbl1SsaFfeqNFGd7",
+        "name": "项目",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "阶段",
+        "options": [
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "已打标签"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "B试运行中"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "B未达标"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "待晋级"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "已上线"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "已回滚"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "废弃"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "name": "commit",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "变更摘要",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "离线测试",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "通过"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "失败"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "未执行"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "bidirectional": false,
+        "link_table": "tbloOBKIYpwBvGe3",
+        "name": "B部署",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "name": "发布到B时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "name": "B试运行结论",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "用户授权时间与范围",
+        "name": "晋级授权",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": false,
+        "link_table": "tbloOBKIYpwBvGe3",
+        "name": "生产部署",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "name": "发布到生产时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "生产健康",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "健康"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "异常"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "未检查"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "description": "发布前的标签/commit",
+        "name": "回滚点",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "name": "快速通道",
+        "type": "checkbox"
+      },
+      {
+        "default_value": null,
+        "name": "发布记录文件",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "name": "创建时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "created_at"
+      }
+    ],
+    "table": {
+      "fields": [
+        {
+          "default_value": null,
+          "description": "vYYYY.MM.DD-N",
+          "name": "标签",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "bidirectional": true,
+          "bidirectional_link_field_id": "fld5tNPae7",
+          "link_table": "tbl1SsaFfeqNFGd7",
+          "name": "项目",
+          "type": "link"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "阶段",
+          "options": [
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "已打标签"
+            },
+            {
+              "hue": "Purple",
+              "lightness": "Lighter",
+              "name": "B试运行中"
+            },
+            {
+              "hue": "Orange",
+              "lightness": "Lighter",
+              "name": "B未达标"
+            },
+            {
+              "hue": "Yellow",
+              "lightness": "Lighter",
+              "name": "待晋级"
+            },
+            {
+              "hue": "Green",
+              "lightness": "Lighter",
+              "name": "已上线"
+            },
+            {
+              "hue": "Red",
+              "lightness": "Lighter",
+              "name": "已回滚"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "废弃"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "name": "commit",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "变更摘要",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "离线测试",
+          "options": [
+            {
+              "hue": "Green",
+              "lightness": "Lighter",
+              "name": "通过"
+            },
+            {
+              "hue": "Red",
+              "lightness": "Lighter",
+              "name": "失败"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "未执行"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "bidirectional": false,
+          "link_table": "tbloOBKIYpwBvGe3",
+          "name": "B部署",
+          "type": "link"
+        },
+        {
+          "default_value": null,
+          "name": "发布到B时间",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "datetime"
+        },
+        {
+          "default_value": null,
+          "name": "B试运行结论",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "description": "用户授权时间与范围",
+          "name": "晋级授权",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "bidirectional": false,
+          "link_table": "tbloOBKIYpwBvGe3",
+          "name": "生产部署",
+          "type": "link"
+        },
+        {
+          "default_value": null,
+          "name": "发布到生产时间",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "datetime"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "生产健康",
+          "options": [
+            {
+              "hue": "Green",
+              "lightness": "Lighter",
+              "name": "健康"
+            },
+            {
+              "hue": "Red",
+              "lightness": "Lighter",
+              "name": "异常"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "未检查"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "description": "发布前的标签/commit",
+          "name": "回滚点",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "name": "快速通道",
+          "type": "checkbox"
+        },
+        {
+          "default_value": null,
+          "name": "发布记录文件",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "name": "创建时间",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "created_at"
+        }
+      ],
+      "id": "tbl8FPA06LfCqWej",
+      "name": "版本",
+      "views": [
+        {
+          "_meta": {
+            "filter": null,
+            "group": [],
+            "sort": [],
+            "visible_fields": "17 fields"
+          },
+          "id": "vewt6jW25B",
+          "name": "表格",
+          "type": "grid"
+        }
+      ]
+    }
+  }
+}
+

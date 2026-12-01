@@ -1,0 +1,208 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "name": "名称",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": false,
+        "link_table": "tblMFJ0MB9f6PF3e",
+        "name": "机器",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "类型",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "Skill"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "内置Skill"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "插件"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "本地程序"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "name": "用途",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "范围",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "调用方式",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "验证状态",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "来源",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "备注",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "table": {
+      "fields": [
+        {
+          "default_value": null,
+          "name": "名称",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "bidirectional": false,
+          "link_table": "tblMFJ0MB9f6PF3e",
+          "name": "机器",
+          "type": "link"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "类型",
+          "options": [
+            {
+              "hue": "Blue",
+              "lightness": "Lighter",
+              "name": "Skill"
+            },
+            {
+              "hue": "Purple",
+              "lightness": "Lighter",
+              "name": "内置Skill"
+            },
+            {
+              "hue": "Turquoise",
+              "lightness": "Lighter",
+              "name": "插件"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "本地程序"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "name": "用途",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "范围",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "调用方式",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "验证状态",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "来源",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "备注",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        }
+      ],
+      "id": "tblyx3qJMW3mETPG",
+      "name": "技能",
+      "views": [
+        {
+          "_meta": {
+            "filter": null,
+            "group": [],
+            "sort": [],
+            "visible_fields": "9 fields"
+          },
+          "id": "vewIGAG374",
+          "name": "表格",
+          "type": "grid"
+        }
+      ]
+    }
+  }
+}
+

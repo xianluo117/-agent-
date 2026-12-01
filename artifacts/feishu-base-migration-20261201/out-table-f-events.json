@@ -1,0 +1,330 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "name": "事件",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "发生时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "datetime"
+      },
+      {
+        "bidirectional": false,
+        "link_table": "tbloOBKIYpwBvGe3",
+        "name": "部署",
+        "type": "link"
+      },
+      {
+        "bidirectional": false,
+        "link_table": "tbl8FPA06LfCqWej",
+        "name": "关联版本",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "级别",
+        "options": [
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "致命"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "严重"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "一般"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "提示"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "发现方式",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "监听"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "发布检查"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "用户反馈"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "待处理"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "处理中"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "已修复"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "已回滚"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "已关闭"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "name": "现象",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "日志摘要",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "影响",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "处理",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "name": "创建时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "created_at"
+      }
+    ],
+    "table": {
+      "fields": [
+        {
+          "default_value": null,
+          "name": "事件",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "发生时间",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "datetime"
+        },
+        {
+          "bidirectional": false,
+          "link_table": "tbloOBKIYpwBvGe3",
+          "name": "部署",
+          "type": "link"
+        },
+        {
+          "bidirectional": false,
+          "link_table": "tbl8FPA06LfCqWej",
+          "name": "关联版本",
+          "type": "link"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "级别",
+          "options": [
+            {
+              "hue": "Red",
+              "lightness": "Lighter",
+              "name": "致命"
+            },
+            {
+              "hue": "Orange",
+              "lightness": "Lighter",
+              "name": "严重"
+            },
+            {
+              "hue": "Yellow",
+              "lightness": "Lighter",
+              "name": "一般"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "提示"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "发现方式",
+          "options": [
+            {
+              "hue": "Blue",
+              "lightness": "Lighter",
+              "name": "监听"
+            },
+            {
+              "hue": "Purple",
+              "lightness": "Lighter",
+              "name": "发布检查"
+            },
+            {
+              "hue": "Orange",
+              "lightness": "Lighter",
+              "name": "用户反馈"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "状态",
+          "options": [
+            {
+              "hue": "Red",
+              "lightness": "Lighter",
+              "name": "待处理"
+            },
+            {
+              "hue": "Orange",
+              "lightness": "Lighter",
+              "name": "处理中"
+            },
+            {
+              "hue": "Green",
+              "lightness": "Lighter",
+              "name": "已修复"
+            },
+            {
+              "hue": "Purple",
+              "lightness": "Lighter",
+              "name": "已回滚"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "已关闭"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "name": "现象",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "日志摘要",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "影响",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "处理",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "name": "创建时间",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "created_at"
+        }
+      ],
+      "id": "tblmO4TUd8aprQKq",
+      "name": "事件",
+      "views": [
+        {
+          "_meta": {
+            "filter": null,
+            "group": [],
+            "sort": [],
+            "visible_fields": "12 fields"
+          },
+          "id": "vewwpSFOFb",
+          "name": "表格",
+          "type": "grid"
+        }
+      ]
+    }
+  }
+}
+

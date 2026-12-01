@@ -1,0 +1,210 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "base": {
+      "base_token": "KUGkbDyN6aJ84ksiiFQc4ptYnph",
+      "folder_token": "",
+      "name": "多机 Agent 链路登记（2026-12）",
+      "time_zone": "Asia/Shanghai",
+      "url": "https://icn10reha43y.feishu.cn/base/KUGkbDyN6aJ84ksiiFQc4ptYnph"
+    },
+    "created": true,
+    "default_table_deleted": true,
+    "deleted_default_table_id": "tblosOXUB5IrnA3r",
+    "fields": [
+      {
+        "default_value": null,
+        "name": "项目名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "Git地址",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "业务代码统一放 D:\\Code\\\u003c项目\u003e",
+        "name": "A本机目录",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "活跃"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "待同步到A"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "参考"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "停用"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "name": "说明",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "B 试运行晋级生产的判定标准；未登记不得晋级",
+        "name": "稳定达标标准",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "B 试运行真实调用的付费上限",
+        "name": "付费额度",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "name": "更新时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "updated_at"
+      }
+    ],
+    "table": {
+      "fields": [
+        {
+          "default_value": null,
+          "name": "项目名",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "Git地址",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "description": "业务代码统一放 D:\\Code\\\u003c项目\u003e",
+          "name": "A本机目录",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "状态",
+          "options": [
+            {
+              "hue": "Green",
+              "lightness": "Lighter",
+              "name": "活跃"
+            },
+            {
+              "hue": "Orange",
+              "lightness": "Lighter",
+              "name": "待同步到A"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "参考"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "停用"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "name": "说明",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "description": "B 试运行晋级生产的判定标准；未登记不得晋级",
+          "name": "稳定达标标准",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "description": "B 试运行真实调用的付费上限",
+          "name": "付费额度",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "name": "更新时间",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "updated_at"
+        }
+      ],
+      "id": "tbl1SsaFfeqNFGd7",
+      "name": "项目",
+      "views": [
+        {
+          "_meta": {
+            "filter": null,
+            "group": [],
+            "sort": [],
+            "visible_fields": "8 fields"
+          },
+          "id": "vewWnU73Em",
+          "name": "表格",
+          "type": "grid"
+        }
+      ]
+    }
+  }
+}
+

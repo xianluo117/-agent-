@@ -1,0 +1,1 @@
+[{"name":"档案","type":"text"},{"name":"运行方式","options":[{"hue":"Blue","name":"headless"},{"hue":"Purple","name":"web"}],"type":"select","multiple":false},{"name":"模型配置","type":"text"},{"name":"备注","type":"text"}]

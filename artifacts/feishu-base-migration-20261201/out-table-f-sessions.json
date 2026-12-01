@@ -1,0 +1,254 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "name": "任务",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "开始时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "datetime"
+      },
+      {
+        "bidirectional": false,
+        "link_table": "tbl1SsaFfeqNFGd7",
+        "name": "项目",
+        "type": "link"
+      },
+      {
+        "bidirectional": false,
+        "link_table": "tblMFJ0MB9f6PF3e",
+        "name": "机器",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "name": "工作区",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "session_id",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "派发方式",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "Web"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "headless"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "运行中"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "已完成"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "失败"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "已取消"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "name": "结果摘要",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "name": "证据路径",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "name": "创建时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "created_at"
+      }
+    ],
+    "table": {
+      "fields": [
+        {
+          "default_value": null,
+          "name": "任务",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "开始时间",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "datetime"
+        },
+        {
+          "bidirectional": false,
+          "link_table": "tbl1SsaFfeqNFGd7",
+          "name": "项目",
+          "type": "link"
+        },
+        {
+          "bidirectional": false,
+          "link_table": "tblMFJ0MB9f6PF3e",
+          "name": "机器",
+          "type": "link"
+        },
+        {
+          "default_value": null,
+          "name": "工作区",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "session_id",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "派发方式",
+          "options": [
+            {
+              "hue": "Blue",
+              "lightness": "Lighter",
+              "name": "Web"
+            },
+            {
+              "hue": "Purple",
+              "lightness": "Lighter",
+              "name": "headless"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "multiple": false,
+          "name": "状态",
+          "options": [
+            {
+              "hue": "Orange",
+              "lightness": "Lighter",
+              "name": "运行中"
+            },
+            {
+              "hue": "Green",
+              "lightness": "Lighter",
+              "name": "已完成"
+            },
+            {
+              "hue": "Red",
+              "lightness": "Lighter",
+              "name": "失败"
+            },
+            {
+              "hue": "Gray",
+              "lightness": "Lighter",
+              "name": "已取消"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "default_value": null,
+          "name": "结果摘要",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "default_value": null,
+          "name": "证据路径",
+          "style": {
+            "type": "plain"
+          },
+          "type": "text"
+        },
+        {
+          "name": "创建时间",
+          "style": {
+            "format": "yyyy-MM-dd HH:mm"
+          },
+          "type": "created_at"
+        }
+      ],
+      "id": "tblYpfxSEYokoaou",
+      "name": "B子智能体会话",
+      "views": [
+        {
+          "_meta": {
+            "filter": null,
+            "group": [],
+            "sort": [],
+            "visible_fields": "11 fields"
+          },
+          "id": "vewqq3ol1o",
+          "name": "表格",
+          "type": "grid"
+        }
+      ]
+    }
+  }
+}
+

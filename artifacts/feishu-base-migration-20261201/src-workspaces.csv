@@ -1,0 +1,12 @@
+﻿[row=1] 机器ID,项目名,工作区目录,项目状态,Harness,项目备注,Git 地址,会话策略,规划责任,执行责任,并行策略,项目空间键
+[row=2] B-PC,选品程序,D:\Code\xuanping,运行中（B本机）,headless,选品工作台与本机工作机；通过 HTTPS 向生产服务器领任务。生产目录 /www/wwwroot/xuanping。,git@github.com:xianluo117/1688xuanpin.git,同目标复用 session_id,B 执行机 Harness Agent,A 主机调度与验收,独立 worktree + 独立 session_id,机器ID+项目名+工作区绝对路径+分支/worktree
+[row=3] A-MAIN,多agent,D:\agentcode\多agent,使用中,web / headless,多机 Agent 编排项目,git@github.com:xianluo117/-agent-.git,,,,,
+[row=4] B-PC,temu自店铺ERP系统,D:\Code\temuproductanlay,待验证,headless,temu数据分析+订单管理,git@github.com:xianluo117/temuproductanlay.git,,,,,
+[row=5] C-linux,temu自店铺ERP系统,/www/wwwroot/temuproductanlay,用户给定路径待执行端核实,待探测,仅生产只读定位；未授权导出或修改,,,,,,
+[row=6] B-PC,独立生图,C:\Code\imagegen-standalone,运行中（B本机 127.0.0.1:8787）,headless,选品库的生图服务；生成后回传商品库。回调地址已改为 https://productall.enjoyudaily.com（修复 Cloudflare 拦截默认UA）。main @ e2fc8f0（2026-11-23）,git@github.com:xianluo117/getimage.git,同目标复用session,B端Harness,A调度验收,独立目录及session,B-PC|DESKTOP-1PEVDUF|独立生图|D:\Code\imagegen-standalone|imagegen-standalone-20261117|standalone|implementation
+[row=7] B-PC,Temu模板分析和产品表格生成程序（Productxlex）,D:\Code\temuproductexcel,旧登记；非本机当前 3001 实例,web（本次会话）,Temu模板解析与商品Excel生成；选品库模板预检与交付调用 http://127.0.0.1:3001/api/v1。main @ 2d23ebe（2026-11-22）,git@github.com:xianluo117/temuproductexcel.git,,,,,B-PC|Temu模板分析和产品表格生成程序（Productxlex）|D:\Code\temuproductexcel|main
+[row=8] B-PC,autoimage（只读参考工程）,D:\Code\temuautoimage-main\temuautoimage-main,用户提供路径，待B端核实存在及模型合同,通过独立生图既有Harness只读参考，不单启writer,2026-11-18用户指定；仅参考生图模型/图片输入/响应代码；不修改、不读秘密、不成为运行依赖,,,,,,
+[row=9] B-PC,选品程序,D:\Code\xuanping-readme-worktrees\c-readme-20261118,C README隔离工作区；B已建立,headless,只写README与任务报告；只读主仓dirty,git@github.com:xianluo117/1688xuanpin.git,新作者独立session,B端C作者,B端C作者,评分主仓唯一writer；文档隔离,B-PC|DESKTOP-1PEVDUF|选品程序|D:\Code\xuanping-readme-worktrees\c-readme-20261118|readme-c-rewrite-20261118|detached6c1d349|author
+[row=10] C-linux,产品库服务器（选品库服务端）,/www/wwwroot/xuanping,运行中（生产）,无,https://productall.enjoyudaily.com；systemd服务 xuanping 监听127.0.0.1:8765（Nginx反代）；PostgreSQL 18 库product / schema selection_catalog；只提供API和派任务（CATALOG_WORKER_ENABLED=0）。分支 租户 @ b72657b,git@github.com:xianluo117/1688xuanpin.git,,,,,
+[row=11] B-PC,AutoExcel（getproductatt）,C:\Code\getproductatt,运行中（B本机 127.0.0.1:3001）,,提供模板管理、属性校验与 Excel 制表。,git@github.com:xianluo117/getproductatt.git,,,,,
+[row=12] B-PC,1688 图搜与 SKU 查询,D:\Code\1688imagesearch,本地开发；目标部署待确认,web（本次会话）,提供 1688 图搜与 SKU 查询。SKU 支持 Key 优先级及同级权重；F12 手动上传试验版已通过离线验证。目标域名：https://1688search.enjoyudaily.com（未部署）。,git@github.com:xianluo117/1688imagesearch.git,,,,,

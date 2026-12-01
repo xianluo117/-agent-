@@ -1,0 +1,231 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "KUGkbDyN6aJ84ksiiFQc4ptYnph",
+  "table_id": "机器",
+  "rev": 4,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "record_scope": "selected_record_ids",
+    "requested_record_count": 1
+  },
+  "records_count": 1,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "D:\\agentcode\\多agent\\artifacts\\feishu-base-migration-20261201\\机器_20261201_115036_124.ndjson",
+  "record_file_size_bytes": 639,
+  "manifest_file": "D:\\agentcode\\多agent\\artifacts\\feishu-base-migration-20261201\\机器_20261201_115036_124.manifest.json",
+  "columns": {
+    "EasyTier IP": {
+      "field_id": "fldUp15rRG",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "SSH Alias": {
+      "field_id": "fldkotoNwU",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 23
+      },
+      "example": "d-relay（A 端 config 未定义）"
+    },
+    "SSH地址": {
+      "field_id": "fldVGjRS5z",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 13
+      },
+      "example": "100.64.61.123"
+    },
+    "SSH端口": {
+      "field_id": "fldU3MLrPA",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 22,
+        "max": 22,
+        "avg": 22
+      },
+      "example": 22
+    },
+    "Tailscale IP": {
+      "field_id": "fldsW6rpsn",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 13
+      },
+      "example": "100.64.61.123"
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28g8pOki3h3"
+    },
+    "主机名": {
+      "field_id": "fld8VTrEfP",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "主通道": {
+      "field_id": "fldDvxvKEl",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Tailscale"
+      ]
+    },
+    "公网IP": {
+      "field_id": "fldACPZsf8",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "备注": {
+      "field_id": "fldwcYGXcZ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 85
+      },
+      "example": "2026-11-23 改为转发机；ping 通，TCP 22/2222/3389 拒绝；Tailscale 名 computer；OS/转发用途待确认；入站登记为密码认证"
+    },
+    "局域网IP": {
+      "field_id": "fldQzRdZws",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "更新时间": {
+      "field_id": "fldNSAeaBT",
+      "field_type": "updated_at",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-12-01T11:50:34.000+08:00",
+        "max": "2026-12-01T11:50:34.000+08:00"
+      },
+      "example": "2026-12-01T11:50:34.000+08:00"
+    },
+    "最后核实": {
+      "field_id": "fldlTaYiVa",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-12-01T11:45:00.000+08:00",
+        "max": "2026-12-01T11:45:00.000+08:00"
+      },
+      "example": "2026-12-01T11:45:00.000+08:00"
+    },
+    "机器ID": {
+      "field_id": "fldQyinQ2H",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 1
+      },
+      "example": "D"
+    },
+    "状态": {
+      "field_id": "fldmhhRf32",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "SSH未开"
+      ]
+    },
+    "私钥路径": {
+      "field_id": "fldmIa5KH0",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "系统": {
+      "field_id": "fldectCzyh",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 7
+      },
+      "example": "Windows"
+    },
+    "角色": {
+      "field_id": "fldFqzp8Xr",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "转发"
+      ]
+    },
+    "账号": {
+      "field_id": "fldRjOnEBg",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 13
+      },
+      "example": "administrator"
+    },
+    "部署": {
+      "field_id": "fld4RSgg3T",
+      "field_type": "link",
+      "physical_type": "array<struct<id string>>",
+      "stats": {
+        "empty_count": 1,
+        "max_length": 0,
+        "avg_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    }
+  }
+}
