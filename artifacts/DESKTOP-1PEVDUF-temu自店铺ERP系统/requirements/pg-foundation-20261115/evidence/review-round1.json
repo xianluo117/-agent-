@@ -1,0 +1,63 @@
+{
+  "requirement_id": "pg-foundation-20261115",
+  "task_id": "pgexec-20261115",
+  "attempt_id": "attempt-review-01",
+  "verdict": "REQUEST_CHANGES",
+  "reviewed_commit": "dd1ca17d55643718161143865fdda061a3645a30",
+  "reviewed_commit_is_implementation_commit": false,
+  "implementation_commit": null,
+  "reviewed_diff_sha256": "03156b103a93e2b51406e6ea98f58b17d421af9acbf28ab349b7418bfb060264",
+  "verification": {
+    "algorithm": "SHA256",
+    "diff_algorithm": "Independently enumerate tracked changes with git diff --name-only HEAD and untracked source with git ls-files --others --exclude-standard apps/server/src/pg-foundation. Concatenate raw stdout Buffer of git diff --binary HEAD followed by git diff --no-index --binary /dev/null <path> for each new source in JavaScript sort order; hash bytes without newline normalization. no-index exit 1 means differences.",
+    "head_matches_expected": true,
+    "diff_matches_expected": true,
+    "reconstructed_diff_matches_saved_patch": true,
+    "manifest_file_set_matches": true,
+    "all_eight_file_hashes_match": true,
+    "implementation_files_unchanged_at_end": true,
+    "lockfile_review": "Complete JSON parse and comparison of every package record against HEAD plus full tracked diff; no existing package version/integrity change, three devOptional metadata changes, new PG/Drizzle dependencies, no added install scripts.",
+    "plan_path": "D:\\Code\\temuproductanlay\\docs\\plans\\B-PC-temu自店铺ERP系统-PostgreSQL重设计与库存迁移规划.md",
+    "plan_sha256": "bd542598c31e5d6ce9c5b126be40e3b7d8e197097328f5c2a464b1f14d62f277"
+  },
+  "files": [
+    {"path":"apps/server/package.json","sha256":"0cbb815ea7dc594578556dafc390b56190dfd1bef12d57e734e6472d84457966"},
+    {"path":"apps/server/src/pg-foundation/foundation.test.ts","sha256":"c662c04728459e4f23277ac6964806d96a2df99bc51cab4a74f23485ef1148f0"},
+    {"path":"apps/server/src/pg-foundation/import.ts","sha256":"a64e2e15ed9cd4a905fbebed153dafbfb1b2d102923d57197ca07d8d9f3debfd"},
+    {"path":"apps/server/src/pg-foundation/migrate.ts","sha256":"2b14c583fd99c0e82d3f601d22da8bfe9952d6030b73fd47267271488d757da3"},
+    {"path":"apps/server/src/pg-foundation/migrations/0001_foundation.sql","sha256":"043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700"},
+    {"path":"apps/server/src/pg-foundation/repository.ts","sha256":"0feb1a563a89f23516e5340018219bd037a2e93f7dea1b8b59295af610650cc3"},
+    {"path":"apps/server/src/pg-foundation/schema.ts","sha256":"c3013e281b8108bcf19bbcd737e1f68c0c3e56a171a7558a59982b97d7afc7cb"},
+    {"path":"package-lock.json","sha256":"333d9cc15728bd04ce710cf166f7764d5c0199033761415843803bc3f02706e3"}
+  ],
+  "findings": [
+    {"id":"H1","severity":"high","category":"slice_bug","location":"apps/server/src/pg-foundation/import.ts:31-35; repository.ts:11-13","title":"Unknown binding defaults to direct and runtime input types are not validated","required_fix":"Strict runtime schemas; reject missing/null/nonboolean unbound and nonstring quantities; add rollback/no-write negative tests."},
+    {"id":"H2","severity":"high","category":"slice_bug","location":"apps/server/src/pg-foundation/repository.ts:55-69; migrations/0001_foundation.sql:52-55,74-90","title":"Immutable confirmation event omits source and quantity","required_fix":"Persist immutable validated operation details with strong source references and quantity, allowing reconstruction of legacy controls and reservation provenance."},
+    {"id":"M1","severity":"medium","category":"slice_bug","location":"apps/server/src/pg-foundation/migrate.ts:42-44","title":"Unlock failure skips client release","required_fix":"Guarantee release via nested finally, destroy broken clients, preserve primary errors, restore session state or use dedicated disposable client; test disconnect cleanup."},
+    {"id":"M2","severity":"medium","category":"slice_schema_bug","location":"apps/server/src/pg-foundation/migrations/0001_foundation.sql:36-39,56-60,68-72","title":"Opening run lacks organization and exact snapshot provenance constraints","required_fix":"Composite organization/snapshot/run FKs and negative tests for cross-organization run and mismatched legacy snapshot."},
+    {"id":"G1","severity":"blocker","category":"acceptance_gate_not_proven_business_regression","location":"artifacts/requirements/pg-foundation-20261115/logs/regression.txt:8-24,403-404,458-465","title":"SQLite baseline remains 15 failed","required_fix":"Separately authorized isolated native-dependency repair and unchanged baseline rerun; do not waive with PG or typecheck success."}
+  ],
+  "evidence_assessment": {
+    "pg_tests": "Existing final log: 10 passed, 4.211s tests, 7.31s total; not rerun by reviewer.",
+    "concurrency": "100 promises, pool max20, organization lock serializes all writes in same organization; not throughput/SLO proof. Rejected reasons not individually asserted.",
+    "root_typecheck": "Final log contains shared build, server and web typecheck without diagnostics; consistent with implementation report. Log itself lacks signed exit status; no independent rerun.",
+    "sqlite_regression": "2 files, 15 failures, native better_sqlite3.node missing and null.close cleanup errors; gate failed.",
+    "legacy_return_after_confirm": "Not implemented. With quantity5 confirmed3 reversed2, unshipped reversibility is zero; shipped3 must use future shipment/acceptance-linked return_received, never relaxed legacy-reverse. Report disclosed missing shipment and return acceptance; accepted stage non-goal, not full R4 completion.",
+    "old_business_entrypoints_connected": false,
+    "production_ready": false,
+    "build_deploy_path": "SQL not copied by tsc, no explicit migration CLI; source/test-only usage disclosed, not deployment completion.",
+    "non_goals_not_completed": ["real production adapter", "manual product/color/item hierarchy and images/overrides", "order/purchase/supplier closure", "BOM and validity periods", "shipment and accepted returns", "cross-snapshot reviewed delta", "production authorization", "backup/PITR/cutover/rollback"]
+  },
+  "review_constraints": {
+    "other_agents_started": false,
+    "database_connected": false,
+    "tests_rerun": false,
+    "source_config_database_modified": false,
+    "only_written_paths": ["artifacts/requirements/pg-foundation-20261115/reports/review-round1.md", "artifacts/requirements/pg-foundation-20261115/evidence/review-round1.json"],
+    "skills": "No applicable skill: no unexpected ACL denial; Modal and browser skills unrelated. No AGENTS.md found in project or checked ancestors."
+  },
+  "report": {
+    "path": "artifacts/requirements/pg-foundation-20261115/reports/review-round1.md",
+    "sha256": "be1fcf9b2ee30a1a8efffab7478205174b99bbb02a5b044506876085f3f2cb1d"
+  }
+}

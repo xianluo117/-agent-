@@ -1,0 +1,151 @@
+# UTF-8 normalized execution log; command/result transcription from actual tool outputs.
+# Original PowerShell Tee-Object/Add-Content mixed-encoding byte stream is retained
+# unchanged locally as commands.raw-preserved.log (excluded from sync manifest).
+# No live credentials, environment values, database contents or provider calls logged.
+SESSION=session-91558aea-4412-42b6-8c4e-e4a575b98ce6
+TASK=catalog-readme-release
+REQUIREMENT=readme-release-20261117
+ATTEMPT=attempt-01
+WORKDIR=D:\Code\xuanping
+
+[01 skill and writer]
+skill readme-crafter-skill -> full instructions loaded
+read references/repo-integrity.md 1-138 -> success
+read references/style-guide.md 1-350 and 351-480 -> success
+read references/quality-checklist.md 1-274 -> success
+list_agents -> only lead running
+Initial status command call rejected before execution due empty justification; corrected call executed.
+
+[02 initial Git inspection]
+git status --short --branch
+git status --porcelain=v1 --ignored
+git remote -v
+git branch -vv
+git log -5 --oneline
+git diff --stat
+git diff --cached --stat
+git -c core.quotePath=false ls-files
+Result: branch main; tracked/staged initially clean; untracked accepted service/Temu implementation and local artifacts present.
+OLD_HEAD=4da9df4317fa77438fc0c8fe956da5fffc699830
+REMOTE=git@github.com:xianluo117/1688xuanpin.git
+Get-CimInstance Win32_Process (names/PIDs only) -> node processes observed, no git/python processes in snapshot; no processes terminated.
+Test-Path .git/index.lock -> False
+Other worktrees listed but not modified.
+
+[03 fetch]
+git fetch origin -> exit 0
+git rev-parse HEAD; git rev-parse origin/main -> both OLD_HEAD
+git rev-list --left-right --count HEAD...origin/main -> 0 0
+
+[04 source/doc review and edits]
+read old README, .env.example, requirements, storage JSON samples, runtime/service/schema/Temu/migrations/tests/harness sources and prior reports -> completed
+write PLAN.md -> success, before implementation
+write README.md, docs/catalog-service.md -> success
+edit .gitignore -> exclude local evidence and isolated PG/venv series, preserve files
+Business source unchanged from accepted SHA256 values.
+
+[05 offline regression]
+Interpreter: .\.service-pg-20261117-venv\Scripts\python.exe
+Command: python -B -c "import sys,unittest; suite=unittest.defaultTestLoader.loadTestsFromNames(['test_service_pg_live_harness','test_temu_service','test_catalog_import']); r=unittest.TextTestRunner(stream=sys.stdout,verbosity=2).run(suite); sys.exit(not r.wasSuccessful())"
+Result: Ran 43 tests in 0.383s; OK; exit 0; 0 skipped.
+Breakdown: existing service harness 12; Temu 19; catalog import 12.
+No PG, service process, external provider or peer application started by these tests.
+python -m pip check -> No broken requirements found. exit 0
+python -B -m selection_pipeline.catalog_service_runtime --help -> exit 0
+python -B -m selection_pipeline.catalog_import --help -> exit 0
+python -B -m selection_pipeline --help -> exit 0; Chinese output decoding poor
+python -B -m selection_pipeline.catalog_storage_cli --help -> exit 0
+python -X utf8 -B -m selection_pipeline --help -> exit 0; Chinese text correct
+
+git diff --check -> exit 0 (LF/CRLF informational warnings only)
+
+[06 explicit staging]
+Executed git add -- PATH individually for exactly:
+.gitignore
+README.md
+docs/catalog-service.md
+requirements-catalog-service.txt
+migrations/versions/0005_catalog_service.py
+migrations/versions/0006_temu_records.py
+selection_pipeline/catalog_service.py
+selection_pipeline/catalog_service_runtime.py
+selection_pipeline/catalog_service_schema.py
+selection_pipeline/temu_schema.py
+selection_pipeline/temu_service.py
+test_service_pg_live_harness.py
+test_temu_service.py
+tools/service_pg_live.py
+tools/temu_pg_live.py
+All add operations exit 0. No git add . used.
+git diff --cached --check -> exit 0
+git diff --cached --stat -> 15 files, 2278 insertions(+), 123 deletions(-)
+git diff --cached -- .gitignore README.md docs/catalog-service.md -> reviewed full diff
+New source files read in full, then index/working equality and accepted hashes verified.
+
+[07 index audit]
+python -B artifacts/readme-release-20261117/attempt-01/verify_release.py
+Initial run exit 1: static dependency closure found pypinyin, absent from audit expected-set.
+Investigation: read product_number.py, pg_product_number imports; category_initials lazily imports pypinyin; service reuses engine factory only. requirements-read-web.txt already declares optional pypinyin.
+Minimal correction: classify optional dependency and assert declaration/no service category_initials call. No disabled check, no application edits.
+Rerun exit 0:
+PASS 15 staged paths match working files; no runtime/secret files staged
+PASS 26 local links and explicit anchors resolve in Git index
+PASS syntax/import closure: 18 Python files; external alembic/fastapi/psycopg/pypinyin/sqlalchemy/starlette/uvicorn; starlette FastAPI transitive; pypinyin optional lazy legacy numbering
+PASS 12 accepted source SHA256 values unchanged and included in index
+PASS prior PG evidence only: 33 Temu checks, 5 core HTTP steps; not rerun
+PASS prior two actual autoexcel event receipt GET/replay evidence; not rerun
+PASS staged secret signatures and credential assignments: synthetic-only test fixtures, no live credentials found
+PASS README route/config/runtime hard-compare against index
+RELEASE INDEX AUDIT PASS
+Background job pwsh-8865ebed930541ac collected: exit 1 (initial audit classification).
+Background job pwsh-b1560b4039f7449b collected: exit 0 (corrected audit and preview).
+
+[08 README preview]
+$sample = Join-Path ([System.IO.Path]::GetTempPath()) ('selection-demo-' + [guid]::NewGuid().ToString('N') + '.json')
+Write README synthetic one-row JSON with Set-Content -Encoding UTF8.
+python -X utf8 -B -m selection_pipeline.catalog_import import --file $sample --org demo-org --shop demo-shop --mode dry-run
+Result: exit 0; mode=dry-run, input_count=1, accepted_count=1, rejected_count=0, status=accepted.
+mapping_verification=canonical_only_raw_dianleida_unverified
+Unique synthetic temp input retained; no database/provider calls.
+
+[09 commit and push]
+git fetch origin -> exit 0
+Guard checks: HEAD=OLD_HEAD; origin/main=OLD_HEAD; remote exact expected; current branch main.
+git diff --cached --check -> exit 0
+git diff --exit-code -> exit 0
+git commit -m "feat: release catalog HTTP and Temu records with source-first README"
+commit exit=0
+NEW_HEAD=ab99a746082e8aecc49f37f3520c8d42ef85751e
+git push origin main
+Output: To github.com:xianluo117/1688xuanpin.git
+Output: 4da9df4..ab99a74 main -> main
+push exit=0
+git ls-remote --exit-code origin refs/heads/main -> exit 0
+LS_REMOTE=ab99a746082e8aecc49f37f3520c8d42ef85751e
+REMOTE_OID_EQUALS_LOCAL=true
+git diff --exit-code -> exit 0
+git diff --cached --exit-code -> exit 0
+Background job pwsh-55548b48c0cb42dd collected: exit 0.
+
+[10 final status]
+git -c core.quotePath=false status --short --branch:
+## main...origin/main
+?? plan/B-PC-选品-PG服务与生图结果入库.md
+?? plan/B-PC-选品程序-产品库导入与并发改造.md
+?? plan/billion-context-task/
+?? plan/catalog-20261116-review.md
+?? plan/catalog-20261116-source-inventory.json
+Tracked/staged clean; listed untracked historical files intentionally preserved, not committed.
+Ignored evidence, PG databases, venv/cache retained. Pre-existing tracked reference zip untouched.
+
+[11 report encoding and final remote recheck]
+read commands.log -> binary-file error due mixed PowerShell append encodings.
+Copy original to unique commands.raw-preserved.log -> success; original 29708 bytes, 13313 zero bytes.
+Recreated this UTF-8 execution transcription from actual observed tool outputs; no check results invented.
+git status --porcelain=v1 -uno -> empty
+HEAD=ab99a746082e8aecc49f37f3520c8d42ef85751e
+git ls-remote --exit-code origin refs/heads/main -> same OID, exit 0
+
+No force/reset/clean/stash/prune/deletion/deployment/production migration/paid service/load test/Redis operations.
+Offline tests passed; actual external supplier integration NOT executed.
+Prior local formal HTTP/PostgreSQL and actual autoexcel event evidence reused, not rerun.

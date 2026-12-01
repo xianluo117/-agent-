@@ -1,0 +1,74 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt24-journal-repair",
+  "decision": "STATIC_ACCEPT",
+  "scope": "R23-1 repair static acceptance only; not deployment or Linux/C validation",
+  "closures": [
+    {
+      "id": "R23-1",
+      "status": "CLOSED_STATIC",
+      "file": "scripts/upgrade.py",
+      "lines": "94-112,132-140,167-204",
+      "basis": "Any journal.next blocks stage admission before complete/no-op/check/upgrade/rollback/recover. Valid bytes now raise; invalid/metadata failures refuse. Direct journal also refuses without unlink. Actual stage_state+operate regressions pass and assert preservation/no mutation."
+    }
+  ],
+  "newBlockers": [],
+  "requiredFixes": [],
+  "integrity": {
+    "manifestSha256": "0778026f7e39bc9a9b31a76f9c4f07477020b10d0ba6478c7b059200e9311a0f",
+    "manifestBytes": 7666,
+    "upgradeSha256": "52f078be72acccb3f5e0d73e80444f44831d0e4db744920b4e3190772687e34e",
+    "upgradeBytes": 25196,
+    "deltaSha256": "5909e5b35fdd4739d1e45f3ba6617f2bbf5708595265e66b8e9a900403f630e3",
+    "deltaBytes": 1859,
+    "requesterSealsMatch": true,
+    "candidateEntriesVerified": 16,
+    "priorFilesVerified": 144,
+    "source50Verified": 50,
+    "hashBytesFailures": 0
+  },
+  "independentValidation": {
+    "launcher": "C:\\Windows\\py.exe -3 -I -B",
+    "transactionTests": {"methods": 12, "result": "PASS", "exitCode": 0},
+    "pendingJournalTests": {"methods": 10, "result": "PASS", "exitCode": 0},
+    "totalMethods": 22,
+    "actualStageStateAndOperateExercised": true,
+    "productionAST": "PASS",
+    "changedTopLevelNodes": ["stage_state", "journal", "main"],
+    "mainDelta": "A24 approval tokens only",
+    "exactTextualDiffRecomputedMatches": true,
+    "embeddedPayloadsAndSiblingsUnchanged": true,
+    "productionUpdaterImportedExecuted": false,
+    "coverageLimits": "Metadata/path and mutation primitives mocked; no real Linux lock/nofollow/rename/fsync/crash durability proof"
+  },
+  "retainedGates": {
+    "fixedStage": "/var/lib/pg-channel-a23-upgrade-20261116",
+    "requiredOldReceiptSha256": "86268a26e89cff4354e4bad71df2e0f8b880b0fd50f7a8868953c36063bfec39",
+    "requiredOldReceiptBytes": 567,
+    "approvalTokens": ["ROOT_APPROVED_A24_UPGRADE", "ROOT_APPROVED_A24_ROLLBACK"],
+    "actualCReceiptObserved": false,
+    "pendingJournalRecoveryOverride": false
+  },
+  "limitations": [
+    "Pending journal.next intentionally requires separate exact manual root review; recover-partial cannot override",
+    "Other partial/foreign/truncated infrastructure states remain preserve/refuse",
+    "Pair replacement is not atomic; cooperative lock does not exclude unrelated root mutation",
+    "No runtime/discovery/deployment acceptance; root receipt confirmation and execution window remain external prerequisites",
+    "R22-1 remains closed only for bounded future evidence proposal, not authorized config/content reads"
+  ],
+  "operations": {
+    "writesOnlyThreeReviewFiles": true,
+    "candidatePriorSourceEdits": 0,
+    "CSSHAuthKeyAgentACLAttempts": 0,
+    "accountToolsWebDeployProjectReads": 0,
+    "delegationsBackgroundJobs": 0,
+    "mirrorTransfers": 0
+  },
+  "states": {
+    "runtimeLinuxC": "NOT_VALIDATED",
+    "deploymentDiscovery": "NOT_RUN_NOT_AUTHORIZED_BY_REVIEW",
+    "executionAuthorized": false
+  },
+  "report": "REPORT.md",
+  "stopped": true
+}

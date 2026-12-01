@@ -1,0 +1,18 @@
+{
+  "attempt": "sqlite-readonly-probe-20261117T0030Z",
+  "worktree": "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "target": "D:\\TemuData\\manual-backup\\temu-analytics.sqlite",
+  "package_metadata": {"better_sqlite3_declared":"^12.2.0","better_sqlite3_locked":"12.11.1","sqlite3_declared":false,"libsql_declared":false},
+  "commands": [
+    {"command":"Get-Item -LiteralPath D:\\TemuData\\manual-backup\\temu-analytics.sqlite; Get-FileHash -Algorithm SHA256","exit":0,"result":"before hash/bytes captured"},
+    {"command":"inline node stdin probe with better-sqlite3 readonly:true,fileMustExist:true","exit":1,"result":"native binding not found for Node v26.13.1; no constructor/open/query"},
+    {"command":"Get-Item -LiteralPath D:\\TemuData\\manual-backup\\temu-analytics.sqlite; Get-FileHash -Algorithm SHA256","exit":0,"result":"after hash/bytes captured"}
+  ],
+  "database_queries_succeeded": false,
+  "query_results": {"query_only":null,"integrity_check":null,"foreign_key_check_violations":null,"public_schema":null,"public_table_counts":null},
+  "before": {"bytes":2449166336,"sha256":"92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69","last_write_utc":"2026-11-16T14:58:34.5579539Z"},
+  "after": {"bytes":2449166336,"sha256":"92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69","last_write_utc":"2026-11-16T14:58:34.5579539Z"},
+  "report_sha256":"3CA7F1D11D74100608FDDAF9184CE743206728A9CF7D1044AD499F1C1C37C02A",
+  "prohibited_access_performed":false,
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

@@ -1,0 +1,28 @@
+﻿[
+    {
+        "range":  "G59:K59",
+        "cells":  [
+                      "完成：README已推送并验收",
+                      "session-1614d082-983f-45b1-829b-c853d47f5cb3",
+                      "main=3d4ebfd7965b80736031e7781c3752b7a7b805e7；远端HEAD/main一致",
+                      "18链接；两条离线六任务示例通过；全量未重跑；真实联调未执行",
+                      "仅README；报告3/3 SHA256一致；原文件保留"
+                  ]
+    },
+    {
+        "range":  "O59:R59",
+        "cells":  [
+                      "1",
+                      "已验收交付",
+                      "SSH成功；Harness exit0；push及ls-remote exit0",
+                      "main"
+                  ]
+    },
+    {
+        "range":  "T59:U59",
+        "cells":  [
+                      "artifacts/DESKTOP-1PEVDUF-独立生图/requirements/readme-refresh-20261117/attempt-01/REPORT.md",
+                      "REPORT sha256 abb70b9715ffe00108745570ce2c6939f878ef620741332256b771a11ba52745；sync-record verified"
+                  ]
+    }
+]

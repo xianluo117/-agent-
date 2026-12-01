@@ -1,0 +1,21 @@
+﻿{
+    "candidateManifest":  "10136 bytes 140821cfc6c8fbb2d581d73c1ecbb20559e6ea4a744ffae89af3d99850c79714",
+    "integrity":  "20/20 candidate, 219/219 prior, 50/50 source",
+    "node":  "v26.13.1",
+    "targeted":  "targeted-tests.mjs exit0, results written; TypeScript source strings not executed; IO mocked",
+    "candidateSuite":  "38 assertions PASS in sealed run05, not independently rerun long suite",
+    "cli":  "short rerun exit0, valid nonempty JSON, UNKNOWN, paths[]",
+    "syntax":  "node --check exit0",
+    "reproductions":  [
+                          "R29-1 noInitializer TypeError",
+                          "R29-3 opened nonregular same-identity mock accepted",
+                          "R29-4 close throw swallowed to success",
+                          "R29-5 filename echoed"
+                      ],
+    "limits":  [
+                   "No C/env/DB/network/auth/dependency/git/model operations",
+                   "No runtime/activeDB/capacity acceptance",
+                   "Run01/02/03 original logs retained and UTF8 derivatives created",
+                   "No alternate artifact used"
+               ]
+}

@@ -1,0 +1,1717 @@
+﻿COMMAND: system Python -B tools/run_isolated_tests.py test_autoexcel test_backup test_batch_stop test_candidate test_continuous_delivery test_delivery_manifest test_delivery_runner test_feishu_incremental test_frontend_redesign test_guarded_resume test_image_delivery test_image_executor test_image_smoke test_migration_audit test_number_snapshot test_password_file_preflight test_pg_backup_receipt test_pg_delivery_receipt test_pg_live_gate test_pg_product_number test_pg_read test_product_number test_read_bridge test_read_form test_read_http test_reassess test_recovery test_size_mapping test_task_pg_cluster test_task_tmp_acl_plan test_text_business_rules test_web_read test_catalog_import test_catalog_pg test_catalog_runtime test_catalog_storage test_catalog_pg_live_harness
+python.exe : test_adapt_query_failure_is_not_product_rejection (test_autoexcel.AutoexcelTests.test_adapt_query_failure_
+is_not_product_rejection) ... ok
+At line:1 char:557
++ ... oding utf8; & 'C:/Users/ED/AppData/Local/Programs/Python/Python312/py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_adapt_quer...jection) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_async_concurrency_in_worker_threads (test_autoexcel.AutoexcelTests.test_async_concurrency_in_worker_threads) ... o
+k
+test_concurrency_limit (test_autoexcel.AutoexcelTests.test_concurrency_limit) ... ok
+test_empty_and_malformed_candidates_are_not_ready (test_autoexcel.AutoexcelTests.test_empty_and_malformed_candidates_ar
+e_not_ready) ... ok
+test_get_retry_success_and_invalid_response (test_autoexcel.AutoexcelTests.test_get_retry_success_and_invalid_response)
+ ... ok
+test_id_encoding_and_no_redirect_transport (test_autoexcel.AutoexcelTests.test_id_encoding_and_no_redirect_transport) .
+.. ok
+test_independent_executor_and_close (test_autoexcel.AutoexcelTests.test_independent_executor_and_close) ... ok
+test_malformed_model_status_is_not_ready (test_autoexcel.AutoexcelTests.test_malformed_model_status_is_not_ready) ... o
+k
+test_model_cannot_choose_incompatible_or_duplicate_candidate (test_autoexcel.AutoexcelTests.test_model_cannot_choose_in
+compatible_or_duplicate_candidate) ... ok
+test_model_client_bridge_offline_and_parser (test_autoexcel.AutoexcelTests.test_model_client_bridge_offline_and_parser)
+ ... ok
+test_no_silent_size_truncation_or_cross_profile_union (test_autoexcel.AutoexcelTests.test_no_silent_size_truncation_or_
+cross_profile_union) ... ok
+test_query_contract_and_evidence (test_autoexcel.AutoexcelTests.test_query_contract_and_evidence) ... ok
+test_real_query_encoding_and_detail_unavailability (test_autoexcel.AutoexcelTests.test_real_query_encoding_and_detail_u
+navailability) ... ok
+test_selection_is_injected_and_allowlisted (test_autoexcel.AutoexcelTests.test_selection_is_injected_and_allowlisted) .
+.. ok
+test_selection_rechecks_mutated_candidate_details (test_autoexcel.AutoexcelTests.test_selection_rechecks_mutated_candid
+ate_details) ... ok
+test_selector_separates_ask_and_selection_parse_without_sensitive_text (test_autoexcel.AutoexcelTests.test_selector_sep
+arates_ask_and_selection_parse_without_sensitive_text) ... ok
+test_semantic_hard_checks_and_explicit_shop (test_autoexcel.AutoexcelTests.test_semantic_hard_checks_and_explicit_shop)
+ ... ok
+test_semantic_no_match_unknown_id_and_mutation_are_not_rejection (test_autoexcel.AutoexcelTests.test_semantic_no_match_
+unknown_id_and_mutation_are_not_rejection) ... ok
+test_semantic_selection_sees_product_and_dynamic_categories (test_autoexcel.AutoexcelTests.test_semantic_selection_sees
+_product_and_dynamic_categories) ... ok
+test_shop_category_status_and_fingerprint_fail_closed (test_autoexcel.AutoexcelTests.test_shop_category_status_and_fing
+erprint_fail_closed) ... ok
+test_transport_errors_redacted_and_retries_bounded (test_autoexcel.AutoexcelTests.test_transport_errors_redacted_and_re
+tries_bounded) ... ok
+test_chat_text_and_text_parts (test_autoexcel.ChatResponseDiagnosticTests.test_chat_text_and_text_parts) ... ok
+test_empty_array_and_missing_protocol_are_parse_failures (test_autoexcel.ChatResponseDiagnosticTests.test_empty_array_a
+nd_missing_protocol_are_parse_failures) ... ok
+test_refusal_is_not_a_transport_failure (test_autoexcel.ChatResponseDiagnosticTests.test_refusal_is_not_a_transport_fai
+lure) ... ok
+test_cancelled_post_persists_unknown_intent (test_autoexcel.DeliveryTests.test_cancelled_post_persists_unknown_intent) 
+... ok
+test_delivery_contract_and_repeated_operation_is_local (test_autoexcel.DeliveryTests.test_delivery_contract_and_repeate
+d_operation_is_local) ... ok
+test_export_nonempty_progress_validation_and_download (test_autoexcel.DeliveryTests.test_export_nonempty_progress_valid
+ation_and_download) ... ok
+test_hard_exit_after_products_receipt_recovers_waiting_without_post (test_autoexcel.DeliveryTests.test_hard_exit_after_
+products_receipt_recovers_waiting_without_post) ... ok
+test_http_failures_are_redacted_and_never_automatically_retried (test_autoexcel.DeliveryTests.test_http_failures_are_re
+dacted_and_never_automatically_retried) ... ok
+test_invalid_success_response_and_crash_intent_remain_unknown (test_autoexcel.DeliveryTests.test_invalid_success_respon
+se_and_crash_intent_remain_unknown) ... ok
+test_receipt_store_refuses_business_database (test_autoexcel.DeliveryTests.test_receipt_store_refuses_business_database
+) ... ok
+test_reconcile_fails_closed_for_each_remote_identity_field (test_autoexcel.DeliveryTests.test_reconcile_fails_closed_fo
+r_each_remote_identity_field) ... ok
+test_reconcile_rejects_wrong_identity_and_nonempty_batch (test_autoexcel.DeliveryTests.test_reconcile_rejects_wrong_ide
+ntity_and_nonempty_batch) ... ok
+test_reconcile_unknown_batch_uses_only_get_and_retains_history (test_autoexcel.DeliveryTests.test_reconcile_unknown_bat
+ch_uses_only_get_and_retains_history) ... ok
+test_rejected_replay_preserves_intent_and_application_diagnostic (test_autoexcel.DeliveryTests.test_rejected_replay_pre
+serves_intent_and_application_diagnostic) ... ok
+test_submission_rejects_unmatched_stale_sizes_and_color_collision (test_autoexcel.DeliveryTests.test_submission_rejects
+_unmatched_stale_sizes_and_color_collision) ... ok
+test_timeout_unknown_persisted_no_blind_retry_and_explicit_replay (test_autoexcel.DeliveryTests.test_timeout_unknown_pe
+rsisted_no_blind_retry_and_explicit_replay) ... ok
+test_cli_is_offline_and_main_thread_output (test_autoexcel.IsolationTests.test_cli_is_offline_and_main_thread_output) .
+.. ok
+test_config_repr_and_validation (test_autoexcel.IsolationTests.test_config_repr_and_validation) ... ok
+test_import_no_io (test_autoexcel.IsolationTests.test_import_no_io) ... ok
+test_alias_mapping_one_group_and_no_collision (test_autoexcel.SizeAliasTests.test_alias_mapping_one_group_and_no_collis
+ion) ... ok
+test_default_xls_chain_and_reuse (test_backup.BackupTests.test_default_xls_chain_and_reuse) ... ok
+test_download_timeout_retries_only_same_artifact (test_backup.BackupTests.test_download_timeout_retries_only_same_artif
+act) ... ok
+test_each_stage_terminal_failure_blocks (test_backup.BackupTests.test_each_stage_terminal_failure_blocks) ... ok
+test_each_stage_ticket_resumes_without_creation (test_backup.BackupTests.test_each_stage_ticket_resumes_without_creatio
+n) ... ok
+test_each_stage_unknown_without_ticket_blocks (test_backup.BackupTests.test_each_stage_unknown_without_ticket_blocks) .
+.. ok
+test_eight_xls_sources_are_serial_and_unchanged (test_backup.BackupTests.test_eight_xls_sources_are_serial_and_unchange
+d) ... ok
+test_error_envelope_and_malformed_output_do_not_recreate (test_backup.BackupTests.test_error_envelope_and_malformed_out
+put_do_not_recreate) ... ok
+test_export_success_without_ready (test_backup.BackupTests.test_export_success_without_ready) ... ok
+test_original_file_is_reused_without_key_collision (test_backup.BackupTests.test_original_file_is_reused_without_key_co
+llision) ... ok
+test_process_interruption_after_write_intent_blocks (test_backup.BackupTests.test_process_interruption_after_write_inte
+nt_blocks) ... ok
+test_query_timeout_keeps_ticket_and_does_not_recreate (test_backup.BackupTests.test_query_timeout_keeps_ticket_and_does
+_not_recreate) ... ok
+test_source_and_artifact_changes_block (test_backup.BackupTests.test_source_and_artifact_changes_block) ... ok
+test_storage_unknown_status_in_memory (test_backup.BackupTests.test_storage_unknown_status_in_memory) ... ok
+test_xlsx_csv_direct_import (test_backup.BackupTests.test_xlsx_csv_direct_import) ... ok
+test_auth_risk_and_terminal_gets_are_never_retried (test_batch_stop.BatchStopTests.test_auth_risk_and_terminal_gets_are
+_never_retried) ... ok
+test_cancel_post_drains_and_saves_remote_id (test_batch_stop.BatchStopTests.test_cancel_post_drains_and_saves_remote_id
+) ... ok
+test_cli_stop_exit_code_and_safe_output (test_batch_stop.BatchStopTests.test_cli_stop_exit_code_and_safe_output) ... ok
+test_flow_stop_waits_for_inflight_post_receipt (test_batch_stop.BatchStopTests.test_flow_stop_waits_for_inflight_post_r
+eceipt) ... ok
+test_http_diagnostics_preserve_unknown_submit_and_redact_body (test_batch_stop.BatchStopTests.test_http_diagnostics_pre
+serve_unknown_submit_and_redact_body) ... ok
+test_legacy_executor_does_not_swallow_stop (test_batch_stop.BatchStopTests.test_legacy_executor_does_not_swallow_stop) 
+... ok
+test_network_diagnostics_are_safe_and_preserve_remote_state (test_batch_stop.BatchStopTests.test_network_diagnostics_ar
+e_safe_and_preserve_remote_state) ... ok
+test_old_stop_resumes_with_latest_normal_get (test_batch_stop.BatchStopTests.test_old_stop_resumes_with_latest_normal_g
+et) ... ok
+test_old_terminal_failure_does_not_stop_batch (test_batch_stop.BatchStopTests.test_old_terminal_failure_does_not_stop_b
+atch) ... ok
+test_ordinary_failure_does_not_stop_batch (test_batch_stop.BatchStopTests.test_ordinary_failure_does_not_stop_batch) ..
+. ok
+test_original_get_retries_once_and_keeps_attempt_evidence (test_batch_stop.BatchStopTests.test_original_get_retries_onc
+e_and_keeps_attempt_evidence) ... ok
+test_scheduler_normal_and_ambiguous_signals_do_not_stop (test_batch_stop.BatchStopTests.test_scheduler_normal_and_ambig
+uous_signals_do_not_stop) ... ok
+test_scheduler_state_preserves_existing_risk_signal_priority (test_batch_stop.BatchStopTests.test_scheduler_state_prese
+rves_existing_risk_signal_priority) ... ok
+test_sku_stop_on_submit_and_get_even_when_failed (test_batch_stop.BatchStopTests.test_sku_stop_on_submit_and_get_even_w
+hen_failed) ... ok
+test_stop_preserves_success_pending_and_checkpoints (test_batch_stop.BatchStopTests.test_stop_preserves_success_pending
+_and_checkpoints) ... ok
+test_stop_without_remote_id_blocks_without_post (test_batch_stop.BatchStopTests.test_stop_without_remote_id_blocks_with
+out_post) ... ok
+test_success_snapshot_reused_despite_historical_stop (test_batch_stop.BatchStopTests.test_success_snapshot_reused_despi
+te_historical_stop) ... ok
+test_unsupported_encoding_success_snapshot_is_ordinary_failure (test_batch_stop.BatchStopTests.test_unsupported_encodin
+g_success_snapshot_is_ordinary_failure) ... ok
+{"candidate_batch": "long_pants", "written": 2}
+{"candidate_batch": "long_pants", "written": 2}
+{"candidate_batch": "long_pants", "written": 1}
+test_capacity_boundary_and_batch (test_candidate.CandidateTests.test_capacity_boundary_and_batch) ... ok
+{"candidate_batch": "long_pants", "written": 1}
+{"candidate_batch": "shorts", "written": 1}
+test_category_change_and_non_candidate_invalidation (test_candidate.CandidateTests.test_category_change_and_non_candida
+te_invalidation) ... ok
+test_flow_ack_waits_for_candidate (test_candidate.CandidateTests.test_flow_ack_waits_for_candidate) ... ok
+{"candidate_batch": "long_pants", "written": 1}
+test_idempotent_manual_and_route_isolation (test_candidate.CandidateTests.test_idempotent_manual_and_route_isolation) .
+.. ok
+{"candidate_batch": "long_pants", "written": 1}
+test_readback_failure_and_missing_reference (test_candidate.CandidateTests.test_readback_failure_and_missing_reference)
+ ... ok
+test_title_fallback_does_not_mutate_summary (test_candidate.CandidateTests.test_title_fallback_does_not_mutate_summary)
+ ... ok
+test_unknown_record_result_recovered_without_duplicate (test_candidate.CandidateTests.test_unknown_record_result_recove
+red_without_duplicate) ... ok
+{"candidate_batch": "long_pants", "written": 1}
+test_unknown_table_find_by_name_and_no_recreate (test_candidate.CandidateTests.test_unknown_table_find_by_name_and_no_r
+ecreate) ... ok
+test_authorized_candidate_filter_rejects_wrong_generation_and_proof (test_continuous_delivery.ContinuousTests.test_auth
+orized_candidate_filter_rejects_wrong_generation_and_proof) ... ok
+test_authorized_cli_rejects_delivery_combinations (test_continuous_delivery.ContinuousTests.test_authorized_cli_rejects
+_delivery_combinations) ... usage: run_isolated_tests.py [-h] [--source-db SOURCE_DB]
+                             [--state-db STATE_DB] --queue-db QUEUE_DB
+                             --output-dir OUTPUT_DIR [--palette PALETTE]
+                             [--export-dir EXPORT_DIR] [--env-file ENV_FILE]
+                             [--shop-id SHOP_ID] [--execute]
+                             [--authorization-manifest AUTHORIZATION_MANIFEST]
+                             [--templates-only] [--watch] [--drain]
+                             [--authorize-retry-once]
+                             [--poll-interval POLL_INTERVAL]
+                             [--reconcile-group RECONCILE_GROUP]
+                             [--downstream-timeout DOWNSTREAM_TIMEOUT]
+run_isolated_tests.py: error: 授权入口必须组合authorization-manifest/templates-only，禁止watch/drain/对账
+usage: run_isolated_tests.py [-h] [--source-db SOURCE_DB]
+                             [--state-db STATE_DB] --queue-db QUEUE_DB
+                             --output-dir OUTPUT_DIR [--palette PALETTE]
+                             [--export-dir EXPORT_DIR] [--env-file ENV_FILE]
+                             [--shop-id SHOP_ID] [--execute]
+                             [--authorization-manifest AUTHORIZATION_MANIFEST]
+                             [--templates-only] [--watch] [--drain]
+                             [--authorize-retry-once]
+                             [--poll-interval POLL_INTERVAL]
+                             [--reconcile-group RECONCILE_GROUP]
+                             [--downstream-timeout DOWNSTREAM_TIMEOUT]
+run_isolated_tests.py: error: 授权入口必须组合authorization-manifest/templates-only，禁止watch/drain/对账
+usage: run_isolated_tests.py [-h] [--source-db SOURCE_DB]
+                             [--state-db STATE_DB] --queue-db QUEUE_DB
+                             --output-dir OUTPUT_DIR [--palette PALETTE]
+                             [--export-dir EXPORT_DIR] [--env-file ENV_FILE]
+                             [--shop-id SHOP_ID] [--execute]
+                             [--authorization-manifest AUTHORIZATION_MANIFEST]
+                             [--templates-only] [--watch] [--drain]
+                             [--authorize-retry-once]
+                             [--poll-interval POLL_INTERVAL]
+                             [--reconcile-group RECONCILE_GROUP]
+                             [--downstream-timeout DOWNSTREAM_TIMEOUT]
+run_isolated_tests.py: error: 授权入口必须组合authorization-manifest/templates-only，禁止watch/drain/对账
+ok
+test_authorized_isolation_includes_old_and_current_calls (test_continuous_delivery.ContinuousTests.test_authorized_isol
+ation_includes_old_and_current_calls) ... ok
+test_authorized_parent_proof_is_read_only_and_rejects_changed_intents (test_continuous_delivery.ContinuousTests.test_au
+thorized_parent_proof_is_read_only_and_rejects_changed_intents) ... ok
+test_authorized_scope_binds_manifest_and_parent (test_continuous_delivery.ContinuousTests.test_authorized_scope_binds_m
+anifest_and_parent) ... ok
+test_authorized_template_selection_keeps_image_isolated_members (test_continuous_delivery.ContinuousTests.test_authoriz
+ed_template_selection_keeps_image_isolated_members) ... ok
+test_authorized_timeout_never_retries_and_records_parent_proof (test_continuous_delivery.ContinuousTests.test_authorize
+d_timeout_never_retries_and_records_parent_proof) ... ok
+test_configured_template_timeout_applies_to_initial_and_retry (test_continuous_delivery.ContinuousTests.test_configured
+_template_timeout_applies_to_initial_and_retry) ... ok
+test_crash_after_group_freeze_reuses_same_ready_members (test_continuous_delivery.ContinuousTests.test_crash_after_grou
+p_freeze_reuses_same_ready_members) ... ok
+test_discover_waits_for_reader_and_writer_locks_without_replaying_work (test_continuous_delivery.ContinuousTests.test_d
+iscover_waits_for_reader_and_writer_locks_without_replaying_work) ... ok
+test_drain_resumes_waiting_without_resubmitting (test_continuous_delivery.ContinuousTests.test_drain_resumes_waiting_wi
+thout_resubmitting) ... ok
+test_every_fifty_across_templates_and_new_candidates (test_continuous_delivery.ContinuousTests.test_every_fifty_across_
+templates_and_new_candidates) ... ok
+test_existing_initial_intent_does_not_spend_retry_and_reports_reconciliation (test_continuous_delivery.ContinuousTests.
+test_existing_initial_intent_does_not_spend_retry_and_reports_reconciliation) ... ok
+test_existing_sixty_and_unknown_are_never_resubmitted (test_continuous_delivery.ContinuousTests.test_existing_sixty_and
+_unknown_are_never_resubmitted) ... ok
+test_explicit_reconciliation_preserves_frozen_history_and_attempt (test_continuous_delivery.ContinuousTests.test_explic
+it_reconciliation_preserves_frozen_history_and_attempt) ... ok
+test_failed_template_cache_keeps_disk_evidence_without_memory_contracts (test_continuous_delivery.ContinuousTests.test_
+failed_template_cache_keeps_disk_evidence_without_memory_contracts) ... ok
+test_immutable_generation_and_source_evidence (test_continuous_delivery.ContinuousTests.test_immutable_generation_and_s
+ource_evidence) ... ok
+test_inherited_configuration_uses_original_prompt_identity (test_continuous_delivery.ContinuousTests.test_inherited_con
+figuration_uses_original_prompt_identity) ... ok
+test_invalid_selector_response_is_not_retried (test_continuous_delivery.ContinuousTests.test_invalid_selector_response_
+is_not_retried) ... ok
+test_legacy_template_skipped_migrates_once_to_queue_or_exhausted (test_continuous_delivery.ContinuousTests.test_legacy_
+template_skipped_migrates_once_to_queue_or_exhausted) ... ok
+test_multivalue_price_report_skipped_without_network (test_continuous_delivery.ContinuousTests.test_multivalue_price_re
+port_skipped_without_network) ... ok
+test_one_retry_then_skip_does_not_block_other_products (test_continuous_delivery.ContinuousTests.test_one_retry_then_sk
+ip_does_not_block_other_products) ... ok
+test_receipt_commit_failure_never_triggers_paid_retry (test_continuous_delivery.ContinuousTests.test_receipt_commit_fai
+lure_never_triggers_paid_retry) ... ok
+test_receipt_reader_keeps_unknown_and_success_excludes_rejected (test_continuous_delivery.ContinuousTests.test_receipt_
+reader_keeps_unknown_and_success_excludes_rejected) ... ok
+test_restart_preserves_members_and_retry_budget (test_continuous_delivery.ContinuousTests.test_restart_preserves_member
+s_and_retry_budget) ... ok
+test_retry_intent_without_cache_never_issues_new_initial_call (test_continuous_delivery.ContinuousTests.test_retry_inte
+nt_without_cache_never_issues_new_initial_call) ... ok
+test_retry_uses_explicit_identity_and_preserves_old_intent (test_continuous_delivery.ContinuousTests.test_retry_uses_ex
+plicit_identity_and_preserves_old_intent) ... ok
+test_scoped_discover_does_not_change_historical_queued_products (test_continuous_delivery.ContinuousTests.test_scoped_d
+iscover_does_not_change_historical_queued_products) ... ok
+test_shared_batch_template_gets_and_selector_intent_are_deduplicated (test_continuous_delivery.ContinuousTests.test_sha
+red_batch_template_gets_and_selector_intent_are_deduplicated) ... ok
+test_stop_without_drain_does_not_discover (test_continuous_delivery.ContinuousTests.test_stop_without_drain_does_not_di
+scover) ... ok
+test_template_cache_empty_watch_and_restart_zero_extra_llm (test_continuous_delivery.ContinuousTests.test_template_cach
+e_empty_watch_and_restart_zero_extra_llm) ... ok
+test_template_error_retries_once_and_restart_shared_budget (test_continuous_delivery.ContinuousTests.test_template_erro
+r_retries_once_and_restart_shared_budget) ... ok
+test_template_failure_then_success_preserves_first_unknown (test_continuous_delivery.ContinuousTests.test_template_fail
+ure_then_success_preserves_first_unknown) ... ok
+test_waiting_batch_does_not_block_next_business_batch (test_continuous_delivery.ContinuousTests.test_waiting_batch_does
+_not_block_next_business_batch) ... ok
+test_waiting_get_failure_preserves_original_receipt (test_continuous_delivery.ContinuousTests.test_waiting_get_failure_
+preserves_original_receipt) ... ok
+test_batches_hundred_and_template_isolation (test_continuous_delivery.RetryInterfaceTests.test_batches_hundred_and_temp
+late_isolation) ... Executing <Task pending name='Task-809' coro=<RunnerTests.test_batches_hundred_and_template_isolati
+on() running at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.py:419> wait_for=<_GatheringFuture pen
+ding cb=[Task.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> c
+b=[_run_until_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] crea
+ted at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 6.063 seconds
+ok
+test_cached_exact_colors_do_not_call_color_model (test_continuous_delivery.RetryInterfaceTests.test_cached_exact_colors
+_do_not_call_color_model) ... ok
+test_color_unknown_not_repeated (test_continuous_delivery.RetryInterfaceTests.test_color_unknown_not_repeated) ... ok
+test_continuous_queue_calls_real_retry_entry_and_submits_once (test_continuous_delivery.RetryInterfaceTests.test_contin
+uous_queue_calls_real_retry_entry_and_submits_once) ... Executing <Task pending name='Task-949' coro=<RetryInterfaceTes
+ts.test_continuous_queue_calls_real_retry_entry_and_submits_once() running at D:\Code\xuanping-worktrees\catalog-202611
+17\test_continuous_delivery.py:782> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at C:\Users\ED\A
+ppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at C:\Users\ED\AppData\Lo
+cal\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData\Local\Programs\Python\Pyth
+on312\Lib\asyncio\runners.py:100> took 0.156 seconds
+ok
+test_cross_product_color_concurrency_uses_executor_limits_and_dependencies (test_continuous_delivery.RetryInterfaceTest
+s.test_cross_product_color_concurrency_uses_executor_limits_and_dependencies) ... Executing <Task pending name='Task-99
+6' coro=<RunnerTests.test_cross_product_color_concurrency_uses_executor_limits_and_dependencies() running at D:\Code\xu
+anping-worktrees\catalog-20261117\test_delivery_runner.py:301> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup(
+)] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb(
+) at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData
+\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.281 seconds
+ok
+test_default_cli_read_only (test_continuous_delivery.RetryInterfaceTests.test_default_cli_read_only) ... ok
+test_downstream_diagnostic_does_not_expose_exception_message (test_continuous_delivery.RetryInterfaceTests.test_downstr
+eam_diagnostic_does_not_expose_exception_message) ... ok
+test_downstream_generated_titles_and_sizes_not_required (test_continuous_delivery.RetryInterfaceTests.test_downstream_g
+enerated_titles_and_sizes_not_required) ... ok
+test_empty_export_never_completed (test_continuous_delivery.RetryInterfaceTests.test_empty_export_never_completed) ... 
+ok
+test_export_cross_day_retry_reuses_original_date_without_rewrite (test_continuous_delivery.RetryInterfaceTests.test_exp
+ort_cross_day_retry_reuses_original_date_without_rewrite) ... ok
+test_export_date_conflict_not_hidden_by_matching_root_file (test_continuous_delivery.RetryInterfaceTests.test_export_da
+te_conflict_not_hidden_by_matching_root_file) ... ok
+test_export_different_content_never_overwritten (test_continuous_delivery.RetryInterfaceTests.test_export_different_con
+tent_never_overwritten) ... ok
+test_export_legacy_root_file_reused_without_migration (test_continuous_delivery.RetryInterfaceTests.test_export_legacy_
+root_file_reused_without_migration) ... ok
+test_export_only_reuses_valid_calendar_date_directories (test_continuous_delivery.RetryInterfaceTests.test_export_only_
+reuses_valid_calendar_date_directories) ... ok
+test_export_rejects_symlink_paths (test_continuous_delivery.RetryInterfaceTests.test_export_rejects_symlink_paths) ... 
+ok
+test_export_uses_beijing_first_save_date_and_preserves_bytes (test_continuous_delivery.RetryInterfaceTests.test_export_
+uses_beijing_first_save_date_and_preserves_bytes) ... ok
+test_frozen_ready_members_reused_without_prepare (test_continuous_delivery.RetryInterfaceTests.test_frozen_ready_member
+s_reused_without_prepare) ... Executing <Task pending name='Task-1182' coro=<RunnerTests.test_frozen_ready_members_reus
+ed_without_prepare() running at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.py:433> wait_for=<_Gat
+heringFuture pending cb=[Task.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio
+\tasks.py:702> cb=[_run_until_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_eve
+nts.py:180] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.188 secon
+ds
+ok
+test_hard_exit_successful_products_rebuilds_waiting_without_resubmission (test_continuous_delivery.RetryInterfaceTests.
+test_hard_exit_successful_products_rebuilds_waiting_without_resubmission) ... Executing <Task pending name='Task-1190' 
+coro=<RunnerTests.test_hard_exit_successful_products_rebuilds_waiting_without_resubmission() running at D:\Code\xuanpin
+g-worktrees\catalog-20261117\test_delivery_runner.py:265> wait_for=<Future pending cb=[_chain_future.<locals>._call_che
+ck_cancel() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\futures.py:387, Task.task_wakeup()] crea
+ted at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:427> cb=[_run_until_complete_cb()
+ at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData\
+Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.140 seconds
+ok
+test_independent_rule_keeps_old_unknown_and_skips_model (test_continuous_delivery.RetryInterfaceTests.test_independent_
+rule_keeps_old_unknown_and_skips_model) ... Executing <Task pending name='Task-1196' coro=<RunnerTests.test_independent
+_rule_keeps_old_unknown_and_skips_model() running at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.p
+y:186> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\
+Python312\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312
+\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:
+100> took 0.110 seconds
+ok
+test_legacy_unknown_receipt_never_resubmitted_with_new_scope (test_continuous_delivery.RetryInterfaceTests.test_legacy_
+unknown_receipt_never_resubmitted_with_new_scope) ... ok
+test_logical_batch_limit_before_prepare (test_continuous_delivery.RetryInterfaceTests.test_logical_batch_limit_before_p
+repare) ... ok
+test_missing_business_field_no_network (test_continuous_delivery.RetryInterfaceTests.test_missing_business_field_no_net
+work) ... ok
+test_missing_slot_no_submit (test_continuous_delivery.RetryInterfaceTests.test_missing_slot_no_submit) ... ok
+test_omitted_whole_source_color_blocked (test_continuous_delivery.RetryInterfaceTests.test_omitted_whole_source_color_b
+locked) ... ok
+test_partial_image_failure_never_submits (test_continuous_delivery.RetryInterfaceTests.test_partial_image_failure_never
+_submits) ... ok
+test_price_from_existing_spu_contract_not_fabricated (test_continuous_delivery.RetryInterfaceTests.test_price_from_exis
+ting_spu_contract_not_fabricated) ... ok
+test_product_failure_drains_other_product_tasks (test_continuous_delivery.RetryInterfaceTests.test_product_failure_drai
+ns_other_product_tasks) ... Executing <Task pending name='Task-1322' coro=<RunnerTests.test_product_failure_drains_othe
+r_product_tasks() running at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.py:317> wait_for=<_Gather
+ingFuture pending cb=[Task.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\ta
+sks.py:702> cb=[_run_until_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events
+.py:180] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+Executing <Task finished name='Task-1357' coro=<DeliveryRunner._images() done, defined at D:\Code\xuanping-worktrees\ca
+talog-20261117\selection_pipeline\delivery_runner.py:254> result=None created at C:\Users\ED\AppData\Local\Programs\Pyt
+hon\Python312\Lib\asyncio\tasks.py:410> took 0.125 seconds
+ok
+test_product_success_progress_failure_retains_original_waiting_identity (test_continuous_delivery.RetryInterfaceTests.t
+est_product_success_progress_failure_retains_original_waiting_identity) ... ok
+test_real_executor_retry_sends_exactly_one_new_post_after_restart (test_continuous_delivery.RetryInterfaceTests.test_re
+al_executor_retry_sends_exactly_one_new_post_after_restart) ... Executing <Task pending name='Task-1372' coro=<RetryInt
+erfaceTests.test_real_executor_retry_sends_exactly_one_new_post_after_restart() running at D:\Code\xuanping-worktrees\c
+atalog-20261117\test_continuous_delivery.py:828> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel
+() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\futures.py:387, Task.task_wakeup()] created at C:
+\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:427> cb=[_run_until_complete_cb() at C:\Us
+ers\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData\Local\Pro
+grams\Python\Python312\Lib\asyncio\runners.py:100> took 0.453 seconds
+ok
+test_reconcile_missing_intent_never_prepares_images (test_continuous_delivery.RetryInterfaceTests.test_reconcile_missin
+g_intent_never_prepares_images) ... ok
+test_retry_interface_preserves_unknown_reuses_success_and_is_idempotent (test_continuous_delivery.RetryInterfaceTests.t
+est_retry_interface_preserves_unknown_reuses_success_and_is_idempotent) ... Executing <Task pending name='Task-1382' co
+ro=<RetryInterfaceTests.test_retry_interface_preserves_unknown_reuses_success_and_is_idempotent() running at D:\Code\xu
+anping-worktrees\catalog-20261117\test_continuous_delivery.py:757> wait_for=<_GatheringFuture pending cb=[Task.task_wak
+eup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> cb=[_run_until_complete
+_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\App
+Data\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.172 seconds
+ok
+test_retry_known_remote_id_resumes_before_derivation (test_continuous_delivery.RetryInterfaceTests.test_retry_known_rem
+ote_id_resumes_before_derivation) ... Executing <Task finished name='Task-1407' coro=<RetryInterfaceTests.test_retry_kn
+own_remote_id_resumes_before_derivation() done, defined at D:\Code\xuanping-worktrees\catalog-20261117\test_continuous_
+delivery.py:867> result=None created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100>
+ took 0.109 seconds
+ok
+test_retry_rejects_changed_provenance_and_second_authorization (test_continuous_delivery.RetryInterfaceTests.test_retry
+_rejects_changed_provenance_and_second_authorization) ... ok
+test_trimmed_size_or_missing_measurement_blocked (test_continuous_delivery.RetryInterfaceTests.test_trimmed_size_or_mis
+sing_measurement_blocked) ... ok
+test_two_colors_three_images_full_flow (test_continuous_delivery.RetryInterfaceTests.test_two_colors_three_images_full_
+flow) ... ok
+test_unknown_only_resume (test_continuous_delivery.RetryInterfaceTests.test_unknown_only_resume) ... ok
+test_unready_template_no_paid_actions (test_continuous_delivery.RetryInterfaceTests.test_unready_template_no_paid_actio
+ns) ... ok
+test_upload_unknown_not_found_retries_upload_without_generation (test_continuous_delivery.RetryInterfaceTests.test_uplo
+ad_unknown_not_found_retries_upload_without_generation) ... Executing <Task pending name='Task-1503' coro=<RetryInterfa
+ceTests.test_upload_unknown_not_found_retries_upload_without_generation() running at D:\Code\xuanping-worktrees\catalog
+-20261117\test_continuous_delivery.py:862> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at C:\Use
+rs\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at C:\Users\ED\App
+Data\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData\Local\Programs\Pyth
+on\Python312\Lib\asyncio\runners.py:100> took 0.282 seconds
+ok
+test_waiting_resume_only_polls_and_exports_without_products_post (test_continuous_delivery.RetryInterfaceTests.test_wai
+ting_resume_only_polls_and_exports_without_products_post) ... ok
+test_batches_hundred_and_template_isolation (test_delivery_runner.RunnerTests.test_batches_hundred_and_template_isolati
+on) ... Executing <Task pending name='Task-1533' coro=<RunnerTests.test_batches_hundred_and_template_isolation() runnin
+g at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.py:419> wait_for=<_GatheringFuture pending cb=[Ta
+sk.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> cb=[_run_unt
+il_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\U
+sers\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 5.938 seconds
+ok
+test_cached_exact_colors_do_not_call_color_model (test_delivery_runner.RunnerTests.test_cached_exact_colors_do_not_call
+_color_model) ... ok
+test_color_unknown_not_repeated (test_delivery_runner.RunnerTests.test_color_unknown_not_repeated) ... ok
+test_cross_product_color_concurrency_uses_executor_limits_and_dependencies (test_delivery_runner.RunnerTests.test_cross
+_product_color_concurrency_uses_executor_limits_and_dependencies) ... Executing <Task pending name='Task-1673' coro=<Ru
+nnerTests.test_cross_product_color_concurrency_uses_executor_limits_and_dependencies() running at D:\Code\xuanping-work
+trees\catalog-20261117\test_delivery_runner.py:301> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created 
+at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at C:\Use
+rs\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData\Local\Prog
+rams\Python\Python312\Lib\asyncio\runners.py:100> took 0.234 seconds
+ok
+test_default_cli_read_only (test_delivery_runner.RunnerTests.test_default_cli_read_only) ... ok
+test_downstream_diagnostic_does_not_expose_exception_message (test_delivery_runner.RunnerTests.test_downstream_diagnost
+ic_does_not_expose_exception_message) ... ok
+test_downstream_generated_titles_and_sizes_not_required (test_delivery_runner.RunnerTests.test_downstream_generated_tit
+les_and_sizes_not_required) ... ok
+test_empty_export_never_completed (test_delivery_runner.RunnerTests.test_empty_export_never_completed) ... ok
+test_export_cross_day_retry_reuses_original_date_without_rewrite (test_delivery_runner.RunnerTests.test_export_cross_da
+y_retry_reuses_original_date_without_rewrite) ... ok
+test_export_date_conflict_not_hidden_by_matching_root_file (test_delivery_runner.RunnerTests.test_export_date_conflict_
+not_hidden_by_matching_root_file) ... ok
+test_export_different_content_never_overwritten (test_delivery_runner.RunnerTests.test_export_different_content_never_o
+verwritten) ... ok
+test_export_legacy_root_file_reused_without_migration (test_delivery_runner.RunnerTests.test_export_legacy_root_file_re
+used_without_migration) ... ok
+test_export_only_reuses_valid_calendar_date_directories (test_delivery_runner.RunnerTests.test_export_only_reuses_valid
+_calendar_date_directories) ... ok
+test_export_rejects_symlink_paths (test_delivery_runner.RunnerTests.test_export_rejects_symlink_paths) ... ok
+test_export_uses_beijing_first_save_date_and_preserves_bytes (test_delivery_runner.RunnerTests.test_export_uses_beijing
+_first_save_date_and_preserves_bytes) ... ok
+test_frozen_ready_members_reused_without_prepare (test_delivery_runner.RunnerTests.test_frozen_ready_members_reused_wit
+hout_prepare) ... Executing <Task pending name='Task-1859' coro=<RunnerTests.test_frozen_ready_members_reused_without_p
+repare() running at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.py:433> wait_for=<_GatheringFuture
+ pending cb=[Task.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:70
+2> cb=[_run_until_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] 
+created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.172 seconds
+ok
+test_hard_exit_successful_products_rebuilds_waiting_without_resubmission (test_delivery_runner.RunnerTests.test_hard_ex
+it_successful_products_rebuilds_waiting_without_resubmission) ... Executing <Task pending name='Task-1867' coro=<Runner
+Tests.test_hard_exit_successful_products_rebuilds_waiting_without_resubmission() running at D:\Code\xuanping-worktrees\
+catalog-20261117\test_delivery_runner.py:265> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() 
+at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\futures.py:387, Task.task_wakeup()] created at C:\Us
+ers\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:427> cb=[_run_until_complete_cb() at C:\Users
+\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData\Local\Progra
+ms\Python\Python312\Lib\asyncio\runners.py:100> took 0.156 seconds
+ok
+test_independent_rule_keeps_old_unknown_and_skips_model (test_delivery_runner.RunnerTests.test_independent_rule_keeps_o
+ld_unknown_and_skips_model) ... ok
+test_legacy_unknown_receipt_never_resubmitted_with_new_scope (test_delivery_runner.RunnerTests.test_legacy_unknown_rece
+ipt_never_resubmitted_with_new_scope) ... ok
+test_logical_batch_limit_before_prepare (test_delivery_runner.RunnerTests.test_logical_batch_limit_before_prepare) ... 
+ok
+test_missing_business_field_no_network (test_delivery_runner.RunnerTests.test_missing_business_field_no_network) ... ok
+test_missing_slot_no_submit (test_delivery_runner.RunnerTests.test_missing_slot_no_submit) ... ok
+test_omitted_whole_source_color_blocked (test_delivery_runner.RunnerTests.test_omitted_whole_source_color_blocked) ... 
+ok
+test_partial_image_failure_never_submits (test_delivery_runner.RunnerTests.test_partial_image_failure_never_submits) ..
+. ok
+test_price_from_existing_spu_contract_not_fabricated (test_delivery_runner.RunnerTests.test_price_from_existing_spu_con
+tract_not_fabricated) ... ok
+test_product_failure_drains_other_product_tasks (test_delivery_runner.RunnerTests.test_product_failure_drains_other_pro
+duct_tasks) ... Executing <Task pending name='Task-1999' coro=<RunnerTests.test_product_failure_drains_other_product_ta
+sks() running at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.py:317> wait_for=<_GatheringFuture pe
+nding cb=[Task.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> 
+cb=[_run_until_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] cre
+ated at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+ok
+test_product_success_progress_failure_retains_original_waiting_identity (test_delivery_runner.RunnerTests.test_product_
+success_progress_failure_retains_original_waiting_identity) ... ok
+test_reconcile_missing_intent_never_prepares_images (test_delivery_runner.RunnerTests.test_reconcile_missing_intent_nev
+er_prepares_images) ... ok
+test_trimmed_size_or_missing_measurement_blocked (test_delivery_runner.RunnerTests.test_trimmed_size_or_missing_measure
+ment_blocked) ... ok
+test_two_colors_three_images_full_flow (test_delivery_runner.RunnerTests.test_two_colors_three_images_full_flow) ... ok
+test_unknown_only_resume (test_delivery_runner.RunnerTests.test_unknown_only_resume) ... ok
+test_unready_template_no_paid_actions (test_delivery_runner.RunnerTests.test_unready_template_no_paid_actions) ... ok
+test_waiting_resume_only_polls_and_exports_without_products_post (test_delivery_runner.RunnerTests.test_waiting_resume_
+only_polls_and_exports_without_products_post) ... ok
+test_conflicting_evidence_blocks_default (test_delivery_manifest.ElasticityTests.test_conflicting_evidence_blocks_defau
+lt) ... ok
+test_default_is_idempotent (test_delivery_manifest.ElasticityTests.test_default_is_idempotent) ... ok
+test_explicit_values_not_overwritten (test_delivery_manifest.ElasticityTests.test_explicit_values_not_overwritten) ... 
+ok
+test_invalid_values_are_audited_not_explicit (test_delivery_manifest.ElasticityTests.test_invalid_values_are_audited_no
+t_explicit) ... ok
+test_missing_defaults_not_supplier_proof (test_delivery_manifest.ElasticityTests.test_missing_defaults_not_supplier_pro
+of) ... ok
+test_only_elasticity_fabric_is_changed (test_delivery_manifest.ElasticityTests.test_only_elasticity_fabric_is_changed) 
+... ok
+test_source_evidence_precedes_default (test_delivery_manifest.ElasticityTests.test_source_evidence_precedes_default) ..
+. ok
+test_all_retained_cny_quotes_map_without_picking_wholesale_or_dropship (test_delivery_manifest.ManifestTests.test_all_r
+etained_cny_quotes_map_without_picking_wholesale_or_dropship) ... ok
+test_automatic_manifest_to_runner_two_colors_three_slots (test_delivery_manifest.ManifestTests.test_automatic_manifest_
+to_runner_two_colors_three_slots) ... ok
+test_decimal_quotes_and_equal_max_identity_are_exact (test_delivery_manifest.ManifestTests.test_decimal_quotes_and_equa
+l_max_identity_are_exact) ... ok
+test_default_cli_never_loads_env_or_connects (test_delivery_manifest.ManifestTests.test_default_cli_never_loads_env_or_
+connects) ... ok
+test_elasticity_manifest_and_prepare_chain (test_delivery_manifest.ManifestTests.test_elasticity_manifest_and_prepare_c
+hain) ... ok
+test_empty_data_blocker_does_not_inherit_configuration_blocker (test_delivery_manifest.ManifestTests.test_empty_data_bl
+ocker_does_not_inherit_configuration_blocker) ... ok
+test_entries_export_blocks_without_fake_selection (test_delivery_manifest.ManifestTests.test_entries_export_blocks_with
+out_fake_selection) ... ok
+test_explicit_shop_id_restricts_template_evidence (test_delivery_manifest.ManifestTests.test_explicit_shop_id_restricts
+_template_evidence) ... ok
+test_frozen_config_reported_not_repaired_or_reselected (test_delivery_manifest.ManifestTests.test_frozen_config_reporte
+d_not_repaired_or_reselected) ... ok
+test_internal_spu_is_traceable_stable_and_not_price_encoded (test_delivery_manifest.ManifestTests.test_internal_spu_is_
+traceable_stable_and_not_price_encoded) ... ok
+test_missing_range_generic_and_conflicting_price_block (test_delivery_manifest.ManifestTests.test_missing_range_generic
+_and_conflicting_price_block) ... ok
+test_missing_spu_never_derived_from_1688_id_or_price (test_delivery_manifest.ManifestTests.test_missing_spu_never_deriv
+ed_from_1688_id_or_price) ... ok
+test_missing_template_blocks_without_paid_actions (test_delivery_manifest.ManifestTests.test_missing_template_blocks_wi
+thout_paid_actions) ... ok
+test_nested_source_fields_keep_prices_without_choosing_purchase_policy (test_delivery_manifest.ManifestTests.test_neste
+d_source_fields_keep_prices_without_choosing_purchase_policy) ... ok
+test_omitted_whole_source_color_or_slot_blocks (test_delivery_manifest.ManifestTests.test_omitted_whole_source_color_or
+_slot_blocks) ... ok
+test_parallel_adaptation_gate_stable_order_and_failure_isolation (test_delivery_manifest.ManifestTests.test_parallel_ad
+aptation_gate_stable_order_and_failure_isolation) ... ok
+test_parallel_static_missing_price_or_images_never_adapts (test_delivery_manifest.ManifestTests.test_parallel_static_mi
+ssing_price_or_images_never_adapts) ... ok
+test_prepare_old_manifest_applies_default (test_delivery_manifest.ManifestTests.test_prepare_old_manifest_applies_defau
+lt) ... ok
+test_read_injected_palette_and_price_spu_conflict (test_delivery_manifest.ManifestTests.test_read_injected_palette_and_
+price_spu_conflict) ... ok
+test_retained_max_keeps_lower_quotes_and_ignores_filtered_high_prices (test_delivery_manifest.ManifestTests.test_retain
+ed_max_keeps_lower_quotes_and_ignores_filtered_high_prices) ... ok
+test_retained_max_overrides_old_spu_summaries_and_encoded_price (test_delivery_manifest.ManifestTests.test_retained_max
+_overrides_old_spu_summaries_and_encoded_price) ... ok
+test_retained_price_invalid_missing_currency_and_identity_block (test_delivery_manifest.ManifestTests.test_retained_pri
+ce_invalid_missing_currency_and_identity_block) ... ok
+test_only_explicit_non_color_metadata_is_removed (test_delivery_runner.ExactColorTests.test_only_explicit_non_color_met
+adata_is_removed) ... ok
+test_submitted_and_unknown_spus_are_excluded (test_delivery_runner.IncrementalTests.test_submitted_and_unknown_spus_are
+_excluded) ... ok
+test_server_and_shop_isolation (test_delivery_runner.OperationIdentityTests.test_server_and_shop_isolation) ... ok
+test_batches_hundred_and_template_isolation (test_delivery_runner.RunnerTests.test_batches_hundred_and_template_isolati
+on) ... Executing <Task pending name='Task-2399' coro=<RunnerTests.test_batches_hundred_and_template_isolation() runnin
+g at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.py:419> wait_for=<_GatheringFuture pending cb=[Ta
+sk.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> cb=[_run_unt
+il_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\U
+sers\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 6.078 seconds
+ok
+test_cached_exact_colors_do_not_call_color_model (test_delivery_runner.RunnerTests.test_cached_exact_colors_do_not_call
+_color_model) ... ok
+test_color_unknown_not_repeated (test_delivery_runner.RunnerTests.test_color_unknown_not_repeated) ... ok
+test_cross_product_color_concurrency_uses_executor_limits_and_dependencies (test_delivery_runner.RunnerTests.test_cross
+_product_color_concurrency_uses_executor_limits_and_dependencies) ... Executing <Task pending name='Task-2539' coro=<Ru
+nnerTests.test_cross_product_color_concurrency_uses_executor_limits_and_dependencies() running at D:\Code\xuanping-work
+trees\catalog-20261117\test_delivery_runner.py:301> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created 
+at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at C:\Use
+rs\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData\Local\Prog
+rams\Python\Python312\Lib\asyncio\runners.py:100> took 0.250 seconds
+ok
+test_default_cli_read_only (test_delivery_runner.RunnerTests.test_default_cli_read_only) ... ok
+test_downstream_diagnostic_does_not_expose_exception_message (test_delivery_runner.RunnerTests.test_downstream_diagnost
+ic_does_not_expose_exception_message) ... ok
+test_downstream_generated_titles_and_sizes_not_required (test_delivery_runner.RunnerTests.test_downstream_generated_tit
+les_and_sizes_not_required) ... ok
+test_empty_export_never_completed (test_delivery_runner.RunnerTests.test_empty_export_never_completed) ... ok
+test_export_cross_day_retry_reuses_original_date_without_rewrite (test_delivery_runner.RunnerTests.test_export_cross_da
+y_retry_reuses_original_date_without_rewrite) ... ok
+test_export_date_conflict_not_hidden_by_matching_root_file (test_delivery_runner.RunnerTests.test_export_date_conflict_
+not_hidden_by_matching_root_file) ... ok
+test_export_different_content_never_overwritten (test_delivery_runner.RunnerTests.test_export_different_content_never_o
+verwritten) ... ok
+test_export_legacy_root_file_reused_without_migration (test_delivery_runner.RunnerTests.test_export_legacy_root_file_re
+used_without_migration) ... ok
+test_export_only_reuses_valid_calendar_date_directories (test_delivery_runner.RunnerTests.test_export_only_reuses_valid
+_calendar_date_directories) ... ok
+test_export_rejects_symlink_paths (test_delivery_runner.RunnerTests.test_export_rejects_symlink_paths) ... ok
+test_export_uses_beijing_first_save_date_and_preserves_bytes (test_delivery_runner.RunnerTests.test_export_uses_beijing
+_first_save_date_and_preserves_bytes) ... ok
+test_frozen_ready_members_reused_without_prepare (test_delivery_runner.RunnerTests.test_frozen_ready_members_reused_wit
+hout_prepare) ... Executing <Task pending name='Task-2725' coro=<RunnerTests.test_frozen_ready_members_reused_without_p
+repare() running at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.py:433> wait_for=<_GatheringFuture
+ pending cb=[Task.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:70
+2> cb=[_run_until_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] 
+created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.172 seconds
+ok
+test_hard_exit_successful_products_rebuilds_waiting_without_resubmission (test_delivery_runner.RunnerTests.test_hard_ex
+it_successful_products_rebuilds_waiting_without_resubmission) ... Executing <Task pending name='Task-2733' coro=<Runner
+Tests.test_hard_exit_successful_products_rebuilds_waiting_without_resubmission() running at D:\Code\xuanping-worktrees\
+catalog-20261117\test_delivery_runner.py:265> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() 
+at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\futures.py:387, Task.task_wakeup()] created at C:\Us
+ers\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:427> cb=[_run_until_complete_cb() at C:\Users
+\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] created at C:\Users\ED\AppData\Local\Progra
+ms\Python\Python312\Lib\asyncio\runners.py:100> took 0.141 seconds
+ok
+test_independent_rule_keeps_old_unknown_and_skips_model (test_delivery_runner.RunnerTests.test_independent_rule_keeps_o
+ld_unknown_and_skips_model) ... ok
+test_legacy_unknown_receipt_never_resubmitted_with_new_scope (test_delivery_runner.RunnerTests.test_legacy_unknown_rece
+ipt_never_resubmitted_with_new_scope) ... ok
+test_logical_batch_limit_before_prepare (test_delivery_runner.RunnerTests.test_logical_batch_limit_before_prepare) ... 
+ok
+test_missing_business_field_no_network (test_delivery_runner.RunnerTests.test_missing_business_field_no_network) ... ok
+test_missing_slot_no_submit (test_delivery_runner.RunnerTests.test_missing_slot_no_submit) ... ok
+test_omitted_whole_source_color_blocked (test_delivery_runner.RunnerTests.test_omitted_whole_source_color_blocked) ... 
+ok
+test_partial_image_failure_never_submits (test_delivery_runner.RunnerTests.test_partial_image_failure_never_submits) ..
+. ok
+test_price_from_existing_spu_contract_not_fabricated (test_delivery_runner.RunnerTests.test_price_from_existing_spu_con
+tract_not_fabricated) ... ok
+test_product_failure_drains_other_product_tasks (test_delivery_runner.RunnerTests.test_product_failure_drains_other_pro
+duct_tasks) ... Executing <Task pending name='Task-2865' coro=<RunnerTests.test_product_failure_drains_other_product_ta
+sks() running at D:\Code\xuanping-worktrees\catalog-20261117\test_delivery_runner.py:317> wait_for=<_GatheringFuture pe
+nding cb=[Task.task_wakeup()] created at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py:702> 
+cb=[_run_until_complete_cb() at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py:180] cre
+ated at C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:100> took 0.125 seconds
+ok
+test_product_success_progress_failure_retains_original_waiting_identity (test_delivery_runner.RunnerTests.test_product_
+success_progress_failure_retains_original_waiting_identity) ... ok
+test_reconcile_missing_intent_never_prepares_images (test_delivery_runner.RunnerTests.test_reconcile_missing_intent_nev
+er_prepares_images) ... ok
+test_trimmed_size_or_missing_measurement_blocked (test_delivery_runner.RunnerTests.test_trimmed_size_or_missing_measure
+ment_blocked) ... ok
+test_two_colors_three_images_full_flow (test_delivery_runner.RunnerTests.test_two_colors_three_images_full_flow) ... ok
+test_unknown_only_resume (test_delivery_runner.RunnerTests.test_unknown_only_resume) ... ok
+test_unready_template_no_paid_actions (test_delivery_runner.RunnerTests.test_unready_template_no_paid_actions) ... ok
+test_waiting_resume_only_polls_and_exports_without_products_post (test_delivery_runner.RunnerTests.test_waiting_resume_
+only_polls_and_exports_without_products_post) ... ok
+test_explicit_aliases_without_inventing_dark_blue (test_delivery_runner.SourceColorRuleTests.test_explicit_aliases_with
+out_inventing_dark_blue) ... ok
+test_bounded_merge_and_concurrent_ack (test_feishu_incremental.IncrementalTests.test_bounded_merge_and_concurrent_ack) 
+... ok
+test_broken_association_does_not_fall_back_to_api_summary (test_feishu_incremental.IncrementalTests.test_broken_associa
+tion_does_not_fall_back_to_api_summary) ... ok
+test_budget_defaults_and_shard_validation (test_feishu_incremental.IncrementalTests.test_budget_defaults_and_shard_vali
+dation) ... ok
+test_capacity_and_shards_fail_closed (test_feishu_incremental.IncrementalTests.test_capacity_and_shards_fail_closed) ..
+. ok
+test_capacity_shards_persist_and_update_original_table (test_feishu_incremental.IncrementalTests.test_capacity_shards_p
+ersist_and_update_original_table) ... ok
+test_cli_watch_uses_sync_lock_without_analysis (test_feishu_incremental.IncrementalTests.test_cli_watch_uses_sync_lock_
+without_analysis) ... ok
+{
+  "products": 0
+}
+{"sync_batch": "products", "batch_count": 2, "total": 2, "outbox_confirmed": 2}
+{"sync_batch": "products", "batch_count": 2, "total": 4, "outbox_confirmed": 4}
+{"sync_batch": "products", "batch_count": 1, "total": 5, "outbox_confirmed": 5}
+{"sync_batch": "events", "batch_count": 2, "total": 2, "outbox_confirmed": 7}
+{"sync_batch": "events", "batch_count": 2, "total": 4, "outbox_confirmed": 9}
+{"sync_batch": "events", "batch_count": 1, "total": 5, "outbox_confirmed": 10}
+test_drain_scopes_batch_finishes_products_then_history (test_feishu_incremental.IncrementalTests.test_drain_scopes_batc
+h_finishes_products_then_history) ... usage: run_isolated_tests.py [-h] [--db DB]
+                             {init,enqueue,run,status,retry-failed,backup-source,check-config,feishu-init,flow-import,f
+low-run,flow-status,flow-results,flow-evidence,flow-recover,flow-reassess,flow-retry,candidate-sync,flow-sync}
+                             ...
+run_isolated_tests.py: error: --drain 必须指定 --batch 且不能与 --watch 同用
+usage: run_isolated_tests.py [-h] [--db DB]
+                             {init,enqueue,run,status,retry-failed,backup-source,check-config,feishu-init,flow-import,f
+low-run,flow-status,flow-results,flow-evidence,flow-recover,flow-reassess,flow-retry,candidate-sync,flow-sync}
+                             ...
+run_isolated_tests.py: error: --drain 必须指定 --batch 且不能与 --watch 同用
+ok
+test_event_readback_failure_and_unknown_dedupe (test_feishu_incremental.IncrementalTests.test_event_readback_failure_an
+d_unknown_dedupe) ... ok
+test_events_cross_shard_unknown_create_deduplicates (test_feishu_incremental.IncrementalTests.test_events_cross_shard_u
+nknown_create_deduplicates) ... ok
+test_existing_database_route_schema_migration (test_feishu_incremental.IncrementalTests.test_existing_database_route_sc
+hema_migration) ... ok
+test_explicit_shards_and_readback_failure_keep_outbox (test_feishu_incremental.IncrementalTests.test_explicit_shards_an
+d_readback_failure_keep_outbox) ... ok
+test_failure_keeps_queue_and_unknown_create_deduplicates (test_feishu_incremental.IncrementalTests.test_failure_keeps_q
+ueue_and_unknown_create_deduplicates) ... ok
+test_legacy_routes_migrate_without_replacement (test_feishu_incremental.IncrementalTests.test_legacy_routes_migrate_wit
+hout_replacement) ... ok
+test_manual_fields_unchanged_on_update (test_feishu_incremental.IncrementalTests.test_manual_fields_unchanged_on_update
+) ... ok
+test_missing_size_evidence_preserves_existing_columns_and_generation (test_feishu_incremental.IncrementalTests.test_mis
+sing_size_evidence_preserves_existing_columns_and_generation) ... ok
+test_multibatch_readback_and_capacity_boundaries (test_feishu_incremental.IncrementalTests.test_multibatch_readback_and
+_capacity_boundaries) ... ok
+test_old_batch_sync_uses_current_product_snapshot (test_feishu_incremental.IncrementalTests.test_old_batch_sync_uses_cu
+rrent_product_snapshot) ... ok
+test_raw_size_evidence_joins_skus_without_normalizing_or_filtering (test_feishu_incremental.IncrementalTests.test_raw_s
+ize_evidence_joins_skus_without_normalizing_or_filtering) ... ok
+test_readback_async_visibility_and_field_union (test_feishu_incremental.IncrementalTests.test_readback_async_visibility
+_and_field_union) ... ok
+test_readback_missing_empty_field_is_not_acknowledged (test_feishu_incremental.IncrementalTests.test_readback_missing_e
+mpty_field_is_not_acknowledged) ... ok
+test_readback_rejects_invalid_schema_and_preserves_text (test_feishu_incremental.IncrementalTests.test_readback_rejects
+_invalid_schema_and_preserves_text) ... ok
+test_real_readback_rejects_mismatch (test_feishu_incremental.IncrementalTests.test_real_readback_rejects_mismatch) ... 
+ok
+test_receipt_budget_blocks_ndjson_reserve_before_remote_call (test_feishu_incremental.IncrementalTests.test_receipt_bud
+get_blocks_ndjson_reserve_before_remote_call) ... ok
+test_receipt_budget_counts_all_formats_across_instances (test_feishu_incremental.IncrementalTests.test_receipt_budget_c
+ounts_all_formats_across_instances) ... ok
+test_receipt_budget_excludes_and_retains_database_backups (test_feishu_incremental.IncrementalTests.test_receipt_budget
+_excludes_and_retains_database_backups) ... ok
+test_receipts_retained_unique_and_never_unlinked (test_feishu_incremental.IncrementalTests.test_receipts_retained_uniqu
+e_and_never_unlinked) ... ok
+test_retry_cannot_read_retained_old_output (test_feishu_incremental.IncrementalTests.test_retry_cannot_read_retained_ol
+d_output) ... ok
+test_size_backfill_dry_run_scoped_and_idempotent (test_feishu_incremental.IncrementalTests.test_size_backfill_dry_run_s
+coped_and_idempotent) ... ok
+test_size_schema_additive_and_unknown_result_not_repeated (test_feishu_incremental.IncrementalTests.test_size_schema_ad
+ditive_and_unknown_result_not_repeated) ... ok
+test_terminal_priority_and_oldest_fairness (test_feishu_incremental.IncrementalTests.test_terminal_priority_and_oldest_
+fairness) ... ok
+test_unknown_invisible_table_not_created_again_after_restart (test_feishu_incremental.IncrementalTests.test_unknown_inv
+isible_table_not_created_again_after_restart) ... ok
+test_unknown_table_creation_recovers_by_name (test_feishu_incremental.IncrementalTests.test_unknown_table_creation_reco
+vers_by_name) ... ok
+test_wal_and_independent_lock (test_feishu_incremental.IncrementalTests.test_wal_and_independent_lock) ... ok
+{"sync_batch": "products", "batch_count": 1, "total": 1, "outbox_confirmed": 1}
+{"sync_batch": "events", "batch_count": 1, "total": 1, "outbox_confirmed": 2}
+{"sync_batch": "products", "batch_count": 2, "total": 2, "outbox_confirmed": 2}
+{"sync_batch": "events", "batch_count": 2, "total": 2, "outbox_confirmed": 4}
+test_watch_full_and_tail_timer (test_feishu_incremental.IncrementalTests.test_watch_full_and_tail_timer) ... ok
+test_frontend_redesign (unittest.loader._FailedTest.test_frontend_redesign) ... ERROR
+{"event": "sku_finished", "task_id": "one", "success": false, "consecutive_failures": 1, "guard_stopped": false}
+{"event": "sku_finished", "task_id": "one", "success": true, "consecutive_failures": 0, "guard_stopped": false}
+{"event": "sku_finished", "task_id": "one", "success": false, "consecutive_failures": 1, "guard_stopped": false}
+{"event": "sku_finished", "task_id": "one", "success": false, "consecutive_failures": 2, "guard_stopped": true}
+test_failure_limit_stops_claims_and_success_resets (test_guarded_resume.GuardTests.test_failure_limit_stops_claims_and_
+success_resets) ... ok
+test_non_sku_failure_does_not_change_guard (test_guarded_resume.GuardTests.test_non_sku_failure_does_not_change_guard) 
+... ok
+{"event": "deferred", "task_id": "local", "remote_id": null, "reason": "missing_remote_id_no_post"}
+test_deferred_tasks_do_not_block_safe_pending (test_guarded_resume.ReconcileTests.test_deferred_tasks_do_not_block_safe
+_pending) ... ok
+{"event": "deferred", "task_id": "local", "remote_id": null, "reason": "missing_remote_id_no_post"}
+test_missing_id_blocks_without_network (test_guarded_resume.ReconcileTests.test_missing_id_blocks_without_network) ... 
+ok
+{"event": "deferred", "task_id": "local", "remote_id": "original", "reason": "sku:handler"}
+test_nonterminal_failure_preserves_running (test_guarded_resume.ReconcileTests.test_nonterminal_failure_preserves_runni
+ng) ... ok
+{"event": "reconciled", "task_id": "local", "remote_id": "original"}
+test_original_remote_id_gets_terminal_failure_no_post (test_guarded_resume.ReconcileTests.test_original_remote_id_gets_
+terminal_failure_no_post) ... ok
+test_risk_stops_before_pending_execution (test_guarded_resume.ReconcileTests.test_risk_stops_before_pending_execution) 
+... ok
+{"event": "deferred", "task_id": "first", "remote_id": "first", "reason": "sku:timeout"}
+{"event": "reconciled", "task_id": "second", "remote_id": "second"}
+test_temporary_failure_continues_other_original_ids (test_guarded_resume.ReconcileTests.test_temporary_failure_continue
+s_other_original_ids) ... ok
+test_cli_default_summary_and_explicit_verbose (test_image_delivery.ImageDeliveryTests.test_cli_default_summary_and_expl
+icit_verbose) ... ok
+test_configuration_can_unblock_without_new_paid_identity (test_image_delivery.ImageDeliveryTests.test_configuration_can
+_unblock_without_new_paid_identity) ... ok
+test_frozen_retained_colors_identity_read_only_and_batches (test_image_delivery.ImageDeliveryTests.test_frozen_retained
+_colors_identity_read_only_and_batches) ... ok
+test_missing_color_image_never_falls_back_to_main_image (test_image_delivery.ImageDeliveryTests.test_missing_color_imag
+e_never_falls_back_to_main_image) ... ok
+test_missing_configuration_and_no_false_success (test_image_delivery.ImageDeliveryTests.test_missing_configuration_and_
+no_false_success) ... ok
+test_prompt_version_changes_identity (test_image_delivery.ImageDeliveryTests.test_prompt_version_changes_identity) ... 
+ok
+test_require_rule_version_rejects_old_candidates (test_image_delivery.ImageDeliveryTests.test_require_rule_version_reje
+cts_old_candidates) ... ok
+test_retry_derivatives_do_not_pollute_original_manifest (test_image_delivery.ImageDeliveryTests.test_retry_derivatives_
+do_not_pollute_original_manifest) ... ok
+test_reuse_existing_noncanonical_slots_and_filter_fifty (test_image_delivery.ImageDeliveryTests.test_reuse_existing_non
+canonical_slots_and_filter_fifty) ... ok
+test_reuse_preserves_unknown_and_rejects_missing_slot_sku_or_dependency_changes (test_image_delivery.ImageDeliveryTests
+.test_reuse_preserves_unknown_and_rejects_missing_slot_sku_or_dependency_changes) ... ok
+test_reuse_rejects_changed_sizes_or_duplicate_source_slot (test_image_delivery.ImageDeliveryTests.test_reuse_rejects_ch
+anged_sizes_or_duplicate_source_slot) ... ok
+test_reuse_scans_existing_slots_once_before_writes_for_multiple_colors (test_image_delivery.ImageDeliveryTests.test_reu
+se_scans_existing_slots_once_before_writes_for_multiple_colors) ... ok
+test_source_cannot_be_state_database (test_image_delivery.ImageDeliveryTests.test_source_cannot_be_state_database) ... 
+ok
+test_unknown_generation_and_upload_are_independent (test_image_delivery.ImageDeliveryTests.test_unknown_generation_and_
+upload_are_independent) ... ok
+test_v4_filtered_skus_sizes_flow_to_freeze_and_manifest (test_image_delivery.ImageDeliveryTests.test_v4_filtered_skus_s
+izes_flow_to_freeze_and_manifest) ... ok
+test_async_202_not_claimed_supported (test_image_executor.ExecutorTests.test_async_202_not_claimed_supported) ... ok
+test_color_http_protocol_and_conflict_blocking (test_image_executor.ExecutorTests.test_color_http_protocol_and_conflict
+_blocking) ... ok
+test_color_mapping_blocked_instead_of_merging (test_image_executor.ExecutorTests.test_color_mapping_blocked_instead_of_
+merging) ... ok
+test_color_uses_existing_vision_chat_config_without_image_key (test_image_executor.ExecutorTests.test_color_uses_existi
+ng_vision_chat_config_without_image_key) ... ok
+test_concurrent_same_task_submits_once (test_image_executor.ExecutorTests.test_concurrent_same_task_submits_once) ... o
+k
+test_configuration_no_fixed_concurrency_cap (test_image_executor.ExecutorTests.test_configuration_no_fixed_concurrency_
+cap) ... ok
+test_content_and_pixel_limits (test_image_executor.ExecutorTests.test_content_and_pixel_limits) ... ok
+test_download_failure_preserves_submitted_receipt (test_image_executor.ExecutorTests.test_download_failure_preserves_su
+bmitted_receipt) ... ok
+test_explicit_imagehost_sku_preserves_frozen_product_identity (test_image_executor.ExecutorTests.test_explicit_imagehos
+t_sku_preserves_frozen_product_identity) ... ok
+test_gemini_protocol (test_image_executor.ExecutorTests.test_gemini_protocol) ... ok
+test_generation_resume_after_restart_has_zero_post (test_image_executor.ExecutorTests.test_generation_resume_after_rest
+art_has_zero_post) ... ok
+test_generation_write_confirmation_is_persistent_without_probe_deletion (test_image_executor.ExecutorTests.test_generat
+ion_write_confirmation_is_persistent_without_probe_deletion) ... ok
+test_invalid_explicit_imagehost_sku_blocks_before_network (test_image_executor.ExecutorTests.test_invalid_explicit_imag
+ehost_sku_blocks_before_network) ... ok
+test_invalid_image_before_submission (test_image_executor.ExecutorTests.test_invalid_image_before_submission) ... Execu
+ting <Task finished name='Task-3606' coro=<ExecutorTests.test_invalid_image_before_submission() done, defined at D:\Cod
+e\xuanping-worktrees\catalog-20261117\test_image_executor.py:291> result=None created at C:\Users\ED\AppData\Local\Prog
+rams\Python\Python312\Lib\asyncio\runners.py:100> took 0.140 seconds
+ok
+test_missing_request_id_stays_unknown (test_image_executor.ExecutorTests.test_missing_request_id_stays_unknown) ... ok
+test_parent_dependency_uses_generated_image (test_image_executor.ExecutorTests.test_parent_dependency_uses_generated_im
+age) ... ok
+test_preexisting_artifact_blocks_before_unknown (test_image_executor.ExecutorTests.test_preexisting_artifact_blocks_bef
+ore_unknown) ... ok
+test_real_host_contract_success (test_image_executor.ExecutorTests.test_real_host_contract_success) ... ok
+test_receipt_refuses_different_overwrite (test_image_executor.ExecutorTests.test_receipt_refuses_different_overwrite) .
+.. ok
+test_reconcile_missing_upload_uses_list_and_original_id_only (test_image_executor.ExecutorTests.test_reconcile_missing_
+upload_uses_list_and_original_id_only) ... ok
+test_resume_upload_auth_failure_does_not_upload_or_retry (test_image_executor.ExecutorTests.test_resume_upload_auth_fai
+lure_does_not_upload_or_retry) ... ok
+test_resume_upload_login_me_once_for_concurrent_tasks (test_image_executor.ExecutorTests.test_resume_upload_login_me_on
+ce_for_concurrent_tasks) ... ok
+test_success_and_no_regeneration (test_image_executor.ExecutorTests.test_success_and_no_regeneration) ... ok
+test_timeout_unknown_and_redacted_no_resend (test_image_executor.ExecutorTests.test_timeout_unknown_and_redacted_no_res
+end) ... ok
+test_unknown_without_receipt_cannot_resume (test_image_executor.ExecutorTests.test_unknown_without_receipt_cannot_resum
+e) ... ok
+test_upload_failure_does_not_regenerate_or_resubmit (test_image_executor.ExecutorTests.test_upload_failure_does_not_reg
+enerate_or_resubmit) ... ok
+test_upload_resume_after_restart_has_zero_post (test_image_executor.ExecutorTests.test_upload_resume_after_restart_has_
+zero_post) ... ok
+test_real_transport_sets_application_user_agent_without_mutating_headers (test_image_executor.TransportHeaderTests.test
+_real_transport_sets_application_user_agent_without_mutating_headers) ... ok
+test_blocked_source_not_bypassed (test_image_smoke.SmokeTests.test_blocked_source_not_bypassed) ... ok
+test_cli_defaults_to_project_env_without_global_config (test_image_smoke.SmokeTests.test_cli_defaults_to_project_env_wi
+thout_global_config) ... ok
+test_env_duplicate_last_value_preserves_system_empty_and_comments (test_image_smoke.SmokeTests.test_env_duplicate_last_
+value_preserves_system_empty_and_comments) ... ok
+test_prepare_keeps_provenance_and_only_one_task (test_image_smoke.SmokeTests.test_prepare_keeps_provenance_and_only_one
+_task) ... ok
+test_project_env_does_not_overwrite_existing_environment (test_image_smoke.SmokeTests.test_project_env_does_not_overwri
+te_existing_environment) ... ok
+test_runtime_rejects_invalid_host_addresses (test_image_smoke.SmokeTests.test_runtime_rejects_invalid_host_addresses) .
+.. ok
+test_runtime_rejects_missing_host_configuration (test_image_smoke.SmokeTests.test_runtime_rejects_missing_host_configur
+ation) ... ok
+test_runtime_uses_project_configuration_without_reading_files (test_image_smoke.SmokeTests.test_runtime_uses_project_co
+nfiguration_without_reading_files) ... ok
+test_single_post_and_response_whitelist (test_image_smoke.SmokeTests.test_single_post_and_response_whitelist) ... ok
+test_all_26_exact_and_order_independent (test_migration_audit.MigrationAuditTests.test_all_26_exact_and_order_independe
+nt) ... ok
+test_cli_preserves_inputs_refuses_output_overwrite (test_migration_audit.MigrationAuditTests.test_cli_preserves_inputs_
+refuses_output_overwrite) ... snapshot validation failed; inputs unchanged; no database accessed
+ok
+test_duplicates_missing_column_floats_rejected (test_migration_audit.MigrationAuditTests.test_duplicates_missing_column
+_floats_rejected) ... ok
+test_every_table_payload_or_unknown_change_fails (test_migration_audit.MigrationAuditTests.test_every_table_payload_or_
+unknown_change_fails) ... ok
+test_frozen_body_whitespace_not_normalized (test_migration_audit.MigrationAuditTests.test_frozen_body_whitespace_not_no
+rmalized) ... ok
+test_instance_inventory_and_empty_table_preserved (test_migration_audit.MigrationAuditTests.test_instance_inventory_and
+_empty_table_preserved) ... ok
+test_inventory_version_multinstance_and_compound_keys (test_migration_audit.MigrationAuditTests.test_inventory_version_
+multinstance_and_compound_keys) ... ok
+test_rollback_never_authorizes_production_and_detects_lost_delta (test_migration_audit.MigrationAuditTests.test_rollbac
+k_never_authorizes_production_and_detects_lost_delta) ... ok
+test_same_count_different_ids_and_types_detected (test_migration_audit.MigrationAuditTests.test_same_count_different_id
+s_and_types_detected) ... ok
+test_number_snapshot (unittest.loader._FailedTest.test_number_snapshot) ... ERROR
+test_missing_or_malformed_evidence_fails_closed (test_password_file_preflight.PasswordAclTests.test_missing_or_malforme
+d_evidence_fails_closed) ... ok
+test_observed_child_generic_read_acls_refuse (test_password_file_preflight.PasswordAclTests.test_observed_child_generic
+_read_acls_refuse) ... ok
+test_trusted_metadata_is_not_execution_authorization (test_password_file_preflight.PasswordAclTests.test_trusted_metada
+ta_is_not_execution_authorization) ... ok
+test_unknown_owner_reparse_marker_fail_closed (test_password_file_preflight.PasswordAclTests.test_unknown_owner_reparse
+_marker_fail_closed) ... ok
+test_pg_backup_receipt (unittest.loader._FailedTest.test_pg_backup_receipt) ... ERROR
+test_pg_delivery_receipt (unittest.loader._FailedTest.test_pg_delivery_receipt) ... ERROR
+test_absence_rejects_existing_schema_or_version (test_pg_live_gate.LiveGateTests.test_absence_rejects_existing_schema_o
+r_version) ... ERROR
+test_ambient_guard_precedes_injected_provider (test_pg_live_gate.LiveGateTests.test_ambient_guard_precedes_injected_pro
+vider) ... ERROR
+test_ambient_pg_names_rejected_before_prompt_or_engine (test_pg_live_gate.LiveGateTests.test_ambient_pg_names_rejected_
+before_prompt_or_engine) ... ERROR
+test_cleanup_guard_requires_exact_marker_and_owner (test_pg_live_gate.LiveGateTests.test_cleanup_guard_requires_exact_m
+arker_and_owner) ... ERROR
+test_cleanup_rejects_unowned_business_revision (test_pg_live_gate.LiveGateTests.test_cleanup_rejects_unowned_business_r
+evision) ... ERROR
+test_default_and_explicit_plan_do_not_import_connect_or_prompt (test_pg_live_gate.LiveGateTests.test_default_and_explic
+it_plan_do_not_import_connect_or_prompt) ... ok
+test_direct_execute_unapproved_does_not_connect (test_pg_live_gate.LiveGateTests.test_direct_execute_unapproved_does_no
+t_connect) ... ERROR
+test_each_missing_or_wrong_authorization_field_blocks_execution (test_pg_live_gate.LiveGateTests.test_each_missing_or_w
+rong_authorization_field_blocks_execution) ... ok
+test_execute_only_passes_exact_gate_and_redacts_driver_error (test_pg_live_gate.LiveGateTests.test_execute_only_passes_
+exact_gate_and_redacts_driver_error) ... ok
+test_identity_rejects_privileged_roles_and_wrong_database (test_pg_live_gate.LiveGateTests.test_identity_rejects_privil
+eged_roles_and_wrong_database) ... ERROR
+test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_iden
+tity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) ... 
+  test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_id
+entity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (accepted_version='160000') ... ERROR
+  test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_id
+entity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (accepted_version='160006') ... ERROR
+  test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_id
+entity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (accepted_version='180000') ... ERROR
+  test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_id
+entity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (accepted_version='180007') ... ERROR
+  test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_id
+entity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='150999') ... ERROR
+  test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_id
+entity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='170000') ... ERROR
+  test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_id
+entity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='170007') ... ERROR
+  test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_id
+entity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='190000') ... ERROR
+  test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_id
+entity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='190007') ... ERROR
+test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.test_iden
+tity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) ... ERROR
+test_migration_uses_existing_online_script_and_injected_config (test_pg_live_gate.LiveGateTests.test_migration_uses_exi
+sting_online_script_and_injected_config) ... ERROR
+test_password_is_secure_prompt_only_and_empty_rejected (test_pg_live_gate.LiveGateTests.test_password_is_secure_prompt_
+only_and_empty_rejected) ... ERROR
+test_plan_never_requests_injected_credentials (test_pg_live_gate.LiveGateTests.test_plan_never_requests_injected_creden
+tials) ... ok
+test_provider_exceptions_are_redacted_for_direct_and_cli_callers (test_pg_live_gate.LiveGateTests.test_provider_excepti
+ons_are_redacted_for_direct_and_cli_callers) ... ERROR
+test_provider_is_not_called_until_every_authorization_field_passes (test_pg_live_gate.LiveGateTests.test_provider_is_no
+t_called_until_every_authorization_field_passes) ... ERROR
+test_provider_receives_exact_roles_without_prompt_or_persistence (test_pg_live_gate.LiveGateTests.test_provider_receive
+s_exact_roles_without_prompt_or_persistence) ... ERROR
+test_provider_rejects_invalid_roles_and_passwords_without_repr (test_pg_live_gate.LiveGateTests.test_provider_rejects_i
+nvalid_roles_and_passwords_without_repr) ... ERROR
+test_unknown_arguments_and_conflicting_modes_are_redacted (test_pg_live_gate.LiveGateTests.test_unknown_arguments_and_c
+onflicting_modes_are_redacted) ... ok
+test_url_validation_rejects_arbitrary_target_and_settings (test_pg_live_gate.LiveGateTests.test_url_validation_rejects_
+arbitrary_target_and_settings) ... ERROR
+test_actual_migration_upgrade_downgrade_offline (test_pg_product_number.PgProductNumberTests.test_actual_migration_upgr
+ade_downgrade_offline) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_allocate_beijing_legacy_output_and_no_update (test_pg_product_number.PgProductNumberTests.test_allocate_beijing_le
+gacy_output_and_no_update) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_changed_evidence_rolls_back (test_pg_product_number.PgProductNumberTests.test_changed_evidence_rolls_back) ... ski
+pped 'SQLAlchemy unavailable; no installs or live PG'
+test_collision_retry_and_exhaustion (test_pg_product_number.PgProductNumberTests.test_collision_retry_and_exhaustion) .
+.. skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_constructor_no_io_scope_required_and_bounded_pool (test_pg_product_number.PgProductNumberTests.test_constructor_no
+_io_scope_required_and_bounded_pool) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_distinct_scope_used_for_same_source_and_number (test_pg_product_number.PgProductNumberTests.test_distinct_scope_us
+ed_for_same_source_and_number) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_import_conflict_rolls_back_all_prior_inserts (test_pg_product_number.PgProductNumberTests.test_import_conflict_rol
+ls_back_all_prior_inserts) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_import_preserves_raw_text_and_export_omits_scope (test_pg_product_number.PgProductNumberTests.test_import_preserve
+s_raw_text_and_export_omits_scope) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_invalid_snapshot_and_duplicate_preflight_no_io (test_pg_product_number.PgProductNumberTests.test_invalid_snapshot_
+and_duplicate_preflight_no_io) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_invalid_suffix_rolls_back (test_pg_product_number.PgProductNumberTests.test_invalid_suffix_rolls_back) ... skipped
+ 'SQLAlchemy unavailable; no installs or live PG'
+test_lock_hash_stable_and_scope_separated (test_pg_product_number.PgProductNumberTests.test_lock_hash_stable_and_scope_
+separated) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_same_evidence_returns_frozen_row_without_suffix (test_pg_product_number.PgProductNumberTests.test_same_evidence_re
+turns_frozen_row_without_suffix) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_scoped_text_schema (test_pg_product_number.PgProductNumberTests.test_scoped_text_schema) ... skipped 'SQLAlchemy u
+navailable; no installs or live PG'
+test_snapshot_bounds_fail_closed (test_pg_product_number.PgProductNumberTests.test_snapshot_bounds_fail_closed) ... ski
+pped 'SQLAlchemy unavailable; no installs or live PG'
+test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejec
+ts_non_integer_without_io) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejec
+ts_non_integer_before_engine_creation) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_write_budgets_and_identity_validation (test_pg_product_number.PgProductNumberTests.test_write_budgets_and_identity
+_validation) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_writer_engine_lazy_explicit_configuration (test_pg_product_number.PgProductNumberTests.test_writer_engine_lazy_exp
+licit_configuration) ... skipped 'SQLAlchemy unavailable; no installs or live PG'
+test_missing_explicit_url_fails_closed (test_pg_read.OfflineMigrationTests.test_missing_explicit_url_fails_closed) ... 
+skipped 'SQLAlchemy/Alembic unavailable'
+test_offline_revision_emits_pg_sql_without_connection (test_pg_read.OfflineMigrationTests.test_offline_revision_emits_p
+g_sql_without_connection) ... skipped 'SQLAlchemy/Alembic unavailable'
+test_all_batches_does_not_remove_tenant_scope (test_pg_read.PgCompileTests.test_all_batches_does_not_remove_tenant_scop
+e) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_batch_counts_frozen_tasks_not_current_product_generation (test_pg_read.PgCompileTests.test_batch_counts_frozen_tas
+ks_not_current_product_generation) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_batch_permission_denied_without_connection (test_pg_read.PgCompileTests.test_batch_permission_denied_without_conne
+ction) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_deny_empty_scope_and_empty_batches (test_pg_read.PgCompileTests.test_deny_empty_scope_and_empty_batches) ... skipp
+ed 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_detail_is_scoped_and_ambiguous_ids_fail_closed (test_pg_read.PgCompileTests.test_detail_is_scoped_and_ambiguous_id
+s_fail_closed) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_exact_tuple_and_batch_scope (test_pg_read.PgCompileTests.test_exact_tuple_and_batch_scope) ... skipped 'SQLAlchemy
+ unavailable; no dependencies installed by tests'
+test_export_enforces_permission_limit_and_snapshot (test_pg_read.PgCompileTests.test_export_enforces_permission_limit_a
+nd_snapshot) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_filter_values_bound_and_wildcards_escaped (test_pg_read.PgCompileTests.test_filter_values_bound_and_wildcards_esca
+ped) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_list_count_rows_share_snapshot_and_predicate (test_pg_read.PgCompileTests.test_list_count_rows_share_snapshot_and_
+predicate) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_reject_non_pg_and_bad_pool_bounds_before_driver_load (test_pg_read.PgCompileTests.test_reject_non_pg_and_bad_pool_
+bounds_before_driver_load) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non
+_integer_without_io) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_schema_is_pg_ddl_and_has_composite_foreign_keys (test_pg_read.PgCompileTests.test_schema_is_pg_ddl_and_has_composi
+te_foreign_keys) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_snapshot_sets_read_only_and_timeout (test_pg_read.PgCompileTests.test_snapshot_sets_read_only_and_timeout) ... ski
+pped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_b
+efore_engine_creation) ... skipped 'SQLAlchemy unavailable; no dependencies installed by tests'
+test_category_and_price (test_product_number.ProductNumberTests.test_category_and_price) ... ERROR
+test_collision_retries (test_product_number.ProductNumberTests.test_collision_retries) ... ERROR
+test_persistent_retry_and_beijing_date (test_product_number.ProductNumberTests.test_persistent_retry_and_beijing_date) 
+... ERROR
+test_read_bridge (unittest.loader._FailedTest.test_read_bridge) ... ERROR
+test_read_form (unittest.loader._FailedTest.test_read_form) ... ERROR
+test_read_http (unittest.loader._FailedTest.test_read_http) ... ERROR
+test_authorized_exact_members_cross_batches_are_atomic_and_idempotent (test_reassess.ReassessTests.test_authorized_exac
+t_members_cross_batches_are_atomic_and_idempotent) ... ok
+test_authorized_members_reject_drift_exclusions_and_missing_evidence_atomically (test_reassess.ReassessTests.test_autho
+rized_members_reject_drift_exclusions_and_missing_evidence_atomically) ... ok
+test_authorized_members_require_explicit_identity_and_unique_members (test_reassess.ReassessTests.test_authorized_membe
+rs_require_explicit_identity_and_unique_members) ... ok
+test_authorized_replay_after_local_execution_never_creates_another_generation (test_reassess.ReassessTests.test_authori
+zed_replay_after_local_execution_never_creates_another_generation) ... ok
+test_candidate_explicit_current_source_and_immutable_success (test_reassess.ReassessTests.test_candidate_explicit_curre
+nt_source_and_immutable_success) ... ok
+test_candidate_without_successful_sku_is_not_reassessed (test_reassess.ReassessTests.test_candidate_without_successful_
+sku_is_not_reassessed) ... ok
+test_failed_business_only_not_failed_sku (test_reassess.ReassessTests.test_failed_business_only_not_failed_sku) ... ok
+test_local_execution_requires_reassessment_batch (test_reassess.ReassessTests.test_local_execution_requires_reassessmen
+t_batch) ... ok
+test_local_execution_reuses_valid_title_category_without_model (test_reassess.ReassessTests.test_local_execution_reuses
+_valid_title_category_without_model) ... ok
+test_local_v4_filters_reused_sku_without_changing_original_evidence (test_reassess.ReassessTests.test_local_v4_filters_
+reused_sku_without_changing_original_evidence) ... ok
+test_reassessment_never_submits_sku (test_reassess.ReassessTests.test_reassessment_never_submits_sku) ... ok
+test_recover_scoped (test_reassess.ReassessTests.test_recover_scoped) ... ok
+test_rejects_unbounded_or_terminal_states (test_reassess.ReassessTests.test_rejects_unbounded_or_terminal_states) ... u
+sage: run_isolated_tests.py flow-reassess [-h] --batch BATCH --states
+                                           {review,failed,candidate}
+                                           [{review,failed,candidate} ...]
+                                           [--run-local]
+run_isolated_tests.py flow-reassess: error: the following arguments are required: --batch
+ok
+test_reuses_immutable_success_and_provenance (test_reassess.ReassessTests.test_reuses_immutable_success_and_provenance)
+ ... ok
+test_exact_allowlist_preserves_history_checkpoint_and_attempts (test_recovery.RecoveryTests.test_exact_allowlist_preser
+ves_history_checkpoint_and_attempts) ... ok
+test_invalid_inputs_and_mismatches_leave_everything_unchanged (test_recovery.RecoveryTests.test_invalid_inputs_and_mism
+atches_leave_everything_unchanged) ... ok
+test_later_allowlist_mismatch_rolls_back_entire_request (test_recovery.RecoveryTests.test_later_allowlist_mismatch_roll
+s_back_entire_request) ... ok
+test_lock_conflict_is_not_bypassed (test_recovery.RecoveryTests.test_lock_conflict_is_not_bypassed) ... ok
+test_mid_transaction_error_rolls_back_tasks_products_events_and_outbox (test_recovery.RecoveryTests.test_mid_transactio
+n_error_rolls_back_tasks_products_events_and_outbox) ... ok
+test_rejects_old_generation_missing_checkpoint_and_nonconnection (test_recovery.RecoveryTests.test_rejects_old_generati
+on_missing_checkpoint_and_nonconnection) ... ok
+test_resumed_handler_gets_same_remote_id_and_never_posts (test_recovery.RecoveryTests.test_resumed_handler_gets_same_re
+mote_id_and_never_posts) ... ok
+test_successful_original_task_is_immutable (test_recovery.RecoveryTests.test_successful_original_task_is_immutable) ...
+ ok
+test_default_never_shifts_and_preserves_source_aliases (test_size_mapping.SizeMappingTests.test_default_never_shifts_an
+d_preserves_source_aliases) ... ok
+test_explicit_shift_mapping_and_provenance (test_size_mapping.SizeMappingTests.test_explicit_shift_mapping_and_provenan
+ce) ... ok
+test_inconsistent_colors_rejected_without_intersection (test_size_mapping.SizeMappingTests.test_inconsistent_colors_rej
+ected_without_intersection) ... ok
+test_invalid_policy_and_missing_colors (test_size_mapping.SizeMappingTests.test_invalid_policy_and_missing_colors) ... 
+ok
+test_real_upstream_sequences (test_size_mapping.SizeMappingTests.test_real_upstream_sequences) ... ok
+test_rejects_unknown_nonstandard_and_many_to_one (test_size_mapping.SizeMappingTests.test_rejects_unknown_nonstandard_a
+nd_many_to_one) ... ok
+test_known_unsupported_bootstrap_stops_before_any_side_effect (test_task_pg_cluster.TaskClusterGateTests.test_known_uns
+upported_bootstrap_stops_before_any_side_effect) ... ok
+test_single_scoped_mutation_preserves_host_entries_by_construction (test_task_tmp_acl_plan.TmpAclPlanTests.test_single_
+scoped_mutation_preserves_host_entries_by_construction) ... ok
+test_categories (test_text_business_rules.SizeTests.test_categories) ... ok
+test_letter_remarks (test_text_business_rules.SizeTests.test_letter_remarks) ... ok
+test_unsupported_sizes (test_text_business_rules.SizeTests.test_unsupported_sizes) ... ok
+test_warm_matrix (test_text_business_rules.SizeTests.test_warm_matrix) ... ok
+test_all_fleece_excluded (test_text_business_rules.StageTests.test_all_fleece_excluded) ... ok
+test_category_never_blank_even_excluded (test_text_business_rules.StageTests.test_category_never_blank_even_excluded) .
+.. ok
+test_category_uses_title_after_warm_filter (test_text_business_rules.StageTests.test_category_uses_title_after_warm_fil
+ter) ... ok
+test_color_size_normalization_and_mismatch (test_text_business_rules.StageTests.test_color_size_normalization_and_misma
+tch) ... ok
+test_exact_dimension_names_without_roles (test_text_business_rules.StageTests.test_exact_dimension_names_without_roles)
+ ... ok
+test_full_evidence_persists_and_summary_stays_light (test_text_business_rules.StageTests.test_full_evidence_persists_an
+d_summary_stays_light) ... ok
+test_incomplete_spec_fallback (test_text_business_rules.StageTests.test_incomplete_spec_fallback) ... ok
+test_invalid_model_response_fallback (test_text_business_rules.StageTests.test_invalid_model_response_fallback) ... ok
+test_original_unsupported_not_erased_by_warm_filter (test_text_business_rules.StageTests.test_original_unsupported_not_
+erased_by_warm_filter) ... ok
+test_size_decisions (test_text_business_rules.StageTests.test_size_decisions) ... ok
+test_spec_text_and_raw_preservation (test_text_business_rules.StageTests.test_spec_text_and_raw_preservation) ... ok
+test_title_fallback_no_images (test_text_business_rules.StageTests.test_title_fallback_no_images) ... ok
+test_unresolved_sizes_have_distinct_reason (test_text_business_rules.StageTests.test_unresolved_sizes_have_distinct_rea
+son) ... ok
+test_unverifiable_color_and_associations_excluded (test_text_business_rules.StageTests.test_unverifiable_color_and_asso
+ciations_excluded) ... ok
+test_v4_boundary_and_no_shift (test_text_business_rules.StageTests.test_v4_boundary_and_no_shift) ... ok
+test_warm_and_outside_have_both_trace_reasons (test_text_business_rules.StageTests.test_warm_and_outside_have_both_trac
+e_reasons) ... ok
+test_warm_filter_changes_actual_color_sizes (test_text_business_rules.StageTests.test_warm_filter_changes_actual_color_
+sizes) ... ok
+test_web_read (unittest.loader._FailedTest.test_web_read) ... ERROR
+test_bounds (test_catalog_import.CatalogPreviewTests.test_bounds) ... ok
+test_cli (test_catalog_import.CatalogPreviewTests.test_cli) ... ok
+test_csv_preserves_formula_as_inert_text (test_catalog_import.CatalogPreviewTests.test_csv_preserves_formula_as_inert_t
+ext) ... ok
+test_deterministic_scope_hash_and_raw_bytes (test_catalog_import.CatalogPreviewTests.test_deterministic_scope_hash_and_
+raw_bytes) ... ok
+test_identity_storage_bound_is_row_rejection_with_raw_evidence (test_catalog_import.CatalogPreviewTests.test_identity_s
+torage_bound_is_row_rejection_with_raw_evidence) ... ok
+test_malformed (test_catalog_import.CatalogPreviewTests.test_malformed) ... ok
+test_missing_bad_duplicate_partial (test_catalog_import.CatalogPreviewTests.test_missing_bad_duplicate_partial) ... ok
+test_no_effects (test_catalog_import.CatalogPreviewTests.test_no_effects) ... ok
+test_nonregular_and_file_byte_limit (test_catalog_import.CatalogPreviewTests.test_nonregular_and_file_byte_limit) ... o
+k
+test_repository_error_is_redacted (test_catalog_import.CatalogPreviewTests.test_repository_error_is_redacted) ... ok
+test_scope_mapping (test_catalog_import.CatalogPreviewTests.test_scope_mapping) ... ok
+test_valid_and_reuse (test_catalog_import.CatalogPreviewTests.test_valid_and_reuse) ... ok
+test_atomic_partial_insert (test_catalog_pg.CatalogPgTests.test_atomic_partial_insert) ... skipped 'SQLAlchemy unavaila
+ble; offline preview remains dependency-free'
+test_batch_and_product_queries_scoped_bounded (test_catalog_pg.CatalogPgTests.test_batch_and_product_queries_scoped_bou
+nded) ... skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_candidate_schema_scoped_constraints (test_catalog_pg.CatalogPgTests.test_candidate_schema_scoped_constraints) ... 
+skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_constructor_no_io_and_reject_sqlite (test_catalog_pg.CatalogPgTests.test_constructor_no_io_and_reject_sqlite) ... 
+skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_corrupt_existing_evidence_rejected (test_catalog_pg.CatalogPgTests.test_corrupt_existing_evidence_rejected) ... sk
+ipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_explicit_cli_injection (test_catalog_pg.CatalogPgTests.test_explicit_cli_injection) ... skipped 'SQLAlchemy unavai
+lable; offline preview remains dependency-free'
+test_file_preview_scope_mismatch_before_connection (test_catalog_pg.CatalogPgTests.test_file_preview_scope_mismatch_bef
+ore_connection) ... skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_oversized_query_identity_rejected_without_connection (test_catalog_pg.CatalogPgTests.test_oversized_query_identity
+_rejected_without_connection) ... skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_retry_returns_existing_without_row_insert (test_catalog_pg.CatalogPgTests.test_retry_returns_existing_without_row_
+insert) ... skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_row_failure_rolls_back_transaction (test_catalog_pg.CatalogPgTests.test_row_failure_rolls_back_transaction) ... sk
+ipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_cli_opens_and_disposes_explicit_repository (test_catalog_runtime.CatalogRuntimeTests.test_cli_opens_and_disposes_e
+xplicit_repository) ... skipped 'SQLAlchemy unavailable'
+test_configuration_contract (test_catalog_runtime.CatalogRuntimeTests.test_configuration_contract) ... skipped 'SQLAlch
+emy unavailable'
+test_errors_redacted_and_owned_engine_disposed (test_catalog_runtime.CatalogRuntimeTests.test_errors_redacted_and_owned
+_engine_disposed) ... skipped 'SQLAlchemy unavailable'
+test_explicit_name_and_scope (test_catalog_runtime.CatalogRuntimeTests.test_explicit_name_and_scope) ... skipped 'SQLAl
+chemy unavailable'
+test_explicit_schema_command (test_catalog_runtime.CatalogRuntimeTests.test_explicit_schema_command) ... skipped 'SQLAl
+chemy unavailable'
+test_identity_mismatch_fails_before_schema (test_catalog_runtime.CatalogRuntimeTests.test_identity_mismatch_fails_befor
+e_schema) ... skipped 'SQLAlchemy unavailable'
+test_no_ambient_libpq_or_unbounded_targets (test_catalog_runtime.CatalogRuntimeTests.test_no_ambient_libpq_or_unbounded
+_targets) ... skipped 'SQLAlchemy unavailable'
+test_preview_never_reads_configuration (test_catalog_runtime.CatalogRuntimeTests.test_preview_never_reads_configuration
+) ... skipped 'SQLAlchemy unavailable'
+test_schema_is_explicit_and_refuses_nonempty_database (test_catalog_runtime.CatalogRuntimeTests.test_schema_is_explicit
+_and_refuses_nonempty_database) ... skipped 'SQLAlchemy unavailable'
+test_user_schema_pgcustom_is_not_a_system_schema (test_catalog_runtime.CatalogRuntimeTests.test_user_schema_pgcustom_is
+_not_a_system_schema) ... skipped 'SQLAlchemy unavailable'
+test_auth_parameter_hash_and_missing_reads_never_fallback (test_catalog_storage.StorageTests.test_auth_parameter_hash_a
+nd_missing_reads_never_fallback) ... ok
+test_bad_upload_hash_and_unsupported_condition_fail_closed (test_catalog_storage.StorageTests.test_bad_upload_hash_and_
+unsupported_condition_fail_closed) ... ok
+test_boto_factory_uses_env_credentials_and_disables_retries (test_catalog_storage.StorageTests.test_boto_factory_uses_e
+nv_credentials_and_disables_retries) ... ok
+test_conditional_race_reads_winner (test_catalog_storage.StorageTests.test_conditional_race_reads_winner) ... ok
+test_config_env_fields_and_fallback_validation (test_catalog_storage.StorageTests.test_config_env_fields_and_fallback_v
+alidation) ... ok
+test_cos_factory_and_session_token (test_catalog_storage.StorageTests.test_cos_factory_and_session_token) ... ok
+test_endpoint_validation (test_catalog_storage.StorageTests.test_endpoint_validation) ... ok
+test_existing_same_hash_is_idempotent_and_different_is_conflict (test_catalog_storage.StorageTests.test_existing_same_h
+ash_is_idempotent_and_different_is_conflict) ... ok
+test_explicit_transient_reads_use_same_bucket_key_fallback (test_catalog_storage.StorageTests.test_explicit_transient_r
+eads_use_same_bucket_key_fallback) ... ok
+test_key_and_hash_validation_happens_before_network (test_catalog_storage.StorageTests.test_key_and_hash_validation_hap
+pens_before_network) ... ok
+test_lost_write_response_is_verified_without_fallback (test_catalog_storage.StorageTests.test_lost_write_response_is_ve
+rified_without_fallback) ... ok
+test_missing_credentials_is_safe_and_injection_bypasses_lookup (test_catalog_storage.StorageTests.test_missing_credenti
+als_is_safe_and_injection_bypasses_lookup) ... ok
+test_only_object_not_found_authorizes_write (test_catalog_storage.StorageTests.test_only_object_not_found_authorizes_wr
+ite) ... ok
+test_primary_roundtrips_and_conditional_arguments (test_catalog_storage.StorageTests.test_primary_roundtrips_and_condit
+ional_arguments) ... ok
+test_successful_upload_still_requires_readback (test_catalog_storage.StorageTests.test_successful_upload_still_requires
+_readback) ... ok
+test_bootstrap_failure_records_blocker_without_server_start (test_catalog_pg_live_harness.CatalogLiveHarnessTests.test_
+bootstrap_failure_records_blocker_without_server_start) ... ok
+test_default_no_execution (test_catalog_pg_live_harness.CatalogLiveHarnessTests.test_default_no_execution) ... ok
+test_existing_cluster_refused (test_catalog_pg_live_harness.CatalogLiveHarnessTests.test_existing_cluster_refused) ... 
+ok
+
+======================================================================
+ERROR: test_frontend_redesign (unittest.loader._FailedTest.test_frontend_redesign)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_frontend_redesign
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_frontend_redesign.py", line 12, in <module>
+    from selection_pipeline.web_read import create_app
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\web_read.py", line 18, in <module>
+    from fastapi import FastAPI, Request, HTTPException
+ModuleNotFoundError: No module named 'fastapi'
+
+
+======================================================================
+ERROR: test_number_snapshot (unittest.loader._FailedTest.test_number_snapshot)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_number_snapshot
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_number_snapshot.py", line 6, in <module>
+    from tools.check_number_snapshot import compare, fingerprint, main
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\check_number_snapshot.py", line 8, in <module>
+    from selection_pipeline.pg_product_number import COLUMNS
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\pg_product_number.py", line 18, in <module>
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+
+======================================================================
+ERROR: test_pg_backup_receipt (unittest.loader._FailedTest.test_pg_backup_receipt)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_pg_backup_receipt
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_backup_receipt.py", line 10, in <module>
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+
+======================================================================
+ERROR: test_pg_delivery_receipt (unittest.loader._FailedTest.test_pg_delivery_receipt)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_pg_delivery_receipt
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_delivery_receipt.py", line 10, in <module>
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+
+======================================================================
+ERROR: test_absence_rejects_existing_schema_or_version (test_pg_live_gate.LiveGateTests.test_absence_rejects_existing_s
+chema_or_version)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 200, in test_absence_rejects_existing_s
+chema_or_version
+    live.absent(conn)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 117, in absent
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_ambient_guard_precedes_injected_provider (test_pg_live_gate.LiveGateTests.test_ambient_guard_precedes_injec
+ted_provider)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 127, in test_ambient_guard_precedes_inj
+ected_provider
+    with patch.dict(live.os.environ, {name: 'secret'}, clear=True), \
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1439, in __enter__
+    self.target = self.getter()
+                  ^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\pkgutil.py", line 513, in resolve_name
+    mod = importlib.import_module(modname)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1381, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1354, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1318, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_ambient_pg_names_rejected_before_prompt_or_engine (test_pg_live_gate.LiveGateTests.test_ambient_pg_names_re
+jected_before_prompt_or_engine)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 48, in test_ambient_pg_names_rejected_b
+efore_prompt_or_engine
+    with patch.dict(live.os.environ,{name:'do-not-read-secret-value'},clear=True), \
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1439, in __enter__
+    self.target = self.getter()
+                  ^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\pkgutil.py", line 513, in resolve_name
+    mod = importlib.import_module(modname)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1381, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1354, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1318, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_cleanup_guard_requires_exact_marker_and_owner (test_pg_live_gate.LiveGateTests.test_cleanup_guard_requires_
+exact_marker_and_owner)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 245, in test_cleanup_guard_requires_exa
+ct_marker_and_owner
+    live.ownership(conn, 'token', schema=False)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 140, in ownership
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_cleanup_rejects_unowned_business_revision (test_pg_live_gate.LiveGateTests.test_cleanup_rejects_unowned_bus
+iness_revision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 252, in test_cleanup_rejects_unowned_bu
+siness_revision
+    live.ownership(conn, 'token', schema=True)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 140, in ownership
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_direct_execute_unapproved_does_not_connect (test_pg_live_gate.LiveGateTests.test_direct_execute_unapproved_
+does_not_connect)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 57, in test_direct_execute_unapproved_d
+oes_not_connect
+    with patch('sqlalchemy.create_engine') as create, patch.object(live, 'password_url') as password:
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1439, in __enter__
+    self.target = self.getter()
+                  ^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\pkgutil.py", line 513, in resolve_name
+    mod = importlib.import_module(modname)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1381, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1354, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1318, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_rejects_privileged_roles_and_wrong_database (test_pg_live_gate.LiveGateTests.test_identity_rejects
+_privileged_roles_and_wrong_database)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 208, in test_identity_rejects_privilege
+d_roles_and_wrong_database
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (accepted_version='160000')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 227, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (accepted_version='160006')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 227, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (accepted_version='180000')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 227, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (accepted_version='180007')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 227, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='150999')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 233, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='170000')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 233, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='170007')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 233, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='190000')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 233, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) (rejected_version='190007')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 233, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp (test_pg_live_gate.LiveGateTests.te
+st_identity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 238, in test_identity_requires_pg16_or_
+pg18_no_memberships_and_no_reader_create_temp
+    live.identity(conn, live.OWNER)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 98, in identity
+    import sqlalchemy as sa
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_migration_uses_existing_online_script_and_injected_config (test_pg_live_gate.LiveGateTests.test_migration_u
+ses_existing_online_script_and_injected_config)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 255, in test_migration_uses_existing_on
+line_script_and_injected_config
+    from sqlalchemy.engine import URL
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_password_is_secure_prompt_only_and_empty_rejected (test_pg_live_gate.LiveGateTests.test_password_is_secure_
+prompt_only_and_empty_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 91, in test_password_is_secure_prompt_o
+nly_and_empty_rejected
+    url = live.password_url(live.READER)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 80, in password_url
+    from sqlalchemy.engine import URL
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_provider_exceptions_are_redacted_for_direct_and_cli_callers (test_pg_live_gate.LiveGateTests.test_provider_
+exceptions_are_redacted_for_direct_and_cli_callers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 181, in test_provider_exceptions_are_re
+dacted_for_direct_and_cli_callers
+    with patch.dict(live.os.environ, {}, clear=True), patch('sqlalchemy.create_engine') as create:
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1439, in __enter__
+    self.target = self.getter()
+                  ^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\pkgutil.py", line 513, in resolve_name
+    mod = importlib.import_module(modname)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1381, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1354, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1318, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_provider_is_not_called_until_every_authorization_field_passes (test_pg_live_gate.LiveGateTests.test_provide
+r_is_not_called_until_every_authorization_field_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 106, in test_provider_is_not_called_unt
+il_every_authorization_field_passes
+    with patch.dict(live.os.environ, {}, clear=True), patch('sqlalchemy.create_engine') as create:
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1439, in __enter__
+    self.target = self.getter()
+                  ^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\pkgutil.py", line 513, in resolve_name
+    mod = importlib.import_module(modname)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1381, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1354, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1318, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_provider_receives_exact_roles_without_prompt_or_persistence (test_pg_live_gate.LiveGateTests.test_provider_
+receives_exact_roles_without_prompt_or_persistence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 141, in test_provider_receives_exact_ro
+les_without_prompt_or_persistence
+    with patch.dict(live.os.environ, {}, clear=True), \
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1439, in __enter__
+    self.target = self.getter()
+                  ^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\pkgutil.py", line 513, in resolve_name
+    mod = importlib.import_module(modname)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1381, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1354, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1318, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_provider_rejects_invalid_roles_and_passwords_without_repr (test_pg_live_gate.LiveGateTests.test_provider_re
+jects_invalid_roles_and_passwords_without_repr)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 174, in test_provider_rejects_invalid_r
+oles_and_passwords_without_repr
+    live.password_url(live.OWNER, lambda role: value)
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\validate_pg_live.py", line 80, in password_url
+    from sqlalchemy.engine import URL
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_url_validation_rejects_arbitrary_target_and_settings (test_pg_live_gate.LiveGateTests.test_url_validation_r
+ejects_arbitrary_target_and_settings)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_pg_live_gate.py", line 77, in test_url_validation_rejects_arbi
+trary_target_and_settings
+    from sqlalchemy.engine import URL
+ModuleNotFoundError: No module named 'sqlalchemy'
+
+======================================================================
+ERROR: test_category_and_price (test_product_number.ProductNumberTests.test_category_and_price)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_product_number.py", line 11, in test_category_and_price
+    self.assertEqual(category_initials('女装>女式牛仔长裤'), ('女式牛仔长裤', 'nsnzck'))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\product_number.py", line 16, in category_initial
+s
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_collision_retries (test_product_number.ProductNumberTests.test_collision_retries)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_product_number.py", line 35, in test_collision_retries
+    store.allocate('a', 'a', '女式牛仔长裤', '28', now=instant, suffix_factory=lambda: 'AAAAA')
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\product_number.py", line 47, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\product_number.py", line 16, in category_initial
+s
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_persistent_retry_and_beijing_date (test_product_number.ProductNumberTests.test_persistent_retry_and_beijing
+_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_product_number.py", line 24, in test_persistent_retry_and_beij
+ing_date
+    first = store.allocate('1688:a', 'old-a', '女式牛仔长裤', '28', now=instant, suffix_factory=lambda: 'AB123')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\product_number.py", line 47, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\product_number.py", line 16, in category_initial
+s
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_read_bridge (unittest.loader._FailedTest.test_read_bridge)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_read_bridge
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_read_bridge.py", line 7, in <module>
+    from tools.read_web_demo import make_server
+  File "D:\Code\xuanping-worktrees\catalog-20261117\tools\read_web_demo.py", line 19, in <module>
+    from selection_pipeline.web_read import create_app
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\web_read.py", line 18, in <module>
+    from fastapi import FastAPI, Request, HTTPException
+ModuleNotFoundError: No module named 'fastapi'
+
+
+======================================================================
+ERROR: test_read_form (unittest.loader._FailedTest.test_read_form)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_read_form
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_read_form.py", line 6, in <module>
+    from selection_pipeline.web_read import create_app
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\web_read.py", line 18, in <module>
+    from fastapi import FastAPI, Request, HTTPException
+ModuleNotFoundError: No module named 'fastapi'
+
+
+======================================================================
+ERROR: test_read_http (unittest.loader._FailedTest.test_read_http)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_read_http
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_read_http.py", line 9, in <module>
+    from selection_pipeline.web_read import create_app
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\web_read.py", line 18, in <module>
+    from fastapi import FastAPI, Request, HTTPException
+ModuleNotFoundError: No module named 'fastapi'
+
+
+======================================================================
+ERROR: test_web_read (unittest.loader._FailedTest.test_web_read)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_web_read
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_web_read.py", line 10, in <module>
+    from selection_pipeline.web_read import create_app, ExportPolicy
+  File "D:\Code\xuanping-worktrees\catalog-20261117\selection_pipeline\web_read.py", line 18, in <module>
+    from fastapi import FastAPI, Request, HTTPException
+ModuleNotFoundError: No module named 'fastapi'
+
+
+----------------------------------------------------------------------
+Ran 527 tests in 102.852s
+
+FAILED (errors=35, skipped=54)
+exit=1

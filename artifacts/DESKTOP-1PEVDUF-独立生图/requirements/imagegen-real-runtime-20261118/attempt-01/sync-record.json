@@ -1,0 +1,35 @@
+﻿{
+    "verified":  true,
+    "files":  [
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-01\\PLAN.md",
+                      "target_sha256":  "2e535e6cb02c10c9388a20e9a196cdd9d51323b0447a5a22f6db57578b1f38ac",
+                      "sync_time":  "2026-11-18T01:17:17.7636901+08:00",
+                      "task_id":  "imagegen-real-runtime",
+                      "source_sha256":  "2e535e6cb02c10c9388a20e9a196cdd9d51323b0447a5a22f6db57578b1f38ac",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-01\\PLAN.md"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-01\\REPORT.md",
+                      "target_sha256":  "2a31738a6368c6e77bd3d17ae4ceed3b20aee2026c2338a9cc34c25bd3ed6455",
+                      "sync_time":  "2026-11-18T01:17:17.7746891+08:00",
+                      "task_id":  "imagegen-real-runtime",
+                      "source_sha256":  "2a31738a6368c6e77bd3d17ae4ceed3b20aee2026c2338a9cc34c25bd3ed6455",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-01\\REPORT.md"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-01\\commands.log",
+                      "target_sha256":  "b184339ff77321f7a5e7ac38acd1766aec48716367f47548b9327af3de3fb50c",
+                      "sync_time":  "2026-11-18T01:17:17.7958189+08:00",
+                      "task_id":  "imagegen-real-runtime",
+                      "source_sha256":  "b184339ff77321f7a5e7ac38acd1766aec48716367f47548b9327af3de3fb50c",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-01\\commands.log"
+                  }
+              ]
+}

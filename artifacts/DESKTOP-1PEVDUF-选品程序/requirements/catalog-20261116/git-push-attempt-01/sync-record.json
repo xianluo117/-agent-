@@ -1,0 +1,303 @@
+﻿{
+    "verified":  true,
+    "files":  [
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "77b20ec418844fed725e08a50024022d3dd34487c9c2702a735296f8a537f5ef",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "77b20ec418844fed725e08a50024022d3dd34487c9c2702a735296f8a537f5ef",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\REPORT.md",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\REPORT.md",
+                      "synced_at":  "2026-11-17T17:33:08.0718553+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "cb3541345de8e571fd108b339c48f07526fc82f4b3c704e7b4fd2eab02540eb6",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "cb3541345de8e571fd108b339c48f07526fc82f4b3c704e7b4fd2eab02540eb6",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\BRANCHES.md",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\BRANCHES.md",
+                      "synced_at":  "2026-11-17T17:33:08.0768556+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "5569748ff71bfe12c302596ff9fb21a31bd95bbe79874e4c4f9f4999f56fc215",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "5569748ff71bfe12c302596ff9fb21a31bd95bbe79874e4c4f9f4999f56fc215",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\REVIEW.md",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\REVIEW.md",
+                      "synced_at":  "2026-11-17T17:33:08.0778552+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "a5747a5ecbcd66ec0b1b87ccf52dd0ed59e1b3f47ddb07e41c37fa96835243eb",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "a5747a5ecbcd66ec0b1b87ccf52dd0ed59e1b3f47ddb07e41c37fa96835243eb",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\branches-before.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\branches-before.log",
+                      "synced_at":  "2026-11-17T17:33:08.0788551+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "14edb5fadf75c410ab44f589b13b163ec82507f1839c87fcc10df8a86f08e4f4",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "14edb5fadf75c410ab44f589b13b163ec82507f1839c87fcc10df8a86f08e4f4",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\branches-final.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\branches-final.log",
+                      "synced_at":  "2026-11-17T17:33:08.0798559+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "7a53aa87f539dfbdd7ef4e25221ab026f5f8e48ffd32d2a3451be7371abad850",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "7a53aa87f539dfbdd7ef4e25221ab026f5f8e48ffd32d2a3451be7371abad850",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\commit.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\commit.log",
+                      "synced_at":  "2026-11-17T17:33:08.0818552+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "fd681660897d0f5d607fb37680b8d6916cb30d390297bef39a949bbb6d39cdec",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "fd681660897d0f5d607fb37680b8d6916cb30d390297bef39a949bbb6d39cdec",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\merge.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\merge.log",
+                      "synced_at":  "2026-11-17T17:33:08.0838564+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "767abf91e414f459b542e2a9e15943fcc0c0f1cef5e35bf180e68d4eedcc98ef",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "767abf91e414f459b542e2a9e15943fcc0c0f1cef5e35bf180e68d4eedcc98ef",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\push.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\push.log",
+                      "synced_at":  "2026-11-17T17:33:08.0858562+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "3b319476c779eb4ab83df65014a545d3eeff92c9b250cc92d8bff85a8234b3fe",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "3b319476c779eb4ab83df65014a545d3eeff92c9b250cc92d8bff85a8234b3fe",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\remote-after.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\remote-after.log",
+                      "synced_at":  "2026-11-17T17:33:08.0878558+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "da1d0717c6cc4ef2f45080a297c9e3d7a6629b2a12606c8767d1b08c18fc47bb",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "da1d0717c6cc4ef2f45080a297c9e3d7a6629b2a12606c8767d1b08c18fc47bb",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\remote-advertisement.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\remote-advertisement.log",
+                      "synced_at":  "2026-11-17T17:33:08.0898566+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "62bdea82a63329e3b90d833d815a49e4c4c3acc89b5f63549bef082ffd424f01",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "62bdea82a63329e3b90d833d815a49e4c4c3acc89b5f63549bef082ffd424f01",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\dependencies.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\dependencies.log",
+                      "synced_at":  "2026-11-17T17:33:08.0908556+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "82e711ce6a88a0d3f34e69f7e555042d6db628cf9ab2debcece5e5b007e3bea0",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "82e711ce6a88a0d3f34e69f7e555042d6db628cf9ab2debcece5e5b007e3bea0",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\tests-catalog-utf8.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\tests-catalog-utf8.log",
+                      "synced_at":  "2026-11-17T17:33:08.0928569+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "542cb2c70e56f1e613e21db2e7e124d14792c82b438ecd437be22db8d68333b0",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "542cb2c70e56f1e613e21db2e7e124d14792c82b438ecd437be22db8d68333b0",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\tests-main-final.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\tests-main-final.log",
+                      "synced_at":  "2026-11-17T17:33:08.0948559+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "b0c960d7439fbdb3a8c88e86bf19c68bee8e76b00c9b42b567b482bfc47d31fb",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "b0c960d7439fbdb3a8c88e86bf19c68bee8e76b00c9b42b567b482bfc47d31fb",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\tests-full.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\tests-full.log",
+                      "synced_at":  "2026-11-17T17:33:08.0968579+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "aa7408d28a382f416dad69ec8140858f5cc85d3ca1f1eb6093aaa6f2676cb904",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "aa7408d28a382f416dad69ec8140858f5cc85d3ca1f1eb6093aaa6f2676cb904",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\sensitive-scan.json",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\sensitive-scan.json",
+                      "synced_at":  "2026-11-17T17:33:08.0998579+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "921b2ded266b3474ab803d1276357eac7526c11d71b41754553959cb489e0bff",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "921b2ded266b3474ab803d1276357eac7526c11d71b41754553959cb489e0bff",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\inventory-xuanping.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\inventory-xuanping.log",
+                      "synced_at":  "2026-11-17T17:33:08.1008562+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "9918b461010de1ce7732a9098c6c78cfe1621a57ce1e7121645c7a0936ab34e3",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "9918b461010de1ce7732a9098c6c78cfe1621a57ce1e7121645c7a0936ab34e3",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\inventory-catalog-20261117.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\inventory-catalog-20261117.log",
+                      "synced_at":  "2026-11-17T17:33:08.1018560+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "5165664326b16e71cbb332faa3d955641e05a42a61555d3628bd0ba55f70741c",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "5165664326b16e71cbb332faa3d955641e05a42a61555d3628bd0ba55f70741c",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\inventory-dependency-repair-20261117.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\inventory-dependency-repair-20261117.log",
+                      "synced_at":  "2026-11-17T17:33:08.1028556+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "c1a22da866f7b750a9a1d713830c03944efe7c8d675b967a257f015d544b9d5c",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "c1a22da866f7b750a9a1d713830c03944efe7c8d675b967a257f015d544b9d5c",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\inventory-selection-refactor-20261115.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\inventory-selection-refactor-20261115.log",
+                      "synced_at":  "2026-11-17T17:33:08.1048557+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "c24b3113871164a9ce46a9a76f997e5ab9a962843a5f1b539375584a6a8b6b36",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "c24b3113871164a9ce46a9a76f997e5ab9a962843a5f1b539375584a6a8b6b36",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\ignored-xuanping.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\ignored-xuanping.log",
+                      "synced_at":  "2026-11-17T17:33:08.1058559+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\ignored-catalog-20261117.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\ignored-catalog-20261117.log",
+                      "synced_at":  "2026-11-17T17:33:08.1068556+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "6d4012ed7d017249f1bfdf50154b538fbfa54b643d65c8618452b8f6b4dc62bb",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "6d4012ed7d017249f1bfdf50154b538fbfa54b643d65c8618452b8f6b4dc62bb",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\ignored-dependency-repair-20261117.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\ignored-dependency-repair-20261117.log",
+                      "synced_at":  "2026-11-17T17:33:08.1078556+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "3c1de860ae8c8951a3db8e6fbe014e6c2bbe48519212d8a0c09f51fbb1c7d0a8",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "3c1de860ae8c8951a3db8e6fbe014e6c2bbe48519212d8a0c09f51fbb1c7d0a8",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\ignored-selection-refactor-20261115.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\ignored-selection-refactor-20261115.log",
+                      "synced_at":  "2026-11-17T17:33:08.1088550+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "921b2ded266b3474ab803d1276357eac7526c11d71b41754553959cb489e0bff",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "921b2ded266b3474ab803d1276357eac7526c11d71b41754553959cb489e0bff",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\final-xuanping.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\final-xuanping.log",
+                      "synced_at":  "2026-11-17T17:33:08.1098556+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "ae53504cb7250b30a816aa49c2a80fd7da24e2db51d074fc8d4be9181fac916d",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "ae53504cb7250b30a816aa49c2a80fd7da24e2db51d074fc8d4be9181fac916d",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\final-catalog-20261117.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\final-catalog-20261117.log",
+                      "synced_at":  "2026-11-17T17:33:08.1108556+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "5165664326b16e71cbb332faa3d955641e05a42a61555d3628bd0ba55f70741c",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "5165664326b16e71cbb332faa3d955641e05a42a61555d3628bd0ba55f70741c",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\final-dependency-repair-20261117.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\final-dependency-repair-20261117.log",
+                      "synced_at":  "2026-11-17T17:33:08.1118552+08:00",
+                      "verified":  true
+                  },
+                  {
+                      "reviewed_commit":  "835c67cb10373c9d402d3446ef29eaf6f0a3a567",
+                      "source_sha256":  "c1a22da866f7b750a9a1d713830c03944efe7c8d675b967a257f015d544b9d5c",
+                      "attempt_id":  "attempt-01",
+                      "target_sha256":  "c1a22da866f7b750a9a1d713830c03944efe7c8d675b967a257f015d544b9d5c",
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\git-push-20261117\\attempt-01\\final-selection-refactor-20261115.log",
+                      "task_id":  "catalog-git-push-20261117",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\git-push-attempt-01\\final-selection-refactor-20261115.log",
+                      "synced_at":  "2026-11-17T17:33:08.1128555+08:00",
+                      "verified":  true
+                  }
+              ],
+    "count":  27
+}

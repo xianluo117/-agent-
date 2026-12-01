@@ -1,0 +1,14 @@
+{
+  "task":"pg-channel-20261116",
+  "review":"attempt27-review01",
+  "decision":"REQUEST_CHANGES",
+  "fileCount":3,
+  "destinationRoot":"UNASSIGNED_REQUIRES_APPROVAL",
+  "transferred":false,
+  "policy":"Exact public review artifacts only; no recursive copy, app source, env, DB or private material. Manifest seal reported externally; no execution authorization.",
+  "files":[
+    {"path":"artifacts/requirements/pg-foundation-20261115/attempt27-review01/REPORT.md","mirrorRelativePath":"artifacts/requirements/pg-foundation-20261115/attempt27-review01/REPORT.md","sha256":"740af04f218d878854ab2eaf21df5f965a47824da5ebbb8b70fdc8c34205a30e","bytes":8841},
+    {"path":"artifacts/requirements/pg-foundation-20261115/attempt27-review01/findings.json","mirrorRelativePath":"artifacts/requirements/pg-foundation-20261115/attempt27-review01/findings.json","sha256":"070424cd6a9693d42bd2a93ebf50b683b722dcb79e3ebb17601f26112e3f8185","bytes":3215},
+    {"path":"artifacts/requirements/pg-foundation-20261115/attempt27-review01/command-results.json","mirrorRelativePath":"artifacts/requirements/pg-foundation-20261115/attempt27-review01/command-results.json","sha256":"7c1090bb1a6e72d6a5625d4436ddb394872a9dade379011877464555ee041ed2","bytes":2939}
+  ]
+}

@@ -1,0 +1,37 @@
+﻿{
+    "artifact_host":  "DESKTOP-1PEVDUF",
+    "artifact_project":  "temu鑷簵閾篍RP绯荤粺",
+    "artifact_requirement_id":  "existing-pg-migration-audit-20261117",
+    "task_id":  "existing-pg-migration-audit-20261117",
+    "attempt_id":  "attempt-02-exact-cwd",
+    "session_id":  "session-4e07aafb-554c-464a-84ca-068836e627cd",
+    "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "synced_at":  "2026-11-17T10:54:47.3311877+08:00",
+    "status":  "verified",
+    "files":  [
+                  {
+                      "source_path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\existing-pg-migration-audit-20261117\\report.md",
+                      "target_path":  "D:\\agentcode\\澶歛gent\\artifacts\\DESKTOP-1PEVDUF-temu鑷簵閾篍RP绯荤粺\\requirements\\existing-pg-migration-audit-20261117\\report.md",
+                      "source_sha256":  "b196b6f13da69cde6ab371cdb2195dbb15067e91a9fc1390d8f5104f5b244de8",
+                      "target_sha256":  "b196b6f13da69cde6ab371cdb2195dbb15067e91a9fc1390d8f5104f5b244de8",
+                      "source_bytes":  18601,
+                      "target_bytes":  18601
+                  },
+                  {
+                      "source_path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\existing-pg-migration-audit-20261117\\manifest.json",
+                      "target_path":  "D:\\agentcode\\澶歛gent\\artifacts\\DESKTOP-1PEVDUF-temu鑷簵閾篍RP绯荤粺\\requirements\\existing-pg-migration-audit-20261117\\manifest.json",
+                      "source_sha256":  "d317ab677c3da48faa656aa5c3a8b9d47c65997fd972e0197a60726b0758e992",
+                      "target_sha256":  "d317ab677c3da48faa656aa5c3a8b9d47c65997fd972e0197a60726b0758e992",
+                      "source_bytes":  19749,
+                      "target_bytes":  19749
+                  }
+              ],
+    "excluded":  [
+                     "source_code",
+                     "credentials",
+                     ".env",
+                     "database",
+                     "production",
+                     "D:\\TemuData"
+                 ]
+}

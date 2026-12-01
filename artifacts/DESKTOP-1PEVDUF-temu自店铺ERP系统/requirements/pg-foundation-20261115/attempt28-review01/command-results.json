@@ -1,0 +1,24 @@
+{
+  "kind":"INDEPENDENT_COMMAND_SUMMARY_WITH_RAW_STRUCTURED_RESULTS_IN_SIBLINGS",
+  "commands":[
+    {"operation":"Read full parser, report, test and three fixtures; inspect23-file manifest","result":"COMPLETED"},
+    {"operation":"Get-FileHash SHA256 + file Length compared against sealed inventories","candidate":"23/23","prior":"192/192","source":"50/50","manifest":"11020 bytes 95deb7d4c816058b23053f7bbaa7c41d709f2b76163d204aa4e8ed6b3b61a755"},
+    {"command":"node artifacts/requirements/pg-foundation-20261115/attempt28-review01/targeted-tests.mjs","exitCode":0,"resultFile":"targeted-results.json","note":"Harness exit0 records results; candidate defects intentionally captured as data, not overall acceptance"},
+    {"command":"node artifacts/requirements/pg-foundation-20261115/attempt28-ts-parser-repair/tests/ts-parser.test.mjs","exitCode":0,"output":"valid/rejections/parseDiagnostics/actualConfig PASS; runtime UNKNOWN; secretOutput ABSENT","resultFile":"short-run-results.json"},
+    {"command":"node artifacts/requirements/pg-foundation-20261115/attempt28-ts-parser-repair/scripts/parse-config.mjs","exitCode":0,"stdout":"Valid nonempty JSON status OK paths4, dynamic suffix evidence","resultFile":"short-run-results.json"},
+    {"command":"node --check artifacts/requirements/pg-foundation-20261115/attempt28-ts-parser-repair/scripts/parse-config.mjs","exitCode":0},
+    {"operation":"CLI error test using fake fs.lstatSync and direct-entry argv, import parser with unique review query","realConfigRead":false,"expectedNodeExitCode":2,"stdout":{"file":"CONFIG_SOURCE","parser":"typescript-compiler-api","status":"UNKNOWN","reason":"CONFIG_READ_FAILED","dataDir":"UNKNOWN","activeRuntimeReference":"UNKNOWN","paths":[]},"shellResult":"EXPECTED_MOCK_CLI_EXIT=2"}
+  ],
+  "encodingDerivations":[
+    {"source":"evidence/test-run02.stderr.txt","encoding":"UTF16LE_BOM","bytes":2270,"sha256":"dac2afe3426d87e631b4f252acc9b55b542aa4bbbf34b6f628d2687664ad5383","derived":"derived-test-run02.stderr.txt.utf8.txt"},
+    {"source":"evidence/exits-run02.json","encoding":"UTF8","bytes":72,"sha256":"626ae8d4a05acdf05a2829bcd16f299eb02e02641a42f292ce17148c46c8924b","derived":"derived-exits-run02.json.utf8.txt"},
+    {"source":"evidence/test-run03.stdout.txt","encoding":"UTF16LE_BOM","bytes":262,"sha256":"7840c371308d8b19f827588e0487cc77ec47a10900a6c7d6a4740206f7e59372","derived":"derived-test-run03.stdout.txt.utf8.txt"},
+    {"source":"evidence/exits-run03.json","encoding":"UTF8","bytes":72,"sha256":"6c57b56b3c418f21b4f607e738a0a6b3909894b868e992bd7d1843fbf3a40798","derived":"derived-exits-run03.json.utf8.txt"},
+    {"source":"evidence/cli-run03.json","encoding":"UTF16LE_BOM","bytes":1362,"sha256":"f880d480268c675b0eed93a51c7757973873fa5f69ee8155bc2913ef8dff2e58","derived":"derived-cli-run03.json.utf8.txt"}
+  ],
+  "derivationPolicy":"Read original bytes, detect BOM, decode as original encoding, write UTF8 review-only derived copies; originals untouched",
+  "observations":{"run02":"Actual ERR_ASSERTION expected rejected.reason list, test exit1; not garbling root cause","run03":"test/cli/syntax exit0","upstreamOverloadThisTurn":false,"testRetriesAfterOverload":0,"modelEvents":"Not exposed; no model/fallback/config operation"},
+  "noTargetConfigExecution":true,
+  "noEnvSecretReads":true,
+  "noCProductionOperations":true
+}

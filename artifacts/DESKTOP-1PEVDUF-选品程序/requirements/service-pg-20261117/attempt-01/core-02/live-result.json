@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "PUT /api/v1/products/123/source",
+      "status": 201,
+      "passed": true
+    },
+    {
+      "name": "POST /api/v1/generation-tasks",
+      "status": 201,
+      "passed": true
+    },
+    {
+      "name": "POST /api/v1/generation-results",
+      "status": 201,
+      "passed": true
+    },
+    {
+      "name": "POST /api/v1/generation-results",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "name": "GET /api/v1/products/123?tenant_id=tenant-a",
+      "status": 200,
+      "passed": true
+    }
+  ],
+  "loads": [],
+  "workers": [
+    {
+      "pid": 17680,
+      "port": 61053,
+      "stopped": true,
+      "returncode": 1
+    }
+  ],
+  "server_started": true,
+  "server_stopped": true,
+  "data_directory": "D:\\Code\\xuanping\\.service-pg-20261117-attempt01-core-02",
+  "cleanup": "own processes stopped; cluster retained; no old environment touched",
+  "port": 61048,
+  "pid": 17424,
+  "system_identifier": "7709088001936693756",
+  "pg_version": "PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+  "mode": "core-only",
+  "database_result_count": 1,
+  "product_query": {
+    "tenant_id": "tenant-a",
+    "product_id": "123",
+    "source_generation": 1,
+    "normalized": {
+      "product_id": "123",
+      "source_platform": "1688",
+      "product_url": "https://detail.1688.com/offer/123.html",
+      "title": "synthetic functional product",
+      "main_image": ""
+    },
+    "results": [
+      {
+        "result_id": "result-core",
+        "task_id": "task-core",
+        "source_generation": 1,
+        "assets": [
+          {
+            "role": "main",
+            "sha256": "03197a5c57679d21893942635bf7aee64b8389e8748cdbe445585a4e58ec0177",
+            "url": "https://assets.example.invalid/result.png"
+          }
+        ]
+      }
+    ],
+    "result_limit": 100
+  },
+  "external_integration": "not executed; image URL/content are synthetic",
+  "pid_exited": true,
+  "port_closed": true
+}

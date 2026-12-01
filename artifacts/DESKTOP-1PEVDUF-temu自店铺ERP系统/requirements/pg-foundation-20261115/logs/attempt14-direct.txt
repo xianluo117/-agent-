@@ -1,0 +1,16 @@
+PASS concurrent batches first / none failure
+PASS concurrent batches first / batches failure
+PASS concurrent batches first / products failure
+PASS concurrent batches first / both failure
+PASS concurrent products first / none failure
+PASS concurrent products first / batches failure
+PASS concurrent products first / products failure
+PASS concurrent products first / both failure
+PASS list failure survives selection and cursor changes
+PASS rapid batch and cursor switch ignores all stale commits including finally
+PASS unmount ignores late resolution rejection and finally without notifications
+PASS restart / strict effect replay cannot revive old tickets
+PASS 20-product budget recovery limit1 clears old cursor and preserves entire trees
+PASS single oversized product explicit error no auto retry no empty success
+PASS API transmits selected limit and no discarded cursor
+CONTROLLED_PROMISE_TESTS=15; no browser HTTP session or real PG validation

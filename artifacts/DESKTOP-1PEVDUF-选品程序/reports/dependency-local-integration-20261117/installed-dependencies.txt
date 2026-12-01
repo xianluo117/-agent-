@@ -1,0 +1,4 @@
+Name: pypinyin
+Version: 0.55.0
+Name: pillow
+Version: 13.0.0

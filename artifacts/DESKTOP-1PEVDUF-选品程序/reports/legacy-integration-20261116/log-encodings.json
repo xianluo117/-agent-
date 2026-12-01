@@ -1,0 +1,43 @@
+{
+  "notes": [
+    "Raw stdout/stderr are unchanged authoritative evidence; UTF-8 files are derived views only."
+  ],
+  "logs": [
+    {
+      "raw": "proof-timeout-validation.stdout.txt",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decoded_as": "utf-8",
+      "rendered": "proof-timeout-validation.stdout.utf8.txt"
+    },
+    {
+      "raw": "proof-timeout-validation.stderr.txt",
+      "raw_sha256": "5fb9c2a27bd1ee8cfef9fe59344093af937aadbd4f940e1977983f5084bd195f",
+      "decoded_as": "utf-8",
+      "rendered": "proof-timeout-validation.stderr.utf8.txt"
+    },
+    {
+      "raw": "tests-relevant.stdout.txt",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decoded_as": "utf-8",
+      "rendered": "tests-relevant.stdout.utf8.txt"
+    },
+    {
+      "raw": "tests-relevant.stderr.txt",
+      "raw_sha256": "771d51ed21c43469c42502ef0e130a20edfda296ed7257e974424670954ebad5",
+      "decoded_as": "utf-8",
+      "rendered": "tests-relevant.stderr.utf8.txt"
+    },
+    {
+      "raw": "tests-full.stdout.txt",
+      "raw_sha256": "f9439d6db6e527c740f20459076bf7f41a82e102ce3d043686ff8a8a5fc91cea",
+      "decoded_as": "utf-8",
+      "rendered": "tests-full.stdout.utf8.txt"
+    },
+    {
+      "raw": "tests-full.stderr.txt",
+      "raw_sha256": "74a24993a745f3e29f50681eb72964e2d5ec1b2ae00f2e5df1839195c79d8af5",
+      "decoded_as": "gb18030",
+      "rendered": "tests-full.stderr.utf8.txt"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+﻿[
+    {
+        "range":  "G82:H82",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "B实际执行发布：已核现场，检查暂存与离线回归中"
+                          },
+                          {
+                              "value":  "session-2da7f73f-7e21-4b8e-aa15-2d8bc3e926d3"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "O82:Q82",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "turn1 已真实工具调用"
+                          },
+                          {
+                              "value":  "main/基线/remote匹配；仅白名单提交，待push与远端OID"
+                          },
+                          {
+                              "value":  "SSH/远端进程/Harness已建立；业务发布未验收"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "G83:H83",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "B实际执行发布：已核现场，检查暂存与离线回归中"
+                          },
+                          {
+                              "value":  "session-275337de-5b2e-48f7-957e-c5405de891e5"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "O83:Q83",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "turn1 已真实工具调用"
+                          },
+                          {
+                              "value":  "main/基线/remote匹配；仅白名单提交，待push与远端OID"
+                          },
+                          {
+                              "value":  "SSH/远端进程/Harness已建立；业务发布未验收"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "G84:H84",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "B实际执行发布：已核现场，检查暂存与离线回归中"
+                          },
+                          {
+                              "value":  "session-d0e3b035-6d21-4974-aedd-905a188853e2"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "O84:Q84",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "turn1 已真实工具调用"
+                          },
+                          {
+                              "value":  "main/基线/remote匹配；仅白名单提交，待push与远端OID"
+                          },
+                          {
+                              "value":  "SSH/远端进程/Harness已建立；业务发布未验收"
+                          }
+                      ]
+                  ]
+    }
+]

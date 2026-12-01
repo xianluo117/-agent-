@@ -1,0 +1,13 @@
+# Keep the private key in the separate IdentityFile, not in this config.
+Host e-prod-temp
+    HostName 100.88.95.5
+    Port 22
+    User ED
+    IdentityFile ~/.ssh/e-prod-temporary-key
+    IdentitiesOnly yes
+    PreferredAuthentications publickey
+    BatchMode yes
+    StrictHostKeyChecking yes
+    ForwardAgent no
+    ClearAllForwardings yes
+    ConnectTimeout 8

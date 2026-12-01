@@ -1,0 +1,46 @@
+﻿[
+    {
+        "reviewed_commit":  "5078eccaf42c87fa71f1034e5001b108e99b119a",
+        "sync_time":  "2026-11-17T20:50:37.6223896+08:00",
+        "source_sha256":  "07a171c68517339d4424dc5ec5662d8c5581502a242503aff6148d2a3c36f879",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "07a171c68517339d4424dc5ec5662d8c5581502a242503aff6148d2a3c36f879",
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\readme-release-20261117\\attempt-01\\PLAN.md",
+        "task_id":  "autoexcel-readme-release",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\readme-release-20261117\\attempt-01\\PLAN.md",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "5078eccaf42c87fa71f1034e5001b108e99b119a",
+        "sync_time":  "2026-11-17T20:50:38.1844881+08:00",
+        "source_sha256":  "a5741815854bf72d3bc18d84bdd08e2fbdbcd9f6cb64721b5068401e65141648",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "a5741815854bf72d3bc18d84bdd08e2fbdbcd9f6cb64721b5068401e65141648",
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\readme-release-20261117\\attempt-01\\REPORT.md",
+        "task_id":  "autoexcel-readme-release",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\readme-release-20261117\\attempt-01\\REPORT.md",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "5078eccaf42c87fa71f1034e5001b108e99b119a",
+        "sync_time":  "2026-11-17T20:50:38.7016276+08:00",
+        "source_sha256":  "1b7a0c0b5fcf1803b2972740520b88daa5df8da8688727c9eec668d6f6268668",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "1b7a0c0b5fcf1803b2972740520b88daa5df8da8688727c9eec668d6f6268668",
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\readme-release-20261117\\attempt-01\\CHECKS.md",
+        "task_id":  "autoexcel-readme-release",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\readme-release-20261117\\attempt-01\\CHECKS.md",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "5078eccaf42c87fa71f1034e5001b108e99b119a",
+        "sync_time":  "2026-11-17T20:50:39.2372969+08:00",
+        "source_sha256":  "bb2ce23fb2ff3c5f7cf9be61ded53cf3f0f7e971654c928ed3a9d436cc94c860",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "bb2ce23fb2ff3c5f7cf9be61ded53cf3f0f7e971654c928ed3a9d436cc94c860",
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\readme-release-20261117\\attempt-01\\commands.log",
+        "task_id":  "autoexcel-readme-release",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\readme-release-20261117\\attempt-01\\commands.log",
+        "verified":  true
+    }
+]

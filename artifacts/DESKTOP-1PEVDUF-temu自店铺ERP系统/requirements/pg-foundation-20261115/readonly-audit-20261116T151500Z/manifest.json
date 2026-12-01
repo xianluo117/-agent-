@@ -1,0 +1,42 @@
+{
+  "attempt": "readonly-audit-20261116T151500Z",
+  "host": "DESKTOP-1PEVDUF",
+  "whoami": "desktop-1pevduf\\ed",
+  "cwd": "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "target": "D:\\TemuData\\manual-backup",
+  "access_mode": "read-only; no --add-dir; no ACL changes",
+  "files": {
+    "temu-analytics.sqlite": {
+      "bytes_before": 2449166336,
+      "bytes_after": 2449166336,
+      "sha256_before": "92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69",
+      "sha256_after": "92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69",
+      "last_write_time_utc": "2026-11-16T14:58:34.5579539Z"
+    },
+    "SHA256SUMS.txt": {
+      "bytes_before": 88,
+      "bytes_after": 88,
+      "sha256_before": "02BEFDFD6B46E321D460B715921295D92EC09EFBB38D2AE5D39C062494033AFD",
+      "sha256_after": "02BEFDFD6B46E321D460B715921295D92EC09EFBB38D2AE5D39C062494033AFD",
+      "last_write_time_utc": "2026-11-16T14:01:46.0204532Z",
+      "declared_sqlite_sha256": "92ce132cca713c83b6b60d1c2789e6fb888325eacf66b4db6d034433f9b36e69"
+    }
+  },
+  "sidecars": [],
+  "sqlite": {
+    "status": "blocked",
+    "requested_uri": "file:D:/TemuData/manual-backup/temu-analytics.sqlite?mode=ro",
+    "requested_pragmas": ["query_only=ON", "integrity_check", "foreign_key_check"],
+    "error": "sqlite3.OperationalError: unable to open database file",
+    "cause_observed": "Python py.exe child access to the outside-workspace path is denied by confinement; no copy or migration was attempted",
+    "integrity_check": null,
+    "foreign_key_check_violations": null,
+    "public_objects": null,
+    "public_counts": null
+  },
+  "worktree": {
+    "branch": "req/pg-foundation-20261115",
+    "head": "dd1ca17",
+    "status": "pre-existing modifications present; not changed by this attempt"
+  }
+}

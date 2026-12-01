@@ -1,0 +1,83 @@
+{
+  "task": "pg-channel-20261116",
+  "revision": 3,
+  "reviewType": "INDEPENDENT_STATIC_ONLY",
+  "decision": "STATIC_ACCEPT",
+  "scope": "R1/R2 repair closure and retained-control static review; not runtime acceptance or execution authorization",
+  "writerStoppedExit0": "USER_SUPPLIED_NOT_PROCESS_VERIFIED",
+  "priorReviewReadByExactPath": [
+    "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/review/REPORT.md",
+    "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/review/findings.json"
+  ],
+  "reviewedManifest": {
+    "path": "artifacts/requirements/pg-foundation-20261115/attempt15-revision3/mirror-allowlist.json",
+    "sha256": "87f7d57f6548a7f9cf26a36873175851b936a9c7e9e0e0042de5c76496a1e621",
+    "bytes": 3630,
+    "suppliedHashMatches": true,
+    "verifiedEntries": 7,
+    "hashBytesFailures": 0
+  },
+  "closures": [
+    {
+      "id": "R1",
+      "status": "CLOSED_STATIC",
+      "file": "scripts/generate-B-key.ps1",
+      "lines": "7-19; first mutation 62",
+      "basis": "Pinned SID/name/machine/profile match independent read-only reviewer metadata. Identity and three profile sources checked before mutation; ACL uses pinned SID."
+    },
+    {
+      "id": "R2",
+      "status": "CLOSED_STATIC",
+      "file": "scripts/provision.py",
+      "lines": "44-71,142-171,180-185,211-224",
+      "basis": "EUID/EGID zero and setgid-parent gates precede creation; new inode ownership verified; exact full filesystem checked before both account tools. No ancestor ownership/mode repair."
+    }
+  ],
+  "newConfirmedBugs": [],
+  "requiredFixes": [],
+  "independentIdentityObservation": {
+    "name": "DESKTOP-1PEVDUF\\ED",
+    "sid": "S-1-5-21-533151087-2283670699-2648333728-1001",
+    "machine": "DESKTOP-1PEVDUF",
+    "userProfile": "C:\\Users\\ED",
+    "profileFolder": "C:\\Users\\ED",
+    "registryProfile": "C:\\Users\\ED",
+    "matchesSealedEvidenceAndPins": true,
+    "method": "Read-only WindowsIdentity, MachineName, USERPROFILE, GetFolderPath and SID-specific ProfileList metadata; reviewed script not executed"
+  },
+  "preservation": {
+    "revision2FilesVerified": 11,
+    "originalBundleFilesVerified": 7,
+    "source50Verified": 50,
+    "hashBytesFailures": 0,
+    "sourceManifestSha256": "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+    "sourceManifestBytes": 11487,
+    "rawPatchRegenerated": false
+  },
+  "limitations": [
+    "Static control-flow conclusions only; no ACL/key/script/runtime tests",
+    "Passphrase nonemptiness remains a manual prerequisite",
+    "Trusted OS/interpreter and exclusion of unrelated concurrent administrators remain prerequisites",
+    "Partial state and receipt loss may require manual review; not crash atomic",
+    "Effective sshd/PAM and independently trusted host-key review remain pending; locked account login unproven",
+    "Binary paths unchanged from prior metadata verification; not executed or recertified"
+  ],
+  "states": {
+    "publicKeyAtRevision3Root": "ABSENT",
+    "C": "UNTOUCHED_BY_REVIEWER_STATE_UNVERIFIED",
+    "runtime": "NOT_TESTED_NOT_ACCEPTED",
+    "business": "NOT_VALIDATED_NOT_ACCEPTED",
+    "executionAuthorized": false
+  },
+  "reviewerOperations": {
+    "sourceEdits": 0,
+    "scriptExecutions": 0,
+    "aclOperations": 0,
+    "keyOperations": 0,
+    "CConnections": 0,
+    "mirrorTransfers": 0,
+    "writesRestrictedToRevision3ReviewDirectory": true
+  },
+  "report": "REPORT.md",
+  "stopped": true
+}

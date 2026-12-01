@@ -1,0 +1,45 @@
+# commands.log — deployer-readme-cleanup-20261117 / attempt-01
+# cwd: D:\Code\imagegen-standalone ; shell: Windows PowerShell ; py = .\.venv\Scripts\python.exe (Python 3.12.0)
+# Secrets redacted; no token values recorded.
+
+[env] Get-Content C:\Users\ED\.dsh\profiles\headless\fallback-C-claude.patch.yml -> provider newapi-claude, model 公司-claude-opus-5-5 (C-claude) => OK, no downgrade
+[skill] readme-crafter-skill + repo-integrity / style-guide / quality-checklist / worked-examples loaded; project-fast-git-sync -> NOT FOUND
+[git] git status --short ; git rev-parse HEAD -> main == origin/main, HEAD d1bb65e; 4 pre-existing untracked files (left untouched)
+[git] git remote -v -> origin git@github.com:xianluo117/getimage.git
+[ver] py -m pip list / --version -> Python 3.12.0, pip 23.2.1; installed versions == requirements-service.lock; pytest absent
+[mkdir] New-Item -ItemType Directory artifacts\deployer-readme-cleanup-20261117\attempt-01 -> created (dir is git-ignored via .gitignore:20 /artifacts/)
+
+[root-tests] Get-ChildItem -File -Filter test_*.py . (incl. ignored) -> 0
+[root-tests] git log --all --name-only -- 'test_*.py' -> empty (never existed at repo root)
+[root-tests] git grep -n "test_[a-z_]*\.py" -> refs only to tests/… in README.md:91,128-132 and SERVICE.md:44; untracked B-PC md not touched
+
+[baseline-discovery] py -B -X utf8 -c "unittest.TestLoader().discover('tests', top_level_dir='.')" -> ImportError: Start directory is not importable (tests/ has no __init__.py)  [method error, not a repo defect]
+[baseline-discovery] py -B -X utf8 artifacts\...\count_discovery.py tests (first version) -> TOTAL 11 LOADER_ERRORS 11  [helper bug: sys.path[0]=artifacts dir]; fixed with sys.path[0]=os.getcwd()
+[baseline-discovery] py -B -X utf8 artifacts\...\count_discovery.py tests -> 11 modules, TOTAL 81, LOADER_ERRORS 0
+[baseline-discovery] py -B -X utf8 -c "print(unittest.TestLoader().discover('tests').countTestCases())" -> 81
+
+[baseline-run] py -B -X utf8 -m unittest tests.test_contracts … tests.test_service (dotted names) -> Ran 74, FAILED (errors=1): test_pg_concurrency 'No module named test_pg_api'  [invocation style error: tests/ is not a package; repo convention is discover -s tests]
+[baseline-run] run_offline.ps1 via `& file` -> blocked by ExecutionPolicy; re-run via [scriptblock]::Create(Get-Content -Raw)
+[baseline-run] run_offline.ps1 with `discover -s tests -t .` -> ImportError Start directory is not importable (all 10); fixed: removed `-t .`
+[baseline-run] run_offline.ps1 -Label BASELINE (10 modules via discover -s tests -p <m>.py, excludes test_pg_api) -> TOTAL ran=75 failed_modules=0; test_pg_concurrency OK (skipped=2) -> baseline-run.txt
+
+[edit] README.md rewritten (deployer-facing, Chinese, 8 sections)
+[edit] docs/TESTING.md created (dev tests, legacy CLI, impl entry points, maintenance rules moved from README)
+[edit] SERVICE.md line 44: appended pointer to docs/TESTING.md (one line)
+
+[after-discovery] count_discovery.py tests -> TOTAL 81, LOADER_ERRORS 0 (unchanged)
+[after-run] run_offline.ps1 -Label FINAL -> TOTAL ran=75 failed_modules=0; test_pg_concurrency skipped=2 (same as baseline) -> after-run.txt
+[doc-check] py artifacts\...\doc_checks.py -> all README/SERVICE local links resolve; docs/TESTING.md reported UNTRACKED (new, not committed per task); env parity readme==code==example (8 vars); FORBID venv 0, abs_path 0, artifacts_link 0, test_counts 0, docker_systemd 1 (= sentence stating none is provided)
+[doc-check] PowerShell link check of docs/TESTING.md -> 11 links, all True
+[entry] py -m imagegen_service.worker --help -> exit 0 (options --concurrency/--lease-seconds/--poll-seconds/--no-delivery)
+[entry] py -m uvicorn --version -> "Running uvicorn 0.34.2 with CPython 3.12.0 on Windows", exit 0; uvicorn --help contains --factory
+[entry] py -m imagegen_service --help -> exit 0 ; py -m imagegen_service validate-input fixtures\two-colors -> {"valid": true}, exit 0
+[entry] system `py -3.12 -m imagegen_service.worker --help` -> ModuleNotFoundError psycopg (system interpreter has no deps; expected before README step 2 install; NOTHING installed)
+[config] py -m imagegen_service.worker (no DSN) -> "IMAGEGEN_DATABASE_URL is required", exit 2
+[config] create_app(): {} -> IMAGEGEN_DATABASE_URL_REQUIRED; DSN only -> IMAGEGEN_TOKENS_JSON_REQUIRED; tokens 'notjson' -> IMAGEGEN_TOKENS_JSON_INVALID  (unreachable dummy DSN 127.0.0.1:1; no DB connection, no migration)
+[config] run_worker without IMAGEGEN_OFFLINE -> EXPLICIT_OFFLINE_MODE_REQUIRED_REAL_MODEL_UNCONFIGURED
+[config] first inline python -c with JSON in here-string -> loopback rejected; root cause: PowerShell stripped inner double quotes passing the arg to native exe (check-harness quoting, not code)
+[config] README PowerShell example via $env: + temp script -> tokens JSON parsed; loopback catalog accepted (http://127.0.0.1:18080); http://10.0.0.5 -> CATALOG_CONFIG_UNAVAILABLE 503; https remote in offline -> CATALOG_CONFIG_UNAVAILABLE
+[hash] Get-FileHash README.md SERVICE.md docs\TESTING.md -> see REPORT.md
+[git] git diff --stat -> README.md 260 (+158/-104 incl. SERVICE), SERVICE.md 2; git diff --check -> clean
+[not-run] tests/test_pg_api.py (needs dedicated test PG 127.0.0.1:25437 + creates DBs); API/worker against any real DSN; real model / image host / catalog; browser; 5/24 concurrency

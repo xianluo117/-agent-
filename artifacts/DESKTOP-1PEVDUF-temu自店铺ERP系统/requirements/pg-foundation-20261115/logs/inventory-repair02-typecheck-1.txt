@@ -1,0 +1,57 @@
+
+> temu-product-analytics@1.0.0 typecheck
+> npm run build -w @temu-analytics/shared && npm run typecheck -w @temu-analytics/server && npm run typecheck -w @temu-analytics/web
+
+
+> @temu-analytics/shared@1.0.0 build
+> tsc -p tsconfig.json
+
+
+> @temu-analytics/server@1.0.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+src/pg-foundation/inventory-import.ts(77,78): error TS2345: Argument of type 'Row | undefined' is not assignable to parameter of type '{ table: string; pk: string; columns: Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>; sqlNormalized?: string | undefined; } | undefined'.
+  Type 'Row' is not assignable to type '{ table: string; pk: string; columns: Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>; sqlNormalized?: string | undefined; }'.
+    Types of property 'columns' are incompatible.
+      Type 'Record<string, { type: string; value: string | null; }>' is not assignable to type 'Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>'.
+        'string' index signatures are incompatible.
+          Type '{ type: string; value: string | null; }' is not assignable to type '{ type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }'.
+            Types of property 'type' are incompatible.
+              Type 'string' is not assignable to type '"null" | "blob" | "text" | "integer" | "real"'.
+src/pg-foundation/inventory-import.ts(79,68): error TS2345: Argument of type 'Row | undefined' is not assignable to parameter of type '{ table: string; pk: string; columns: Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>; sqlNormalized?: string | undefined; } | undefined'.
+  Type 'Row' is not assignable to type '{ table: string; pk: string; columns: Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>; sqlNormalized?: string | undefined; }'.
+    Types of property 'columns' are incompatible.
+      Type 'Record<string, { type: string; value: string | null; }>' is not assignable to type 'Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>'.
+        'string' index signatures are incompatible.
+          Type '{ type: string; value: string | null; }' is not assignable to type '{ type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }'.
+            Types of property 'type' are incompatible.
+              Type 'string' is not assignable to type '"null" | "blob" | "text" | "integer" | "real"'.
+src/pg-foundation/inventory-import.ts(91,17): error TS2345: Argument of type 'Row | undefined' is not assignable to parameter of type '{ table: string; pk: string; columns: Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>; sqlNormalized?: string | undefined; } | undefined'.
+  Type 'Row' is not assignable to type '{ table: string; pk: string; columns: Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>; sqlNormalized?: string | undefined; }'.
+    Types of property 'columns' are incompatible.
+      Type 'Record<string, { type: string; value: string | null; }>' is not assignable to type 'Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>'.
+        'string' index signatures are incompatible.
+          Type '{ type: string; value: string | null; }' is not assignable to type '{ type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }'.
+            Types of property 'type' are incompatible.
+              Type 'string' is not assignable to type '"null" | "blob" | "text" | "integer" | "real"'.
+src/pg-foundation/inventory-import.ts(91,54): error TS2345: Argument of type 'Row | undefined' is not assignable to parameter of type '{ table: string; pk: string; columns: Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>; sqlNormalized?: string | undefined; } | undefined'.
+  Type 'Row' is not assignable to type '{ table: string; pk: string; columns: Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>; sqlNormalized?: string | undefined; }'.
+    Types of property 'columns' are incompatible.
+      Type 'Record<string, { type: string; value: string | null; }>' is not assignable to type 'Record<string, { type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }>'.
+        'string' index signatures are incompatible.
+          Type '{ type: string; value: string | null; }' is not assignable to type '{ type: "null" | "blob" | "text" | "integer" | "real"; value: string | null; }'.
+            Types of property 'type' are incompatible.
+              Type 'string' is not assignable to type '"null" | "blob" | "text" | "integer" | "real"'.
+src/pg-foundation/inventory-offline.ts(16,401): error TS2339: Property 'code' does not exist on type 'Error'.
+src/pg-foundation/inventory-offline.ts(32,39): error TS2322: Type 'Buffer<ArrayBufferLike>' is not assignable to type 'Buffer<ArrayBuffer>'.
+  Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+    Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+      Types of property '[Symbol.toStringTag]' are incompatible.
+        Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+npm error Lifecycle script `typecheck` failed with error:
+npm error code 2
+npm error path D:\Code\temuproductanlay-pg-foundation-20261115\apps\server
+npm error workspace @temu-analytics/server@1.0.0
+npm error location D:\Code\temuproductanlay-pg-foundation-20261115\apps\server
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c tsc -p tsconfig.json --noEmit

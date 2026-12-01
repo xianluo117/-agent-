@@ -1,0 +1,13 @@
+{
+  "attempt":"sqlite-readonly-probe-20261117T0200Z",
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "database":"D:\\TemuData\\manual-backup\\temu-analytics.sqlite",
+  "pre_state":{"better_sqlite3":"12.11.1","package_lock_sha256":"333D9CC15728BD04CE710CF166F7764D5C0199033761415843803BC3F02706E3","native_node_files":[],"db_bytes":2449166336,"db_sha256":"92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69","db_last_write_utc":"2026-11-16T14:58:34.5579539Z"},
+  "rebuild":{"command":"npm.cmd rebuild better-sqlite3 --build-from-source","exit":1,"error":"npm error code EPERM; npm error syscall spawn; npm error errno -4048; Error: spawn EPERM; npm warn Unknown cli config --build-from-source; npm logs not written"},
+  "post_state":{"better_sqlite3":"12.11.1","package_lock_sha256":"333D9CC15728BD04CE710CF166F7764D5C0199033761415843803BC3F02706E3","native_node_files":[],"node":"v26.13.1","node22":false,"node24":false,"db_bytes":2449166336,"db_sha256":"92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69","db_last_write_utc":"2026-11-16T14:58:34.5579539Z"},
+  "sqlite_queries_succeeded":false,
+  "query_results":null,
+  "report_sha256":"50608ACB9AB2A77DE299A042D67A4FDFA2B8EF40EFA8CCD146E4CE9A82DFCF5B",
+  "blocker":"Node child-process spawn EPERM prevented native rebuild; no existing compatible runtime or binding; stop condition reached",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

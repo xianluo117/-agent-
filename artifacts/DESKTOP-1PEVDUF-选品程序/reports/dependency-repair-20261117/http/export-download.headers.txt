@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Server: BaseHTTP/0.6 Python/3.12.0
+Date: Mon, 16 Nov 2026 17:55:45 GMT
+content-disposition: attachment; filename="products.csv"
+content-type: text/csv; charset=utf-8
+cache-control: no-store, private
+x-content-type-options: nosniff
+referrer-policy: same-origin
+content-security-policy: default-src 'none'; style-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'
+Content-Length: 1888

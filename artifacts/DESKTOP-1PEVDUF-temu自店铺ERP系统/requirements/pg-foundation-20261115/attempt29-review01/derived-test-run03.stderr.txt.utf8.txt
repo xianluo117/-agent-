@@ -1,0 +1,33 @@
+node : node:internal/modules/run_main:111
+At line:1 char:282
++ ... on-repair'; node "$r/tests/literal-observation.test.mjs" 1> "$r/evide ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:111:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ 'FILE_RACE'
+- 'FILE_CHANGED'
+        ^
+
+    at eq (file:///D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attemp
+t29-literal-observation-repair/tests/literal-observation.test.mjs:11:25)
+    at file:///D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt29-
+literal-observation-repair/tests/literal-observation.test.mjs:29:170
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'FILE_RACE',
+  expected: 'FILE_CHANGED',
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.1

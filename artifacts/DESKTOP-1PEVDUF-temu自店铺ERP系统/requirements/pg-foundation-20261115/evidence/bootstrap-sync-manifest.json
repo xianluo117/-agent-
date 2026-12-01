@@ -1,0 +1,41 @@
+﻿[
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/SHA256SUMS.txt",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\SHA256SUMS.txt",
+        "source_sha256":  "373680D8F0881C72882DCE3CA1A2F8F790D4B1127B060EE440A824FA07E7B4DF",
+        "target_sha256":  "373680D8F0881C72882DCE3CA1A2F8F790D4B1127B060EE440A824FA07E7B4DF",
+        "synced_at":  "2026-11-15T16:33:36.7372830+08:00",
+        "task_id":  "pgexec-20261115",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "artifact_host":  "DESKTOP-1PEVDUF",
+        "artifact_project":  "temu自店铺ERP系统",
+        "artifact_requirement_id":  "pg-foundation-20261115"
+    },
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/bootstrap-inventory.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\bootstrap-inventory.md",
+        "source_sha256":  "E96BDDF4B06AE729BC4BFD2C8CAD8F792D2EB9E2D5C94E8DB4FA090505B7A05E",
+        "target_sha256":  "E96BDDF4B06AE729BC4BFD2C8CAD8F792D2EB9E2D5C94E8DB4FA090505B7A05E",
+        "synced_at":  "2026-11-15T16:33:36.7392829+08:00",
+        "task_id":  "pgexec-20261115",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "artifact_host":  "DESKTOP-1PEVDUF",
+        "artifact_project":  "temu自店铺ERP系统",
+        "artifact_requirement_id":  "pg-foundation-20261115"
+    },
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/bootstrap-status.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\bootstrap-status.json",
+        "source_sha256":  "D4F12E9B3A24392A8B445E005FC87ECD98E45F760225C144E02CCDE41C2C4C7F",
+        "target_sha256":  "D4F12E9B3A24392A8B445E005FC87ECD98E45F760225C144E02CCDE41C2C4C7F",
+        "synced_at":  "2026-11-15T16:33:36.7402831+08:00",
+        "task_id":  "pgexec-20261115",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "artifact_host":  "DESKTOP-1PEVDUF",
+        "artifact_project":  "temu自店铺ERP系统",
+        "artifact_requirement_id":  "pg-foundation-20261115"
+    }
+]

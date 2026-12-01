@@ -1,0 +1,77 @@
+{
+  "task": "catalog-service-pg-20261117",
+  "requirement": "service-pg-20261117",
+  "attempt": "attempt-01",
+  "base_commit": "4da9df4317fa77438fc0c8fe956da5fffc699830",
+  "verification": "core-only PostgreSQL HTTP; no load/fault suite or external imagegen integration",
+  "files": [
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\catalog_service.py",
+      "sha256": "4459fc028d01a0f04a67789935c5bd0bb6580c1c8f4cc694a4aa0f1d06cd238f"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\catalog_service_schema.py",
+      "sha256": "bbf74a7a51eef5e201704c8d566409d5b047c0f084503d782be0808ec8781ee7"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\catalog_service_runtime.py",
+      "sha256": "99362a7556bed14f996ceddadacdbf2ddb9d8d96ade7f44aa9faf53fadd05842"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\migrations\\versions\\0005_catalog_service.py",
+      "sha256": "63292ba2b4dbee649d3d4dfbb1f1f2470b3b19eef48506b8eb7bd89ec625c523"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\tools\\service_pg_live.py",
+      "sha256": "3a1f9e78fcdc5f66fda961bde367af4e3e8a1e0621e593c64495900a80f598f7"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\test_service_pg_live_harness.py",
+      "sha256": "3a15aeaea21c53e7c2cc44da372db1c6cbb558a69e82a7fbbc432ac1df29b23a"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\requirements-catalog-service.txt",
+      "sha256": "2aa11d7af1aab436d0de07f4561df1e5b5e73b4e9ebd0e47492bc9c0c854910c"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\catalog_pg.py",
+      "sha256": "d186341328d62f2b04d3eae6e242b93cb8ebcb8a51b5a0bd031a5b01ffff0211"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\catalog_import.py",
+      "sha256": "b546c5cebbf1d778e740a046c84c894b2b5588ce657ece4c068cdb55db1f5302"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\source_normalization.py",
+      "sha256": "61769d9ba41b9ecf0755718df99be690471146b2bf5c8e0980961fe9da509fe4"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\pg_product_number.py",
+      "sha256": "a73a9649bc6d955add53f64453445d13c94a55299a375d5d9c117d39eb140666"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\migrations\\env.py",
+      "sha256": "e886ae509efd30b249ea9140851b6577413e80ba50a2a22f7c67e57b831f65db"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\alembic.ini",
+      "sha256": "56067040df5c48df8775e6550d3c6d0b75f263cccf15455bdebb45ec42d20d47"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\migrations\\versions\\0001_read_projection.py",
+      "sha256": "9a1cfb3f1348f19ceb127c0827825cfd8cd1c1f4411cc3a009ea4778c9c8c906"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\migrations\\versions\\0002_product_numbers.py",
+      "sha256": "c7d0d29b65f1d9fbc7c49447a153b6ae850d3ea034dfb5ce4d81002748d51bb3"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\migrations\\versions\\0003_delivery_receipts.py",
+      "sha256": "f8dd2e232cc997c7030f78597b9f8002f10115632adff3f73fc3f1aaaa1b1a33"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\migrations\\versions\\0004_backup_receipts.py",
+      "sha256": "fbe47a8aeeae2c8915ac6415da660146c50b06ca79b4d6429687ba67dda64275"
+    }
+  ]
+}

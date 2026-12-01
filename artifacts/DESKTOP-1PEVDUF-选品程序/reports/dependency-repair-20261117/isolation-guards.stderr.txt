@@ -1,0 +1,11 @@
+test_environment_file_denied (reports.dependency-repair-20261117.guard_checks.IsolationChecks.test_environment_file_denied) ... ok
+test_external_connect_denied (reports.dependency-repair-20261117.guard_checks.IsolationChecks.test_external_connect_denied) ... ok
+test_external_dns_denied (reports.dependency-repair-20261117.guard_checks.IsolationChecks.test_external_dns_denied) ... ok
+test_nonfixture_sqlite_denied (reports.dependency-repair-20261117.guard_checks.IsolationChecks.test_nonfixture_sqlite_denied) ... ok
+test_postgres_calls_denied (reports.dependency-repair-20261117.guard_checks.IsolationChecks.test_postgres_calls_denied) ... ok
+test_subprocess_denied (reports.dependency-repair-20261117.guard_checks.IsolationChecks.test_subprocess_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.037s
+
+OK

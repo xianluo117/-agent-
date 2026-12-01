@@ -1,0 +1,15 @@
+{
+    "policy":  "Exact sanitized review report and JSON only. No source/patch/raw/database/env/credentials. No transfer executed.",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/reports/attempt13-q2-review01.md",
+                      "sha256":  "780338d4039516f255b08847e5316c45738fe46f44e88fed7291c2fc1564e5c1",
+                      "bytes":  8225
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/evidence/attempt13-q2-review01.json",
+                      "sha256":  "04cc71c68e9dfefb40be9753bf54a7eec1c40f4ec69c18570c47a3a961788e09",
+                      "bytes":  4177
+                  }
+              ]
+}

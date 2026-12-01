@@ -1,0 +1,3 @@
+PASS: 22 prior report/evidence artifacts still match attempt05 manifest.
+Attempt05 manifest SHA256: b358126677099a9d35f7775daf1610fcec855c826a54b84ad3d7822f5353694d
+Source-file changes belong to attempt06 and are not misrepresented as unchanged.

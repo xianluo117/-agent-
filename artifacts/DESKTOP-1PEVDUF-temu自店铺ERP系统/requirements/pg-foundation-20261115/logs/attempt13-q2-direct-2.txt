@@ -1,0 +1,33 @@
+PASS text IDs preserved
+PASS int64 quantity and signed sort strict
+PASS multi relations single quantity complete parents NULL and signed sort
+PASS missing opening
+PASS duplicate opening
+PASS wrong snapshot
+PASS parent chain
+PASS missing projection
+PASS negative quantity
+PASS duplicate product
+PASS strict candidate query whitelist
+PASS cursor binds scope limit snapshot warehouse and signature
+PASS configuration no defaults no PG env fallback
+PASS single client RR read only commit release
+PASS rollback release retain primary error
+PASS product SQL keyset limit+1 complete subtree separate relations
+PASS batch pagination complete unique tuple
+PASS unknown batch
+PASS rejected batch
+PASS legacy batch
+PASS budget rejects rather than partial subtree
+PASS both real guard chains 401 403 before config or PG; admin disabled 503
+PASS admin route query validation and sanitized PG failures
+PASS duplicate item
+PASS unknown identity
+PASS direct color relation
+PG_INVENTORY_REVIEW_ROLLBACK_FAILED
+PASS rollback failure retains primary and destroys client
+PG_INVENTORY_REVIEW_RELEASE_FAILED
+PASS release failure after commit is explicit unavailable
+PASS cross-batch cursor rejected before product read
+PASS products page two anchor parameter preserved
+DIRECT_TESTS=30; no real PG, HTTP login or browser integration claimed

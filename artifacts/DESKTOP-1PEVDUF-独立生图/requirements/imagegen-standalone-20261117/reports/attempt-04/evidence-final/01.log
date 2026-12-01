@@ -1,0 +1,41 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -X utf8 -m unittest discover -s tests -v
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T04:35:29.582038+00:00
+test_cancel_schema (test_contracts.ContractTests.test_cancel_schema) ... ok
+test_canonical_vectors (test_contracts.ContractTests.test_canonical_vectors) ... ok
+test_dependencies_roles_and_generation (test_contracts.ContractTests.test_dependencies_roles_and_generation) ... ok
+test_fixture_and_png (test_contracts.ContractTests.test_fixture_and_png) ... ok
+test_hash_and_pixels (test_contracts.ContractTests.test_hash_and_pixels) ... ok
+test_load_strict_json (test_contracts.ContractTests.test_load_strict_json) ... ok
+test_paths (test_contracts.ContractTests.test_paths) ... ok
+test_strict_fields_and_versions (test_contracts.ContractTests.test_strict_fields_and_versions) ... ok
+test_symlink_rejected_when_available (test_contracts.ContractTests.test_symlink_rejected_when_available) ... skipped 'OS does not grant symlink creation'
+test_asset_bound_checked_before_read (test_review_regressions.ReviewRegressions.test_asset_bound_checked_before_read) ... ok
+test_boolean_integer_substitution_rejected (test_review_regressions.ReviewRegressions.test_boolean_integer_substitution_rejected) ... ok
+test_cancel_during_receipt_query_keeps_unknown (test_review_regressions.ReviewRegressions.test_cancel_during_receipt_query_keeps_unknown) ... ok
+test_coherently_rehashed_execution_changes_rejected (test_review_regressions.ReviewRegressions.test_coherently_rehashed_execution_changes_rejected) ... ok
+test_embedded_execution_digest_rejected (test_review_regressions.ReviewRegressions.test_embedded_execution_digest_rejected) ... ok
+test_export_checks_cancel_flag_even_with_inconsistent_status (test_review_regressions.ReviewRegressions.test_export_checks_cancel_flag_even_with_inconsistent_status) ... ok
+test_publication_asset_substitution_rejected (test_review_regressions.ReviewRegressions.test_publication_asset_substitution_rejected) ... ok
+test_receipt_and_result_identities_rejected (test_review_regressions.ReviewRegressions.test_receipt_and_result_identities_rejected) ... ok
+test_recovered_export_verifies_all_three_phases (test_review_regressions.ReviewRegressions.test_recovered_export_verifies_all_three_phases) ... ok
+test_refresh_preserves_second_connection_cancel (test_review_regressions.ReviewRegressions.test_refresh_preserves_second_connection_cancel) ... ok
+test_cancel_before_claim (test_service.ServiceTests.test_cancel_before_claim) ... ok
+test_cancel_during_call_stops_following_effects (test_service.ServiceTests.test_cancel_during_call_stops_following_effects) ... ok
+test_cancel_unknown_quarantines_late_receipt (test_service.ServiceTests.test_cancel_unknown_quarantines_late_receipt) ... ok
+test_consumer_detects_modified_file (test_service.ServiceTests.test_consumer_detects_modified_file) ... ok
+test_corruption_blocks_export (test_service.ServiceTests.test_corruption_blocks_export) ... ok
+test_digest_conflict (test_service.ServiceTests.test_digest_conflict) ... ok
+test_end_to_end_idempotent_and_parent_frozen (test_service.ServiceTests.test_end_to_end_idempotent_and_parent_frozen) ... ok
+test_intent_without_receipt_never_reposts (test_service.ServiceTests.test_intent_without_receipt_never_reposts) ... ok
+test_lost_receipts_reconcile_without_repeat (test_service.ServiceTests.test_lost_receipts_reconcile_without_repeat) ... ok
+test_real_mode_fails_closed (test_service.ServiceTests.test_real_mode_fails_closed) ... ok
+test_restart_preserves_unknown (test_service.ServiceTests.test_restart_preserves_unknown) ... ok
+test_second_writer_rejected (test_service.ServiceTests.test_second_writer_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 17.767s
+
+OK (skipped=1)
+
+EXIT: 0

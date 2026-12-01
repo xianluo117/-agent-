@@ -1,0 +1,55 @@
+[
+  {
+    "label": "tests-baseline-dependencies-utf8",
+    "tests": 22,
+    "seconds": 0.49,
+    "exit_code": 1,
+    "result": "FAILED (errors=10)",
+    "skipped": 0,
+    "missing_pypinyin": 9,
+    "missing_PIL": 1
+  },
+  {
+    "label": "tests-relevant",
+    "tests": 153,
+    "seconds": 13.363,
+    "exit_code": 0,
+    "result": "OK",
+    "skipped": 0,
+    "missing_pypinyin": 0,
+    "missing_PIL": 0
+  },
+  {
+    "label": "tests-full",
+    "tests": 522,
+    "seconds": 98.174,
+    "exit_code": 0,
+    "result": "OK",
+    "skipped": 0,
+    "missing_pypinyin": 0,
+    "missing_PIL": 0
+  },
+  {
+    "label": "tests-http",
+    "tests": 1,
+    "seconds": 2.397,
+    "exit_code": 0,
+    "result": "OK",
+    "skipped": 0,
+    "missing_pypinyin": 0,
+    "missing_PIL": 0
+  },
+  {
+    "label": "isolation-guards",
+    "tests": 6,
+    "seconds": 0.037,
+    "exit_code": 0,
+    "result": "OK",
+    "skipped": 0,
+    "missing_pypinyin": 0,
+    "missing_PIL": 0
+  }
+]
+RECOVERY_INPUT_UNCHANGED pypinyin-0.55.0.dist-info 85
+RECOVERY_INPUT_UNCHANGED pillow-13.0.0.dist-info 119
+WHEELHOUSE_HASHES_OK

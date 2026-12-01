@@ -1,0 +1,15 @@
+{
+  "provenance":"lead message relaying the user's real B interactive db-source-preflight JSON; selected fields only, NOT byte-for-byte raw stdout",
+  "command":"db-source-preflight",
+  "exitCode":0,
+  "status":"OBSERVED_METADATA_ONLY",
+  "main":{"path":"/www/wwwroot/temuproductanlay/data/database/temu-analytics.sqlite","bytes":"2449166336","device":"2049","inode":"13910656","uid":1000,"gid":1000,"mode":"0755","mtimeNs":"1794830803366147902"},
+  "wal":{"path":"/www/wwwroot/temuproductanlay/data/database/temu-analytics.sqlite-wal","bytes":"41764472","inode":"13910647","mtimeNs":"1794835048643152911"},
+  "shm":{"path":"/www/wwwroot/temuproductanlay/data/database/temu-analytics.sqlite-shm","bytes":"98304","inode":"13910648","mtimeNs":"1794835048643152911"},
+  "totalObservedFileBytes":"2491029112",
+  "sourceFilesystem":{"databaseDirectoryInode":"13910654","fragmentBytes":"4096","freeBytes":"153287987200","availableBytes":"140361179136","freeInodes":"18868258","availableInodes":"18868258","quota":"UNKNOWN"},
+  "sourceStability":"NOT_PROVEN; main increased 999424 bytes relative to older user observation 2448166912",
+  "scope":"exclude image file bytes; preserve full database including image references and manual inventory relations",
+  "quiescence":"USER_REPORTED_ONLY; no verified all-writer stop or consistent backup",
+  "backupAndDownload":"NOT_EXECUTED"
+}

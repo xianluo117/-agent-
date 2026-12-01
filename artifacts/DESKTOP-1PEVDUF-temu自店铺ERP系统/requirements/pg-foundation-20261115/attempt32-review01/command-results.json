@@ -1,0 +1,10 @@
+{
+  "node": "not applicable",
+  "candidateManifest": {"bytes":8793,"sha256":"0d5c962388b973d4c2d20be87fa5f9f4caf8931915240b9e86890a76171075ce","entries":"18/18"},
+  "preservation": {"prior":"312/312","source50":"50/50"},
+  "tests": {"file":"tests/preflight_mock.py","namedMethods":12,"result":"PASS","exitCode":0,"realC":false},
+  "compile": {"pythonFiles":7,"result":"PASS_NO_EXECUTION","pycacheCreated":false},
+  "guardRegression": {"fakeCases":4,"result":"PASS"},
+  "scope": ["No C/SSH/auth/agent/key/ACL/account tools/DB/env/export/production/git/dependency/model settings","No installation or deployment","No active jobs"],
+  "runtime": "Linux O_PATH/fstatvfs and C preflight NOT_RUN; mock success is not runtime acceptance"
+}

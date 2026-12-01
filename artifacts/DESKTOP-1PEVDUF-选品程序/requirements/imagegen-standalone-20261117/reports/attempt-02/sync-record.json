@@ -1,0 +1,19 @@
+{
+  "artifact_host": "DESKTOP-1PEVDUF",
+  "artifact_project": "选品程序",
+  "artifact_requirement_id": "imagegen-standalone-20261117",
+  "task_id": "imagegen-standalone-20261117",
+  "attempt_id": "attempt-02",
+  "reviewed_commit": "4d1c6bcf6ffc1dd6b31b8ce30e4e634075c54aa4",
+  "source_path": "D:\\Code\\xuanping\\reports\\imagegen-standalone-20261117\\attempt-02\\REPORT.md",
+  "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\imagegen-standalone-20261117\\reports\\attempt-02\\REPORT.md",
+  "source_sha256": "E7A33507AFCC4C389F04AD39B755E885CD1EFCDEC08F3D7C130281ABF6210E18",
+  "target_sha256": "E7A33507AFCC4C389F04AD39B755E885CD1EFCDEC08F3D7C130281ABF6210E18",
+  "synced_at": "2026-11-17T12:06:00+08:00",
+  "time_precision": "minute; approximate observed tool sequence",
+  "title_checked": "独立生图程序：新会话实施交接",
+  "status": "hash_and_title_verified",
+  "implementation_status": "not_delivered_by_this_report",
+  "new_implementation_session": "session-1bd84745-5727-4136-9ade-90f2d20235ed",
+  "new_implementation_workspace": "D:\\Code\\imagegen-standalone"
+}

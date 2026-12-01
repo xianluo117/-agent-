@@ -1,0 +1,46 @@
+﻿[
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\cli.py",
+        "Hash":  "C078A1313AFE40D65899EB79039154529228391E56FD778878A4C5736651F664"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\storage.py",
+        "Hash":  "934DDC6D6CDA96748DDD187ED2DA352A20CF3C58F3674090BBCD2FAD33E8F63E"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_import.py",
+        "Hash":  "B546C5CEBBF1D778E740A046C84C894B2B5588CE657ECE4C068CDB55DB1F5302"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_pg.py",
+        "Hash":  "D186341328D62F2B04D3EAE6E242B93CB8EBCB8A51B5A0BD031A5B01FFFF0211"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_runtime.py",
+        "Hash":  "3A539318C47071B28D0927712CD50F80028230DB34965F071E3B30A82B454297"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\source_normalization.py",
+        "Hash":  "C76ADF8B043718B95370F80F4C9BB2272863933419C93EE26E1A0437A4BE8110"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_import.py",
+        "Hash":  "AC53489D07B18446346E12872D6349C0641AA8A10659BEBBCEACDC1F17BFD2BA"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_pg.py",
+        "Hash":  "C9E9300A24B69D04D11F9A323EFEB1EA9256FF958DF5D60086838711B0CF8495"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_pg_live_harness.py",
+        "Hash":  "284B2D3C2470A9BCE1BB26B0AEBAECF0F6016C0BADABBE7F298AFA4803A6504D"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_runtime.py",
+        "Hash":  "BEFBE1810884D522C947A0070952626B48D7E6CAD0B0AB3FA9D43659128AFEDB"
+    },
+    {
+        "Path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\tools\\catalog_pg_live.py",
+        "Hash":  "2240CD6D2055843A28F9B75B8B9D7BF1CD57C231D85BD57F89C00C3626A35C40"
+    }
+]

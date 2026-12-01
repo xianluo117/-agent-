@@ -1,0 +1,11 @@
+﻿{
+    "reviewed_commit":  "d1ba56de982677c89e6f663ddb73643f85cfa91b",
+    "scope":  "规划镜像；未审查实现",
+    "source_sha256":  "A3E9C514FFDC22A29CEA69C0D7C9B1EDCF62013B2BB0FCC1107B7D5329CA0BA4",
+    "attempt_id":  "attempt-02",
+    "target_sha256":  "A3E9C514FFDC22A29CEA69C0D7C9B1EDCF62013B2BB0FCC1107B7D5329CA0BA4",
+    "source_path":  "D:\\Code\\xuanping\\plan\\B-PC-选品程序-选品流程改造.md",
+    "task_id":  "selection-plan-20261115",
+    "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\plans\\B-PC-选品程序-选品流程改造.md",
+    "synced_at":  "2026-11-15T16:50:57.6179827+08:00"
+}

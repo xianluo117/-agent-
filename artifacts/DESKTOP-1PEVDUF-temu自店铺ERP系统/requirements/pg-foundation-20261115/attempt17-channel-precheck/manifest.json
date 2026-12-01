@@ -1,0 +1,22 @@
+﻿{
+    "applied":  false,
+    "origin":  "A authorized infrastructure-only readonly SSH probes",
+    "CConfig":  "default candidate exists; active linkage pending",
+    "uploaded":  false,
+    "attempt_id":  "attempt17-channel-precheck",
+    "files":  [
+                  {
+                      "path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt17-channel-precheck\\REPORT.md",
+                      "sha256":  "6780f7ff1fc2e692cc6cc1efed80d4f5d503d876476d1116dbcd7d5642be804f",
+                      "bytes":  3127
+                  },
+                  {
+                      "path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt17-channel-precheck\\C-host-ed25519.pub",
+                      "sha256":  "612c8a66b46cb54af2dda53444b5adff6e83c3d208022fd60f033c288bcb0195",
+                      "bytes":  95
+                  }
+              ],
+    "task_id":  "pg-channel-20261116",
+    "timeUtc":  "2026-11-16T05:12:17.0727542Z",
+    "BSource":  "UNKNOWN"
+}

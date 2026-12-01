@@ -1,0 +1,22 @@
+﻿[
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\deployer-readme-cleanup-20261117\\jinja-retest-20261118\\SYSTEM-REPORT.md",
+        "target_sha256":  "13a05823fa7183b0f5e6de9ca376b24d07165c054aa4b726132e7fa7dbe246ff",
+        "sync_time":  "2026-11-18T00:35:34.5190770+08:00",
+        "task_id":  "catalog-jinja-retest",
+        "source_sha256":  "13a05823fa7183b0f5e6de9ca376b24d07165c054aa4b726132e7fa7dbe246ff",
+        "reviewed_commit":  "ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:\\Code\\xuanping\\artifacts\\deployer-readme-cleanup-20261117\\jinja-retest-20261118\\SYSTEM-REPORT.md"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\deployer-readme-cleanup-20261117\\jinja-retest-20261118\\system-commands.log",
+        "target_sha256":  "7097766387ddea77571de28937a23b5439fe481af4f76497452239819e8ba5b2",
+        "sync_time":  "2026-11-18T00:35:34.5232821+08:00",
+        "task_id":  "catalog-jinja-retest",
+        "source_sha256":  "7097766387ddea77571de28937a23b5439fe481af4f76497452239819e8ba5b2",
+        "reviewed_commit":  "ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:\\Code\\xuanping\\artifacts\\deployer-readme-cleanup-20261117\\jinja-retest-20261118\\system-commands.log"
+    }
+]

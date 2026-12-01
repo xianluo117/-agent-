@@ -1,0 +1,42 @@
+{
+  "algorithm": "SHA256",
+  "diffAlgorithm": "git diff --binary HEAD tracked + git diff --no-index --binary /dev/null each sorted new source; raw stdout bytes concatenated",
+  "head": "dd1ca17d55643718161143865fdda061a3645a30",
+  "implementationCommit": null,
+  "branch": "req/pg-foundation-20261115",
+  "diffSha256": "03156b103a93e2b51406e6ea98f58b17d421af9acbf28ab349b7418bfb060264",
+  "files": [
+    {
+      "path": "apps/server/package.json",
+      "sha256": "0cbb815ea7dc594578556dafc390b56190dfd1bef12d57e734e6472d84457966"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/foundation.test.ts",
+      "sha256": "c662c04728459e4f23277ac6964806d96a2df99bc51cab4a74f23485ef1148f0"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/import.ts",
+      "sha256": "a64e2e15ed9cd4a905fbebed153dafbfb1b2d102923d57197ca07d8d9f3debfd"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrate.ts",
+      "sha256": "2b14c583fd99c0e82d3f601d22da8bfe9952d6030b73fd47267271488d757da3"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrations/0001_foundation.sql",
+      "sha256": "043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/repository.ts",
+      "sha256": "0feb1a563a89f23516e5340018219bd037a2e93f7dea1b8b59295af610650cc3"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/schema.ts",
+      "sha256": "c3013e281b8108bcf19bbcd737e1f68c0c3e56a171a7558a59982b97d7afc7cb"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "333d9cc15728bd04ce710cf166f7764d5c0199033761415843803bc3f02706e3"
+    }
+  ]
+}

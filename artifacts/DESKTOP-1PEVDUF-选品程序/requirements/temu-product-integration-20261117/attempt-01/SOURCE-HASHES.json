@@ -1,0 +1,57 @@
+{
+  "requirement_id": "temu-product-integration-20261117",
+  "task_id": "catalog-temu-20261117",
+  "attempt": "attempt-01",
+  "base_commit": "4da9df4317fa77438fc0c8fe956da5fffc699830",
+  "policy": "Hashes only; no source contents copied. Sync allowlist excludes source/env/db.",
+  "files": [
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\catalog_service.py",
+      "sha256": "893f5c7d8f5eee7609d1489a57c810f0479b2cb353a69a64aca04937576178a6"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\temu_service.py",
+      "sha256": "08e7bc222f6ec7d6b30746b8f857c115d65e30a19b41e9a3691141a76539ecb9"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\temu_schema.py",
+      "sha256": "5dc7aa076193d9825b1565c28c45f79af658d2a53fabbb62f62cdecb380a0f46"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\migrations\\versions\\0006_temu_records.py",
+      "sha256": "6be3907d981cb7e88e829071132517f691959f538bed536a8af8d6e2be4e931c"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\tools\\temu_pg_live.py",
+      "sha256": "0a40d4e6b48d8a88c2f5a33b0130c7c14e7471dec0c760bc57fbc6ff717e1aad"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\test_temu_service.py",
+      "sha256": "b67c86631d250d425cccc5072d7aac4ae90b5aa9dcd3ebcb1e4b253980c14f93"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\catalog_service_schema.py",
+      "sha256": "bbf74a7a51eef5e201704c8d566409d5b047c0f084503d782be0808ec8781ee7"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\selection_pipeline\\catalog_service_runtime.py",
+      "sha256": "99362a7556bed14f996ceddadacdbf2ddb9d8d96ade7f44aa9faf53fadd05842"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\migrations\\versions\\0005_catalog_service.py",
+      "sha256": "63292ba2b4dbee649d3d4dfbb1f1f2470b3b19eef48506b8eb7bd89ec625c523"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\tools\\service_pg_live.py",
+      "sha256": "3a1f9e78fcdc5f66fda961bde367af4e3e8a1e0621e593c64495900a80f598f7"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\test_service_pg_live_harness.py",
+      "sha256": "3a15aeaea21c53e7c2cc44da372db1c6cbb558a69e82a7fbbc432ac1df29b23a"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\requirements-catalog-service.txt",
+      "sha256": "2aa11d7af1aab436d0de07f4561df1e5b5e73b4e9ebd0e47492bc9c0c854910c"
+    }
+  ]
+}

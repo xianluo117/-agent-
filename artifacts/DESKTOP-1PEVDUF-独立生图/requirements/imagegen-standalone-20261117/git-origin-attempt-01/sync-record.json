@@ -1,0 +1,34 @@
+﻿{
+    "verified":  true,
+    "records":  [
+                    {
+                        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-git-origin-20261117\\attempt-01\\REPORT.md",
+                        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\git-origin-attempt-01\\REPORT.md",
+                        "source_sha256":  "5c77a4b87c4704be4dbcf5ae7fba35468f4c949f62f917efe7317e01b36f16b2",
+                        "target_sha256":  "5c77a4b87c4704be4dbcf5ae7fba35468f4c949f62f917efe7317e01b36f16b2",
+                        "sync_time":  "2026-11-17T15:23:55.1476792+08:00",
+                        "task_id":  "imagegen-git-origin-20261117",
+                        "attempt_id":  "attempt-01",
+                        "reviewed_commit":  "unborn: no commit",
+                        "verified":  true
+                    },
+                    {
+                        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-git-origin-20261117\\attempt-01\\commands.log",
+                        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\git-origin-attempt-01\\commands.log",
+                        "source_sha256":  "c0bdeac514f69ff31d9b537efce5aa552a6e60d5286bac779da817e644347a10",
+                        "target_sha256":  "c0bdeac514f69ff31d9b537efce5aa552a6e60d5286bac779da817e644347a10",
+                        "sync_time":  "2026-11-17T15:23:55.1556788+08:00",
+                        "task_id":  "imagegen-git-origin-20261117",
+                        "attempt_id":  "attempt-01",
+                        "reviewed_commit":  "unborn: no commit",
+                        "verified":  true
+                    }
+                ],
+    "preservation":  "1952 file entries exactly identical",
+    "session_id":  "session-c9249bca-87bb-463b-b9ee-fc80f3940bf4",
+    "ssh":  "success",
+    "remote_process":  "exit0",
+    "agent":  "turn1 completed",
+    "acceptance":  "local Git association passed; no business tests rerun; no remote contact",
+    "verification_note":  "Initial A verifier counted the non-enumerated ConvertFrom-Json pipeline array as one item; corrected by assigning parsed array and checking its Count. Both full JSON file lists were already exactly equal. No source or B changes."
+}

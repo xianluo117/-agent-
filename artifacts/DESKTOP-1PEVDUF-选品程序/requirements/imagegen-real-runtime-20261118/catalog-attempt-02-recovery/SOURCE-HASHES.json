@@ -1,0 +1,47 @@
+{
+    "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+    "uncommitted_worktree":  true,
+    "session_id":  "session-dfadcb4f-824a-45eb-bec4-634ca0de6efa",
+    "files":  [
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\tools\\one_product_recovery.py",
+                      "sha256":  "27db36bfb96ebc0df57830c0d83a037b21b5f400a0b08d5982fa0a50e51ffe46",
+                      "bytes":  17812
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\tools\\one_product_recovery_host.ps1",
+                      "sha256":  "ad89c9d2b78e30e8d0e1f19c99fc9c79a625c1901f5030d6d11d60f5f0599ba8",
+                      "bytes":  1416
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\tools\\one_product_recovery_task.ps1",
+                      "sha256":  "e8f78b57d3143c63251d7dab7c19820bde9bd49a584738a0f1244e53e509013b",
+                      "bytes":  3066
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\tests\\catalog\\test_one_product_recovery.py",
+                      "sha256":  "193bdce2d820b49b75a70c712d3a00f37a043dd605ad8a953ab450605065b447",
+                      "bytes":  2762
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\selection_pipeline\\catalog_service.py",
+                      "sha256":  "1c506e4dd9994a804e37c8ccc2ac06ca07cda7025e0b7c147805a39e2cc531d0",
+                      "bytes":  17186
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\selection_pipeline\\catalog_service_runtime.py",
+                      "sha256":  "bcded6284bb749e6d520fb29cc48165fe63a85babe533f246bbee523c2124be5",
+                      "bytes":  3574
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\selection_pipeline\\catalog_service_schema.py",
+                      "sha256":  "bbf74a7a51eef5e201704c8d566409d5b047c0f084503d782be0808ec8781ee7",
+                      "bytes":  4127
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\selection_pipeline\\catalog_pg.py",
+                      "sha256":  "d186341328d62f2b04d3eae6e242b93cb8ebcb8a51b5a0bd031a5b01ffff0211",
+                      "bytes":  8958
+                  }
+              ]
+}

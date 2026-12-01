@@ -1,0 +1,16 @@
+UTC=2026-11-17T07:55:48.919251+00:00
+COMMAND=["D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe", "-B", "-X", "utf8", "-m", "unittest", "discover", "-s", "tests", "-p", "test_output_assets.py", "-v"]
+test_hash_mismatch_before_submit (test_output_assets.OutputAssetsTests.test_hash_mismatch_before_submit) ... ok
+test_host_exception_never_success_or_repeat (test_output_assets.OutputAssetsTests.test_host_exception_never_success_or_repeat) ... ok
+test_host_only_no_storage_and_source_binding (test_output_assets.OutputAssetsTests.test_host_only_no_storage_and_source_binding) ... ok
+test_invalid_host_receipt_never_success (test_output_assets.OutputAssetsTests.test_invalid_host_receipt_never_success) ... ok
+test_missing_reference_before_submit (test_output_assets.OutputAssetsTests.test_missing_reference_before_submit) ... ok
+test_private_reference_checked_before_any_effect (test_output_assets.OutputAssetsTests.test_private_reference_checked_before_any_effect) ... ok
+test_reconcile_rejects_mismatched_host_target (test_output_assets.OutputAssetsTests.test_reconcile_rejects_mismatched_host_target) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.616s
+
+OK
+
+EXIT_CODE=0

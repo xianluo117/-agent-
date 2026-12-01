@@ -1,0 +1,5 @@
+PASS: git diff --check exit0.
+PASS: final independent-review manifest matches, 11 source hashes unchanged after final tests/review.
+PASS: 22 prior attempt05 evidence artifacts unchanged.
+PASS: failed task PG directory absent; bootstrap never started a server.
+Final focused35 and full557 tests passed; real PG acceptance NOT PASSED.

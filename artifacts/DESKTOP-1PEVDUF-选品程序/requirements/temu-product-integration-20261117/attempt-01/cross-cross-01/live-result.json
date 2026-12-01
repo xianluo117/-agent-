@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [],
+  "data_directory": "D:\\Code\\xuanping\\.temu-pg-20261117-cross-cross-01",
+  "mode": "cross-http",
+  "autoexcel": "never imported or started by this script",
+  "cleanup": "only own processes stopped; all files retained",
+  "pg_port": 64115,
+  "pg_pid": 20096,
+  "system_identifier": "7709101098076948900",
+  "http_pid": 7856,
+  "http_port": 18765,
+  "stop_marker": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\STOP",
+  "serve_end": "stop marker",
+  "database_counts": {
+    "temu_generation_records": 2,
+    "temu_product_snapshots": 2
+  },
+  "external_integration": "receiver only; actual sender evidence must be reported separately",
+  "http_stopped": true,
+  "pg_stopped": true
+}

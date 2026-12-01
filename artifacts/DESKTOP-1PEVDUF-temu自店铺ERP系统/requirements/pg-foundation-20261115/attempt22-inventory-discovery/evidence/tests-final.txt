@@ -1,0 +1,15 @@
+﻿test_actual_wrapper_dispatch (__main__.Tests.test_actual_wrapper_dispatch) ... ok
+test_containment_allowlist (__main__.Tests.test_containment_allowlist) ... ok
+test_exact_operation_parser (__main__.Tests.test_exact_operation_parser) ... ok
+test_leaf_symlink_metadata_only (__main__.Tests.test_leaf_symlink_metadata_only) ... ok
+test_no_follow_flags (__main__.Tests.test_no_follow_flags) ... ok
+test_no_listing_content_or_subprocess (__main__.Tests.test_no_listing_content_or_subprocess) ... ok
+test_output_bound (__main__.Tests.test_output_bound) ... ok
+test_permission_exact_parent_no_raw_message (__main__.Tests.test_permission_exact_parent_no_raw_message) ... ok
+test_race_closes_fd (__main__.Tests.test_race_closes_fd) ... ok
+test_symlink_never_opened (__main__.Tests.test_symlink_never_opened) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.032s
+
+OK

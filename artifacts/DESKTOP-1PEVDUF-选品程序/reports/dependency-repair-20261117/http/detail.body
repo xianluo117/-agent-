@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software" data-radius="soft" data-buttons="solid">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software"><meta name="site-kind" content="software">
+  <meta name="description" content="查询授权商品、核对冻结批次进度、下载受控 CSV。">
+  <meta name="theme-color" content="#0a0d14">
+  <title>商品详情 · 选品工作台</title>
+  <link rel="stylesheet" href="/assets/read.css">
+</head>
+<body>
+<!-- Palette: blue-black-cornflower; pairing: geist (local Chinese fallback).
+     Live operational UI: no marketing hero, shader or liquid-type over business data. -->
+<header class="topbar">
+  <div class="shell topbar__inner">
+    <a class="skip-link" href="#main">跳转到主要内容</a>
+    <a class="brand" href="/products"><span class="brand__mark" aria-hidden="true">选</span><span>选品工作台</span></a>
+    <nav class="topnav" aria-label="主导航">
+      <a href="/products" aria-current="page">商品目录</a>
+      
+    </nav>
+    <span class="access-label">只读查询</span>
+  </div>
+</header>
+<main class="shell page" id="main" tabindex="-1">
+  
+  
+<div class="breadcrumb"><a href="/products">商品目录</a><span aria-hidden="true"> / </span><span>商品详情</span></div>
+<section class="hero" data-enter><div><p class="eyebrow">商品查询</p><h1>商品详情</h1><p class="lede">本页仅展示当前身份已授权的字段。</p></div><div class="hero__meta"><strong>结果未知</strong><span>当前状态 · unknown</span></div></section>
+<section class="detail-grid" aria-labelledby="detail-title"><article class="panel"><h2 id="detail-title">商品信息</h2><dl class="facts"><div><dt>类目</dt><dd>jeans</dd></div><div><dt>代次</dt><dd>1</dd></div><div><dt>商品编号</dt><dd>1</dd></div><div><dt>状态</dt><dd>unknown</dd></div><div><dt>商品标题</dt><dd>&lt;script&gt;alert(1)&lt;/script&gt;</dd></div><div><dt>更新时间</dt><dd>2026-01-01T00:00:00+00:00</dd></div></dl></article><aside class="panel"><p class="eyebrow">查询边界</p><h2>字段与代次</h2><p class="lede lede--small">当前页面不提供编辑、重试或上架操作。查看其他商品，请返回目录继续筛选。</p><a class="button button--quiet" href="/products">返回商品目录</a></aside></section>
+
+</main>
+<footer class="footer"><div class="shell footer__inner"><span>选品工作台</span><span>仅显示当前授权范围内的数据</span></div></footer>
+</body>
+</html>

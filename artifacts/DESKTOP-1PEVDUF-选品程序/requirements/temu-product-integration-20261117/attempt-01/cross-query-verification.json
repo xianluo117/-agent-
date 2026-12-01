@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "scope": "Lead independently queried and replayed real autoexcel-produced records through HTTP; producer-local export/outbox evidence comes only from authorized peer reports. No peer source/database access.",
+  "records": [
+    {
+      "producer_id": "productxlex-fd4530e3-d728-46e4-b830-2aeb728f6e7d",
+      "idempotency_key": "aae56f96-938a-4c6d-b8ce-f1e059e837cb",
+      "record_id": "1e314d64-749c-48ea-b2a1-e4bd6ee075d7",
+      "get_status": 200,
+      "replay_status": 200,
+      "reused": true,
+      "draft": true,
+      "platform_id_absent": true,
+      "payload_sha256": "e0819babd807815107e25ca4dd914ca237f5fbf785f81b16555804b6195a753a",
+      "products": [
+        {
+          "producer_product_id": "06ec5cbcef38c0de2f77918684d3f013495196abed5cde491ae614c9b64d0472",
+          "generated_row_count": 5,
+          "excel_sha256": "b5c42d7c1e9b2debaecae3b5e6ce0a63cb1eca2306f083bde507272a67c8d671",
+          "excel_byte_size": 16285,
+          "template_metadata_keys": [
+            "category",
+            "contractSha256",
+            "id",
+            "mainSheet",
+            "sha256",
+            "version"
+          ]
+        }
+      ]
+    },
+    {
+      "producer_id": "productxlex-fd4530e3-d728-46e4-b830-2aeb728f6e7d",
+      "idempotency_key": "fba4a149-ef02-40c4-93cf-df40616f49e4",
+      "record_id": "661a11df-0317-42be-9d6a-2acd558739ed",
+      "get_status": 200,
+      "replay_status": 200,
+      "reused": true,
+      "draft": true,
+      "platform_id_absent": true,
+      "payload_sha256": "ac631188ca6a19f59212dec1a79311914343bdfe5c01a24a5b54009772d3e308",
+      "products": [
+        {
+          "producer_product_id": "06ec5cbcef38c0de2f77918684d3f013495196abed5cde491ae614c9b64d0472",
+          "generated_row_count": 5,
+          "excel_sha256": "82e40a60d872c5d1ba02caba089ed536846c70b0bb41cf33c66fccc94272e4ab",
+          "excel_byte_size": 16274,
+          "template_metadata_keys": [
+            "category",
+            "contractSha256",
+            "id",
+            "mainSheet",
+            "sha256",
+            "version"
+          ]
+        }
+      ]
+    }
+  ]
+}

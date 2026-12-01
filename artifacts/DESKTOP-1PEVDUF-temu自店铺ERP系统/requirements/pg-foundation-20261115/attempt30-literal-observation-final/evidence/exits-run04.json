@@ -1,0 +1,5 @@
+﻿{
+    "testExit":  1,
+    "cliExit":  2,
+    "syntaxExit":  0
+}

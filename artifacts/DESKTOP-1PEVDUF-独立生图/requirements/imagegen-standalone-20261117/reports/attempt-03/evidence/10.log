@@ -1,0 +1,4 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -X utf8 -m imagegen_service --state D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-03\evidence\sample-state worker-once --task-id 6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65 --mode real
+{"error": "ValueError", "detail": "R1_PROTOCOL_UNCONFIRMED: real storage disabled; R1 is not assumed to be R2/S3"}
+
+EXIT: 2

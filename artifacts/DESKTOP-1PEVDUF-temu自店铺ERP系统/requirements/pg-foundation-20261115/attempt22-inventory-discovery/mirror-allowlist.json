@@ -1,0 +1,64 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt22-inventory-discovery",
+    "fileCount":  9,
+    "destinationRoot":  "UNASSIGNED",
+    "transferred":  false,
+    "policy":  "Exact public infrastructure proposal/tests/evidence only; no app source/env/db/private",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/PROPOSAL.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/PROPOSAL.md",
+                      "sha256":  "61c4ec59dfe86a78f424fea69acd6e359993fa27b120f658f6e2549320912526",
+                      "bytes":  11317
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/scripts/restricted-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/scripts/restricted-wrapper.py",
+                      "sha256":  "39a6717f502aa07312c0118601703a44de81f65503bff51035304b259fad91ba",
+                      "bytes":  1108
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/scripts/inventory_discovery.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/scripts/inventory_discovery.py",
+                      "sha256":  "22e5ca98f74ca27e85d1246e7f2158018c3c85c75ad3a3d720812d5ccfbe86b1",
+                      "bytes":  6614
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/tests/scoped_mock.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/tests/scoped_mock.py",
+                      "sha256":  "798baced358d0635ae006b75131a3fc58900050cb398fb320b23c61b31ef9507",
+                      "bytes":  5522
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/preservation-before.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/preservation-before.json",
+                      "sha256":  "bf18823cb571f3c2b28ee1f671738e33d8fcbe97f3198fbe8ba79f33a07ce87f",
+                      "bytes":  32432
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/status.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/status.json",
+                      "sha256":  "2123ee06358071bc348f14338d1c661c28da789886933c132d541b66715d4f34",
+                      "bytes":  1962
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/infrastructure-final.diff",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/infrastructure-final.diff",
+                      "sha256":  "183063dd078e4cc83fe1d0837773b8815763d2932f0a1511d33acb0048c6139a",
+                      "bytes":  7866
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/syntax-final.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/syntax-final.txt",
+                      "sha256":  "98528071bb32841e7841ff82b2d0eb365b0e46cb253edc2b04bf7e6e27420365",
+                      "bytes":  19
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/tests-final.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt22-inventory-discovery/evidence/tests-final.txt",
+                      "sha256":  "acf38eefd8aa9bff760d2753d0bbc425b4c299697692204805434a97521f28e7",
+                      "bytes":  923
+                  }
+              ]
+}

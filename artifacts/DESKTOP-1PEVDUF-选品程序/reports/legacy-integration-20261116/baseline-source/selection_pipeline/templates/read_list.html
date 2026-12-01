@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}商品目录 · 选品工作台{% endblock %}
+{% block content %}
+<section class="hero" data-enter>
+  <div><p class="eyebrow">选品查询 / 商品目录</p><h1>商品目录</h1><p class="lede">筛选商品，核对当前代次与处理结果。</p></div>
+  <div class="hero__meta"><strong>{{ total }} <small>条</small></strong><span>当前条件下的授权记录</span></div>
+</section>
+<section aria-labelledby="filter-title">
+  <div class="section-head"><div><h2 id="filter-title">筛选条件</h2><p>应用筛选后从第一页显示结果。</p></div><a class="button button--quiet" href="/products">清除筛选</a></div>
+  <form class="filters" method="get" action="/products">
+    {% if can_filter_q %}<div class="field field--wide"><label for="q">关键词</label><input id="q" name="q" value="{{ query.q }}" maxlength="120" autocomplete="off" placeholder="输入关键词"></div>{% endif %}
+    {% if can_filter_category %}<div class="field"><label for="category">类目</label><input id="category" name="category" value="{{ query.category }}" maxlength="120"></div>{% endif %}
+    {% if can_filter_status %}<div class="field"><label for="status">状态代码</label><input id="status" name="status" value="{{ query.status }}" maxlength="120" aria-describedby="status-help"><span id="status-help" class="hint">使用结果中显示的状态代码</span></div>{% endif %}
+    {% if can_filter_batch %}<div class="field"><label for="batch_id">批次编号</label><input id="batch_id" name="batch_id" value="{{ query.batch_id }}" maxlength="120"></div>{% endif %}
+    <div class="field"><label for="sort">排序字段</label><select id="sort" name="sort">{% for key in sort_fields %}<option value="{{ key }}"{% if query.sort == key %} selected{% endif %}>{{ field_labels.get(key,key) }}</option>{% endfor %}</select></div>
+    <div class="field"><label for="page_size">每页条数</label><input id="page_size" name="page_size" type="number" min="1" max="100" value="{{ query.page_size }}" required></div>
+    <button type="submit">应用筛选</button>
+  </form>
+</section>
+<section aria-labelledby="results-title" class="app-frame">
+  <div class="section-head"><div><h2 id="results-title">商品结果</h2><p>第 {{ query.page }} 页 · 本页 {{ items|length }} 条 · 共 {{ total }} 条</p></div>{% if can_export %}<div class="export-action"><form method="post" action="{{ export_url }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="button--quiet" type="submit">创建 CSV 导出</button></form><span class="hint">导出当前筛选全部结果，最多 {{ export_max_rows }} 条</span></div>{% endif %}</div>
+  {% if items %}<div class="table-wrap"><table><caption class="sr-only">当前授权商品查询结果</caption><thead><tr>{% for field in fields %}<th scope="col">{{ field_labels.get(field, field) }}</th>{% endfor %}</tr></thead><tbody>{% for item in items %}<tr>{% for field in fields %}<td data-label="{{ field_labels.get(field, field) }}">{% if field == 'id' %}<a href="/products/{{ quote(item[field], safe='') }}" aria-label="查看商品 {{ item[field] }} 详情">{{ item[field] }}</a>{% elif field == 'status' %}<span class="state-cell"><span class="status{% if item[field] in ['failed','blocked','unknown'] %} status--warn{% endif %}">{{ state_labels.get(item[field],item[field]) }}</span><span class="code">{{ item[field] }}</span></span>{% else %}<span>{{ item[field] }}</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div><div class="table-foot"><span>仅显示已授权字段</span><nav class="pager" aria-label="结果分页">{% if previous %}<a class="button button--quiet" href="{{ previous }}">上一页</a>{% endif %}{% if next %}<a class="button button--quiet" href="{{ next }}">下一页</a>{% endif %}</nav></div>{% else %}<div class="empty"><h3>没有匹配的商品</h3><p>请调整筛选条件或返回第一页。未授权数据不会出现在这里。</p><a class="button button--quiet" href="/products">返回商品目录</a></div>{% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,22 @@
+﻿[
+    {
+        "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/findings.json",
+        "sha256":  "77e7a4578927f9e86212ee105d835ca57734295ac44cf548ad1a2587f27f67fc",
+        "bytes":  3871
+    },
+    {
+        "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/targeted-results.json",
+        "sha256":  "970ebbbfd5e70239d51cad2ca66c715bc78875991a64056127b165fc88675de2",
+        "bytes":  17086
+    },
+    {
+        "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/REPORT.md",
+        "sha256":  "9fa5898ceea985d4bf9849e5fdae7cb37accef2296d0f647cc74e2e25d38007d",
+        "bytes":  8260
+    },
+    {
+        "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/mirror-allowlist.json",
+        "sha256":  "e4bdd1268aec6cce9baf33ab9b68923b82ddaedfc6930ca6412c74e32234a61d",
+        "bytes":  5397
+    }
+]

@@ -1,0 +1,10 @@
+﻿test_both_approval_failures_precede_io (__main__.Integration.test_both_approval_failures_precede_io) ... ok
+test_creation_reaches_actual_runner_with_fake_popen (__main__.Integration.test_creation_reaches_actual_runner_with_fake_popen) ... ok
+test_failed_useradd_postcheck_keeps_primary (__main__.Integration.test_failed_useradd_postcheck_keeps_primary) ... ok
+test_mail_precheck_failure_precedes_mutation (__main__.Integration.test_mail_precheck_failure_precedes_mutation) ... ok
+test_successful_useradd_new_spool_stops (__main__.Integration.test_successful_useradd_new_spool_stops) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.018s
+
+OK

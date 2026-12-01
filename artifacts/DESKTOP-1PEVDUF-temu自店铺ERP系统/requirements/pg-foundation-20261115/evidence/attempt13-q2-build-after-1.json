@@ -1,0 +1,218 @@
+[
+  {
+    "path": "apps/server/package.json",
+    "sha256": "0cbb815ea7dc594578556dafc390b56190dfd1bef12d57e734e6472d84457966"
+  },
+  {
+    "path": "apps/server/src/index.ts",
+    "sha256": "61a6f29edf1b3c5bb8451d4735db0460d6540090c87ab8deed29e86d1843ee5f"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/boundary.test.ts",
+    "sha256": "25e52c2394f09f4deca8ebdd166400a4e87a775b8e4920542817cec0220ecc2f"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/client-lifecycle.ts",
+    "sha256": "80550cc016c14f099b2aefabdbf11e461f97df31b90a947779d71b5750b259c0"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/foundation.test.ts",
+    "sha256": "8d3304669f1ff7e6b2bf8a63c812d20d7f3edcfc5c4e61d354e2247f0c9afade"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/import.ts",
+    "sha256": "e37c616018e42188b9a45d44247ceac6ce878e4561ffd3998037c05089901b9c"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-audit.ts",
+    "sha256": "ef98e5fe94f9fb6c6ceeec2309c3b8973e61766b2e71b556498f7c018c295401"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-extract.py",
+    "sha256": "465c8077a513887d81499cf4fb2a73e885a443fcf64f78e46dc2feeb3258183b"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-import.ts",
+    "sha256": "9ed34b4cde77f73dcf08475d59a1c4c49894f169612bf27b84691781cd6e51ac"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-lifecycle.ts",
+    "sha256": "9319b4e386c71a6fa5f1e5f7ba3ca19ad9bfa9ee00e804948f340b9ab0484bbb"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-ndjson.ts",
+    "sha256": "ada4ce70acbeb677e67d3a8d48e3271829935033f246dae79264607f59c9d7f0"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-offline.ts",
+    "sha256": "adb08011782d52f983c084700d47647c47471fd3d6489863ff35aec155f13740"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-projections.ts",
+    "sha256": "169215347ae1084ba0aae9350ffe90d0b2e5b981d844b36d69a6cdc9f221a4e1"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-query-dto.ts",
+    "sha256": "74f91fba5bd5a9a1f32d96f4c3111c1425c9fe602a6cfc6f24bf3a737f43e70a"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-repair.test.ts",
+    "sha256": "9130418b10392020195605a0f16f9afff02921b0dcc4145f7aded6e0c2122cd5"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-repair02-upgrade.test.ts",
+    "sha256": "53a4221997b2739dc5c143bf5f215a84750d60c359f1d02df59fc6aa56f2d461"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-repair02.test.ts",
+    "sha256": "bece3d08b7efdaedad2021d859f56ee1ae8971838348ec4a617fa2cda0ad3a1e"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-repair03-outcome.test.ts",
+    "sha256": "f3745e7ed103261a64e0e098555e3f17adc1284e7859a54e197b4de658221951"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-repair03.test.ts",
+    "sha256": "3e3683c8a2dbdb22ce4ea534c54e913b7588973532ba1a71acd9cd91920c3eaf"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-repair04-static.test.ts",
+    "sha256": "1b695d7dc5ecb78cdb1b40c78f50f4764d31e11a30f5eafe8e79adba37c45883"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-review-config.ts",
+    "sha256": "0cf7809e4aa21b6921814cb8058136747a10f6fc70b6487324fff3c9b2b99c0f"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-review-contract.ts",
+    "sha256": "520404fc6f5378413e846663f712ee67fdaa92fbc292d134bf12ed0cc43c564f"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-review-query.ts",
+    "sha256": "5a0c57abba8cc77dd8640dc725596065d482bebda260d458fba84cb4f3f38279"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-review-routes.ts",
+    "sha256": "b122c4a8399da9d7ec8f743b89236c91453125ec4c0d290ac4a366ce81235a3d"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-schema-registry.json",
+    "sha256": "9abfea5096f7cfb86ff408b0af468738ac23920974dd3af2d020c8c05f4f91a4"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-schema.ts",
+    "sha256": "ce0f8fef462d7bf5059788832e0587fd761f0013bcc76f00f461d7905f592438"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-slice.test.ts",
+    "sha256": "4bcef8b157e3a34dcda90441d2f38d04ba5a61d8f6c11ff4e849022477f0dcec"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-transport.test.ts",
+    "sha256": "df2002e6cb0d2f4b484cc643dac5b6f75f4701d4724880a9d43c708e160a0abd"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-upgrade.test.ts",
+    "sha256": "1a2fd819aeff033fcd6b726c388a899f9cccf744df6175b229eef01edd40eda6"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory-vault.ts",
+    "sha256": "46adab4814ed50788984095204173797a818208bfeef9d2a58ae8c48b913a162"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/inventory_resources.py",
+    "sha256": "36f01e5e198dd93ad466fb622d8d351b376b349cb3d4bfc9c1ee259413e32fb4"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/migrate.ts",
+    "sha256": "05652e7f8157d8f6452973d1c16db92a46552b19813f7cae60e5d424a38727c5"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/migrations/0001_foundation.sql",
+    "sha256": "043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/migrations/0002_review_repair.sql",
+    "sha256": "3fc662a9da16137da6022aaa81d5308966d89e0225a3a8b72ad981b6b4514092"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/migrations/0003_inventory_slice.sql",
+    "sha256": "7cb4150594eabe8427e89b79ed4e09d4a46f914b67ac011e563ab80a1ea6c3ab"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/migrations/0004_inventory_review_repair.sql",
+    "sha256": "71623a761d8d594c5cb610d89e0746865342ee87f99eaf79a38124bb6436465f"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/migrations/0005_inventory_evidence_access.sql",
+    "sha256": "c063d51e30942ee125ae0231833d0e8e7f289899aee3a36c8584a6c21f5cac5c"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/migrations/0006_inventory_legacy_status.sql",
+    "sha256": "f776af1814b77de6135f1370815751d08c522a9651ee834e38263a8e6762b982"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/repair.test.ts",
+    "sha256": "e2e886628ab0ad136cccc58ae96785b84dd5f93e8bc2499943a22d440c1f0880"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/repository.ts",
+    "sha256": "94fa15aad3ba26388061a15947434b41563586a4fe4ae4d43f5c67f7a3260871"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/schema.ts",
+    "sha256": "c3013e281b8108bcf19bbcd737e1f68c0c3e56a171a7558a59982b97d7afc7cb"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/upgrade.test.ts",
+    "sha256": "8588440a6ed2d393c2b2c1d14ea210b2303ea11e7a2596ee83efe79b285667d1"
+  },
+  {
+    "path": "apps/server/src/pg-foundation/validation.ts",
+    "sha256": "b3f7cecae6b23f42c037615fc2fbfb26dbde23c2af6ab57074bcac05586f6227"
+  },
+  {
+    "path": "apps/web/src/App.tsx",
+    "sha256": "37ceba7ab2284de5527e0ab64878070db77bdc96a09a69cf7989d28567bc41f5"
+  },
+  {
+    "path": "apps/web/src/api/pg-inventory-review.ts",
+    "sha256": "c0e4794c500b9e2f6e508fcfbc19f8bc7dfe2b910cb3269dfad9b17953516f00"
+  },
+  {
+    "path": "apps/web/src/pages/PgInventoryReviewPage.tsx",
+    "sha256": "2bd6a38a7e5135071533d9ce784839143931d8931fbaff7317c97d35cf5493ff"
+  },
+  {
+    "path": "artifacts/requirements/pg-foundation-20261115/scripts/attempt13-q2-direct.mjs",
+    "sha256": "162cbf6d38ee23b13774a1a3796ea2a1a12c71afab49944443e28a181992ebf2"
+  },
+  {
+    "path": "artifacts/requirements/pg-foundation-20261115/scripts/attempt13-q2-fixtures.mjs",
+    "sha256": "c01c9bfda1856566fb554eb1d9fa5e11bb52942e8901918314168ceae179cfa9"
+  },
+  {
+    "path": "artifacts/requirements/pg-foundation-20261115/scripts/attempt13-q2-loader.mjs",
+    "sha256": "2d420bfdfbd7cace485cf1bdc50fd3f22d778de26696fbd775b03cdbd7defe00"
+  },
+  {
+    "path": "artifacts/requirements/pg-foundation-20261115/scripts/attempt13-q2-preserve.mjs",
+    "sha256": "a8dad5533d2e58a351e2846278a67967bf813d3902f0bd46292c27eba7dac5ec"
+  },
+  {
+    "path": "artifacts/requirements/pg-foundation-20261115/scripts/attempt13-q2-run.mjs",
+    "sha256": "fa9e77d9f9eb8bdcb5dfc7e2dbf5e87370cf592ae71eaed365854a49e47c5bee"
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "333d9cc15728bd04ce710cf166f7764d5c0199033761415843803bc3f02706e3"
+  },
+  {
+    "path": "packages/shared/src/index.ts",
+    "sha256": "3147721e9d4c502c2d9f7803dc1168edf123e170fc31d2528b1178adb26325e6"
+  },
+  {
+    "path": "packages/shared/src/pg-inventory-review.ts",
+    "sha256": "20731601054a074a192414ff762ca2924784cb1d2ee78be7c6fd797f3807a117"
+  }
+]

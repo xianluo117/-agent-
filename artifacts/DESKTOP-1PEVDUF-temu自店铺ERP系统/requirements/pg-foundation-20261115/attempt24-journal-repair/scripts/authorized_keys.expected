@@ -1,0 +1,1 @@
+restrict,command="/var/lib/pg-channel-a15-5a6fa776/restricted-wrapper",no-agent-forwarding,no-port-forwarding,no-X11-forwarding,no-pty,no-user-rc ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOR0J7vLvIqiQ3QaGkdsP1t0kQw+ASzxcPzsvcsDtfQ5 pg-channel-20261116-attempt15-5a6fa776

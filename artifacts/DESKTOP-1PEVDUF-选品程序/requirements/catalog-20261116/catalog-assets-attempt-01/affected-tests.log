@@ -1,0 +1,54 @@
+﻿Initial run: 11 tests in 23.728s; 10 passed, 1 ERROR: subprocess OSError was not converted to ValueError; fixed. Subsequent runs: 14 tests OK; 16 tests in 32.709s OK. Final frozen implementation rerun follows.
+python.exe : test_changed_draft_same_identity_conflicts (test_catalog_assets.CatalogAssetsTests.test_changed_draft_same
+_identity_conflicts) ... ok
+At line:1 char:444
++ ... oding utf8; & 'D:\Code\imagegen-standalone\.venv\Scripts\python.exe'  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_changed_dr...nflicts) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_conflicting_existing_receipt_is_not_overwritten (test_catalog_assets.CatalogAssetsTests.test_conflicting_existing_
+receipt_is_not_overwritten) ... ok
+test_consumed_result_is_revalidated_on_replay (test_catalog_assets.CatalogAssetsTests.test_consumed_result_is_revalidat
+ed_on_replay) ... {"error": "ValueError", "detail": "ASSET_CHECKSUM_MISMATCH: invalid byte bound"}
+{"error": "ValueError", "detail": "CLI_VALIDATION_FAILED: verify-export"}
+ok
+test_corrupt_result_never_writes_success (test_catalog_assets.CatalogAssetsTests.test_corrupt_result_never_writes_succe
+ss) ... {"error": "ValueError", "detail": "RESULT_DIGEST_MISMATCH"}
+{"error": "ValueError", "detail": "CLI_VALIDATION_FAILED: verify-export"}
+ok
+test_external_process_failure_becomes_value_error (test_catalog_assets.CatalogAssetsTests.test_external_process_failure
+_becomes_value_error) ... ok
+test_freeze_identical_is_idempotent (test_catalog_assets.CatalogAssetsTests.test_freeze_identical_is_idempotent) ... ok
+test_incorrect_explicit_image_hash_rejected (test_catalog_assets.CatalogAssetsTests.test_incorrect_explicit_image_hash_
+rejected) ... {"error": "ValueError", "detail": "DERIVED_FIELD_MISMATCH: sha256"}
+ok
+test_malformed_source_json_is_rejected (test_catalog_assets.CatalogAssetsTests.test_malformed_source_json_is_rejected) 
+... ok
+test_missing_image_rejected_without_registry (test_catalog_assets.CatalogAssetsTests.test_missing_image_rejected_withou
+t_registry) ... {"error": "ValueError", "detail": "ASSET_NOT_PACKAGE_LOCAL_FILE"}
+ok
+test_real_freeze_registry_and_consume_roundtrip (test_catalog_assets.CatalogAssetsTests.test_real_freeze_registry_and_c
+onsume_roundtrip) ... ok
+test_registry_product_tamper_is_rejected_without_receipt (test_catalog_assets.CatalogAssetsTests.test_registry_product_
+tamper_is_rejected_without_receipt) ... ok
+test_registry_storage_failure_does_not_record_success (test_catalog_assets.CatalogAssetsTests.test_registry_storage_fai
+lure_does_not_record_success) ... {"error": "ValueError", "detail": "PACKAGE_DESTINATION_EXISTS"}
+ok
+test_source_change_conflicts_without_overwriting_registry (test_catalog_assets.CatalogAssetsTests.test_source_change_co
+nflicts_without_overwriting_registry) ... ok
+test_source_fields_required_and_hash_is_lowercase_sha256 (test_catalog_assets.CatalogAssetsTests.test_source_fields_req
+uired_and_hash_is_lowercase_sha256) ... ok
+test_source_symlink_is_rejected (test_catalog_assets.CatalogAssetsTests.test_source_symlink_is_rejected) ... ok
+test_wrong_expected_request_never_writes_success (test_catalog_assets.CatalogAssetsTests.test_wrong_expected_request_ne
+ver_writes_success) ... {"error": "ValueError", "detail": "UNEXPECTED_RESULT_BINDING: request_id"}
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 31.806s
+
+OK
+
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B -m unittest -v test_catalog_assets
+EXIT_CODE=0 (collected by test agent)
+SOURCE_SHA256=b3b1ef1a70cf7b621cb13d99ef64d05865152672c4cad0058b1c956999f169c0

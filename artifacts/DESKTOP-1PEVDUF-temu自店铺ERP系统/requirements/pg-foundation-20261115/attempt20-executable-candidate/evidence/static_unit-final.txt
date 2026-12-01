@@ -1,0 +1,19 @@
+﻿test_bounded (__main__.StaticTests.test_bounded) ... ok
+test_enabled_main_approval_gates (__main__.StaticTests.test_enabled_main_approval_gates) ... ok
+test_exact_candidate (__main__.StaticTests.test_exact_candidate) ... ok
+test_exact_creation_runner_reachable_mock (__main__.StaticTests.test_exact_creation_runner_reachable_mock) ... ok
+test_exact_pinned_argv (__main__.StaticTests.test_exact_pinned_argv) ... ok
+test_exit3_sanitized (__main__.StaticTests.test_exit3_sanitized) ... ok
+test_groupdel_mock_allowed (__main__.StaticTests.test_groupdel_mock_allowed) ... ok
+test_launch_error_no_leak (__main__.StaticTests.test_launch_error_no_leak) ... ok
+test_modified_allowed_tool_argv_rejected (__main__.StaticTests.test_modified_allowed_tool_argv_rejected) ... ok
+test_no_key_overrides (__main__.StaticTests.test_no_key_overrides) ... ok
+test_reject_other_argv_without_spawn (__main__.StaticTests.test_reject_other_argv_without_spawn) ... ok
+test_success (__main__.StaticTests.test_success) ... ok
+test_unknown_and_controls_redacted (__main__.StaticTests.test_unknown_and_controls_redacted) ... ok
+test_warning_success (__main__.StaticTests.test_warning_success) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.020s
+
+OK

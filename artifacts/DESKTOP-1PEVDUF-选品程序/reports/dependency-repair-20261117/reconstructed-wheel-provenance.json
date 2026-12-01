@@ -1,0 +1,985 @@
+[
+  {
+    "source": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115\\.venv\\Lib\\site-packages\\pypinyin-0.55.0.dist-info",
+    "source_record_sha256": "b1dee16c3c6f752ab5fe2dc3d248d38454db6adc76d5e1a81185c4281e378f34",
+    "wheel": "pypinyin-0.55.0-py3-none-any.whl",
+    "wheel_sha256": "b36af9a175f527c3fe1c3d2491de9d71cd57a2c3c464aaafa9ba6f217767813f",
+    "verified_files": 85,
+    "skipped": [
+      "../../Scripts/pypinyin.exe",
+      "pypinyin-0.55.0.dist-info/INSTALLER",
+      "pypinyin-0.55.0.dist-info/RECORD",
+      "pypinyin-0.55.0.dist-info/REQUESTED",
+      "pypinyin/__pycache__/__init__.cpython-312.pyc",
+      "pypinyin/__pycache__/__main__.cpython-312.pyc",
+      "pypinyin/__pycache__/compat.cpython-312.pyc",
+      "pypinyin/__pycache__/constants.cpython-312.pyc",
+      "pypinyin/__pycache__/converter.cpython-312.pyc",
+      "pypinyin/__pycache__/core.cpython-312.pyc",
+      "pypinyin/__pycache__/exceptions.cpython-312.pyc",
+      "pypinyin/__pycache__/phonetic_symbol.cpython-312.pyc",
+      "pypinyin/__pycache__/phrases_dict.cpython-312.pyc",
+      "pypinyin/__pycache__/pinyin_dict.cpython-312.pyc",
+      "pypinyin/__pycache__/runner.cpython-312.pyc",
+      "pypinyin/__pycache__/standard.cpython-312.pyc",
+      "pypinyin/__pycache__/utils.cpython-312.pyc",
+      "pypinyin/__pyinstaller/__pycache__/__init__.cpython-312.pyc",
+      "pypinyin/__pyinstaller/__pycache__/hook-pypinyin.cpython-312.pyc",
+      "pypinyin/contrib/__pycache__/__init__.cpython-312.pyc",
+      "pypinyin/contrib/__pycache__/_tone_rule.cpython-312.pyc",
+      "pypinyin/contrib/__pycache__/mmseg.cpython-312.pyc",
+      "pypinyin/contrib/__pycache__/neutral_tone.cpython-312.pyc",
+      "pypinyin/contrib/__pycache__/tone_convert.cpython-312.pyc",
+      "pypinyin/contrib/__pycache__/tone_sandhi.cpython-312.pyc",
+      "pypinyin/contrib/__pycache__/uv.cpython-312.pyc",
+      "pypinyin/seg/__pycache__/__init__.cpython-312.pyc",
+      "pypinyin/seg/__pycache__/mmseg.cpython-312.pyc",
+      "pypinyin/seg/__pycache__/simpleseg.cpython-312.pyc",
+      "pypinyin/style/__pycache__/__init__.cpython-312.pyc",
+      "pypinyin/style/__pycache__/_constants.cpython-312.pyc",
+      "pypinyin/style/__pycache__/_tone_convert.cpython-312.pyc",
+      "pypinyin/style/__pycache__/_tone_rule.cpython-312.pyc",
+      "pypinyin/style/__pycache__/_utils.cpython-312.pyc",
+      "pypinyin/style/__pycache__/bopomofo.cpython-312.pyc",
+      "pypinyin/style/__pycache__/braille_mainland.cpython-312.pyc",
+      "pypinyin/style/__pycache__/cyrillic.cpython-312.pyc",
+      "pypinyin/style/__pycache__/finals.cpython-312.pyc",
+      "pypinyin/style/__pycache__/gwoyeu.cpython-312.pyc",
+      "pypinyin/style/__pycache__/initials.cpython-312.pyc",
+      "pypinyin/style/__pycache__/others.cpython-312.pyc",
+      "pypinyin/style/__pycache__/tone.cpython-312.pyc",
+      "pypinyin/style/__pycache__/wadegiles.cpython-312.pyc",
+      "pypinyin/tools/__pycache__/__init__.cpython-312.pyc",
+      "pypinyin/tools/__pycache__/toneconvert.cpython-312.pyc"
+    ],
+    "source_files": [
+      {
+        "path": "pypinyin-0.55.0.dist-info/METADATA",
+        "sha256": "82ac94eb74fa0eb500355219bc585228716759ed255c385c5e32dd28ddbaf03f"
+      },
+      {
+        "path": "pypinyin-0.55.0.dist-info/WHEEL",
+        "sha256": "30040103319b5cd2376d49a40ec895fddbaff22fa071d9cbcf0edc7d4170aa15"
+      },
+      {
+        "path": "pypinyin-0.55.0.dist-info/entry_points.txt",
+        "sha256": "17bab9c7f6c3cd2f854b52aad13f33841cd4cf30a37525fea79e515e7d2c75f4"
+      },
+      {
+        "path": "pypinyin-0.55.0.dist-info/licenses/LICENSE.txt",
+        "sha256": "1e6c90014b4912815c296ee64bb6f6280af47e6d4c5d80e86232dfc5defe764c"
+      },
+      {
+        "path": "pypinyin-0.55.0.dist-info/top_level.txt",
+        "sha256": "661a90cb8878a78bac517e0c8666dbc8eeb60151f374678d3e7eb73fc0a82d85"
+      },
+      {
+        "path": "pypinyin/__init__.py",
+        "sha256": "d76b62b3b5b0b1a8f6f2f834e4c795d6580d9f3d2a9d4243524098217e528160"
+      },
+      {
+        "path": "pypinyin/__init__.pyi",
+        "sha256": "06a56de3de53f7a4072bc91476d7a51bb104365caae1088166e12ef52660e22f"
+      },
+      {
+        "path": "pypinyin/__main__.py",
+        "sha256": "1c0708354996d4606d94c6e2073986d22ac803518b888fc76ddf2d4c4337b402"
+      },
+      {
+        "path": "pypinyin/__pyinstaller/__init__.py",
+        "sha256": "4339bfcc5b805f0714bb40c0a6c63ca1b1ae637e841fb3889b2ed19ddff482a2"
+      },
+      {
+        "path": "pypinyin/__pyinstaller/__init__.pyi",
+        "sha256": "a33a6d28782c0f082725acb0ff07ab99f1457b7f9bc196e69789bee54bf48ed0"
+      },
+      {
+        "path": "pypinyin/__pyinstaller/hook-pypinyin.py",
+        "sha256": "94717e478968c3eafd153851004874f6eea056d9428f5b248b4a15c91d68712b"
+      },
+      {
+        "path": "pypinyin/compat.py",
+        "sha256": "a3365385089e50f7fc2116fbd9151e0414eead666be50f5364d44602f50daa06"
+      },
+      {
+        "path": "pypinyin/compat.pyi",
+        "sha256": "902c4e0d8db56cc0a556cdb54d7156c4171f5ec63dc5b2a8052c7a6e9b7abb9c"
+      },
+      {
+        "path": "pypinyin/constants.py",
+        "sha256": "2b19c791decc7ffbef1b24fc469f492f2db060c2dcb43bcfa5828afb78ccac62"
+      },
+      {
+        "path": "pypinyin/constants.pyi",
+        "sha256": "0adee30aedb402284a2489fb46795ec29f355f59442956d3eb0503fee5b5b2eb"
+      },
+      {
+        "path": "pypinyin/contrib/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "pypinyin/contrib/_tone_rule.py",
+        "sha256": "e0ffda1e6b5421ce4056d6c420122b88234a2c5e0263b4da5af469f9b8aecb23"
+      },
+      {
+        "path": "pypinyin/contrib/_tone_rule.pyi",
+        "sha256": "87811c1174522d1bf55f4bc07dc772c7c648cdf0e1cecb9b1f2da5e8bdb73f99"
+      },
+      {
+        "path": "pypinyin/contrib/mmseg.py",
+        "sha256": "38ab4c8035a145daf306cd440661f7d06c9c4e7da4e7b8ff1159540342085da2"
+      },
+      {
+        "path": "pypinyin/contrib/mmseg.pyi",
+        "sha256": "950bd91176567aad3744c006ebf85e8b7bd77432944944feaccc4ee5ea77c801"
+      },
+      {
+        "path": "pypinyin/contrib/neutral_tone.py",
+        "sha256": "1244b5e3b9c06588429c543e0589934a69ec15b42aec6b67f6edbb33d6c3f411"
+      },
+      {
+        "path": "pypinyin/contrib/neutral_tone.pyi",
+        "sha256": "c6ba84075db7e4e1c265a5ca575aaeda41f434ca75d26fec05d8418eae077aa4"
+      },
+      {
+        "path": "pypinyin/contrib/tone_convert.py",
+        "sha256": "3688a246d8698c3953c97778cbeaefea66399c7850a06003a96594c95e91ccec"
+      },
+      {
+        "path": "pypinyin/contrib/tone_convert.pyi",
+        "sha256": "d1571a418396476cb26fff8a8f69711abf63b5233ddfce392c2fbcf3aec031e4"
+      },
+      {
+        "path": "pypinyin/contrib/tone_sandhi.py",
+        "sha256": "33bd5350484ff00b9c3f4e6d73942b53de8e99ab307ab9ebe678e839d6c717c2"
+      },
+      {
+        "path": "pypinyin/contrib/tone_sandhi.pyi",
+        "sha256": "d2f5295c8d56cfe6abc0974f9f102fc307205ef41024e2859eb483dc7413f66a"
+      },
+      {
+        "path": "pypinyin/contrib/uv.py",
+        "sha256": "db18fe994d67f19ccb2a627aa53adcf8d36881a4a777e2b561a199157009f083"
+      },
+      {
+        "path": "pypinyin/contrib/uv.pyi",
+        "sha256": "e93e29c1806572f54d5c9bef1b95c4e96ebded24e4e5b828449f1ba80a43424b"
+      },
+      {
+        "path": "pypinyin/converter.py",
+        "sha256": "1bbd6c9b63d033a1c05f929b94ac7002a0e4c6d226e48bdbe074250fa4a15e44"
+      },
+      {
+        "path": "pypinyin/converter.pyi",
+        "sha256": "40cd983513a797b2d06b4b1f605e6d9e2498f86f2aacda2b78feef26c45988a6"
+      },
+      {
+        "path": "pypinyin/core.py",
+        "sha256": "1575e91eaabf14421447916c0a892acaa64fb86949d4e6494ea9cd3b4661a0e4"
+      },
+      {
+        "path": "pypinyin/core.pyi",
+        "sha256": "1bcef54c36ff2f4ffaf8dbc336769d7e5e7bcd8a6c4e1a3120e396f33a7e5e38"
+      },
+      {
+        "path": "pypinyin/exceptions.py",
+        "sha256": "baa77b9396728d76ae4975edd8ef524a4a9e02adf228ce0d7ab371e19b6aa75c"
+      },
+      {
+        "path": "pypinyin/exceptions.pyi",
+        "sha256": "0a2355fef53cd7216a512fe483234bd6857614117f5ba56bde1b457bd886ce0f"
+      },
+      {
+        "path": "pypinyin/phonetic_symbol.py",
+        "sha256": "4072121012dabf2d35442d8ee4e75044624545aedb6e4adc4bada592b97f1b9a"
+      },
+      {
+        "path": "pypinyin/phonetic_symbol.pyi",
+        "sha256": "a9a31a1c97d3da011415c98eb3f1b3d52056731f63ddd6d1f9f6373d6054428f"
+      },
+      {
+        "path": "pypinyin/phrases_dict.json",
+        "sha256": "a45ff140a6b631ca9c82127b280a2f414e0aba6bb2824a0e9d1e77fff359c665"
+      },
+      {
+        "path": "pypinyin/phrases_dict.py",
+        "sha256": "3f6f39bbca68d8d1676ea463cd4620b934b03160cc5042fb9d9007b8f3a80b9e"
+      },
+      {
+        "path": "pypinyin/phrases_dict.pyi",
+        "sha256": "9a9e68169fb350ccc1a616df9a943e8a70e565daf07b1e813ffc66dbcd865f10"
+      },
+      {
+        "path": "pypinyin/pinyin_dict.json",
+        "sha256": "5f294c01e6c6c0a1c8e329c79335a3f8e0b27d06bf1de7a99244b765892d1e5b"
+      },
+      {
+        "path": "pypinyin/pinyin_dict.py",
+        "sha256": "245c1f70509432b289cde1f938157cd5ff1372d1d083b577d5fab72b4dfcda08"
+      },
+      {
+        "path": "pypinyin/pinyin_dict.pyi",
+        "sha256": "905ab44cb10c290b940314fd53a64bdfa55a74ca5a2746d36c8b071423ec4d84"
+      },
+      {
+        "path": "pypinyin/py.typed",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "pypinyin/runner.py",
+        "sha256": "9c1e65c34300391daf7f9d67d62b6b8b5cfc92fcd53baf8f3c0806268e1f4452"
+      },
+      {
+        "path": "pypinyin/runner.pyi",
+        "sha256": "7a8102359fe134a9a855b431002b081581dafbd18601e83c2324aee35429ba31"
+      },
+      {
+        "path": "pypinyin/seg/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "pypinyin/seg/mmseg.py",
+        "sha256": "d6062526432a4bf199b7058cdc3cb95068624df93d1fb9982168f68b6322d56f"
+      },
+      {
+        "path": "pypinyin/seg/mmseg.pyi",
+        "sha256": "08b980a5cd4781342ff6ccc94b03a9de78d9a0bb1d19111205fde5ff63ddda9f"
+      },
+      {
+        "path": "pypinyin/seg/simpleseg.py",
+        "sha256": "875419d7ca6d8654cd185a3ef6ade1723ed667be3d98c30776fbed5789acedca"
+      },
+      {
+        "path": "pypinyin/seg/simpleseg.pyi",
+        "sha256": "b010392b5091587199697e4c7aecabf1f0555886b0d31e1e0aa154251048a1e2"
+      },
+      {
+        "path": "pypinyin/standard.py",
+        "sha256": "ab115f304d0c54a086fa4dc42460cec6c9dbe1ae2ec81f6db2fd15988f424213"
+      },
+      {
+        "path": "pypinyin/standard.pyi",
+        "sha256": "2cf2e8b9c4e3c631be8a93a21e5bfc7f2331fc088bba5e5fe3eca5e919e58a97"
+      },
+      {
+        "path": "pypinyin/style/__init__.py",
+        "sha256": "188ff8bd75d2208eefd879a784796499cc4e5a4e63021568b69347f93691c990"
+      },
+      {
+        "path": "pypinyin/style/__init__.pyi",
+        "sha256": "b330d646e91a2529341477d08835fcf0296cb118012065d2a3fea127e58bdde3"
+      },
+      {
+        "path": "pypinyin/style/_constants.py",
+        "sha256": "0e925a829e8884f61ea06a5d53c9a12984ed84ecb2a12d26fccb749eb11b9d03"
+      },
+      {
+        "path": "pypinyin/style/_constants.pyi",
+        "sha256": "9472e930e49f7f11d99332a1cd1c7868560873637e780ce0ba2fc2c98199ec54"
+      },
+      {
+        "path": "pypinyin/style/_tone_convert.py",
+        "sha256": "c31261e3ab6ed74159ef5b9edaae8d5493b51b83671b79287710b4a217000c88"
+      },
+      {
+        "path": "pypinyin/style/_tone_convert.pyi",
+        "sha256": "9fcdd8fa11bfc8d89f45126af4c1b256292fa47a34bef72434d0faa0c88caccb"
+      },
+      {
+        "path": "pypinyin/style/_tone_rule.py",
+        "sha256": "41ee1148cfbbc76c7de057e33f4856c13f1be3e651c98c3099b2e782f59f7faa"
+      },
+      {
+        "path": "pypinyin/style/_tone_rule.pyi",
+        "sha256": "87811c1174522d1bf55f4bc07dc772c7c648cdf0e1cecb9b1f2da5e8bdb73f99"
+      },
+      {
+        "path": "pypinyin/style/_utils.py",
+        "sha256": "581c7dc5dd4cadaf9dba136a1c29f1310fd1396df13a6aed89039370bf177600"
+      },
+      {
+        "path": "pypinyin/style/_utils.pyi",
+        "sha256": "31a403bfdfce468468f69f91e4de864c056f60cf41cdd61c3125ccddc38871f5"
+      },
+      {
+        "path": "pypinyin/style/bopomofo.py",
+        "sha256": "92f96377cacf8a2d8503803eedeee7ef3db4fe73817998434fd53a1bdb97bcaa"
+      },
+      {
+        "path": "pypinyin/style/bopomofo.pyi",
+        "sha256": "4c1db946064dbeb449b1762ce474ac857c4665bd0506a80ee7621cb67356d8b4"
+      },
+      {
+        "path": "pypinyin/style/braille_mainland.py",
+        "sha256": "6795856841a5afd5b0245b38ab730fcfc19070911d3b6130aadf911d1a077810"
+      },
+      {
+        "path": "pypinyin/style/braille_mainland.pyi",
+        "sha256": "e99870e87f3800b445d54985cf1e6a94c0cc962f6e5c55453dec779e52d22953"
+      },
+      {
+        "path": "pypinyin/style/cyrillic.py",
+        "sha256": "fcb979838e6ce99bbcadb3dc7a5d1a5a55ddb39419efe6c8a3668f79d8ca495b"
+      },
+      {
+        "path": "pypinyin/style/cyrillic.pyi",
+        "sha256": "274a62c6ccf516987ece866ecef63dffef21df001a29561402a653bb29eea873"
+      },
+      {
+        "path": "pypinyin/style/finals.py",
+        "sha256": "b7823d46e6a00eb9c361c84f8d92ac405b32b60a63caa03ea00551f10da29679"
+      },
+      {
+        "path": "pypinyin/style/finals.pyi",
+        "sha256": "4c9bc2f394c1ead14c1e2258c24284be646e729bdc47238b9843886813c476cf"
+      },
+      {
+        "path": "pypinyin/style/gwoyeu.py",
+        "sha256": "37db64b421c0953c9768bdc1deefa5d9908301a83cb7081eef0372c7c831a27f"
+      },
+      {
+        "path": "pypinyin/style/gwoyeu.pyi",
+        "sha256": "8458b786b538abb43b7940322b8cef0eb2ea3f85e2e9086272f0ab0f988a0099"
+      },
+      {
+        "path": "pypinyin/style/initials.py",
+        "sha256": "cdecc3cd259af6407151b232c9e4c6317fc3902e1d457c365d1e036ec6adc2b9"
+      },
+      {
+        "path": "pypinyin/style/initials.pyi",
+        "sha256": "cb651ddce746db9310d459995e3d48436f1d6a7118168e5ba290adbe8649ea4c"
+      },
+      {
+        "path": "pypinyin/style/others.py",
+        "sha256": "f413219c53e07c37b6da816b36a24c0a2ac811045571a110fd3e2d43bea1114f"
+      },
+      {
+        "path": "pypinyin/style/others.pyi",
+        "sha256": "6d859c922defbfc2d818e6958ea38390dff4b37a7fee42312681226dfa9c7ac2"
+      },
+      {
+        "path": "pypinyin/style/tone.py",
+        "sha256": "ef352422c8497465ff7c84c1099f444c7aeada7178def00e3191819f4c13a154"
+      },
+      {
+        "path": "pypinyin/style/tone.pyi",
+        "sha256": "f2bd7d5bce89bb754bd26a2937f257acacb017596f087e48a091ef9757a2a6ef"
+      },
+      {
+        "path": "pypinyin/style/wadegiles.py",
+        "sha256": "a033cd299e39d94b0bb794261257837a4253488c56d291bc70f3f8db382bc182"
+      },
+      {
+        "path": "pypinyin/style/wadegiles.pyi",
+        "sha256": "1fd9462ac7d34e2a310f3552a2fa86f2a5f4260c6c6d631a3c624f12eab9f7e6"
+      },
+      {
+        "path": "pypinyin/tools/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "pypinyin/tools/toneconvert.py",
+        "sha256": "18379b99c67a62f39b79342aa44e1d6330efe89706b237007d1e525f4821d330"
+      },
+      {
+        "path": "pypinyin/tools/toneconvert.pyi",
+        "sha256": "c388473a0d9f3b9e1d76c2f52ac355f99d459f10d213edcb886f9205f7531535"
+      },
+      {
+        "path": "pypinyin/utils.py",
+        "sha256": "b40f891f2c0a24194b55dac75c324181facfd241771255e401c4e4dc12a676f5"
+      },
+      {
+        "path": "pypinyin/utils.pyi",
+        "sha256": "9bfc99a2375aaaf810c8632efec3152974b15e4781559b8fffc768d0c6d93b14"
+      }
+    ]
+  },
+  {
+    "source": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115\\.venv\\Lib\\site-packages\\pillow-13.0.0.dist-info",
+    "source_record_sha256": "9e8f333e0152e9519aaf158005a6228662c717578917fcb6dce159d15673061a",
+    "wheel": "pillow-13.0.0-cp312-cp312-win_amd64.whl",
+    "wheel_sha256": "9a5bda3cb8e73bf303be49613782425f40109cf190ed55c2a9fe90e94e0aea9f",
+    "verified_files": 119,
+    "skipped": [
+      "PIL/__pycache__/AvifImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/BdfFontFile.cpython-312.pyc",
+      "PIL/__pycache__/BlpImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/BmpImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/BufrStubImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/ContainerIO.cpython-312.pyc",
+      "PIL/__pycache__/CurImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/DcxImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/DdsImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/EpsImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/ExifTags.cpython-312.pyc",
+      "PIL/__pycache__/FitsImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/FliImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/FontFile.cpython-312.pyc",
+      "PIL/__pycache__/FpxImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/FtexImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/GbrImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/GdImageFile.cpython-312.pyc",
+      "PIL/__pycache__/GifImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/GimpGradientFile.cpython-312.pyc",
+      "PIL/__pycache__/GimpPaletteFile.cpython-312.pyc",
+      "PIL/__pycache__/GribStubImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/Hdf5StubImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/IcnsImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/IcoImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/ImImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/Image.cpython-312.pyc",
+      "PIL/__pycache__/ImageChops.cpython-312.pyc",
+      "PIL/__pycache__/ImageCms.cpython-312.pyc",
+      "PIL/__pycache__/ImageColor.cpython-312.pyc",
+      "PIL/__pycache__/ImageDraw.cpython-312.pyc",
+      "PIL/__pycache__/ImageDraw2.cpython-312.pyc",
+      "PIL/__pycache__/ImageEnhance.cpython-312.pyc",
+      "PIL/__pycache__/ImageFile.cpython-312.pyc",
+      "PIL/__pycache__/ImageFilter.cpython-312.pyc",
+      "PIL/__pycache__/ImageFont.cpython-312.pyc",
+      "PIL/__pycache__/ImageGrab.cpython-312.pyc",
+      "PIL/__pycache__/ImageMath.cpython-312.pyc",
+      "PIL/__pycache__/ImageMode.cpython-312.pyc",
+      "PIL/__pycache__/ImageMorph.cpython-312.pyc",
+      "PIL/__pycache__/ImageOps.cpython-312.pyc",
+      "PIL/__pycache__/ImagePalette.cpython-312.pyc",
+      "PIL/__pycache__/ImagePath.cpython-312.pyc",
+      "PIL/__pycache__/ImageQt.cpython-312.pyc",
+      "PIL/__pycache__/ImageSequence.cpython-312.pyc",
+      "PIL/__pycache__/ImageShow.cpython-312.pyc",
+      "PIL/__pycache__/ImageStat.cpython-312.pyc",
+      "PIL/__pycache__/ImageText.cpython-312.pyc",
+      "PIL/__pycache__/ImageTk.cpython-312.pyc",
+      "PIL/__pycache__/ImageTransform.cpython-312.pyc",
+      "PIL/__pycache__/ImageWin.cpython-312.pyc",
+      "PIL/__pycache__/ImtImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/IptcImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/Jpeg2KImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/JpegImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/JpegPresets.cpython-312.pyc",
+      "PIL/__pycache__/McIdasImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/MicImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/MpegImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/MpoImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/MspImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/PSDraw.cpython-312.pyc",
+      "PIL/__pycache__/PaletteFile.cpython-312.pyc",
+      "PIL/__pycache__/PalmImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/PcdImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/PcfFontFile.cpython-312.pyc",
+      "PIL/__pycache__/PcxImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/PdfImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/PdfParser.cpython-312.pyc",
+      "PIL/__pycache__/PixarImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/PngImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/PpmImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/PsdImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/QoiImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/SgiImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/SpiderImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/SunImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/TarIO.cpython-312.pyc",
+      "PIL/__pycache__/TgaImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/TiffImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/TiffTags.cpython-312.pyc",
+      "PIL/__pycache__/WalImageFile.cpython-312.pyc",
+      "PIL/__pycache__/WebPImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/WmfImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/XVThumbImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/XbmImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/XpmImagePlugin.cpython-312.pyc",
+      "PIL/__pycache__/__init__.cpython-312.pyc",
+      "PIL/__pycache__/__main__.cpython-312.pyc",
+      "PIL/__pycache__/_binary.cpython-312.pyc",
+      "PIL/__pycache__/_deprecate.cpython-312.pyc",
+      "PIL/__pycache__/_tkinter_finder.cpython-312.pyc",
+      "PIL/__pycache__/_typing.cpython-312.pyc",
+      "PIL/__pycache__/_util.cpython-312.pyc",
+      "PIL/__pycache__/_version.cpython-312.pyc",
+      "PIL/__pycache__/features.cpython-312.pyc",
+      "PIL/__pycache__/report.cpython-312.pyc",
+      "pillow-13.0.0.dist-info/INSTALLER",
+      "pillow-13.0.0.dist-info/RECORD",
+      "pillow-13.0.0.dist-info/REQUESTED"
+    ],
+    "source_files": [
+      {
+        "path": "PIL/AvifImagePlugin.py",
+        "sha256": "d64fe66e4ff27d628780faadd129f664d0e713d65a6bdcf4f946bd422d87d6ad"
+      },
+      {
+        "path": "PIL/BdfFontFile.py",
+        "sha256": "68909057709d4a55dfbffed11595a4a3dfd074c24361b388a686d40c1867ba82"
+      },
+      {
+        "path": "PIL/BlpImagePlugin.py",
+        "sha256": "ba361f6039637e1136020155f042002882835ad3402084c9e027d6c063de1af8"
+      },
+      {
+        "path": "PIL/BmpImagePlugin.py",
+        "sha256": "cd3d30275991e278244b490db80c751342c5e555131204fb428b3875e54bc118"
+      },
+      {
+        "path": "PIL/BufrStubImagePlugin.py",
+        "sha256": "c8f042b828044ba702b1840d0093ed746b4f4db8d481e2576cba22a30fa18f1f"
+      },
+      {
+        "path": "PIL/ContainerIO.py",
+        "sha256": "bb8bb2fd765e650e4363c66a90c69ba10e92a4f44318ec075dad7bd222db8479"
+      },
+      {
+        "path": "PIL/CurImagePlugin.py",
+        "sha256": "992c71d697e796375883d1a0261b3438f88844f54bea5e5c8d6167bbf8726590"
+      },
+      {
+        "path": "PIL/DcxImagePlugin.py",
+        "sha256": "0938ea04cb87adaced56786ee2239e5a4c875376838140a0c146d0790a777636"
+      },
+      {
+        "path": "PIL/DdsImagePlugin.py",
+        "sha256": "a03adf884e427d56e0f05638c11fa29cc84fe8ba72e6e3eee3de1b47d6e716ae"
+      },
+      {
+        "path": "PIL/EpsImagePlugin.py",
+        "sha256": "678faa7c7b712bfdf9c7b6536906ced6c66ab8c7a30374d85ca33030cd9730cc"
+      },
+      {
+        "path": "PIL/ExifTags.py",
+        "sha256": "8a2248027fbdd9877ee789de6bf8b15e6df5eecc13b30f0f0637a46894ca0794"
+      },
+      {
+        "path": "PIL/FitsImagePlugin.py",
+        "sha256": "3b116af52aad541376f2125ef93785832dc7bb36fb67e815a85cc917d6abf317"
+      },
+      {
+        "path": "PIL/FliImagePlugin.py",
+        "sha256": "62ee542fd7c0c79c567b933299c316676bdbd059697a84c004f88debc65f6c17"
+      },
+      {
+        "path": "PIL/FontFile.py",
+        "sha256": "58bf3a4021a8667f50c6cbc7974f7a14794b5bb4c26ba9a91a6e1855a00a8b63"
+      },
+      {
+        "path": "PIL/FpxImagePlugin.py",
+        "sha256": "a85c06b977caa670404b998193d75c7bfbcecec266e9a634095fdc1350289a09"
+      },
+      {
+        "path": "PIL/FtexImagePlugin.py",
+        "sha256": "0e8d7591b3a8b44352652b0f1e0d0aa49a6b21618a87345ef29450055e26ef7e"
+      },
+      {
+        "path": "PIL/GbrImagePlugin.py",
+        "sha256": "8de0ccf95823b05c8e8b04ecb84539938de70f61a85c30f58323af5710367981"
+      },
+      {
+        "path": "PIL/GdImageFile.py",
+        "sha256": "dd9031c22d100698bd9e9a0be41d86f0720eb512241c83c70ee6be3c77315c2c"
+      },
+      {
+        "path": "PIL/GifImagePlugin.py",
+        "sha256": "041d5e36d20d6312f93e0a1c37ede1b23b253a0d68b0931df8b68a708596068c"
+      },
+      {
+        "path": "PIL/GimpGradientFile.py",
+        "sha256": "1e40e531e47d151f2f894dbd73f5b77a70803a6833e6bcc614e82cc6ef0dfe2f"
+      },
+      {
+        "path": "PIL/GimpPaletteFile.py",
+        "sha256": "11ed314ce1879a6d15375338a7c175cd3b44292d6e5819987c4b1ca6392b01dd"
+      },
+      {
+        "path": "PIL/GribStubImagePlugin.py",
+        "sha256": "ab11a4fb573e6407003cd220b03728c181ff8e94ee35adaa3b0194b170953a4d"
+      },
+      {
+        "path": "PIL/Hdf5StubImagePlugin.py",
+        "sha256": "25535b5b9b989001957216e4483096ca67ac0b646e65457f586d79d001db49b9"
+      },
+      {
+        "path": "PIL/IcnsImagePlugin.py",
+        "sha256": "e6ca44bcfd36458185869db3941a79e96f64f79a16f2bbdd4612a92ed3bbe0bb"
+      },
+      {
+        "path": "PIL/IcoImagePlugin.py",
+        "sha256": "8e929e093d1f1c9925bdf0cf7bed986a94565ccf8bc14577315d4fb6284c973b"
+      },
+      {
+        "path": "PIL/ImImagePlugin.py",
+        "sha256": "87ae476922b90329669da7a8f754e3d57480d69e0beb24641fa56a18a40395a2"
+      },
+      {
+        "path": "PIL/Image.py",
+        "sha256": "6646cf8a0aa91c440293112934d0e0802cd90c207a07137281a1926c3465e23f"
+      },
+      {
+        "path": "PIL/ImageChops.py",
+        "sha256": "aa3f9d10bf3fa3323cbb36658e5553123da84dc7352821af075ba058c6f4ce72"
+      },
+      {
+        "path": "PIL/ImageCms.py",
+        "sha256": "7da688dee7037961d3c346ef55a8dfec3a6d787b2c9093e9e6d34a2553a1f702"
+      },
+      {
+        "path": "PIL/ImageColor.py",
+        "sha256": "96100944dee28c2b8b69ef70a26fe056e58550bb4f664d0d466e2382ed2b3a19"
+      },
+      {
+        "path": "PIL/ImageDraw.py",
+        "sha256": "01294915e47335edd158415c45c492d54bcef767b4dd51a21d576d9404461000"
+      },
+      {
+        "path": "PIL/ImageDraw2.py",
+        "sha256": "9ecda8290d6bd903d610a1cfab92d73b549665e8bb19e93cf226fdff76a79f56"
+      },
+      {
+        "path": "PIL/ImageEnhance.py",
+        "sha256": "9c6ec5314220bc03833fb234df6143d728431daf9b79e77ea0336850000d3e7b"
+      },
+      {
+        "path": "PIL/ImageFile.py",
+        "sha256": "3de270f19469348052ec2f4937fd6f4cdd487ee998c15590a13fbb2b2032399c"
+      },
+      {
+        "path": "PIL/ImageFilter.py",
+        "sha256": "36c87a7656c2324b6b675eb82b0718e85d0a983abf35d713b8c1913d2489e0af"
+      },
+      {
+        "path": "PIL/ImageFont.py",
+        "sha256": "0b8494851d5cd92126e88903fafdd505f163f4f454d72a1dacba0d141a4b123a"
+      },
+      {
+        "path": "PIL/ImageGrab.py",
+        "sha256": "086bfd888d5a4d3a64d4d9a21cea42ee1e408cb115cfbef0d79c03ddd2fbd70b"
+      },
+      {
+        "path": "PIL/ImageMath.py",
+        "sha256": "934bf61017576ce1f7f5ff914314a9951a831c3590b683a0f8e17354ea79ff4e"
+      },
+      {
+        "path": "PIL/ImageMode.py",
+        "sha256": "d6298e37f99ea7fdb5ed1996741d2bbc55c1c9b8c5e2e06da6aabaac90bd7049"
+      },
+      {
+        "path": "PIL/ImageMorph.py",
+        "sha256": "93b5d16d19caecb69e8124ba690c40e829e6ffcf8acee9bc09464469b00bbe7e"
+      },
+      {
+        "path": "PIL/ImageOps.py",
+        "sha256": "cafa9bfb486530860c624c9399889a581b2e34b78927eb479a2fe359dd8e5819"
+      },
+      {
+        "path": "PIL/ImagePalette.py",
+        "sha256": "45c408096fb30600b27d3b9b1de85f9d1d645907102188a79e930d88d5bb8814"
+      },
+      {
+        "path": "PIL/ImagePath.py",
+        "sha256": "6679c9baf40db5b2918429abeb54c4984875bd5579ffdd163043cbf0ea72e65f"
+      },
+      {
+        "path": "PIL/ImageQt.py",
+        "sha256": "6f270bf0f2411e2c5f4312b7e08009d93a50d4767e6e80f07f062f493bb34369"
+      },
+      {
+        "path": "PIL/ImageSequence.py",
+        "sha256": "fbe8d8911099d785df6f2c3ba7909ce60c814b0ca80e7ab26dae766ee9108f95"
+      },
+      {
+        "path": "PIL/ImageShow.py",
+        "sha256": "f2029eb1dbd9eba059ce3443b8b12b7568332aeab9e33b3ecc74c4fb703ea99e"
+      },
+      {
+        "path": "PIL/ImageStat.py",
+        "sha256": "cbafd84437cb1ce3717ff7c000bc83ef3f91dae63adbcd850ed1e2d2d288a4c4"
+      },
+      {
+        "path": "PIL/ImageText.py",
+        "sha256": "cbbdbc984427708ed8afe21c53141502b57dd6838eca813816d7f8faa594aa3b"
+      },
+      {
+        "path": "PIL/ImageTk.py",
+        "sha256": "576f31c02699504d32328522ecc1f39ae00fdff5694e59492d57c27c940e95c9"
+      },
+      {
+        "path": "PIL/ImageTransform.py",
+        "sha256": "8d69d1d3ea19c71365ca94bcaba4641391d35203c263abac3dfcbcf189c422fa"
+      },
+      {
+        "path": "PIL/ImageWin.py",
+        "sha256": "27fddec11b775f810e8c390093a916031f4a0a0766d037ecbb0d86b1baa8e530"
+      },
+      {
+        "path": "PIL/ImtImagePlugin.py",
+        "sha256": "43d604d4388ecd41dd06336d9575fee504bf1d5e0d12954f50c861da96159d2f"
+      },
+      {
+        "path": "PIL/IptcImagePlugin.py",
+        "sha256": "5a07318590623d9e2c26c1193960e56a2f5518e2f0f2767aa706c805d3505c43"
+      },
+      {
+        "path": "PIL/Jpeg2KImagePlugin.py",
+        "sha256": "2e1f0aab8c845a8110ae0a71fa70ab59bc4dece7fa63bf29765f105a5220091d"
+      },
+      {
+        "path": "PIL/JpegImagePlugin.py",
+        "sha256": "520455ec7590a7372ad0fe52d082f590adf598ef2ac3ffb3457d9c4a081769ad"
+      },
+      {
+        "path": "PIL/JpegPresets.py",
+        "sha256": "38bacfb90e0ca8ca81ecedcd00ced6feb2d200417cd0f45c468dc96e10b58a73"
+      },
+      {
+        "path": "PIL/McIdasImagePlugin.py",
+        "sha256": "77159cb1e3322e6aaa8ab6c9c8b2965f694a551c6bead3ef5362ff73d698a14c"
+      },
+      {
+        "path": "PIL/MicImagePlugin.py",
+        "sha256": "85490810328a3769d2185b43f6161cba8631b08002f1add5d6946f6cbcd9178c"
+      },
+      {
+        "path": "PIL/MpegImagePlugin.py",
+        "sha256": "f7525282c71c17714b05673bd4353a3f2330299064ae1f173b4bd3772d51b4a9"
+      },
+      {
+        "path": "PIL/MpoImagePlugin.py",
+        "sha256": "a77a2d046108a1adc47a4399d26cdb08f6808957f8ae5cbee56c046b2f0079bb"
+      },
+      {
+        "path": "PIL/MspImagePlugin.py",
+        "sha256": "a5c3b0cfad52469b0ff1756398871d329d9e147e4474ccd50a102a63dd9cb2b8"
+      },
+      {
+        "path": "PIL/PSDraw.py",
+        "sha256": "8303a61dfc2b1ce4a312385f267b877826400444ba31e7930db9c784404746f5"
+      },
+      {
+        "path": "PIL/PaletteFile.py",
+        "sha256": "6428748a8e9dedfa1a275f9c46baf20e19317aaa372b1dfba8db4e4f2ff4c66c"
+      },
+      {
+        "path": "PIL/PalmImagePlugin.py",
+        "sha256": "c1cf7ce4a8cc6318334f9dd0e4b8346e72f405f56787a727a60786394b208fe8"
+      },
+      {
+        "path": "PIL/PcdImagePlugin.py",
+        "sha256": "819b027170c8a845532b6cfe1962a9b53db9a455350143a0a6bdc9d3a7233c28"
+      },
+      {
+        "path": "PIL/PcfFontFile.py",
+        "sha256": "566c39c442879ed989e35c4b04b04b170868ccf8ece9b73a3e175c32b34a5c9f"
+      },
+      {
+        "path": "PIL/PcxImagePlugin.py",
+        "sha256": "de3b85748748698e4e728738e1de606268a45c9f7d39442f5b395a94ddff5136"
+      },
+      {
+        "path": "PIL/PdfImagePlugin.py",
+        "sha256": "62c0eb2e3f64fcb2caf0fccedc58fb44b0054c00b8923ef9a64b3bfc4e5d37a1"
+      },
+      {
+        "path": "PIL/PdfParser.py",
+        "sha256": "ea722a6d82bee2783fb8c8e73b83189ce4af553dbe0ac8e04138d85b77845a12"
+      },
+      {
+        "path": "PIL/PixarImagePlugin.py",
+        "sha256": "a78958489e99b851e177ae03b450e093509f549c25608105e463bdcf4c33df4b"
+      },
+      {
+        "path": "PIL/PngImagePlugin.py",
+        "sha256": "a2e0daf92e893125153d8a012d30b9a6259e82fe36841ecda6ff1d2a809539de"
+      },
+      {
+        "path": "PIL/PpmImagePlugin.py",
+        "sha256": "0e5d73b94cd0abf6e1d88f241a86453b358bace042dfa68ce35214925c2a7c87"
+      },
+      {
+        "path": "PIL/PsdImagePlugin.py",
+        "sha256": "308f00e2cfb351e59d96a64e34e4be5a0aaa641365c7b52d83dfede1239c162b"
+      },
+      {
+        "path": "PIL/QoiImagePlugin.py",
+        "sha256": "60fca52a0771bfbd3d5c3bf46e7e3c0db787f80006154e180f68ceb019711399"
+      },
+      {
+        "path": "PIL/SgiImagePlugin.py",
+        "sha256": "1acf6d419b289ac80db952c8bf01bc3c13b7bfa93e6db968aa1cb0c5e6fefe81"
+      },
+      {
+        "path": "PIL/SpiderImagePlugin.py",
+        "sha256": "7f8500ac64f2fbcf9cd884202262dfca77325cf3a354ed88bcdd7ffd9a033d6a"
+      },
+      {
+        "path": "PIL/SunImagePlugin.py",
+        "sha256": "cddde6e2afdf7fc37808eac728b4206924e8776dc135fca6f7ee3a841f7fb1ed"
+      },
+      {
+        "path": "PIL/TarIO.py",
+        "sha256": "6a28227e29b71a09b083299061f98bb9b031b830f26e4aef027ac000dbcf259d"
+      },
+      {
+        "path": "PIL/TgaImagePlugin.py",
+        "sha256": "57fc21d319c1f23a5e36e2be04d049849b8cf9890b3f956dcd59acdf91a58235"
+      },
+      {
+        "path": "PIL/TiffImagePlugin.py",
+        "sha256": "760a92047f0ad1037e0c85b242b4486bdc1c46304615d748686177c3541826f7"
+      },
+      {
+        "path": "PIL/TiffTags.py",
+        "sha256": "b0fff0431110dae372f9960305f689997dc60e50c8bae5dfb1fc236f0585a202"
+      },
+      {
+        "path": "PIL/WalImageFile.py",
+        "sha256": "647699a10bc2cb53f1c39ec2bce2a2706591afe08081b6000417be880ddbaab1"
+      },
+      {
+        "path": "PIL/WebPImagePlugin.py",
+        "sha256": "7dcc4c8cbb725266615082da2f060be254db4ff81527b01c05e29746b3ea4d72"
+      },
+      {
+        "path": "PIL/WmfImagePlugin.py",
+        "sha256": "39f197555b7be30242332561afff5f9aecd9b8d67dd61247ba4d9bb07d2c692a"
+      },
+      {
+        "path": "PIL/XVThumbImagePlugin.py",
+        "sha256": "aee34d7d9b0b869d2222b841026937876e78fd710aa4e39022aba9d2abd473b8"
+      },
+      {
+        "path": "PIL/XbmImagePlugin.py",
+        "sha256": "7c136acba923d8a8a193e3b7d8626e0bc1d23d576a651edc6ebe8e39105038d6"
+      },
+      {
+        "path": "PIL/XpmImagePlugin.py",
+        "sha256": "1ae86981783d2a8c6234fe1aca13346129846b127c7099e59e5ed2b4caeebf40"
+      },
+      {
+        "path": "PIL/__init__.py",
+        "sha256": "3fffff8502f4b59ca61d39cce713d55ffef046954262fce1abac3e97f3803734"
+      },
+      {
+        "path": "PIL/__main__.py",
+        "sha256": "5fc788a469661df9e9ef36b3a7999d6afdb6f08b5c7f696488c3f4b4b53a5fd7"
+      },
+      {
+        "path": "PIL/_avif.cp312-win_amd64.pyd",
+        "sha256": "3c31d65c8b3b4c91ac2838d5c843a6b2479d775b6904fe654d60b56d41772411"
+      },
+      {
+        "path": "PIL/_avif.pyi",
+        "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+      },
+      {
+        "path": "PIL/_binary.py",
+        "sha256": "b95d3f4e5dde3d80029f4b27aa5b93139803ab2487989971054db7543d710e56"
+      },
+      {
+        "path": "PIL/_deprecate.py",
+        "sha256": "dcede15593dee08f34af4e5cc29f286959faca1280e6dbbfea6901698924a680"
+      },
+      {
+        "path": "PIL/_imaging.cp312-win_amd64.pyd",
+        "sha256": "7140f56d38dd6cd51512f8122386bcb914c5df2a82eb5f719c973527d9213cee"
+      },
+      {
+        "path": "PIL/_imaging.pyi",
+        "sha256": "8d2446dead5dc2204ca8ec0884bb5305edcb30ac2c8b76244dc0dfb0a577d84d"
+      },
+      {
+        "path": "PIL/_imagingcms.cp312-win_amd64.pyd",
+        "sha256": "2640857cace64d69735bdcaa3987e9ad70f85168abc1a8662079c77ac44b5301"
+      },
+      {
+        "path": "PIL/_imagingcms.pyi",
+        "sha256": "e7f48329eecac13f5a6f911e1bec27e85e6cbff7ecd28db5db1a0f066dc7f88a"
+      },
+      {
+        "path": "PIL/_imagingft.cp312-win_amd64.pyd",
+        "sha256": "985228f6086171978abb5d04f2f625c489fdc9d7f0a92f2077a621ff184a599e"
+      },
+      {
+        "path": "PIL/_imagingft.pyi",
+        "sha256": "535ae9c2a417d6150bbd3028f1f634fc8ad79e0f953ee09755a581523da9d73d"
+      },
+      {
+        "path": "PIL/_imagingmath.cp312-win_amd64.pyd",
+        "sha256": "01c6f9de6f0d6ed46d1df1d4a9cdf47e399306870453f26a5326368f7db0b3ad"
+      },
+      {
+        "path": "PIL/_imagingmath.pyi",
+        "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+      },
+      {
+        "path": "PIL/_imagingmorph.cp312-win_amd64.pyd",
+        "sha256": "e74547cf128ee13d81d7c4ef6d5be079f230062b5a8e9ec648afdc9ce228af39"
+      },
+      {
+        "path": "PIL/_imagingmorph.pyi",
+        "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+      },
+      {
+        "path": "PIL/_imagingtk.cp312-win_amd64.pyd",
+        "sha256": "e1c87f73e96d2269395624d03b3808300f4b0f795f5fad1ecc3d1492e5dcc7c2"
+      },
+      {
+        "path": "PIL/_imagingtk.pyi",
+        "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+      },
+      {
+        "path": "PIL/_tkinter_finder.py",
+        "sha256": "1f5530ddd57b8161c88ffa2c527245c56875691b10d8c74aa4d3f7bd0c10716d"
+      },
+      {
+        "path": "PIL/_typing.py",
+        "sha256": "b2658d157a9fced3fe7deb919155779a9dfe96b6242951db1d7f39a399f555ea"
+      },
+      {
+        "path": "PIL/_util.py",
+        "sha256": "78ff087e658999b13f3ea6d425be2a4ea18d2e2e334f44d369daebaa6ca483b6"
+      },
+      {
+        "path": "PIL/_version.py",
+        "sha256": "ef8061e8a3ed8b658ee877f5693d4d2f6fae25b4a44a4e83c654cd528b55e68c"
+      },
+      {
+        "path": "PIL/_webp.cp312-win_amd64.pyd",
+        "sha256": "bb9c64d38a6e4857bd3358e14dbe6cf3a4593b1efcd1185fdba1ef8931550896"
+      },
+      {
+        "path": "PIL/_webp.pyi",
+        "sha256": "cc3f2f0283c2f1a1085637dc90bb45b24456e6c6a255e977fac254036a476867"
+      },
+      {
+        "path": "PIL/features.py",
+        "sha256": "377f0ed5a0d19df432fc38dc04160c8565863c48dfef72f676b269d44563d454"
+      },
+      {
+        "path": "PIL/py.typed",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "PIL/report.py",
+        "sha256": "ea6ecd3afd5adb8e7bed9889a315fcf62a7925e3a07f63b517de5febed4ae5a3"
+      },
+      {
+        "path": "pillow-13.0.0.dist-info/METADATA",
+        "sha256": "140f39cb31ec9b46109828a6286f034a4848621263d6aab38d2f142083dd06c5"
+      },
+      {
+        "path": "pillow-13.0.0.dist-info/WHEEL",
+        "sha256": "547199cfb31450578b25778938b82f94e190e69e750e6c850e3b6d657fa1a30f"
+      },
+      {
+        "path": "pillow-13.0.0.dist-info/licenses/LICENSE",
+        "sha256": "988ffe8ab3480b0f4e9a0ab2702bffd73d9fb6b47198043fb3ba101a62fac236"
+      },
+      {
+        "path": "pillow-13.0.0.dist-info/sboms/pillow-13.0.0.cdx.json",
+        "sha256": "fe1ca6e3a4f73e7018a3805a75a19377453f342d203712f37387ad6ee853fd44"
+      },
+      {
+        "path": "pillow-13.0.0.dist-info/top_level.txt",
+        "sha256": "ae266aae4fa1c99aa1e5fd59d19c228b774a7f112c07286ef5c53d20e0c5f8d6"
+      }
+    ]
+  }
+]

@@ -1,0 +1,110 @@
+﻿{
+    "artifact_host":  "DESKTOP-1PEVDUF",
+    "artifact_project":  "temu自店铺ERP系统",
+    "requirement_id":  "pg-foundation-20261115",
+    "attempt_id":  "attempt-04",
+    "policy":  "Only listed exact files may be mirrored; no source patches, source files, databases or runtime directories",
+    "algorithm":  "SHA256",
+    "files":  [
+                  {
+                      "path":  "logs/typecheck-repair-round2-final.txt",
+                      "sha256":  "cfbcdbb6d6b10038f7d0ef22e3b2344e597b9296624773286542f4a94516a27c"
+                  },
+                  {
+                      "path":  "logs/typecheck-repair-round2.exit.txt",
+                      "sha256":  "69045f283dd1cd2dbb5c19bddc3660e6c029add2ad239bce59b9fc570f47e837"
+                  },
+                  {
+                      "path":  "logs/typecheck-repair-round2.txt",
+                      "sha256":  "cfbcdbb6d6b10038f7d0ef22e3b2344e597b9296624773286542f4a94516a27c"
+                  },
+                  {
+                      "path":  "logs/stop-repair-round2.exit.txt",
+                      "sha256":  "69045f283dd1cd2dbb5c19bddc3660e6c029add2ad239bce59b9fc570f47e837"
+                  },
+                  {
+                      "path":  "logs/stop-repair-round2.txt",
+                      "sha256":  "596642249f018a30d4a2fdc1436c0cb8e854c7ab4b18741bf9125fc4c6699060"
+                  },
+                  {
+                      "path":  "logs/typecheck-repair-round2-final.exit.txt",
+                      "sha256":  "69045f283dd1cd2dbb5c19bddc3660e6c029add2ad239bce59b9fc570f47e837"
+                  },
+                  {
+                      "path":  "evidence/implementation-manifest-attempt-03-current-snapshot.json",
+                      "sha256":  "ebab3b5e7d28a02b294440e57fb9d9367930e46bb5e9e960d5f01433018de7ee"
+                  },
+                  {
+                      "path":  "reports/review-round2.md",
+                      "sha256":  "804b08ff37a366ff1c77230ba92a7d860c7bf62d4d1bea1379b0c8c6bbca3b56"
+                  },
+                  {
+                      "path":  "evidence/review-round2.json",
+                      "sha256":  "de3487c0142c369d53fcb795e42fef35f71dd43d0349b65ba9c7fc6ff975cd12"
+                  },
+                  {
+                      "path":  "reports/repair-round2-report.md",
+                      "sha256":  "06baf4dd9a4250eef8b5f6226d8e94a4181e54370566f88cd6d2dcedf55bd921"
+                  },
+                  {
+                      "path":  "reports/test-repair-round2.md",
+                      "sha256":  "ed3824cf5a4253495a51dfdad1f384de65cd6f342504fe1d2942ae983e02c299"
+                  },
+                  {
+                      "path":  "scripts/hash-repair-round2.mjs",
+                      "sha256":  "d87d10779a9b48a724e43869893520caf3387a3febe84282cb0fc5cff29cf9aa"
+                  },
+                  {
+                      "path":  "logs/start-repair-round2.txt",
+                      "sha256":  "cf6a8ff79e12dd4ac943470e60251f9c791a564d235446a206427cf04d7757fd"
+                  },
+                  {
+                      "path":  "evidence/migrations-repair-round2.txt",
+                      "sha256":  "85b8fa969e348bf3d9677a4a27528eb33e759d12f77b8d29bfe0a339bee24d62"
+                  },
+                  {
+                      "path":  "evidence/service-repair-round2.txt",
+                      "sha256":  "d2406300a78d796b41606d3315549969875ccdffe662ce03fbf6c46e0d948d79"
+                  },
+                  {
+                      "path":  "logs/initdb-repair-round2.txt",
+                      "sha256":  "c443c65fbede85e48a4e63fca9dab8cceb9b077ca53fb7eb1061bab17095a7ca"
+                  },
+                  {
+                      "path":  "status-repair-round2.json",
+                      "sha256":  "c3dd7fad941a791d45040c995794294e9bb9d63b0e840fccb8036f47369b4e4c"
+                  },
+                  {
+                      "path":  "evidence/git-status-repair-round2.txt",
+                      "sha256":  "7c648f5b5b4a0c920c8cebc7da9b330db3b63780133b09c929ee528b93911ba2"
+                  },
+                  {
+                      "path":  "evidence/implementation-manifest-repair-round2.json",
+                      "sha256":  "765cd6db86d442401b642d58e0827acfdbba1fa1ed4ba055e2d7841e6e8550de"
+                  },
+                  {
+                      "path":  "logs/pg-repair-round2.exit.txt",
+                      "sha256":  "f0eb449a1b79d0ac7f844502a5f193cff70729297d39d9d4fdf1ad4ae4d0d736"
+                  },
+                  {
+                      "path":  "logs/pg-repair-round2.txt",
+                      "sha256":  "5fc7e2de69d6c18fd2c9539b10b8d5ada35ff08db027259b3f6ee7ba6c864bc5"
+                  },
+                  {
+                      "path":  "logs/postgres-repair-round2.log",
+                      "sha256":  "a154c1ac9b85276c93482f07e868dc9fcfc9f825794c16b8b9c3845c1c612257"
+                  },
+                  {
+                      "path":  "logs/instance-repair-round2.txt",
+                      "sha256":  "90cd6f2224032f1d2487ec4af9dc3026b39a5a2bf5d6ad1869ebfefbf079d532"
+                  },
+                  {
+                      "path":  "logs/pg-repair-round2-final.exit.txt",
+                      "sha256":  "69045f283dd1cd2dbb5c19bddc3660e6c029add2ad239bce59b9fc570f47e837"
+                  },
+                  {
+                      "path":  "logs/pg-repair-round2-final.txt",
+                      "sha256":  "35dd431585eb3798a6569ad9af2918b1407e1ed1fc6abce26d384e98fbd721d3"
+                  }
+              ]
+}

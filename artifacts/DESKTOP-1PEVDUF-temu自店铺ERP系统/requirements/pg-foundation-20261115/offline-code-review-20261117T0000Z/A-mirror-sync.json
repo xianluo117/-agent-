@@ -1,0 +1,26 @@
+{
+  "task": "pg-offline-code-review-20261117",
+  "attempt": "attempt-01",
+  "session_id": "session-b2f69c20-ee2f-4ec5-b1b3-df390a264182",
+  "reviewed_commit": "dd1ca17d55643718161143865fdda061a3645a30",
+  "source_host": "DESKTOP-1PEVDUF",
+  "files": [
+    {
+      "source_path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\offline-code-review-20261117T0000Z\\report.md",
+      "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\offline-code-review-20261117T0000Z\\report.md",
+      "source_sha256": "65DA5CB19FA25DF14998B679147E73E1CC017A496B292E57C6BC357327E97102",
+      "target_sha256": "65DA5CB19FA25DF14998B679147E73E1CC017A496B292E57C6BC357327E97102",
+      "bytes": 4460
+    },
+    {
+      "source_path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\offline-code-review-20261117T0000Z\\manifest.json",
+      "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\offline-code-review-20261117T0000Z\\manifest.json",
+      "source_sha256": "EC284772E6F8CA3AE22FC9822B470EA7C0ABF01B0A29A7B9CD3270148CFF42DA",
+      "target_sha256": "EC284772E6F8CA3AE22FC9822B470EA7C0ABF01B0A29A7B9CD3270148CFF42DA",
+      "bytes": 1453
+    }
+  ],
+  "sync_status": "verified",
+  "excluded": ["database", "D:\\TemuData", "C:", "env", "credentials", "source_code"],
+  "synced_at": "2026-11-17T00:25:00+08:00"
+}

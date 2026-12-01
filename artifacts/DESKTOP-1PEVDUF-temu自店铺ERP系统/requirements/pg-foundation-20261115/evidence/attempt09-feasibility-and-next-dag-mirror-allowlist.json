@@ -1,0 +1,16 @@
+{
+  "status": "NOT_RUNTIME_ACCEPTED",
+  "policy": "Exact sanitized report/evidence metadata only; no source contents, patch, raw, database, credentials or profile configuration; no transfer performed",
+  "files": [
+    {
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\attempt09-feasibility-and-next-dag.md",
+      "sha256": "c2d57033ec1d1e2c4a1dadd40ee284ec52387d79d73c7d41c6edbc5898696858",
+      "bytes": 7382
+    },
+    {
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt09-feasibility-and-next-dag.json",
+      "sha256": "456b6ac5237ad0ae0ca78b53cf7cc87c434c2c83d32b3263da9e290c0432fc12",
+      "bytes": 15909
+    }
+  ]
+}

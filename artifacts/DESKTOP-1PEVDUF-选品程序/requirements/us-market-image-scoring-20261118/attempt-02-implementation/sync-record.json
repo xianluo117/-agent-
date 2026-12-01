@@ -1,0 +1,75 @@
+{
+    "files":  [
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\us-market-image-scoring-20261118\\attempt-02-implementation\\PLAN.md",
+                      "target_sha256":  "98c8d7aa171ff9a083905f9e7598dd0cba10dbe61e5ed20057004e05f4daf576",
+                      "task_id":  "catalog-us-market-scoring-plan",
+                      "source_sha256":  "98c8d7aa171ff9a083905f9e7598dd0cba10dbe61e5ed20057004e05f4daf576",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-02-implementation",
+                      "source_path":  "D:/Code/xuanping/artifacts/us-market-image-scoring-20261118/attempt-02-implementation/PLAN.md",
+                      "synced_at":  "2026-11-18T10:39:15.3031976+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\us-market-image-scoring-20261118\\attempt-02-implementation\\REPORT.md",
+                      "target_sha256":  "b539b2ebcad93f9c0491410a09a94917ae17fafa827fba3586041a3b4c45ad99",
+                      "task_id":  "catalog-us-market-scoring-plan",
+                      "source_sha256":  "b539b2ebcad93f9c0491410a09a94917ae17fafa827fba3586041a3b4c45ad99",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-02-implementation",
+                      "source_path":  "D:/Code/xuanping/artifacts/us-market-image-scoring-20261118/attempt-02-implementation/REPORT.md",
+                      "synced_at":  "2026-11-18T10:39:15.8374772+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\us-market-image-scoring-20261118\\attempt-02-implementation\\TESTS.md",
+                      "target_sha256":  "3068e377e7afa51bddba5a58da9cb56be56d0504ef56b5720ffad608ba6b97e0",
+                      "task_id":  "catalog-us-market-scoring-plan",
+                      "source_sha256":  "3068e377e7afa51bddba5a58da9cb56be56d0504ef56b5720ffad608ba6b97e0",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-02-implementation",
+                      "source_path":  "D:/Code/xuanping/artifacts/us-market-image-scoring-20261118/attempt-02-implementation/TESTS.md",
+                      "synced_at":  "2026-11-18T10:39:16.3654430+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\us-market-image-scoring-20261118\\attempt-02-implementation\\REVIEW.md",
+                      "target_sha256":  "0452382b90bc511bf211ebaa3415b060aac36dfa49a06730d75d3d45696d3354",
+                      "task_id":  "catalog-us-market-scoring-plan",
+                      "source_sha256":  "0452382b90bc511bf211ebaa3415b060aac36dfa49a06730d75d3d45696d3354",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-02-implementation",
+                      "source_path":  "D:/Code/xuanping/artifacts/us-market-image-scoring-20261118/attempt-02-implementation/REVIEW.md",
+                      "synced_at":  "2026-11-18T10:39:16.8760322+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\us-market-image-scoring-20261118\\attempt-02-implementation\\STARTUP.md",
+                      "target_sha256":  "21de40955cde7de58451c4d48f5e8e75ea7361386c31fd89373b1847aa50f6ba",
+                      "task_id":  "catalog-us-market-scoring-plan",
+                      "source_sha256":  "21de40955cde7de58451c4d48f5e8e75ea7361386c31fd89373b1847aa50f6ba",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-02-implementation",
+                      "source_path":  "D:/Code/xuanping/artifacts/us-market-image-scoring-20261118/attempt-02-implementation/STARTUP.md",
+                      "synced_at":  "2026-11-18T10:39:17.3716052+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\us-market-image-scoring-20261118\\attempt-02-implementation\\commands.log",
+                      "target_sha256":  "470b708884b669806051e01d492e97ac526d060a4ec1952e0690ae22fe81b7d4",
+                      "task_id":  "catalog-us-market-scoring-plan",
+                      "source_sha256":  "470b708884b669806051e01d492e97ac526d060a4ec1952e0690ae22fe81b7d4",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-02-implementation",
+                      "source_path":  "D:/Code/xuanping/artifacts/us-market-image-scoring-20261118/attempt-02-implementation/commands.log",
+                      "synced_at":  "2026-11-18T10:39:17.8836471+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\us-market-image-scoring-20261118\\attempt-02-implementation\\SOURCE-HASHES.json",
+                      "target_sha256":  "b174784b04896de54f12160500526c261228651c8ce72b42b249a3f5cb7b1b30",
+                      "task_id":  "catalog-us-market-scoring-plan",
+                      "source_sha256":  "b174784b04896de54f12160500526c261228651c8ce72b42b249a3f5cb7b1b30",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-02-implementation",
+                      "source_path":  "D:/Code/xuanping/artifacts/us-market-image-scoring-20261118/attempt-02-implementation/SOURCE-HASHES.json",
+                      "synced_at":  "2026-11-18T10:39:18.3951404+08:00"
+                  }
+              ],
+    "verified":  7
+}

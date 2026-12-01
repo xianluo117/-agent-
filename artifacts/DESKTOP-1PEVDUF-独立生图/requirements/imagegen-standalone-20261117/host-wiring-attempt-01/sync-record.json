@@ -1,0 +1,68 @@
+﻿[
+    {
+        "reviewed_commit":  "uncommitted; SOURCE-HASHES.json 005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344",
+        "source_sha256":  "4236852067dc9cc4a01243b3d0d68d785207637df272bf1a7402ddaa382588e8",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "4236852067dc9cc4a01243b3d0d68d785207637df272bf1a7402ddaa382588e8",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\REPORT.md",
+        "task_id":  "imagegen-host-wiring-20261117",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\host-wiring-attempt-01\\REPORT.md",
+        "synced_at":  "2026-11-17T16:52:09.7969960+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted; SOURCE-HASHES.json 005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344",
+        "source_sha256":  "e8575281c93c97deb611faade81f12bd8816b723aca6644729324fe35bd53d4e",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "e8575281c93c97deb611faade81f12bd8816b723aca6644729324fe35bd53d4e",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\USAGE.md",
+        "task_id":  "imagegen-host-wiring-20261117",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\host-wiring-attempt-01\\USAGE.md",
+        "synced_at":  "2026-11-17T16:52:10.5042840+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted; SOURCE-HASHES.json 005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344",
+        "source_sha256":  "2a13aab485fcf83472146adc2ae57c89f5ac4032f07336a7bf114d2c673a280d",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "2a13aab485fcf83472146adc2ae57c89f5ac4032f07336a7bf114d2c673a280d",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\REVIEW.md",
+        "task_id":  "imagegen-host-wiring-20261117",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\host-wiring-attempt-01\\REVIEW.md",
+        "synced_at":  "2026-11-17T16:52:11.1763415+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted; SOURCE-HASHES.json 005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344",
+        "source_sha256":  "a6477cfe21336570a2dd6c001a38c65b57440ef77319f7e8b09d9ef654c9156e",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "a6477cfe21336570a2dd6c001a38c65b57440ef77319f7e8b09d9ef654c9156e",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\targeted-tests.log",
+        "task_id":  "imagegen-host-wiring-20261117",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\host-wiring-attempt-01\\targeted-tests.log",
+        "synced_at":  "2026-11-17T16:52:11.8346460+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted; SOURCE-HASHES.json 005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344",
+        "source_sha256":  "776ba4f9da69daaa84e44b556881126785961658682268f74b0893d5ae02139a",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "776ba4f9da69daaa84e44b556881126785961658682268f74b0893d5ae02139a",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\full-tests.log",
+        "task_id":  "imagegen-host-wiring-20261117",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\host-wiring-attempt-01\\full-tests.log",
+        "synced_at":  "2026-11-17T16:52:12.4224609+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted; SOURCE-HASHES.json 005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344",
+        "source_sha256":  "005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\SOURCE-HASHES.json",
+        "task_id":  "imagegen-host-wiring-20261117",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\host-wiring-attempt-01\\SOURCE-HASHES.json",
+        "synced_at":  "2026-11-17T16:52:12.9869521+08:00",
+        "verified":  true
+    }
+]

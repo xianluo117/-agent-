@@ -1,0 +1,35 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt21-mail-parent-candidate",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "base":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "fullDiff":  "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "original50Verified":  50,
+    "original50":  "UNCHANGED_HASH_BYTES",
+    "priorFilesVerified":  81,
+    "priorArtifacts":  "UNCHANGED_HASH_BYTES_INCLUDING_BASELINED_REVIEWS",
+    "productionDelta":  "mail_snapshot ONLY AST_VERIFIED",
+    "syntax":  "AST_PASS",
+    "mockTests":  {
+                      "oldMail":  18,
+                      "candidateMail":  26,
+                      "result":  "ALL_PASS_NO_REAL_OS_ACCOUNT_ACTIONS",
+                      "copiedIntegration":  5,
+                      "candidateStatic":  14,
+                      "oldStatic":  14
+                  },
+    "fourStates":  {
+                       "C":  "NO_CONNECTION_NO_EXECUTION_AUTHORIZATION",
+                       "business":  "NOT_VALIDATED_NOT_ACCEPTED",
+                       "candidate":  "PENDING_C41_REVIEW_ROOT_READ",
+                       "B":  "USER_REPORTED_LOADED_AGENT_BLOCKED_NO_RETRY"
+                   },
+    "CConnections":  0,
+    "privateAccess":  false,
+    "research":  0,
+    "agentRetries":  0,
+    "aclMutations":  0,
+    "mirrorTransfers":  0,
+    "backgroundJobs":  0,
+    "selfApproved":  false
+}

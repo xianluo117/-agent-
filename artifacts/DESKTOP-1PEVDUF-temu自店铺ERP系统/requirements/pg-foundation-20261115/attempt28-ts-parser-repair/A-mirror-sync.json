@@ -1,0 +1,145 @@
+﻿{
+    "files":  [
+                  {
+                      "path":  "REPORT.md",
+                      "sha256":  "4c215ddcf9141ba8f8f00c5c7c8a0329785dcc68bfd6ad2936f8e3d705e646c3",
+                      "bytes":  5533,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "scripts/parse-config.mjs",
+                      "sha256":  "3ab394ccffdbb141c45159c7722cfcee8b966fc14c90e907a59b69f82a6dafba",
+                      "bytes":  5308,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "tests/ts-parser.test.mjs",
+                      "sha256":  "01c822ab174891c6bf3d3a643e6b197071d5d86f071316b0543ffab5ec2ef584",
+                      "bytes":  2056,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "fixtures/valid-config.ts",
+                      "sha256":  "1f0bd6f725de70b250d57f91ed9ef2d4fef3ca31f9d28f3e6c0001961342a578",
+                      "bytes":  810,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "fixtures/rejections.ts",
+                      "sha256":  "11ac6c6c2613be37c0ee80bceda50fac5edb2642ef5780a1a37277069d7c5f2f",
+                      "bytes":  532,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "fixtures/parse-error.ts",
+                      "sha256":  "5a1942959a68121563df3e98905f44d5692eb6355f2a44e782df3b79dc6ff65b",
+                      "bytes":  66,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/preservation-before.json",
+                      "sha256":  "e9f39ad1a791c2f41f876a70f5254fe06a1f65cec915cf6f6d3de6483c7d9b1b",
+                      "bytes":  57884,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/session.json",
+                      "sha256":  "30db8e72659170d482847d83c582ecf54e8f97ae511a04c69955b65cdee87d56",
+                      "bytes":  275,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/status.json",
+                      "sha256":  "935c6fbf06e0e610d4f10e370185ddc8f8d835bf5e65d45f9d6e230da55e8a3b",
+                      "bytes":  1035,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/test-final.txt",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "bytes":  0,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/test-final.stderr.txt",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "bytes":  0,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/test-run02.stdout.txt",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "bytes":  0,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/test-run02.stderr.txt",
+                      "sha256":  "dac2afe3426d87e631b4f252acc9b55b542aa4bbbf34b6f628d2687664ad5383",
+                      "bytes":  2270,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/cli-run02.json",
+                      "sha256":  "f880d480268c675b0eed93a51c7757973873fa5f69ee8155bc2913ef8dff2e58",
+                      "bytes":  1362,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/cli-run02.stderr.txt",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "bytes":  0,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/exits-run02.json",
+                      "sha256":  "626ae8d4a05acdf05a2829bcd16f299eb02e02641a42f292ce17148c46c8924b",
+                      "bytes":  72,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/test-run03.stdout.txt",
+                      "sha256":  "7840c371308d8b19f827588e0487cc77ec47a10900a6c7d6a4740206f7e59372",
+                      "bytes":  262,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/test-run03.stderr.txt",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "bytes":  0,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/cli-run03.json",
+                      "sha256":  "f880d480268c675b0eed93a51c7757973873fa5f69ee8155bc2913ef8dff2e58",
+                      "bytes":  1362,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/cli-run03.stderr.txt",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "bytes":  0,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/node-syntax-run03.txt",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "bytes":  0,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/node-syntax-run03.stderr.txt",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "bytes":  0,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "evidence/exits-run03.json",
+                      "sha256":  "6c57b56b3c418f21b4f607e738a0a6b3909894b868e992bd7d1843fbf3a40798",
+                      "bytes":  72,
+                      "verified":  true
+                  }
+              ],
+    "verifiedCount":  23,
+    "manifestSha256":  "95deb7d4c816058b23053f7bbaa7c41d709f2b76163d204aa4e8ed6b3b61a755",
+    "review":  "PENDING_NOT_ACCEPTED"
+}

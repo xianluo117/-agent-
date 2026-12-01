@@ -1,0 +1,6 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B -X utf8 -m imagegen_service --state D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\private-imagegen-state submit D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\conflicting-request
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T06:22:00.084016+00:00
+{"error": "ValueError", "detail": "REQUEST_DIGEST_CONFLICT"}
+
+EXIT: 2

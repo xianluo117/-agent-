@@ -1,0 +1,34 @@
+﻿{
+    "requirement":  "deployer-readme-cleanup-20261117",
+    "task":  "imagegen-deployer-doc",
+    "attempt":  "attempt-01",
+    "model":  "newapi-claude/公司-claude-opus-5-5",
+    "generated_at":  "2026-11-17T22:41:02.1108118+08:00",
+    "whitelist_only":  true,
+    "files":  [
+                  {
+                      "name":  "PLAN.md",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-readme-cleanup-20261117\\attempt-01\\PLAN.md",
+                      "sha256":  "90ceaf35f19987fa8b188dfc4e4820264ba8e38735616b87cb69149451bd17fc",
+                      "bytes":  3283
+                  },
+                  {
+                      "name":  "REPORT.md",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-readme-cleanup-20261117\\attempt-01\\REPORT.md",
+                      "sha256":  "d5e5cb87c8904825ff897277053ab5c03f3b9f3e8bae0b9482a9f2fad37a68cc",
+                      "bytes":  8149
+                  },
+                  {
+                      "name":  "CHECKS.md",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-readme-cleanup-20261117\\attempt-01\\CHECKS.md",
+                      "sha256":  "f22e9f19060ef328b36d1573fa3781dc3221372475e35f650a278b2609554fc4",
+                      "bytes":  3874
+                  },
+                  {
+                      "name":  "commands.log",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-readme-cleanup-20261117\\attempt-01\\commands.log",
+                      "sha256":  "4de5e2bc66a12ec700bc0ae3b6d456daf868f85722fb77b6a9a34a3b18f1a6d3",
+                      "bytes":  5353
+                  }
+              ]
+}

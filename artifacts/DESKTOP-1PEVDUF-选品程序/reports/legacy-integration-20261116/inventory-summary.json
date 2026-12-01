@@ -1,0 +1,20 @@
+{
+  "git_states": {
+    "tracked": 54,
+    "untracked": 775,
+    "ignored": 3908
+  },
+  "scope_status": {
+    "exclude": 4364,
+    "include": 104,
+    "evidence-only": 269
+  },
+  "hash_status": {
+    "not-read:sensitive-or-private-runtime": 140,
+    "sha256": 4422,
+    "deferred:dynamic-evidence; see artifact-manifest.json": 175
+  },
+  "notes": [
+    "Counts are the inventory timestamp snapshot; later evidence files use artifact-manifest.json."
+  ]
+}

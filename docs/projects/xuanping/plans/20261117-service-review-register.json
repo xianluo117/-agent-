@@ -1,0 +1,53 @@
+﻿[
+    {
+        "range":  "A62:U63",
+        "cells":  [
+                      [
+                          "2026-11-17 18:21",
+                          "B-PC",
+                          "选品程序",
+                          "D:\\Code\\xuanping",
+                          "服务PG/并发独立专项审查",
+                          "新建",
+                          "待启动",
+                          "",
+                          "",
+                          "",
+                          "只读源码；仅独立审查报告目录可写",
+                          "catalog-service-review-20261117",
+                          "attempt-01",
+                          "new",
+                          "0",
+                          "专项预审；最终冻结后统一复验",
+                          "未启动Harness",
+                          "main",
+                          "B-PC|DESKTOP-1PEVDUF|选品程序|D:\\Code\\xuanping|service-pg-20261117|main|independent-review",
+                          "待回收",
+                          ""
+                      ],
+                      [
+                          "2026-11-17 18:21",
+                          "B-PC",
+                          "独立生图",
+                          "D:\\Code\\imagegen-standalone",
+                          "服务PG/并发独立专项审查",
+                          "新建",
+                          "待启动",
+                          "",
+                          "",
+                          "",
+                          "只读源码；仅独立审查报告目录可写",
+                          "imagegen-service-review-20261117",
+                          "attempt-01",
+                          "new",
+                          "0",
+                          "专项预审；最终冻结后统一复验",
+                          "未启动Harness",
+                          "main",
+                          "B-PC|DESKTOP-1PEVDUF|独立生图|D:\\Code\\imagegen-standalone|service-pg-20261117|main|independent-review",
+                          "待回收",
+                          ""
+                      ]
+                  ]
+    }
+]

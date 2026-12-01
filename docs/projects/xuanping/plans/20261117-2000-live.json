@@ -1,0 +1,30 @@
+﻿[
+    {
+        "range":  "G60:H61",
+        "cells":  [
+                      [
+                          "执行中：现场规划",
+                          "session-91ed58f2-902b-4149-b35b-d6188af87d74"
+                      ],
+                      [
+                          "执行中：现场规划",
+                          "session-44cb4e06-8d6c-42f7-ad66-a4442b5dff97"
+                      ]
+                  ]
+    },
+    {
+        "range":  "O60:Q61",
+        "cells":  [
+                      [
+                          "1",
+                          "核权威catalog/现栈/PG与接收合同",
+                          "SSH成功；Harness运行；业务未验收"
+                      ],
+                      [
+                          "1",
+                          "核PG/异步API/多worker技术方案",
+                          "SSH成功；Harness运行；5/24未验收"
+                      ]
+                  ]
+    }
+]

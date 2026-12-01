@@ -1,0 +1,33 @@
+﻿[
+    {
+        "range":  "G76",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "规划交付已验收；待模型与规则决策，功能未实现"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "O76:R76",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "turn1 completed"
+                          },
+                          {
+                              "value":  "A已同步PLAN/REPORT/commands三项3/3 SHA256一致并回读；推荐多选单品调用与固定维度；初筛/类目入口需确认"
+                          },
+                          {
+                              "value":  "SSH exit0/Agent规划completed；未运行测试或真实联调，未启动业务实施"
+                          },
+                          {
+                              "value":  "main基线6c1d349a6bb2eed50127f5ff3e360db007ad6c8e；原dirty保留，仅新增规划报告"
+                          }
+                      ]
+                  ]
+    }
+]

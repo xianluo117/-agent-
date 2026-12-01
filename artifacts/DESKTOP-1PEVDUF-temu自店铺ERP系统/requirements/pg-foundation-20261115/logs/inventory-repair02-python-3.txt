@@ -1,0 +1,22 @@
+test_blob_alias_rejected (__main__.Acceptance.test_blob_alias_rejected) ... ok
+test_crc (__main__.Acceptance.test_crc) ... ok
+test_deadline (__main__.Acceptance.test_deadline) ... ok
+test_limit_before_read (__main__.Acceptance.test_limit_before_read) ... ok
+test_missing_iend (__main__.Acceptance.test_missing_iend) ... ok
+test_missing_source (__main__.Acceptance.test_missing_source) ... ok
+test_readonly_exact (__main__.Acceptance.test_readonly_exact) ... ok
+test_real_variants (__main__.Acceptance.test_real_variants) ... ok
+test_resource_matrix (__main__.Acceptance.test_resource_matrix) ... ok
+test_resource_metadata_and_corruption (__main__.Acceptance.test_resource_metadata_and_corruption) ... ok
+test_same_columns_wrong_constraint (__main__.Acceptance.test_same_columns_wrong_constraint) ... ok
+test_schema_mutations (__main__.Acceptance.test_schema_mutations) ... ok
+test_truncated_png (__main__.Acceptance.test_truncated_png) ... ok
+test_unfinished_unknown_table (__main__.Acceptance.test_unfinished_unknown_table) ... ok
+test_valid_png (__main__.Acceptance.test_valid_png) ... ok
+test_wal_and_authorization (__main__.Acceptance.test_wal_and_authorization) ... ok
+test_zero_dimension (__main__.Acceptance.test_zero_dimension) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 4.029s
+
+OK

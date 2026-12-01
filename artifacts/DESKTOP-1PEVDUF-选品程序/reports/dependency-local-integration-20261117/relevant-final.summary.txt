@@ -1,0 +1,135 @@
+oes_not_imply_unauthorized_status) ... ok
+    + CategoryInfo          : NotSpecified: (test_detail_doe..._status) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+s_no_spurious_product_detail_links) ... ok
+test_html_errors_are_documents_while_api_errors_remain_json (test_frontend_redesign.FrontendRedesignTests.test_html_err
+ors_are_documents_while_api_errors_remain_json) ... ok
+test_html_unavailable_error_does_not_disclose_exception (test_frontend_redesign.FrontendRedesignTests.test_html_unavail
+able_error_does_not_disclose_exception) ... ok
+ave_language_skip_link_and_explicit_button_types) ... ok
+origin_and_served_as_css) ... ok
+ires_explicit_opt_in) ... ok
+controls) ... ok
+nt) ... ok
+refuses_output_overwrite) ... snapshot validation failed; inputs unchanged; no database accessed
+ok
+_floats_rejected) ... ok
+unknown_change_fails) ... ok
+rmalized) ... ok
+_empty_table_preserved) ... ok
+multinstance_and_compound_keys) ... ok
+k_never_authorizes_production_and_detects_lost_delta) ... ok
+s_and_types_detected) ... ok
+jected) ... ok
+r_and_changed_number) ... ok
+test_reorder_and_cli_errors (test_number_snapshot.NumberSnapshotTests.test_reorder_and_cli_errors) ... number snapshot 
+check failed; inputs unchanged
+number snapshot check failed; inputs unchanged
+number snapshot check failed; inputs unchanged
+ok
+d_evidence_fails_closed) ... ok
+_read_acls_refuse) ... ok
+ta_is_not_execution_authorization) ... ok
+_marker_fail_closed) ... ok
+_and_missing_noop) ... ok
+insert_update) ... ok
+trict_finish_legacy_nan_and_invalid_input) ... ok
+nd_transaction_settings) ... ok
+arate_schema_no_cascade) ... ok
+ontract) ... ok
+ ... ok
+ounded_and_transactions_have_timeouts) ... ok
+ntics) ... ok
+_reversible_offline) ... ok
+ence_with_null_and_nonnull_evidence) ... ok
+ ok
+intent_or_retry) ... ok
+test_validation_before_transaction (test_pg_delivery_receipt.ReceiptTests.test_validation_before_transaction) ... ok
+r_version) ... ok
+vider) ... ok
+before_prompt_or_engine) ... ok
+arker_and_owner) ... ok
+evision) ... ok
+it_plan_do_not_import_connect_or_prompt) ... ok
+t_connect) ... ok
+rong_authorization_field_blocks_execution) ... ok
+test_execute_only_passes_exact_gate_and_redacts_driver_error (test_pg_live_gate.LiveGateTests.test_execute_only_passes_
+exact_gate_and_redacts_driver_error) ... ok
+eged_roles_and_wrong_database) ... ok
+tity_requires_pg16_or_pg18_no_memberships_and_no_reader_create_temp) ... ok
+sting_online_script_and_injected_config) ... ok
+only_and_empty_rejected) ... ok
+tials) ... ok
+ons_are_redacted_for_direct_and_cli_callers) ... ok
+t_called_until_every_authorization_field_passes) ... ok
+s_exact_roles_without_prompt_or_persistence) ... ok
+nvalid_roles_and_passwords_without_repr) ... ok
+onflicting_modes_are_redacted) ... ok
+arbitrary_target_and_settings) ... ok
+ade_downgrade_offline) ... ok
+gacy_output_and_no_update) ... ok
+test_changed_evidence_rolls_back (test_pg_product_number.PgProductNumberTests.test_changed_evidence_rolls_back) ... ok
+.. ok
+_io_scope_required_and_bounded_pool) ... ok
+ed_for_same_source_and_number) ... ok
+ls_back_all_prior_inserts) ... ok
+s_raw_text_and_export_omits_scope) ... ok
+and_duplicate_preflight_no_io) ... ok
+test_invalid_suffix_rolls_back (test_pg_product_number.PgProductNumberTests.test_invalid_suffix_rolls_back) ... ok
+separated) ... ok
+turns_frozen_row_without_suffix) ... ok
+test_scoped_text_schema (test_pg_product_number.PgProductNumberTests.test_scoped_text_schema) ... ok
+test_snapshot_bounds_fail_closed (test_pg_product_number.PgProductNumberTests.test_snapshot_bounds_fail_closed) ... ok
+ts_non_integer_without_io) ... ok
+ts_non_integer_before_engine_creation) ... ok
+_validation) ... ok
+licit_configuration) ... ok
+ok
+g_sql_without_connection) ... ok
+e) ... ok
+ks_not_current_product_generation) ... ok
+ction) ... ok
+test_deny_empty_scope_and_empty_batches (test_pg_read.PgCompileTests.test_deny_empty_scope_and_empty_batches) ... ok
+s_fail_closed) ... ok
+test_exact_tuple_and_batch_scope (test_pg_read.PgCompileTests.test_exact_tuple_and_batch_scope) ... ok
+nd_snapshot) ... ok
+ped) ... ok
+predicate) ... ok
+bounds_before_driver_load) ... ok
+_integer_without_io) ... ok
+te_foreign_keys) ... ok
+test_snapshot_sets_read_only_and_timeout (test_pg_read.PgCompileTests.test_snapshot_sets_read_only_and_timeout) ... ok
+efore_engine_creation) ... ok
+_and_body_drip) ... ok
+xcess_without_queued_workers) ... ok
+tial_header_do_not_block_healthy) ... ok
+test_idle_timeout_reclaims_capacity (test_read_bridge.BridgeTests.test_idle_timeout_reclaims_capacity) ... ok
+test_invalid_bounds_rejected (test_read_bridge.BridgeTests.test_invalid_bounds_rejected) ... ok
+test_partial_body_does_not_block_healthy (test_read_bridge.BridgeTests.test_partial_body_does_not_block_healthy) ... ok
+test_server_close_alone_releases_workers (test_read_bridge.BridgeTests.test_server_close_alone_releases_workers) ... ok
+) ... ok
+_joins_workers) ... ok
+s_bounded_and_reported) ... ok
+test_form_download_and_fail_closed (test_read_form.FormExportTests.test_form_download_and_fail_closed) ... ok
+. ok
+test_http_export_csrf_formula_revocation (test_read_http.RealHTTPTests.test_http_export_csrf_formula_revocation) ... ok
+upported_bootstrap_stops_before_any_side_effect) ... ok
+scoped_mutation_preserves_host_entries_by_construction) ... ok
+ed_without_second_snapshot) ... ok
+ok
+inferred_by_filter_sort_progress) ... ok
+capacity) ... ok
+test_download_rechecks_all_authorizations (test_web_read.WebReadTests.test_download_rechecks_all_authorizations) ... ok
+test_expired_csrf_and_subject_binding (test_web_read.WebReadTests.test_expired_csrf_and_subject_binding) ... ok
+ok
+. ok
+test_fields_default_denied (test_web_read.WebReadTests.test_fields_default_denied) ... ok
+test_html_escapes_and_security_headers (test_web_read.WebReadTests.test_html_escapes_and_security_headers) ... ok
+... ok
+test_row_byte_bounds_audit_failure_and_error_redaction (test_web_read.WebReadTests.test_row_byte_bounds_audit_failure_a
+nd_error_redaction) ... ok
+. ok
+test_snapshot_attribution_and_html_export (test_web_read.WebReadTests.test_snapshot_attribution_and_html_export) ... ok
+test_validation_and_batch (test_web_read.WebReadTests.test_validation_and_batch) ... ok
+Ran 122 tests in 6.267s
+OK

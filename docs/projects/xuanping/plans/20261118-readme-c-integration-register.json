@@ -1,0 +1,9 @@
+[
+ {"sheet_id":"hMk8M3","range":"G76","cells":[[{"value":"实施及离线验收完成；A已核7/7报告hash"}]]},
+ {"sheet_id":"hMk8M3","range":"O76:R76","cells":[[{"value":"turn2 completed exit0；31新合同及120限定旧回归通过"},{"value":"18项源码独立审查R1-R6关闭；离线测试通过；真实联调未执行；原始XLS映射未验"},{"value":"SSH/远程进程/Agent已结束；未迁真实PG/付费/部署/Git"},{"value":"HEAD6c1d349a仅基线；dirty/untracked以18项SOURCE-HASHES为准"}]]},
+ {"sheet_id":"hMk8M3","range":"G79","cells":[[{"value":"C重写完成；A核4/4报告hash并回读"}]]},
+ {"sheet_id":"hMk8M3","range":"O79:Q79","cells":[[{"value":"turn1 completed exit0"},{"value":"README新结构；链接/配置/build通过；离线测试通过；真实联调未执行"},{"value":"未启动服务/浏览器/导出；未Git提交推送；tracked配置秘密风险仅警示"}]]},
+ {"sheet_id":"hMk8M3","range":"G80:H80","cells":[[{"value":"隔离C稿完成；旧基线文案未验收，待新C修正集成"},{"value":"session-2c6bf893-7d7f-47f1-8518-54c05c3da9d5"}]]},
+ {"sheet_id":"hMk8M3","range":"O80:Q80","cells":[[{"value":"turn1 completed exit0"},{"value":"仅隔离README；错误遗漏已实现页面/评分，不能照搬"},{"value":"pwsh-936a3d416bce4d99 exit0；未回原仓；help截断-1未当通过"}]]},
+ {"sheet_id":"hMk8M3","range":"A81:U81","cells":[[{"value":"2026-11-18 10:42"},{"value":"B-PC"},{"value":"选品程序"},{"value":"D:\\Code\\xuanping"},{"value":"C档案README按最新源码修正并串行落地"},{"value":"新建"},{"value":"路由登记确认；待新C真实session"},{"value":""},{"value":""},{"value":""},{"value":"只写README及报告；评分writer已exit0；不Git提交推送/部署/外部调用"},{"value":"catalog-readme-c-integration"},{"value":"attempt-02-integration"},{"value":"new：由隔离空间回主仓，禁止复用旧session"},{"value":"turn1待启动"},{"value":"按实际dirty核/products、/image-scoring、0007、配置与初筛桥接，不按是否提交判功能"},{"value":"未启动新Harness；业务稿未验收"},{"value":"main HEAD6c1d349a6bb2eed50127f5ff3e360db007ad6c8e；实际dirty为准"},{"value":"B-PC|DESKTOP-1PEVDUF|选品程序|D:\\Code\\xuanping|readme-c-rewrite-20261118|main|integration"},{"value":""},{"value":""}]]}
+]

@@ -1,0 +1,29 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt20-executable-candidate",
+  "kind": "INDEPENDENT_STATIC_REVIEW",
+  "decision": "STATIC_ACCEPT",
+  "destinationRoot": "UNASSIGNED_REQUIRES_ROOT_APPROVAL",
+  "transferred": false,
+  "policy": "Only exact listed public review files; no recursive copy/source/private/DB/env. Static acceptance does not authorize C execution. Allowlist seal reported externally.",
+  "files": [
+    {
+      "source": "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/review/REPORT.md",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/review/REPORT.md",
+      "sha256": "6407707d990da06a8ef7170e4e0143e9078a08236b189a1495e8992c0a54206d",
+      "bytes": 7977
+    },
+    {
+      "source": "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/review/findings.json",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/review/findings.json",
+      "sha256": "ff299c858161190ec79f808be00a06237356582afd35b1cbbb77490c3505734f",
+      "bytes": 3385
+    },
+    {
+      "source": "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/review/main_integration_mock.py",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/review/main_integration_mock.py",
+      "sha256": "43f1a7773c0b44f591d64f4941689ac68426790121e2f9f2f03558d325e01f01",
+      "bytes": 4982
+    }
+  ]
+}

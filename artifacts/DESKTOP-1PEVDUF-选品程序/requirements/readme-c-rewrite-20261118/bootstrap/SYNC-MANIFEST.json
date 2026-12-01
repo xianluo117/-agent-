@@ -1,0 +1,20 @@
+﻿{
+    "requirement":  "readme-c-rewrite-20261118",
+    "task":  "catalog-readme-isolation",
+    "attempt":  "bootstrap",
+    "session":  "session-97d97463-13e9-4c26-aa0d-7a859c654ba6",
+    "files":  [
+                  {
+                      "name":  "REPORT.md",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\readme-c-rewrite-20261118\\bootstrap\\REPORT.md",
+                      "bytes":  1944,
+                      "sha256":  "902e4e776a478a6558dd9baeabe3ffd7a9772b7ecfc341c980a0cc0a2031dabb"
+                  },
+                  {
+                      "name":  "commands.log",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\readme-c-rewrite-20261118\\bootstrap\\commands.log",
+                      "bytes":  1458,
+                      "sha256":  "05c7b8073fab98bc5d5be1032d07fd838bd1eb869593d00a98ebbf18b1b33ce9"
+                  }
+              ]
+}

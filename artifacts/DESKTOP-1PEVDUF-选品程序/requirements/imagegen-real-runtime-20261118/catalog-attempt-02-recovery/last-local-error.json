@@ -1,0 +1,16 @@
+{
+  "error_type": "HTTPError",
+  "http_status": 403,
+  "frames": [
+    "one_product_recovery.py:268",
+    "one_product_recovery.py:224",
+    "request.py:521",
+    "request.py:630",
+    "request.py:559",
+    "request.py:492",
+    "request.py:639"
+  ],
+  "action": "verify",
+  "configuration_disclosed": false,
+  "observed_at_utc": "2026-11-17T18:38:44.948065+00:00"
+}

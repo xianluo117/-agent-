@@ -1,0 +1,22 @@
+{
+  "name": "tracked-whitespace",
+  "cwd": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+  "argv": [
+    "git",
+    "--no-optional-locks",
+    "-c",
+    "core.quotepath=false",
+    "diff",
+    "--check"
+  ],
+  "command": "git --no-optional-locks -c core.quotepath=false diff --check",
+  "started_at": "2026-11-17T00:05:40.797082+08:00",
+  "ended_at": "2026-11-17T00:05:40.975188+08:00",
+  "seconds": 0.18799999996554106,
+  "exit_code": 0,
+  "expected_exit_codes": [
+    0
+  ],
+  "stdout": "tracked-whitespace.stdout.txt",
+  "stderr": "tracked-whitespace.stderr.txt"
+}

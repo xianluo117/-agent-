@@ -1,0 +1,52 @@
+﻿ALL REMOTE REFS
+ref: refs/heads/main	HEAD
+02ea5c31bab8deb9f63aa2d702d8a1a6d03000cf	HEAD
+02ea5c31bab8deb9f63aa2d702d8a1a6d03000cf	refs/heads/main
+LOCAL AND ORIGIN REFS
+refs/heads/main 02ea5c31bab8deb9f63aa2d702d8a1a6d03000cf
+refs/heads/master 02ea5c31bab8deb9f63aa2d702d8a1a6d03000cf
+refs/remotes/origin/HEAD 02ea5c31bab8deb9f63aa2d702d8a1a6d03000cf
+refs/remotes/origin/main 02ea5c31bab8deb9f63aa2d702d8a1a6d03000cf
+BRANCH refs/heads/main
+is-ancestor-exit=0
+unique-commits:
+0
+unique-commit-list:
+cherry-patch-equivalence (+ non-equivalent, - equivalent):
+left-right-cherry-mark:
+BRANCH refs/heads/master
+is-ancestor-exit=0
+unique-commits:
+0
+unique-commit-list:
+cherry-patch-equivalence (+ non-equivalent, - equivalent):
+left-right-cherry-mark:
+BRANCH refs/remotes/origin/HEAD
+is-ancestor-exit=0
+unique-commits:
+0
+unique-commit-list:
+cherry-patch-equivalence (+ non-equivalent, - equivalent):
+left-right-cherry-mark:
+BRANCH refs/remotes/origin/main
+is-ancestor-exit=0
+unique-commits:
+0
+unique-commit-list:
+cherry-patch-equivalence (+ non-equivalent, - equivalent):
+left-right-cherry-mark:
+WORKTREE
+worktree D:/Code/imagegen-standalone
+HEAD 02ea5c31bab8deb9f63aa2d702d8a1a6d03000cf
+branch refs/heads/main
+
+STATUS
+## main...origin/main
+NONIGNORED UNTRACKED COUNT
+0
+IGNORED FILE COUNT
+2255
+UPSTREAM
+origin/main
+COMMIT TREE
+4eee3dbc748ed21db98f977091c80549f6b1b7f1

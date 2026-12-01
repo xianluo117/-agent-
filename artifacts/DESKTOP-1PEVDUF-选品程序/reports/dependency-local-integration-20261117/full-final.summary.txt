@@ -1,0 +1,5 @@
+. ok
+test_snapshot_attribution_and_html_export (test_web_read.WebReadTests.test_snapshot_attribution_and_html_export) ... ok
+test_validation_and_batch (test_web_read.WebReadTests.test_validation_and_batch) ... ok
+Ran 522 tests in 98.894s
+OK

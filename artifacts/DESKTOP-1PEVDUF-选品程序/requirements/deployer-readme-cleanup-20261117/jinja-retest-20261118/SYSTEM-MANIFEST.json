@@ -1,0 +1,13 @@
+{
+  "reviewed_commit": "ab99a746082e8aecc49f37f3520c8d42ef85751e",
+  "files": [
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\deployer-readme-cleanup-20261117\\jinja-retest-20261118\\SYSTEM-REPORT.md",
+      "sha256": "13a05823fa7183b0f5e6de9ca376b24d07165c054aa4b726132e7fa7dbe246ff"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\deployer-readme-cleanup-20261117\\jinja-retest-20261118\\system-commands.log",
+      "sha256": "7097766387ddea77571de28937a23b5439fe481af4f76497452239819e8ba5b2"
+    }
+  ]
+}

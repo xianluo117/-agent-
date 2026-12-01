@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}批次进度 · 选品工作台{% endblock %}
+{% block content %}
+<div class="breadcrumb"><a href="/products">商品目录</a><span aria-hidden="true"> / </span><span>批次进度</span></div>
+<section class="hero" data-enter><div><p class="eyebrow">冻结批次查询</p><h1>批次进度</h1><p class="lede">商品数与任务数分别统计；失败、阻断和未知结果不会计为成功。</p></div><a class="button button--quiet" href="/batches/{{ quote(progress.batch_id,safe='') }}/progress">刷新进度</a></section>
+<section class="progress-grid" aria-label="批次进度详情"><article class="panel"><p class="eyebrow">批次编号</p><h2 class="identifier">{{ progress.batch_id }}</h2><dl class="counts"><div><dt>批次商品</dt><dd>{{ progress.products }}</dd></div><div><dt>阶段任务</dt><dd>{{ progress.tasks }}</dd></div></dl><h3>统计口径</h3><p>{% if progress.basis == 'frozen_batch_generations_v1' %}冻结批次成员及代次{% else %}{{ progress.basis }}{% endif %}</p><p class="code">{{ progress.basis }}</p></article><article class="panel"><h2>任务状态分布</h2><div class="progress-list">{% for state,count in progress.states.items() %}<div class="progress-row"><span>{{ state_labels.get(state,state) }}<small class="code">{{ state }}</small></span><progress aria-label="{{ state_labels.get(state,state) }}任务数量" max="{{ progress.tasks if progress.tasks > 0 else 1 }}" value="{{ count }}">{{ count }}</progress><strong>{{ count }}</strong></div>{% else %}<p>当前批次暂无任务状态记录。</p>{% endfor %}</div><p class="hint">当前请求的查询结果；需要最新状态时请刷新进度。</p></article></section>
+{% endblock %}

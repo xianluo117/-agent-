@@ -1,0 +1,81 @@
+{
+  "requirement_id": "imagegen-real-runtime-20261118",
+  "task_id": "catalog-one-product-real",
+  "attempt_id": "attempt-01",
+  "readiness": "ready",
+  "catalog_base_url": "http://127.0.0.1:63236",
+  "tenant_id": "one-product-20261118",
+  "product_id": "803185127170",
+  "source_generation": 1,
+  "source_evidence": {
+    "status": "real_supplier_sku_detail",
+    "discovery_method": "explicit_public_product_url",
+    "image_search_status": "failed_upstream_token_expired_no_resubmit",
+    "product": {
+      "source_platform": "1688",
+      "product_url": "https://detail.1688.com/offer/803185127170.html",
+      "main_image": "https://cbu01.alicdn.com/img/ibank/O1CN01FRBkw928CQIY5R6Lv_!!2216345727896-0-cib.jpg",
+      "product_id": "803185127170",
+      "title": "2025秋季蓝色条纹棉麻长袖衬衫宽松薄款亚麻衬衣女休闲上衣",
+      "source_record_id": ""
+    },
+    "sku_task_id": "3e2196fa-6004-424a-8fa0-07213fdf0726"
+  },
+  "reference_assets": [
+    {
+      "role": "supplier_original_reference",
+      "url": "https://cbu01.alicdn.com/img/ibank/O1CN01FRBkw928CQIY5R6Lv_!!2216345727896-0-cib.jpg",
+      "sha256": "0587266eef2e80d5fa062035db593befd334c44c1d0e388ac573826ee113346c",
+      "byte_count": 807250,
+      "hash_status": "downloaded_TLS_verified_actual_supplier_bytes"
+    }
+  ],
+  "accepted_raw_rows_mapping": {
+    "source_type": "dianleida_1688",
+    "mapping_version": "legacy-fields-v1",
+    "batch_id": "e9e6c4dd58639ab32bc2b3b0d7b1cbd75e2dfb61521fe0be9f66bfa9dac4506b",
+    "row_number": 1,
+    "accepted_count": 1,
+    "file_sha256": "8295ecd0daede37c642e67a8eaf33f812a6ba60b7f014d0b526a0eb00b768873",
+    "field_mapping": {
+      "product_id": "actual SKU data.product.id verified against public discovery URL",
+      "product_url": "public discovery URL matched SKU data.product.url",
+      "title": "SKU data.product.title",
+      "main_image": "SKU data.product.main_image"
+    }
+  },
+  "credential_reference": "C:\\Users\\ED\\AppData\\Local\\DSH\\private-tests\\one-product-20261118\\catalog-runtime.dpapi",
+  "result_contract": "catalog.generation-result/1",
+  "status": "Same real result received and HTTP/PG/six URL hashes verified; selection remains exclude. Keep scheduled service running.",
+  "session_id": "session-dfadcb4f-824a-45eb-bec4-634ca0de6efa",
+  "result_limits": {
+    "max_body_bytes": 134217728,
+    "max_decoded_asset_bytes": 94371840
+  },
+  "credential_format": "DPAPI JSON {bearer_token,tenant_id}; only use bearer_token for HTTP.",
+  "selection_analysis": {
+    "selection_promoted": false,
+    "eligible_for_selection": false,
+    "generation_purpose": "explicitly_authorized_integration_test_not_business_release",
+    "excluded_title_audit_executed": true,
+    "llm_succeeded": true,
+    "llm_diagnostic": null,
+    "stage_decisions": {
+      "spec": "exclude",
+      "title": "exclude",
+      "category": "exclude"
+    }
+  },
+  "recovery_attempt": "catalog-attempt-02-recovery",
+  "recovery_resource": {
+    "service_pid": 4576,
+    "pg_pid": 20244,
+    "scheduled_task": "DSH-Xuanping-OneProduct-20261118-Recovery"
+  },
+  "expected_task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce",
+  "expected_result_id": "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5",
+  "recovery_result_verified": true,
+  "received_task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce",
+  "received_result_id": "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5",
+  "observed_at_utc": "2026-11-17T18:41:52.949571+00:00"
+}

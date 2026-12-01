@@ -1,0 +1,36 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt15-plan",
+    "revision":  3,
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "base":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "fullDiff":  "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "fullDiffMethod":  "Inherited; raw patch not regenerated",
+    "repairScope":  [
+                        "R1 exact observed B identity/profile binding",
+                        "R2 euid/egid/setgid/new inode/full filesystem gates"
+                    ],
+    "reviewBasis":  "Direct user R1/R2 findings; separate report not located; revision2 plan/scripts read",
+    "original50Count":  50,
+    "original50HashBytes":  "PASS_UNCHANGED",
+    "revision2Files":  11,
+    "revision2Preservation":  "PASS_UNCHANGED",
+    "revision2ManifestSha256":  "5c108c7756fe73ed79260234e1b5b1bcd55092046e019e5f672a68a48aab2929",
+    "validation":  {
+                       "powershell":  "PARSE_PASS_NO_EXECUTION",
+                       "independentReview":  "SAME_REVIEWER_REQUIRED_AFTER_STOP_NOT_PERFORMED",
+                       "python":  "AST_PASS_NO_EXECUTION"
+                   },
+    "fourStates":  {
+                       "C":  "NO_CONNECTION_NO_PROVISIONING",
+                       "business":  "NOT_VALIDATED_NOT_ACCEPTED_IDENTITY_PROBE_ONLY",
+                       "B":  "NO_KEY_NO_ACL_RETRY",
+                       "draft":  "READY_FOR_SAME_INDEPENDENT_REVIEWER"
+                   },
+    "publicKeyExists":  false,
+    "aclOperations":  0,
+    "keyOperations":  0,
+    "CConnections":  0,
+    "mirrorTransfers":  0,
+    "selfApproved":  false
+}

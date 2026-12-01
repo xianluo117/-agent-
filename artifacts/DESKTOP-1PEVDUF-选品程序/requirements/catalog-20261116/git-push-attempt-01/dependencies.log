@@ -1,0 +1,2 @@
+﻿{"fastapi": false, "sqlalchemy": false, "pypinyin": false, "boto3": false, "qcloud_cos": false, "PIL": true}
+PIL=13.0.0

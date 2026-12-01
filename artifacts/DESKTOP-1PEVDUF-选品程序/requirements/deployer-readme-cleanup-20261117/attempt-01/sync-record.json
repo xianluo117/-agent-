@@ -1,0 +1,46 @@
+﻿[
+    {
+        "reviewed_commit":  "uncommitted;base=ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "source_sha256":  "096c17606d98f27a72dee34d3ef6c9bca950322def532ae6200738d289772c29",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "096c17606d98f27a72dee34d3ef6c9bca950322def532ae6200738d289772c29",
+        "source_path":  "D:/Code/xuanping/artifacts/deployer-readme-cleanup-20261117/attempt-01/PLAN.md",
+        "task_id":  "catalog-deployer-doc",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\deployer-readme-cleanup-20261117\\attempt-01\\PLAN.md",
+        "synced_at":  "2026-11-17T23:58:54.9674208+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted;base=ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "source_sha256":  "9848b1c989290ea9e7851658f4a8659d67473e7781a74f000fdeef1725447bac",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "9848b1c989290ea9e7851658f4a8659d67473e7781a74f000fdeef1725447bac",
+        "source_path":  "D:/Code/xuanping/artifacts/deployer-readme-cleanup-20261117/attempt-01/REPORT.md",
+        "task_id":  "catalog-deployer-doc",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\deployer-readme-cleanup-20261117\\attempt-01\\REPORT.md",
+        "synced_at":  "2026-11-17T23:58:55.5755122+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted;base=ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "source_sha256":  "f39a45fdbe40967f60144ade36806bc2bea57f6811b802d718c42c268ed5d7fa",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "f39a45fdbe40967f60144ade36806bc2bea57f6811b802d718c42c268ed5d7fa",
+        "source_path":  "D:/Code/xuanping/artifacts/deployer-readme-cleanup-20261117/attempt-01/CHECKS.md",
+        "task_id":  "catalog-deployer-doc",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\deployer-readme-cleanup-20261117\\attempt-01\\CHECKS.md",
+        "synced_at":  "2026-11-17T23:58:56.1466263+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted;base=ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "source_sha256":  "8f48935bad264011ad8b8b81b8a56f891a1d77736a1bfaa4771aa68d4ce807af",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "8f48935bad264011ad8b8b81b8a56f891a1d77736a1bfaa4771aa68d4ce807af",
+        "source_path":  "D:/Code/xuanping/artifacts/deployer-readme-cleanup-20261117/attempt-01/commands.log",
+        "task_id":  "catalog-deployer-doc",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\deployer-readme-cleanup-20261117\\attempt-01\\commands.log",
+        "synced_at":  "2026-11-17T23:58:56.7080130+08:00",
+        "verified":  true
+    }
+]

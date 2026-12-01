@@ -1,0 +1,27 @@
+﻿                                 version                                 |  current_database   | inet_server_addr | inet_server_port 
+-------------------------------------------------------------------------+---------------------+------------------+------------------
+ PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit | repair_round1_final | 127.0.0.1        |            55440
+(1 row)
+
+    id    | quantity | confirmed | reversed | rebuilt_confirmed | rebuilt_reversed 
+----------+----------+-----------+----------+-------------------+------------------
+ legacy-a |        5 |         3 |        0 |                 3 |                0
+ legacy-b |        5 |         1 |        1 |                 1 |                1
+(2 rows)
+
+ event_key  |      kind      | quantity |  actor   |   reference   | legacy_id | reservation_id | approval_actor 
+------------+----------------+----------+----------+---------------+-----------+----------------+----------------
+ confirm-a1 | legacy-confirm |        2 | operator | legacy-a      | legacy-a  |                | 
+ confirm-a2 | legacy-confirm |        1 | operator | legacy-a      | legacy-a  |                | 
+ confirm-b  | legacy-confirm |        1 | operator | legacy-b      | legacy-b  |                | 
+ reserve-a  | reserve        |        2 | operator | reservation-a |           | reservation-a  | 
+ reverse-b  | legacy-reverse |        1 | operator | legacy-b      | legacy-b  |                | approver
+ ship-a     | ship           |        1 | operator | reservation-a |           | reservation-a  | 
+(6 rows)
+
+         id         |                             checksum                             
+--------------------+------------------------------------------------------------------
+ 0001_foundation    | 043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700
+ 0002_review_repair | 3fc662a9da16137da6022aaa81d5308966d89e0225a3a8b72ad981b6b4514092
+(2 rows)
+

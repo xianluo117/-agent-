@@ -1,0 +1,17 @@
+# requirement readme-c-rewrite-20261118 / task catalog-readme-isolation / attempt bootstrap
+# session-97d97463-13e9-4c26-aa0d-7a859c654ba6 @ DESKTOP-1PEVDUF, cwd D:\Code\xuanping, date 2026-11-18
+
+[1] git rev-parse HEAD                       -> 6c1d349a6bb2eed50127f5ff3e360db007ad6c8e  exit 0
+[2] git branch --show-current                -> main
+[3] git worktree list --porcelain            -> 4 worktrees (main + 3 under D:\Code\xuanping-worktrees)  exit 0
+[4] Test-Path D:\Code\xuanping-readme-worktrees\c-readme-20261118 -> False
+[5] Test-Path D:\Code\xuanping-readme-worktrees                   -> False
+[6] git status --porcelain | count (main)    -> 37 entries (dirty; owned by writer session-614c6d94..., not touched)
+[7] New-Item -ItemType Directory D:\Code\xuanping-readme-worktrees -> ok
+[8] git worktree add --detach D:\Code\xuanping-readme-worktrees\c-readme-20261118 HEAD
+    -> "Preparing worktree (detached HEAD 6c1d349)" / "HEAD is now at 6c1d349 docs: publish deployer guide and organize offline tests"  exit 0
+[9] git worktree list --porcelain            -> new entry D:/Code/xuanping-readme-worktrees/c-readme-20261118 HEAD 6c1d349a... detached
+[10] git -C <new worktree> rev-parse HEAD     -> 6c1d349a6bb2eed50127f5ff3e360db007ad6c8e
+[11] git -C <new worktree> status --porcelain | count -> 0 (clean)
+[12] Test-Path <new worktree>\.env           -> False
+[13] main re-check: rev-parse HEAD -> 6c1d349a...; status count -> 37 (unchanged)

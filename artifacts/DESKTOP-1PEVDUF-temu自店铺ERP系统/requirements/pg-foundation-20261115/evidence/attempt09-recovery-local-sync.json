@@ -1,0 +1,32 @@
+﻿[
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/attempt09-recovery-final.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\attempt09-recovery-final.md",
+        "source_sha256":  "cf855a6f9a6d8992cf6846da58405ac89ed8fb4de56e3997c9d99256044e1df2",
+        "target_sha256":  "cf855a6f9a6d8992cf6846da58405ac89ed8fb4de56e3997c9d99256044e1df2",
+        "sync_time":  "2026-11-15T21:46:19.4900180+08:00",
+        "task_id":  "pgexec-20261115-next",
+        "attempt_id":  "attempt09-recovery",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30"
+    },
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/attempt09-recovery-final-manifest.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\attempt09-recovery-final-manifest.json",
+        "source_sha256":  "0c37eaf044d73f76359a52778222f9d23395294f41e7604508a4ccf60d3d35ae",
+        "target_sha256":  "0c37eaf044d73f76359a52778222f9d23395294f41e7604508a4ccf60d3d35ae",
+        "sync_time":  "2026-11-15T21:46:20.0012840+08:00",
+        "task_id":  "pgexec-20261115-next",
+        "attempt_id":  "attempt09-recovery",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30"
+    },
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/attempt09-recovery-final-mirror-allowlist.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\attempt09-recovery-final-mirror-allowlist.json",
+        "source_sha256":  "073f30254164397796f512c8e807eaad9d2d7d0340360cd589f87bd8c0cb3e3d",
+        "target_sha256":  "073f30254164397796f512c8e807eaad9d2d7d0340360cd589f87bd8c0cb3e3d",
+        "sync_time":  "2026-11-15T21:46:20.5001629+08:00",
+        "task_id":  "pgexec-20261115-next",
+        "attempt_id":  "attempt09-recovery",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30"
+    }
+]

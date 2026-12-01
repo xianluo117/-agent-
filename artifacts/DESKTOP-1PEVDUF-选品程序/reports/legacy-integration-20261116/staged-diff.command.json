@@ -1,0 +1,27 @@
+{
+  "name": "staged-diff",
+  "cwd": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+  "argv": [
+    "git",
+    "--no-optional-locks",
+    "-c",
+    "core.quotepath=false",
+    "diff",
+    "--cached",
+    "--binary",
+    "--no-ext-diff",
+    "--no-textconv",
+    "--",
+    ".gitignore"
+  ],
+  "command": "git --no-optional-locks -c core.quotepath=false diff --cached --binary --no-ext-diff --no-textconv -- .gitignore",
+  "started_at": "2026-11-17T00:05:40.621195+08:00",
+  "ended_at": "2026-11-17T00:05:40.794185+08:00",
+  "seconds": 0.1720000000204891,
+  "exit_code": 0,
+  "expected_exit_codes": [
+    0
+  ],
+  "stdout": "staged-diff.stdout.txt",
+  "stderr": "staged-diff.stderr.txt"
+}

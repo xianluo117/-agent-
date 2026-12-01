@@ -1,0 +1,104 @@
+{
+    "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+    "excluded":  [
+                     "source code",
+                     "env",
+                     "database",
+                     "credentials including DPAPI",
+                     "complete API responses",
+                     "private runtime logs",
+                     "ACL recovery records"
+                 ],
+    "files":  [
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\PLAN.md",
+                      "sha256":  "3bb394f04093b423d0677631c2e14f74827bf4fb97ce78d09c9cc83e80303f1f",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  1852
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\HANDOFF.json",
+                      "sha256":  "1eb33dd62400e5ce1b759a261c53eae8dfaee12006cf1d29c4397fe37ebe35cb",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  2993
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\CONTRACT.md",
+                      "sha256":  "02770d8d3631c2fa0ae0b67c0361fff4435c9715093728afd4eb991469129d1a",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  4130
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\REPORT.md",
+                      "sha256":  "18ccffe2c32825f0b893b81371550e6534da584d465ba16ef0de554da15cc70d",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  6501
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\TESTS.md",
+                      "sha256":  "ff9ddd911a8bb0433c58742f3b9e90b5d6cf7807baa2b9c1c8fec8ad9f48f979",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  3971
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\REVIEW.md",
+                      "sha256":  "284eaba551910a5d2b9500c854576a8265591dc93d2188516b55abdc50ba9baa",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  3750
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\commands.log",
+                      "sha256":  "3418d346f8245bfb2874119979335c49288a837ace88422c3e83efe7adc4a2eb",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  4221
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\SOURCE-HASHES.json",
+                      "sha256":  "8ab2e83d72403f0ecc56ac2ef5e727bb828f83a7e68e9b2447a48cfacf71f797",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  3754
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\runtime-resource.json",
+                      "sha256":  "4dbd10498dfc099b8e8da9cf3ae16801ea7a6b75d41cec242a10327548a39011",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  469
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\analysis-summary.json",
+                      "sha256":  "f225e0c8dfa9e506a0a9025d317a1e8ed05934785cab27461c3243a6bc54e5be",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  689
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\http-pg-summary.json",
+                      "sha256":  "abd1bfd6eff33e3d52a11f0eca64d5a4ae511c78b9310ba1f1510c61932fb44c",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  803
+                  },
+                  {
+                      "classification":  "sanitized-report-log-hash-or-contract",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-01\\result-verification.json",
+                      "sha256":  "b330d4902a3f85e69623b945f647a305fb4d64d0cc0a3388e72934042788f081",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "bytes":  225
+                  }
+              ],
+    "generated_at_utc":  "2026-11-17T18:22:00.8726919Z",
+    "session_id":  "session-dfadcb4f-824a-45eb-bec4-634ca0de6efa",
+    "attempt_id":  "attempt-01",
+    "self_hash_omitted_to_avoid_recursion":  true,
+    "requirement_id":  "imagegen-real-runtime-20261118",
+    "task_id":  "catalog-one-product-real"
+}

@@ -1,0 +1,45 @@
+{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt15-plan",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "base":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "fullDiff":  "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "fullDiffEvidence":  "Inherited attempt14 value; 50 current source hashes and lengths verified, raw patch not regenerated",
+    "attempt14ManifestSha256":  "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+    "sourceFilesVerified":  50,
+    "sourceModified":  false,
+    "AGENTS":  "none found",
+    "skills":  [
+                   "diagnose-windows-sandbox-acl loaded; expected permission-setting boundary, no repair"
+               ],
+    "fourStates":  {
+                       "C":  "PENDING_LEAD_REVIEW_NOT_EXECUTED",
+                       "plan":  "DRAFT_COMPLETE_WITH_KEY_BLOCKER",
+                       "runtime":  "NOT_VALIDATED_NOT_ACCEPTED",
+                       "B":  "BLOCKED_PERMISSION_APPROVAL_UNAVAILABLE_NO_KEY"
+                   },
+    "key":  {
+                "publicExists":  false,
+                "emptyLocalDirectory":  ".b-channel-private-30a027b919a64f9f82f25b3ea98e505b",
+                "aclVerified":  false,
+                "reason":  "Set-Acl denied before ssh-keygen; escalation unavailable without approval channel",
+                "generated":  false,
+                "privateLogged":  false
+            },
+    "validation":  {
+                       "network":  "NONE",
+                       "provisioning":  "STATIC_REVIEW_ONLY",
+                       "powershellSyntax":  "PASS",
+                       "pythonSyntax":  "PASS_AST_PARSE_ONLY_NO_EXECUTION",
+                       "CExecution":  "NONE"
+                   },
+    "host":  {
+                 "port":  2243,
+                 "expectedFingerprint":  "SHA256:Cbhc+QW4gHjXVDu2Di+fL9S9ajGVV36LUurWPdpZCP0",
+                 "projectUnverified":  "/www/wwwroot/temuproductanlay",
+                 "claimedHostname":  "kvm17711",
+                 "rawKeyIndependentlyVerified":  false,
+                 "address":  "94.249.174.107"
+             },
+    "mirrorTransferred":  false
+}

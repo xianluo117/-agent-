@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}导出反馈 · 选品工作台{% endblock %}
+{% block content %}
+<section class="export-card" data-enter><p class="eyebrow">EXPORT RECEIPT</p><h1>CSV 导出已准备</h1><p>文件将在 {{ expires_in }} 秒后失效。下载时会再次检查当前授权范围。</p><a class="button button--accent" href="{{ download_url }}" aria-label="Download CSV">下载 CSV 文件</a><p class="eyebrow export-card__stamp">AUDITED · BOUNDED · PRIVATE</p></section>
+{% endblock %}

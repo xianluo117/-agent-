@@ -1,0 +1,15 @@
+{
+  "policy": "Exact sanitized planning report and JSON only, no source contents/patch/raw/database/secrets; no transfer performed",
+  "files": [
+    {
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\attempt11-q2-plan.md",
+      "sha256": "8febb1e9e00c586762fd4977c0628286a023ad230c80598199b71c4ffe9a86e9",
+      "bytes": 12693
+    },
+    {
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt11-q2-plan.json",
+      "sha256": "163878cf3de118fa5d63a8a3c182a219b6b33f39a02e37cc42334f2f39402383",
+      "bytes": 9817
+    }
+  ]
+}

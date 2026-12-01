@@ -1,0 +1,52 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt16-public-bundle",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "destinationRoot":  "UNASSIGNED_REQUIRES_EXACT_APPROVAL",
+    "transferred":  false,
+    "policy":  "Only exact listed public-safe paths; no recursive copy, source/db/env/private key bytes or hashes; deploy inputs are three scripts-directory siblings",
+    "files":  [
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/DELIVERY.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/DELIVERY.md",
+                      "sha256":  "adfb2c26b6fec15daefdb640667bee641f2d57d4e7886de27a12d0e3cc3b2040",
+                      "bytes":  11148
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/scripts/provision.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/scripts/provision.py",
+                      "sha256":  "d317944fdb15377f942ebbed23fb88b360aa27fe4d3bba04227c294a6aa11aa1",
+                      "bytes":  12183
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/scripts/restricted-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/scripts/restricted-wrapper.py",
+                      "sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+                      "bytes":  831
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/scripts/PUBLICkey.pub",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/scripts/PUBLICkey.pub",
+                      "sha256":  "16f23a656e32365893acb9d97f2bd5fc955fadaa8981c15225a905f4297fc94b",
+                      "bytes":  102
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/evidence/B-observations.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/evidence/B-observations.json",
+                      "sha256":  "b3700368da0fcd4d3359f3d8d81d7744b16feeefddd40c6cf550c774d2624b91",
+                      "bytes":  8300
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/evidence/status.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/evidence/status.json",
+                      "sha256":  "19a9478dd9743cdae2619a2e617e9662d4e779434678c02cd0a0f0cf8f136995",
+                      "bytes":  1590
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/evidence/revision3-preservation.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/evidence/revision3-preservation.json",
+                      "sha256":  "ce7ed70a11b92ba9dc8274c756533266d5b8141fc7382388f65e6af6f0f5abea",
+                      "bytes":  3542
+                  }
+              ]
+}

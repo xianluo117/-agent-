@@ -1,0 +1,6 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B -X utf8 -m imagegen_service --state D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\unknown-private-state submit D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\external-request
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T06:22:03.110939+00:00
+{"task_id": "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194"}
+
+EXIT: 0

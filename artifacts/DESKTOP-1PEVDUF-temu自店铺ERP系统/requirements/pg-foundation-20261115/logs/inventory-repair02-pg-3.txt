@@ -1,0 +1,130 @@
+
+ RUN  v3.2.7 D:/Code/temuproductanlay-pg-foundation-20261115
+
+ ✓ apps/server/src/pg-foundation/inventory-transport.test.ts (2 tests) 35ms
+ ✓ apps/server/src/pg-foundation/boundary.test.ts (20 tests) 25ms
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > valid
+UPGRADE_EVIDENCE {"mode":"valid","database":"inventory_upgrade_valid","oldDataUnchanged":true,"trigger":"O","outcome":"applied-idempotent"}
+
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > history
+UPGRADE_EVIDENCE {"mode":"history","database":"inventory_upgrade_history","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-org
+UPGRADE_EVIDENCE {"mode":"wrong-org","database":"inventory_upgrade_wrong_org","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-snapshot
+UPGRADE_EVIDENCE {"mode":"wrong-snapshot","database":"inventory_upgrade_wrong_snapshot","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+ ✓ apps/server/src/pg-foundation/upgrade.test.ts (4 tests) 7844ms
+   ✓ 0001 nonempty upgrade > valid  2912ms
+   ✓ 0001 nonempty upgrade > history  1476ms
+   ✓ 0001 nonempty upgrade > wrong-org  1761ms
+   ✓ 0001 nonempty upgrade > wrong-snapshot  1692ms
+ ❯ apps/server/src/pg-foundation/inventory-repair02.test.ts (21 tests | 1 failed) 6517ms
+   ✓ R2 A01 L01 R01 acceptance > initializes  481ms
+   ✓ R2 A01 L01 R01 acceptance > independent durable audit packet  417ms
+   ✓ R2 A01 L01 R01 acceptance > independent durable audit approval 55ms
+   ✓ R2 A01 L01 R01 acceptance > independent durable audit digest 65ms
+   ✓ R2 A01 L01 R01 acceptance > independent durable audit database  460ms
+   ✓ R2 A01 L01 R01 acceptance > committed wrong lifecycle same-spu-wrong-skc  464ms
+   ✓ R2 A01 L01 R01 acceptance > committed wrong lifecycle cross-spu  412ms
+   ✓ R2 A01 L01 R01 acceptance > committed wrong lifecycle cross-shop  419ms
+   ✓ R2 A01 L01 R01 acceptance > committed wrong lifecycle raw-mismatch  439ms
+   ✓ R2 A01 L01 R01 acceptance > lifecycle row identity validation pk 34ms
+   × R2 A01 L01 R01 acceptance > lifecycle row identity validation null 389ms
+     → expected [ 'lifecycle-whitelist', …(3) ] to include 'lifecycle-type'
+   ✓ R2 A01 L01 R01 acceptance > legitimate two SPUs share one stable cell and one opening  757ms
+   ✓ R2 A01 L01 R01 acceptance > changed input retains independent failed attempt  566ms
+   ✓ R2 A01 L01 R01 acceptance > no plaintext survives nonzero 160ms
+   ✓ R2 A01 L01 R01 acceptance > no plaintext survives timeout  1080ms
+   ✓ R2 A01 L01 R01 acceptance > no plaintext survives schema 50ms
+   ✓ R2 A01 L01 R01 acceptance > no plaintext survives vault 75ms
+   ✓ R2 A01 L01 R01 acceptance > no plaintext survives existing 43ms
+   ✓ R2 A01 L01 R01 acceptance > no plaintext survives cleanup 80ms
+   ✓ R2 A01 L01 R01 acceptance > no plaintext survives overlap 33ms
+   ✓ R2 A01 L01 R01 acceptance > no plaintext survives link 34ms
+ ✓ apps/server/src/pg-foundation/inventory-upgrade.test.ts (2 tests) 7168ms
+   ✓ nonempty ledger 0003 and 0004 upgrade > preserves IDs ledger command history and full old columns  3135ms
+   ✓ nonempty ledger 0003 and 0004 upgrade > specified 22012 rolls back all DDL and preserves all old columns  4031ms
+stdout | apps/server/src/pg-foundation/repair.test.ts > review repair real PG > M1 destroys failed transaction connection, preserves primary and rollback error
+FAULT_TARGET_VERIFIED {"target":{"address":"127.0.0.1","port":55469,"database":"inventory_repair","pid":24380},"controller":{"address":"127.0.0.1","port":55469,"database":"inventory_repair","pid":21572},"ownership":"target PID obtained on own transaction connection"}
+
+stdout | apps/server/src/pg-foundation/repair.test.ts > review repair real PG > M1 migration disconnect preserves SQL error, releases pool and does not leak session settings
+MIGRATION_FAULT_TARGET_VERIFIED {"address":"127.0.0.1","port":55469,"database":"inventory_repair","pid":14436}
+
+ ✓ apps/server/src/pg-foundation/repair.test.ts (6 tests) 8379ms
+   ✓ review repair real PG > initializes repair fixture  1260ms
+   ✓ review repair real PG > H2 preserves multiple same-balance sources, partial confirms, retries and reconstructs controls  3560ms
+   ✓ review repair real PG > M2 rejects cross-org run, same-org wrong snapshot and mismatched legacy opening  1697ms
+   ✓ review repair real PG > M1 destroys failed transaction connection, preserves primary and rollback error  1045ms
+   ✓ review repair real PG > M1 migration disconnect preserves SQL error, releases pool and does not leak session settings  803ms
+ ✓ apps/server/src/pg-foundation/inventory-repair02-upgrade.test.ts (1 test) 10729ms
+   ✓ R2 U01 genuine nonempty manual upgrades > 0003 manual/raw to nonempty 0004 then 0005, rollback and idempotence  10727ms
+ ✓ apps/server/src/pg-foundation/inventory-slice.test.ts (18 tests) 14515ms
+   ✓ manual inventory slice > nonempty 0002 upgrade preserves foundation-only item and rollback has no DDL  1511ms
+   ✓ manual inventory slice > zero difference raw and exact quantities nullable  1355ms
+   ✓ manual inventory slice > zero difference raw and exact quantities strict  1970ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: unknown  823ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: missing-review  324ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: external-master  311ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: negative  444ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: real  346ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: lifecycle  1268ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: bad-json  1196ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: missing-image  1181ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: color-level  1228ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: identity-mismatch  1322ms
+ ✓ apps/server/src/pg-foundation/inventory-repair.test.ts (25 tests) 14575ms
+   ✓ inventory review acceptance > migrates isolated acceptance database  564ms
+   ✓ inventory review acceptance > audited objects-empty  740ms
+   ✓ inventory review acceptance > audited schema-hash  413ms
+   ✓ inventory review acceptance > audited metadata-rehashed  421ms
+   ✓ inventory review acceptance > audited fk-metadata  412ms
+   ✓ inventory review acceptance > audited normalized-conflict  432ms
+   ✓ inventory review acceptance > audited index-metadata  424ms
+   ✓ inventory review acceptance > audited normalized-forged  394ms
+   ✓ inventory review acceptance > audited blob-alias  386ms
+   ✓ inventory review acceptance > audited mixed-storage  427ms
+   ✓ inventory review acceptance > audited duplicate-pk  429ms
+   ✓ inventory review acceptance > audited identity-id  382ms
+   ✓ inventory review acceptance > audited identity-tuple  334ms
+   ✓ inventory review acceptance > audited cross-product  319ms
+   ✓ inventory review acceptance > audited duplicate-null  331ms
+   ✓ inventory review acceptance > audited lifecycle-secret  330ms
+   ✓ inventory review acceptance > keeps approved color relation frozen and does not create identity  361ms
+   ✓ inventory review acceptance > secret-bearing resource without independent review is auditable rejected  341ms
+   ✓ inventory review acceptance > real SQLite resource to NDJSON to encrypted vault to PG has zero raw difference  495ms
+   ✓ inventory review acceptance > source change is refused and concurrent same-source retries are no-op  1538ms
+   ✓ inventory review acceptance > ordinary role cannot read restricted raw or export secrets  1150ms
+   ✓ inventory review acceptance > explicit NULL clearing remains unbound with separately approved identity  1228ms
+   ✓ inventory review acceptance > lifecycle whitelist restores stable identity after row-id recrawl 100  1424ms
+   ✓ inventory review acceptance > lifecycle whitelist restores stable identity after row-id recrawl 900  1087ms
+stdout | apps/server/src/pg-foundation/foundation.test.ts > real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version
+RECONCILIATION [{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"3","on_hand":"20","reserved":"3","version":"0","h":"20","r":"3","active":"3"},{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"1","on_hand":"30","reserved":"17","version":"24","h":"30","r":"17","active":"17"}]
+
+ ✓ apps/server/src/pg-foundation/foundation.test.ts (10 tests) 21334ms
+   ✓ real isolated PostgreSQL foundation > applies, repeats, rejects checksum and concurrent runner; rolls back failed DDL  1936ms
+   ✓ real isolated PostgreSQL foundation > imports fixed snapshot, retries across run IDs without another opening, gates changes  1653ms
+   ✓ real isolated PostgreSQL foundation > rolls back an interrupted import and resumes without duplicate logical IDs  970ms
+   ✓ real isolated PostgreSQL foundation > enforces cross-organization FK and immutable opening and direct-only mode  1526ms
+   ✓ real isolated PostgreSQL foundation > rolls back insufficient balance, event, reservation and outbox atomically  649ms
+   ✓ real isolated PostgreSQL foundation > handles idempotent retries, conflicts and partial ship/release  1374ms
+   ✓ real isolated PostgreSQL foundation > 100 concurrent requests cannot oversell; 100 retries commit once  12011ms
+   ✓ real isolated PostgreSQL foundation > retains manual note, shared identity and explicit unbound after recrawl  530ms
+   ✓ real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version  418ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  apps/server/src/pg-foundation/inventory-repair02.test.ts > R2 A01 L01 R01 acceptance > lifecycle row identity validation null
+AssertionError: expected [ 'lifecycle-whitelist', …(3) ] to include 'lifecycle-type'
+ ❯ apps/server/src/pg-foundation/inventory-repair02.test.ts:32:452
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 9 passed (10)
+      Tests  1 failed | 108 passed (109)
+   Start at  19:20:19
+   Duration  27.10s (transform 5.60s, setup 0ms, collect 31.43s, tests 91.12s, environment 4ms, prepare 7.70s)
+

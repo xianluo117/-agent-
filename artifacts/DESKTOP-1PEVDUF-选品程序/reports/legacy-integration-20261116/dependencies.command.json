@@ -1,0 +1,24 @@
+{
+  "name": "dependencies",
+  "cwd": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+  "argv": [
+    "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115\\.venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-m",
+    "pip",
+    "list",
+    "--format=json",
+    "--disable-pip-version-check"
+  ],
+  "command": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115\\.venv\\Scripts\\python.exe -I -B -m pip list --format=json --disable-pip-version-check",
+  "started_at": "2026-11-17T00:00:33.399395+08:00",
+  "ended_at": "2026-11-17T00:00:35.413317+08:00",
+  "seconds": 2.01500000001397,
+  "exit_code": 0,
+  "expected_exit_codes": [
+    0
+  ],
+  "stdout": "dependencies.stdout.txt",
+  "stderr": "dependencies.stderr.txt"
+}

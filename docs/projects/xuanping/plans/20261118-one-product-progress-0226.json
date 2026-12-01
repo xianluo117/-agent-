@@ -1,0 +1,6 @@
+[
+ {"sheet_id":"hMk8M3","range":"G74","cells":[[{"value":"真实单任务运行中；尚未全链验收"}]]},
+ {"sheet_id":"hMk8M3","range":"O74:Q74","cells":[[{"value":"turn4"},{"value":"normal接线及定向回归无失败；真实task 8fa86cc8-fc5f-49dd-a76d-ec653209c5ce prepare200/submit202/activate200，等待三槽与回传"},{"value":"pwsh-284d278c65a74e81 running"}]]},
+ {"sheet_id":"hMk8M3","range":"G75","cells":[[{"value":"来源端限定通过并保持服务；全链待生图回传"}]]},
+ {"sheet_id":"hMk8M3","range":"O75:R75","cells":[[{"value":"turn1 Agent final"},{"value":"真实商品803185127170/15SKU、DeepSeek一次、PG来源及GET200；图搜令牌过期，业务exclude保留。A12/12报告SHA256一致；等待原会话只读verify"},{"value":"SSH外层exit1；Agent turn_end completed；catalog API/PG按交接保持运行"},{"value":"main基线6c1d349a6bb2eed50127f5ff3e360db007ad6c8e；变更未commit/push"}]]}
+]

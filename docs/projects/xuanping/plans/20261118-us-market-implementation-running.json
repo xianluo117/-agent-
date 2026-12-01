@@ -1,0 +1,30 @@
+﻿[
+    {
+        "range":  "G76",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "实施中；OpenAI前端配置与四维多品评分已授权"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "O76:Q76",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "turn2运行，已实际工具调用"
+                          },
+                          {
+                              "value":  "已加载design-taste-frontend；核实dirty与业务入口，开始视觉适配/纯规则分工"
+                          },
+                          {
+                              "value":  "SSH身份/目录/DSH0.2.2-rc.1通过，真实session续接；job pwsh-26f8481a99334a54 running；业务未验收"
+                          }
+                      ]
+                  ]
+    }
+]

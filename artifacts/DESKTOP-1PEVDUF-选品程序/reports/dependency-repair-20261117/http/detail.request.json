@@ -1,0 +1,7 @@
+{
+  "method": "GET",
+  "path": "/products/1",
+  "headers": {
+    "Authorization": "exporter"
+  }
+}

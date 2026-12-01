@@ -1,0 +1,20 @@
+{
+  "status": "HASH_BYTES_VERIFIED",
+  "time": "2026-11-16T20:19:30+08:00",
+  "task_id": "pg-channel-20261116",
+  "attempt_id": "attempt30-review01",
+  "reviewed_commit": "dd1ca17d55643718161143865fdda061a3645a30 (base only; candidate uncommitted, exact sealed hash pinned)",
+  "source_root": "b-pc:D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt30-review01/",
+  "target_root": "D:/agentcode/多agent/artifacts/DESKTOP-1PEVDUF-temu自店铺ERP系统/requirements/pg-foundation-20261115/attempt30-review01/",
+  "source_manifest_sha256": "5ccd86753e8f07978cfe920711297bfb00184d999059a26dcf0f7d6ee0ba2339",
+  "target_manifest_sha256": "5ccd86753e8f07978cfe920711297bfb00184d999059a26dcf0f7d6ee0ba2339",
+  "verified_file_count": 4,
+  "files": [
+    {"path":"REPORT.md","bytes":6235,"source_sha256":"aa274889a3af450dfb2ed48ce2e68fbd7dfcb668423d2e5b53bfe9b888349600","target_sha256":"aa274889a3af450dfb2ed48ce2e68fbd7dfcb668423d2e5b53bfe9b888349600"},
+    {"path":"findings.json","bytes":2099,"source_sha256":"b0f8e4b7dd0d809ab8a1898922a84c895f0e85be8994875aac1679eedb78a0c1","target_sha256":"b0f8e4b7dd0d809ab8a1898922a84c895f0e85be8994875aac1679eedb78a0c1"},
+    {"path":"command-results.json","bytes":817,"source_sha256":"8c1afe4c1ae2a3c193ce64ba1ad9e0c50e971d105ff5fda50d63e95df09b3361","target_sha256":"8c1afe4c1ae2a3c193ce64ba1ad9e0c50e971d105ff5fda50d63e95df09b3361"},
+    {"path":"mirror-allowlist.json","bytes":1660,"source_sha256":"5ccd86753e8f07978cfe920711297bfb00184d999059a26dcf0f7d6ee0ba2339","target_sha256":"5ccd86753e8f07978cfe920711297bfb00184d999059a26dcf0f7d6ee0ba2339"}
+  ],
+  "candidate_mirror_independent_recheck": "50/50 hash and bytes match manifest 98e306d7ac458650f2f0a900f0c07556a8f60d621321559b69fb1607e3dc00aa /24821 bytes",
+  "scope": "Public review/report only. No project source, DB, env or credentials transferred. STATIC_ACCEPT only, no real backup/download/runtime acceptance."
+}

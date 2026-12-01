@@ -1,0 +1,13 @@
+﻿{
+    "source_path":  "B-PC:C:\\Users\\ED\\.dsh\\artifacts\\global-skills-20261116\\install-report-final.md",
+    "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\global-skills-20261116\\install-report-final.md",
+    "source_sha256":  "BF8D78DEEA407AB8D464661361D2E4940E53A9955C32B052F5754D10F36A2EA6",
+    "target_sha256":  "BF8D78DEEA407AB8D464661361D2E4940E53A9955C32B052F5754D10F36A2EA6",
+    "synced_at":  "2026-11-16T18:48:34.1300364+08:00",
+    "task_id":  "b-global-skills-20261116",
+    "attempt_id":  "attempt-06",
+    "reviewed_commit":  "not-applicable-global-install",
+    "artifact_host":  "DESKTOP-1PEVDUF",
+    "artifact_project":  "选品程序",
+    "artifact_requirement_id":  "global-skills-20261116"
+}

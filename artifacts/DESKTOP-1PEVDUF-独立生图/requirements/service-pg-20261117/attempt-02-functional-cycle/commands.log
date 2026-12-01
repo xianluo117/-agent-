@@ -1,0 +1,35 @@
+imagegen-pg-start: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-01\private-pg -l D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\imagegen-pg-server.log -o -h 127.0.0.1 -p 25437 -w start [environment and synthetic tokens omitted]
+catalog-initdb: D:\Program Files\PostgreSQL\18\bin\initdb.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\catalog-pg -U cycle_owner --auth=trust --encoding=UTF8 --locale=C [environment and synthetic tokens omitted]
+catalog-pg-start: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\catalog-pg -l D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\catalog-pg-server.log -o -h 127.0.0.1 -p 63835 -w start [environment and synthetic tokens omitted]
+catalog-prepare: D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\catalog_prepare.py prepare [environment and synthetic tokens omitted]
+catalog-pg-stop: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\catalog-pg -m fast -w stop [environment and synthetic tokens omitted]
+imagegen-pg-stop: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-01\private-pg -m fast -w stop [environment and synthetic tokens omitted]
+
+# Preserved retry commands and final successful normal cycle
+
+# run-02
+imagegen-pg-start: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-01\private-pg -l D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-02\imagegen-pg-server.log -o -h 127.0.0.1 -p 25437 -w start [environment and synthetic tokens omitted]
+catalog-initdb: D:\Program Files\PostgreSQL\18\bin\initdb.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-02\catalog-pg -U cycle_owner --auth=trust --encoding=UTF8 --locale=C [environment and synthetic tokens omitted]
+catalog-pg-start: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-02\catalog-pg -l D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-02\catalog-pg-server.log -o -h 127.0.0.1 -p 63948 -w start [environment and synthetic tokens omitted]
+catalog-prepare: D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\catalog_prepare.py prepare [environment and synthetic tokens omitted]
+catalog-api: D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B -m selection_pipeline.catalog_service_runtime --config-env FUNCTIONAL_CATALOG_CONFIG --port 63953 [environment and synthetic tokens omitted]
+imagegen-api: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\imagegen_runtime.py api [environment and synthetic tokens omitted]
+imagegen-worker: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\imagegen_runtime.py worker [environment and synthetic tokens omitted]
+catalog-db-verify: D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\catalog_prepare.py verify [environment and synthetic tokens omitted]
+catalog-pg-stop: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-02\catalog-pg -m fast -w stop [environment and synthetic tokens omitted]
+imagegen-pg-stop: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-01\private-pg -m fast -w stop [environment and synthetic tokens omitted]
+
+# run-03 (exit0)
+imagegen-pg-start: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-01\private-pg -l D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-03\imagegen-pg-server.log -o -h 127.0.0.1 -p 25437 -w start [environment and synthetic tokens omitted]
+catalog-initdb: D:\Program Files\PostgreSQL\18\bin\initdb.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-03\catalog-pg -U cycle_owner --auth=trust --encoding=UTF8 --locale=C [environment and synthetic tokens omitted]
+catalog-pg-start: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-03\catalog-pg -l D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-03\catalog-pg-server.log -o -h 127.0.0.1 -p 64148 -w start [environment and synthetic tokens omitted]
+catalog-prepare: D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\catalog_prepare.py prepare [environment and synthetic tokens omitted]
+catalog-api: D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B -m selection_pipeline.catalog_service_runtime --config-env FUNCTIONAL_CATALOG_CONFIG --port 64153 [environment and synthetic tokens omitted]
+imagegen-api: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\imagegen_runtime.py api [environment and synthetic tokens omitted]
+imagegen-worker: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\imagegen_runtime.py worker [environment and synthetic tokens omitted]
+catalog-db-verify: D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\catalog_prepare.py verify [environment and synthetic tokens omitted]
+imagegen-worker-stop: taskkill.exe /PID 17876 /T /F [environment and synthetic tokens omitted]
+imagegen-api-stop: taskkill.exe /PID 17652 /T /F [environment and synthetic tokens omitted]
+catalog-api-stop: taskkill.exe /PID 2404 /T /F [environment and synthetic tokens omitted]
+catalog-pg-stop: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-02-functional-cycle\run-03\catalog-pg -m fast -w stop [environment and synthetic tokens omitted]
+imagegen-pg-stop: D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe -D D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-01\private-pg -m fast -w stop [environment and synthetic tokens omitted]

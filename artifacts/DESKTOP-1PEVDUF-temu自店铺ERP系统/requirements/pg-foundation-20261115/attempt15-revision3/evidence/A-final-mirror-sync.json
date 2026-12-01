@@ -1,0 +1,112 @@
+﻿{
+    "implementation_session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "synced_utc":  "2026-11-16T03:26:12.0804075Z",
+    "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30 baseline only; exact scripts bound by sealed manifests",
+    "decision":  "STATIC_ACCEPT_R1_R2_CLOSED",
+    "files":  [
+                  {
+                      "target_bytes":  16394,
+                      "source_bytes":  16394,
+                      "target_sha256":  "677cb2a70e59ca003f8ba2ff69ba2cfbb6e0b1a6cc940fe0db55d64237c3cae0",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision3/PLAN.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision3\\PLAN.md",
+                      "source_sha256":  "677cb2a70e59ca003f8ba2ff69ba2cfbb6e0b1a6cc940fe0db55d64237c3cae0"
+                  },
+                  {
+                      "target_bytes":  6451,
+                      "source_bytes":  6451,
+                      "target_sha256":  "28011453f7adeaf8924305b4eb5cdd19cd21d04cd2d42b281cfe0b8e47da6c56",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision3/scripts/generate-B-key.ps1",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision3\\scripts\\generate-B-key.ps1",
+                      "source_sha256":  "28011453f7adeaf8924305b4eb5cdd19cd21d04cd2d42b281cfe0b8e47da6c56"
+                  },
+                  {
+                      "target_bytes":  12183,
+                      "source_bytes":  12183,
+                      "target_sha256":  "d317944fdb15377f942ebbed23fb88b360aa27fe4d3bba04227c294a6aa11aa1",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision3/scripts/provision.py",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision3\\scripts\\provision.py",
+                      "source_sha256":  "d317944fdb15377f942ebbed23fb88b360aa27fe4d3bba04227c294a6aa11aa1"
+                  },
+                  {
+                      "target_bytes":  831,
+                      "source_bytes":  831,
+                      "target_sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision3/scripts/restricted-wrapper.py",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision3\\scripts\\restricted-wrapper.py",
+                      "source_sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b"
+                  },
+                  {
+                      "target_bytes":  539,
+                      "source_bytes":  539,
+                      "target_sha256":  "8b46ca193cbe920f2f333be619564eb43efc9d1d54c88b7d9710b21cdef5b00b",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision3/evidence/readonlyidentityevidence.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision3\\evidence\\readonlyidentityevidence.json",
+                      "source_sha256":  "8b46ca193cbe920f2f333be619564eb43efc9d1d54c88b7d9710b21cdef5b00b"
+                  },
+                  {
+                      "target_bytes":  1689,
+                      "source_bytes":  1689,
+                      "target_sha256":  "de795b071d45485b7def685734daeeb53a09490792ba8c0e92542740f9772346",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision3/evidence/status.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision3\\evidence\\status.json",
+                      "source_sha256":  "de795b071d45485b7def685734daeeb53a09490792ba8c0e92542740f9772346"
+                  },
+                  {
+                      "target_bytes":  3237,
+                      "source_bytes":  3237,
+                      "target_sha256":  "2debe4392daa47a5424a37283c26cec5abb88b00db6d37956656ac992bb7e7e5",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision3/evidence/revision2-preservation.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision3\\evidence\\revision2-preservation.json",
+                      "source_sha256":  "2debe4392daa47a5424a37283c26cec5abb88b00db6d37956656ac992bb7e7e5"
+                  },
+                  {
+                      "target_bytes":  9673,
+                      "source_bytes":  9673,
+                      "target_sha256":  "acdece6cd40ad3b5463b795e6e7dce6620951ae6dc29a25807a65da4a9ca214f",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision2/review/REPORT.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision2\\review\\REPORT.md",
+                      "source_sha256":  "acdece6cd40ad3b5463b795e6e7dce6620951ae6dc29a25807a65da4a9ca214f"
+                  },
+                  {
+                      "target_bytes":  3070,
+                      "source_bytes":  3070,
+                      "target_sha256":  "a353b18738caa4f7fe8d09e53ee34342837c39cfcb1d05f2b645eec318e04784",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision2/review/findings.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision2\\review\\findings.json",
+                      "source_sha256":  "a353b18738caa4f7fe8d09e53ee34342837c39cfcb1d05f2b645eec318e04784"
+                  },
+                  {
+                      "target_bytes":  7633,
+                      "source_bytes":  7633,
+                      "target_sha256":  "ee5d7bcd3f0edd27ae42225a5c30958530fbb6512eb642fc1d45a4510e49b900",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision3/review/REPORT.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision3\\review\\REPORT.md",
+                      "source_sha256":  "ee5d7bcd3f0edd27ae42225a5c30958530fbb6512eb642fc1d45a4510e49b900"
+                  },
+                  {
+                      "target_bytes":  3450,
+                      "source_bytes":  3450,
+                      "target_sha256":  "4314d75cac21db0859a429242e22b3884d75d860e8d023f42b8f3940bd93e1fd",
+                      "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt15-revision3/review/findings.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt15-revision3\\review\\findings.json",
+                      "source_sha256":  "4314d75cac21db0859a429242e22b3884d75d860e8d023f42b8f3940bd93e1fd"
+                  }
+              ],
+    "attempt_id":  "attempt15-revision3-review",
+    "review_session":  "session-c41ae019-16fa-44f3-9d2b-4e7d3d301468",
+    "states":  {
+                   "agent":  "static repair/review complete",
+                   "business":  "not validated; no B key generated; no C provisioning",
+                   "ssh":  "B native SSH success",
+                   "process":  "implementation and independent review exit0 stopped"
+               },
+    "task_id":  "pg-channel-20261116",
+    "feishu":  {
+                   "sheet":  "hMk8M3",
+                   "revision":  168,
+                   "range":  "G12:S12",
+                   "readback":  true,
+                   "ok":  true
+               }
+}

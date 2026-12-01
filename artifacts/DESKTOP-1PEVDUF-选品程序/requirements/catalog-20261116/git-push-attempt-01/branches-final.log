@@ -1,0 +1,42 @@
+﻿=== refs/heads/catalog/catalog-20261117 ===
+835c67cb10373c9d402d3446ef29eaf6f0a3a567
+0	0
+ancestor_exit=0
+=== refs/heads/dependency-repair-20261117 ===
+4d1c6bcf6ffc1dd6b31b8ce30e4e634075c54aa4
+1	0
+ancestor_exit=0
+=== refs/heads/main ===
+835c67cb10373c9d402d3446ef29eaf6f0a3a567
+0	0
+ancestor_exit=0
+=== refs/heads/refactor/selection-refactor-20261115 ===
+6e6b05177d015e36fae94f190c48230ad7b04917
+2	0
+ancestor_exit=0
+=== refs/remotes/origin/HEAD ===
+835c67cb10373c9d402d3446ef29eaf6f0a3a567
+0	0
+ancestor_exit=0
+=== refs/remotes/origin/main ===
+835c67cb10373c9d402d3446ef29eaf6f0a3a567
+0	0
+ancestor_exit=0
+origin	git@github.com:xianluo117/1688xuanpin.git (fetch)
+origin	git@github.com:xianluo117/1688xuanpin.git (push)
+worktree D:/Code/xuanping
+HEAD 835c67cb10373c9d402d3446ef29eaf6f0a3a567
+branch refs/heads/main
+
+worktree D:/Code/xuanping-worktrees/catalog-20261117
+HEAD 835c67cb10373c9d402d3446ef29eaf6f0a3a567
+branch refs/heads/catalog/catalog-20261117
+
+worktree D:/Code/xuanping-worktrees/dependency-repair-20261117
+HEAD 4d1c6bcf6ffc1dd6b31b8ce30e4e634075c54aa4
+branch refs/heads/dependency-repair-20261117
+
+worktree D:/Code/xuanping-worktrees/selection-refactor-20261115
+HEAD 6e6b05177d015e36fae94f190c48230ad7b04917
+branch refs/heads/refactor/selection-refactor-20261115
+

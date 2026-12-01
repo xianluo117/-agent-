@@ -1,0 +1,278 @@
+﻿[
+    {
+        "source":  "probe-config.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-config.ps1",
+        "sha256":  "9739E3F861CB22BEF009506E942115574994896593C45F0051E1CF1D0B098317",
+        "ok":  true
+    },
+    {
+        "source":  "probe-conn.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-conn.ps1",
+        "sha256":  "FE98CB9F4309E139802D6FB7D956102DCE37A7875670BAF3323F8CE54F48463F",
+        "ok":  true
+    },
+    {
+        "source":  "probe-db.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-db.ps1",
+        "sha256":  "17088AF0FE0F756B9999DEF4B42180468EDE21F13F8DE12F764CD4C6E5B15CB5",
+        "ok":  true
+    },
+    {
+        "source":  "probe-git.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-git.ps1",
+        "sha256":  "B144F13DF3BD6E827F062B33E8CC1D6E7A7545432F1616AC20EFFFC9EFC910AE",
+        "ok":  true
+    },
+    {
+        "source":  "probe-hba.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-hba.ps1",
+        "sha256":  "D4F0E280C143B8C0BC31C6B07B7ECB718E1493EBE94956536819C9B2B9729463",
+        "ok":  true
+    },
+    {
+        "source":  "probe-logs.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-logs.ps1",
+        "sha256":  "6953EFC34DB23C89069A2A16258DB8D7382B742D9158C73198E5D242E8D58F2B",
+        "ok":  true
+    },
+    {
+        "source":  "probe-logtail.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-logtail.ps1",
+        "sha256":  "D62E7888865A034DB037A71A2E2AFFDBFCFD06DD0E74040DB7CBB647E85502D1",
+        "ok":  true
+    },
+    {
+        "source":  "probe-paths.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-paths.ps1",
+        "sha256":  "154196A4271B51A02AE8FEFAA54A0345329B09442FAE6127CA54826038EDAEA2",
+        "ok":  true
+    },
+    {
+        "source":  "probe-pgadmin.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-pgadmin.ps1",
+        "sha256":  "07B92F25A061C67245307F847F2D800E21A79D5F027A98413AB3A7848F15EB44",
+        "ok":  true
+    },
+    {
+        "source":  "probe-pgconf.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-pgconf.ps1",
+        "sha256":  "17B3D1E189F8689DCE6A9C07F367EF69B691A0C0446DA35E2438559EAA06AC82",
+        "ok":  true
+    },
+    {
+        "source":  "probe-pgdump.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-pgdump.ps1",
+        "sha256":  "062582917450C7677D97D6A3EFD3D89429C35488CBE5EC384C99D1F58E15CA12",
+        "ok":  true
+    },
+    {
+        "source":  "probe-procs.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-procs.ps1",
+        "sha256":  "3B86F285B28B16FC3BA702A1C7FCF8489F3A9CF0D95FA180F131E9EF32090069",
+        "ok":  true
+    },
+    {
+        "source":  "probe-service.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-service.ps1",
+        "sha256":  "316F6F657C5F050693BBED56C7A84C8CB1F71F4B60FA2A49E7F74A5CE88C5ECC",
+        "ok":  true
+    },
+    {
+        "source":  "probe-size.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-size.ps1",
+        "sha256":  "5764E7B6FB78DBBFEF07D083B80736247A3EC896A22E6D1A57B404E33DE41AD3",
+        "ok":  true
+    },
+    {
+        "source":  "probe-worktree.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe-worktree.ps1",
+        "sha256":  "A2852A020D3E49A10C216B26F633C4D73221B331C1589031D2D7086CF84AE10F",
+        "ok":  true
+    },
+    {
+        "source":  "probe.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\probe.ps1",
+        "sha256":  "BADEE66D95FCC6A297F5DF7166CDA055DCD3357E3D69AC24CBB937E0638124C7",
+        "ok":  true
+    },
+    {
+        "source":  "remote-db-check.ps1",
+        "target":  "artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\probes\\legacy-root-20261114\\remote-db-check.ps1",
+        "sha256":  "44697922A15763C1215CF90B6B61FB2AA7C5658F5D0884CE83529B2E139A8762",
+        "ok":  true
+    },
+    {
+        "source":  "erp-session-row19.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\erp-session-row19.csv",
+        "sha256":  "4A78B8E6540D29930C4CBE1BF7CB757FCDF65ACAB440CD27373C989E7479DAF7",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-config-qr.png",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-config-qr.png",
+        "sha256":  "B1B57F2D09B53D8B4A6A34C23BFF2D5034128C504A65751220DCE5AA02C0DC8D",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-login-qr.png",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-login-qr.png",
+        "sha256":  "9B6097BB4F110C63D8FB524B265BF8AF711E6200F6C978A57D21EC6CB2D9343B",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-row40.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-row40.csv",
+        "sha256":  "5652288B2E8011E918FD0E4EE91D1F7E4F7EDECB459D1E02287F400EE8EB6A3E",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-row41.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-row41.csv",
+        "sha256":  "7AB0FA93C93B40B08269AA11A6850465801337B318EE4D4B093FABD7A39477BA",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-row42.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-row42.csv",
+        "sha256":  "E3D577F6554F8084127D67E142932BE9BD7FB89692EACB4D59707A368A9762CE",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-row43.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-row43.csv",
+        "sha256":  "D9DB7B46BE065B57BFAE891F3AB69FB72A24BBA4602061AC6515B265C8E958EC",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-row44.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-row44.csv",
+        "sha256":  "C5609ABD78D33A4D5035DE0379D4EBEEF2B0D005E3878B49744BDFFCF7364F35",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-row45.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-row45.csv",
+        "sha256":  "516D826B08C83895BB610E091EE86DA1E697C19F505C236695AE5EA508EDCA45",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-t43.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-t43.csv",
+        "sha256":  "BD85BCDB8D4E613A79CB62D0903946AD10C83E63DC75F67614C159C0DBF4D184",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-t45.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-t45.csv",
+        "sha256":  "BD85BCDB8D4E613A79CB62D0903946AD10C83E63DC75F67614C159C0DBF4D184",
+        "ok":  true
+    },
+    {
+        "source":  "feishu-u42.csv",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu-u42.csv",
+        "sha256":  "BD85BCDB8D4E613A79CB62D0903946AD10C83E63DC75F67614C159C0DBF4D184",
+        "ok":  true
+    },
+    {
+        "source":  "feishu_machine_compact.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu_machine_compact.json",
+        "sha256":  "1E7E64715C40C2F4106B375F7F7FE040C5D7D83F0B3E00815510304A4288123E",
+        "ok":  true
+    },
+    {
+        "source":  "feishu_machine_registry_sheets.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu_machine_registry_sheets.json",
+        "sha256":  "59E1B1265CB114D76998B09B9CD40602532266FB285BBD850B0945CADDE11BE0",
+        "ok":  true
+    },
+    {
+        "source":  "feishu_machine_registry_styles.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu_machine_registry_styles.json",
+        "sha256":  "367B63269B01199DA8145ECC329F7327C419C9837B3DD5F7E86FFD6CB72F2A41",
+        "ok":  true
+    },
+    {
+        "source":  "feishu_workspace_compact.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu_workspace_compact.json",
+        "sha256":  "D83C598F050D6F3ACC83F180C18328D6ECA622CFE88C5970032C1E832F99A18C",
+        "ok":  true
+    },
+    {
+        "source":  "feishu_workspace_example_row.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu_workspace_example_row.json",
+        "sha256":  "669944D1586A6ADBFE663B7DC02AF36094995AC5412A8281439C30B649539A61",
+        "ok":  true
+    },
+    {
+        "source":  "feishu_workspace_registry.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu_workspace_registry.json",
+        "sha256":  "373A323D785CC9245DCEAF4BE00ACFB3CDF95E5B0C7085FD88C4C71972FE9C86",
+        "ok":  true
+    },
+    {
+        "source":  "feishu_workspace_styles.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\feishu_workspace_styles.json",
+        "sha256":  "FF90F65218AF1623C7736EE53277B507ABC10AFA88517C3A47F150010DA96A3C",
+        "ok":  true
+    },
+    {
+        "source":  "run-login-qr.cmd",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\run-login-qr.cmd",
+        "sha256":  "06D5DC8CF93B282CE9C6082358702614A3C0710E58D49C43302174117EC9EE8C",
+        "ok":  true
+    },
+    {
+        "source":  "run-qr.cmd",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\run-qr.cmd",
+        "sha256":  "F3ED671695C9F373284E85D99ED98DB0E9BF50B8AFD0C3A4E35BEE27D9534238",
+        "ok":  true
+    },
+    {
+        "source":  "session-record-bpc.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\session-record-bpc.json",
+        "sha256":  "D42EE3FE4B1F6ADC516D4553591D06C44BB50D28EED863BA9D9D252A6BCC754B",
+        "ok":  true
+    },
+    {
+        "source":  "session-record.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\session-record.json",
+        "sha256":  "83C7DC4D842CC45A0A74C2F855F2E95217B01442F385794DCDEDE9E48048E2EE",
+        "ok":  true
+    },
+    {
+        "source":  "session_payload.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\session_payload.json",
+        "sha256":  "201C8A06D26FC301FE9F19FC212AE76C3D3B05F1D53D626707F105E54331606F",
+        "ok":  true
+    },
+    {
+        "source":  "workspace_payload.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-registry-early\\workspace_payload.json",
+        "sha256":  "84D14368E6065C08D6F3DBF3F5AF08E0512893BA21BD8F5FB00DFA947F66B90B",
+        "ok":  true
+    },
+    {
+        "source":  "e-prod-credential-handoff.cmd",
+        "target":  "artifacts\\_archive\\root-20261201\\e-prod-onboarding\\e-prod-credential-handoff.cmd",
+        "sha256":  "E65EB51DF19A352BF3F41786078AA8C4DE4F73A27B41AFCFC70B63097C2A831D",
+        "ok":  true
+    },
+    {
+        "source":  "e-prod-password-login.cmd",
+        "target":  "artifacts\\_archive\\root-20261201\\e-prod-onboarding\\e-prod-password-login.cmd",
+        "sha256":  "F4D5C0CB1C31DB9ABE3A9852378C78E3601DA22B8438F31FC276CB157398C982",
+        "ok":  true
+    },
+    {
+        "source":  "e-prod-temporary.ssh-config",
+        "target":  "artifacts\\_archive\\root-20261201\\e-prod-onboarding\\e-prod-temporary.ssh-config",
+        "sha256":  "70AB086B07C4FFCB4B473E7E5BF50C8FCDDBE418A64C024304DA9AEA9A30460D",
+        "ok":  true
+    },
+    {
+        "source":  "artifacts\\feishu-e-note-20261201.json",
+        "target":  "artifacts\\_archive\\root-20261201\\feishu-writes\\feishu-e-note-20261201.json",
+        "sha256":  "8088616CCBD1EA1ABE7CDD315B5AF1E0E8CA9AFAA9EBBA287644E05217611019",
+        "ok":  true
+    }
+]

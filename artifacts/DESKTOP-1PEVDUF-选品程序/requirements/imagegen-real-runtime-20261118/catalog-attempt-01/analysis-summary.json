@@ -1,0 +1,30 @@
+{
+  "sku_task_id": "3e2196fa-6004-424a-8fa0-07213fdf0726",
+  "sku_status": "partial_success",
+  "llm_model": "deepseek-flash",
+  "llm_succeeded": true,
+  "llm_diagnostic": null,
+  "excluded_title_audit_executed": true,
+  "selection_promoted": false,
+  "stages": {
+    "spec": {
+      "decision": "exclude",
+      "reason_codes": [
+        "filtered_color_size_set_mismatch"
+      ]
+    },
+    "title": {
+      "decision": "exclude",
+      "reason_codes": [
+        "upstream_excluded"
+      ]
+    },
+    "category": {
+      "decision": "exclude",
+      "reason_codes": [
+        "upstream_excluded",
+        "fallback_category_long_pants"
+      ]
+    }
+  }
+}

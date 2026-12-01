@@ -1,0 +1,30 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "review":  "attempt30-review01",
+    "decision":  "STATIC_ACCEPT_SCOPED",
+    "fileCount":  3,
+    "destinationRoot":  "UNASSIGNED_REQUIRES_APPROVAL",
+    "transferred":  false,
+    "policy":  "Exact public review files only; no source/env/DB/private material; no runtime or C acceptance",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt30-review01/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt30-review01/REPORT.md",
+                      "sha256":  "aa274889a3af450dfb2ed48ce2e68fbd7dfcb668423d2e5b53bfe9b888349600",
+                      "bytes":  6235
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt30-review01/findings.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt30-review01/findings.json",
+                      "sha256":  "b0f8e4b7dd0d809ab8a1898922a84c895f0e85be8994875aac1679eedb78a0c1",
+                      "bytes":  2099
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt30-review01/command-results.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt30-review01/command-results.json",
+                      "sha256":  "8c1afe4c1ae2a3c193ce64ba1ad9e0c50e971d105ff5fda50d63e95df09b3361",
+                      "bytes":  817
+                  }
+              ]
+}
+

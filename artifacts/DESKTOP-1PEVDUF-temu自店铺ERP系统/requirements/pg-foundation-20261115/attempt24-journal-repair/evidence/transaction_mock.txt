@@ -1,0 +1,22 @@
+﻿test_crash_requires_explicit_recovery (__main__.Transaction.test_crash_requires_explicit_recovery) ... ok
+test_exact_rollback (__main__.Transaction.test_exact_rollback) ... ok
+test_failure_restores_old_and_preserves_primary (__main__.Transaction.test_failure_restores_old_and_preserves_primary) ... ok
+test_happy_upgrade (__main__.Transaction.test_happy_upgrade) ... ok
+test_idempotent_upgrade (__main__.Transaction.test_idempotent_upgrade) ... ok
+test_inline_dispatch (__main__.Transaction.test_inline_dispatch) ... channel=pg-channel-20261116-attempt15
+uid=49371 gid=49371
+hostname=kvm17711
+channel=pg-channel-20261116-attempt15 protocol=1 identity,probe only
+ok
+test_mismatch_preserved (__main__.Transaction.test_mismatch_preserved) ... ok
+test_no_subprocess_or_accounttools (__main__.Transaction.test_no_subprocess_or_accounttools) ... ok
+test_partial_check (__main__.Transaction.test_partial_check) ... {"journal": "ROLLBACK", "wrapper": "OLD", "receipt": "NEW", "temporaryFiles": false, "complete": false}
+ok
+test_payloads_and_exact_receipt_derivation (__main__.Transaction.test_payloads_and_exact_receipt_derivation) ... ok
+test_prepare_failure_no_tree_mutation (__main__.Transaction.test_prepare_failure_no_tree_mutation) ... ok
+test_recovery_failure_does_not_mask_primary (__main__.Transaction.test_recovery_failure_does_not_mask_primary) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.044s
+
+OK

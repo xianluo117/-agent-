@@ -1,0 +1,23 @@
+{
+  "task_id": "imagegen-standalone-20261117",
+  "attempt_id": "attempt-03",
+  "source_host": "DESKTOP-1PEVDUF",
+  "sync_time": "2026-11-17T12:25:09+08:00",
+  "reviewed_commit": null,
+  "review_state": "independent review pending in attempt-04; no Git source commit",
+  "files": [
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\REPORT.md",
+      "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-03\\REPORT.md",
+      "source_sha256": "65cf46f79d8c8ca18265e2cb05f1e4b8106ee1f5ef80bef04923225058011aa6",
+      "target_sha256": "65cf46f79d8c8ca18265e2cb05f1e4b8106ee1f5ef80bef04923225058011aa6"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\SHA256SUMS",
+      "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-03\\SHA256SUMS",
+      "source_sha256": "7a474ce029c8d12cc0f39de98241127972bc30eed8c3ec83933e6a59aedeba79",
+      "target_sha256": "7a474ce029c8d12cc0f39de98241127972bc30eed8c3ec83933e6a59aedeba79"
+    }
+  ],
+  "scope": "Read-only report and hash inventory only. No source contents, state database, configuration or credentials copied. Report title read back. Offline implementation evidence, not real R1/model/imagehost acceptance."
+}

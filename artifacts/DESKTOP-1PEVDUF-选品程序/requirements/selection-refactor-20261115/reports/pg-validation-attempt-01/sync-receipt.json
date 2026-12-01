@@ -1,0 +1,62 @@
+﻿[
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\pg-validation-attempt-01\\selection-pg-validation-20261115-report.md",
+        "target_sha256":  "1755C82A5E3814B0C222E93EBF8BA17663239CFFD1046C180691566E85148C41",
+        "sync_time":  "2026-11-15T20:56:10.1637678+08:00",
+        "task_id":  "selection-pg-validation-20261115",
+        "source_sha256":  "1755C82A5E3814B0C222E93EBF8BA17663239CFFD1046C180691566E85148C41",
+        "reviewed_commit":  "uncommitted snapshot AEF59A7347ED8F5A91FD1E5B6AE3D21B445F09FEF8E1C6D3D3A80D7B362DD3C7",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/selection-pg-validation-20261115-report.md"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\pg-validation-attempt-01\\selection-pg-validation-20261115-evidence-sha256.txt",
+        "target_sha256":  "0C9BD676A12F87EE8AE3376C579AE9EE5BF8324B2743195ADB0A0DBED692569B",
+        "sync_time":  "2026-11-15T20:56:10.6745024+08:00",
+        "task_id":  "selection-pg-validation-20261115",
+        "source_sha256":  "0C9BD676A12F87EE8AE3376C579AE9EE5BF8324B2743195ADB0A0DBED692569B",
+        "reviewed_commit":  "uncommitted snapshot AEF59A7347ED8F5A91FD1E5B6AE3D21B445F09FEF8E1C6D3D3A80D7B362DD3C7",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/selection-pg-validation-20261115-evidence-sha256.txt"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\pg-validation-attempt-01\\pg-validation-instance-proposal.md",
+        "target_sha256":  "0247660A8CC7A6AFADB21D0A6FC33C0EACB17224BCD1DBBFCEC05DCAF4F504C3",
+        "sync_time":  "2026-11-15T20:56:11.2103651+08:00",
+        "task_id":  "selection-pg-validation-20261115",
+        "source_sha256":  "0247660A8CC7A6AFADB21D0A6FC33C0EACB17224BCD1DBBFCEC05DCAF4F504C3",
+        "reviewed_commit":  "base d1ba56d; uncommitted",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/pg-validation-instance-proposal.md"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\pg-validation-attempt-01\\pg-validation-26-table-scope.md",
+        "target_sha256":  "E3906B2CA298D7DEB733707C27735F2B9C0F9DF48C16F704A2805747E6CD6774",
+        "sync_time":  "2026-11-15T20:56:11.7131564+08:00",
+        "task_id":  "selection-pg-validation-20261115",
+        "source_sha256":  "E3906B2CA298D7DEB733707C27735F2B9C0F9DF48C16F704A2805747E6CD6774",
+        "reviewed_commit":  "base d1ba56d; uncommitted",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/pg-validation-26-table-scope.md"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\pg-validation-attempt-01\\pg-validation-tests-full.txt",
+        "target_sha256":  "623ABC279D166995533459A693884193BF522CC28C56DD9953B279DCF6A88258",
+        "sync_time":  "2026-11-15T20:56:12.2162197+08:00",
+        "task_id":  "selection-pg-validation-20261115",
+        "source_sha256":  "623ABC279D166995533459A693884193BF522CC28C56DD9953B279DCF6A88258",
+        "reviewed_commit":  "base d1ba56d; uncommitted",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/pg-validation-tests-full.txt"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\pg-validation-attempt-01\\pg-validation-final-fingerprint.json",
+        "target_sha256":  "AEF59A7347ED8F5A91FD1E5B6AE3D21B445F09FEF8E1C6D3D3A80D7B362DD3C7",
+        "sync_time":  "2026-11-15T20:56:12.7148943+08:00",
+        "task_id":  "selection-pg-validation-20261115",
+        "source_sha256":  "AEF59A7347ED8F5A91FD1E5B6AE3D21B445F09FEF8E1C6D3D3A80D7B362DD3C7",
+        "reviewed_commit":  "base d1ba56d; uncommitted",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/pg-validation-final-fingerprint.json"
+    }
+]

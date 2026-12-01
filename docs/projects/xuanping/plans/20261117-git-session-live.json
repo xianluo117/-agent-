@@ -1,0 +1,24 @@
+﻿[
+    {
+        "range":  "G56:H56",
+        "cells":  [
+                      {
+                          "value":  "session-33a9fda7-2014-437e-8d83-5894693d7e75"
+                      },
+                      {
+                          "value":  "turn1已启动；job pwsh-e17387a3158c4273；业务未验收"
+                      }
+                  ]
+    },
+    {
+        "range":  "G57:H57",
+        "cells":  [
+                      {
+                          "value":  "session-c3a83868-ae6c-4289-9da5-6473f3e0573a"
+                      },
+                      {
+                          "value":  "turn1已启动；job pwsh-7195ef579e1c4bbd；业务未验收"
+                      }
+                  ]
+    }
+]

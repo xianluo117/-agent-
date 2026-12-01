@@ -1,0 +1,17 @@
+﻿test_alarm_timeout_and_restore (__main__.Tests.test_alarm_timeout_and_restore) ... ok
+test_ancestor_symlink (__main__.Tests.test_ancestor_symlink) ... ok
+test_close_error_all_attempted_before_print (__main__.Tests.test_close_error_all_attempted_before_print) ... ok
+test_component_race (__main__.Tests.test_component_race) ... ok
+test_dispatch_actual_ast_and_pins (__main__.Tests.test_dispatch_actual_ast_and_pins) ... ok
+test_final_ancestor_drift (__main__.Tests.test_final_ancestor_drift) ... ok
+test_global_file_changes (__main__.Tests.test_global_file_changes) ... ok
+test_main_absent (__main__.Tests.test_main_absent) ... ok
+test_main_nonregular (__main__.Tests.test_main_nonregular) ... ok
+test_output_limit_and_unsupported (__main__.Tests.test_output_limit_and_unsupported) ... ok
+test_required_optional_fragment_units (__main__.Tests.test_required_optional_fragment_units) ... ok
+test_statvfs_error_invalid (__main__.Tests.test_statvfs_error_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.086s
+
+OK

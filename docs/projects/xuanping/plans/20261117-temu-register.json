@@ -1,0 +1,55 @@
+﻿{
+    "writes":  [
+                   {
+                       "range":  "A64:U65",
+                       "cells":  [
+                                     [
+                                         "2026-11-17 19:11",
+                                         "B-PC",
+                                         "选品程序",
+                                         "D:\\Code\\xuanping",
+                                         "22点Temu产品表/API及独立运行",
+                                         "新建",
+                                         "待启动",
+                                         "",
+                                         "",
+                                         "",
+                                         "不部署不推送；离线验收",
+                                         "catalog-temu-20261117",
+                                         "attempt-01",
+                                         "new",
+                                         "0",
+                                         "现场规划后实施",
+                                         "尚未启动",
+                                         "main",
+                                         "B-PC|DESKTOP-1PEVDUF|选品程序|D:\\Code\\xuanping|temu-product-integration-20261117|main|catalog-temu",
+                                         "",
+                                         ""
+                                     ],
+                                     [
+                                         "2026-11-17 19:11",
+                                         "B-PC",
+                                         "Temu模板分析和产品表格生成程序（Productxlex）",
+                                         "D:\\Code\\temuproductexcel",
+                                         "22点autoexcel产品回传/持久补传及独立运行",
+                                         "新建",
+                                         "待启动",
+                                         "",
+                                         "",
+                                         "",
+                                         "不部署不推送；离线验收",
+                                         "autoexcel-temu-20261117",
+                                         "attempt-01",
+                                         "new",
+                                         "0",
+                                         "现场规划后实施",
+                                         "尚未启动",
+                                         "待B核实",
+                                         "B-PC|DESKTOP-1PEVDUF|Productxlex|D:\\Code\\temuproductexcel|temu-product-integration-20261117|current|autoexcel-temu",
+                                         "",
+                                         ""
+                                     ]
+                                 ]
+                   }
+               ]
+}

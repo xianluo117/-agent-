@@ -1,0 +1,72 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt23-installable-discovery",
+  "decision": "REQUEST_CHANGES",
+  "findings": [
+    {
+      "id": "R23-1",
+      "severity": "MEDIUM",
+      "file": "scripts/upgrade.py",
+      "lines": "94-108,169-188 (especially105-108,173-178,181,188)",
+      "title": "Pending journal temp hidden from completion/admission",
+      "issue": "stage_state validates journal.next but returns only canonical journal. Interrupted rollback after journal.next=ROLLBACK is fsynced and before replacement leaves COMMITTED+NEW tree; check reports complete=true/temporaryFiles=false and upgrade accepts no-op despite pending journal transition.",
+      "requiredFix": "Propagate pending journal temp presence/value into transaction state. Reject complete/check/no-op admission while pending. Define preserve/refuse or explicitly approved rollback recovery with validated transitions; no silent commit. Add actual-stage_state+operate mock regressions for COMMITTED+ROLLBACK temp, ROLLED_BACK+temp and temp-free complete states; preserve foreign/truncated temps. New sealed revision only.",
+      "confirmedBy": "AST-extracted actual stage_state and operate with fake infrastructure reads; no OS operations",
+      "observed": {"journal": "COMMITTED", "wrapper": "NEW", "receipt": "NEW", "temporaryFiles": false, "complete": true, "upgradeReturnedNoop": true}
+    }
+  ],
+  "previousFinding": {"id": "R22-1", "status": "CLOSED_PROPOSAL_SCOPE", "basis": "REPORT56-61 finite exact config path/literal request with conditional compiled relevance, symbolic DATA_DIR, no env/value expansion; separately approved parser/read required"},
+  "integrity": {
+    "manifestSha256": "b7c82c377f9b57bbbffeb40c9326ec681e0e85782a5938c442a15bad87d04ac8",
+    "manifestBytes": 6916,
+    "upgradeSha256": "3bf09843034dc8a742538bb356b1d89b546b5b5635077b035abc07a9d5556572",
+    "upgradeBytes": 24798,
+    "requesterSealsMatch": true,
+    "candidateEntriesVerified": 14,
+    "priorFilesVerified": 125,
+    "source50Verified": 50,
+    "hashBytesFailures": 0,
+    "sourceManifestSha256": "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+    "sourceManifestBytes": 11487
+  },
+  "independentValidation": {
+    "candidateTests": {"methods": 12, "result": "PASS", "exitCode": 0},
+    "launcher": "C:\\Windows\\py.exe -3 -I -B",
+    "productionAST": "PASS",
+    "embeddedPayloadsMatchInspectedSiblings": true,
+    "oldReceiptAndAuthorizedKeysIndependentlyDerived": true,
+    "newReceiptIndependentlyDerived": true,
+    "inlineHelperFunctionsClassesASTIdentical": true,
+    "additionalMock": "Confirmed hidden journal.next using actual state inspection/control flow",
+    "coverageLimits": "Candidate high-level tests stub stage_state/tree_state/prepare/replace/journal; no actual Linux lock/nofollow/rename/fsync/durability validation",
+    "productionUpdaterImportedOrRun": false
+  },
+  "reviewedControls": [
+    "Explicit approval and pinned required-old-receipt digest gates",
+    "Exact account/group/shadow lock checks, missing spwd fail-closed",
+    "No root project/app reads or account utilities; public embedded infrastructure only",
+    "Stable /var/lib advisory lock, root IDs/ancestors, exact stage/tree permissions and bytes",
+    "Bounded nofollow infrastructure reads and exclusive new inode checks",
+    "Pair non-atomic replacement and preserved partial/foreign temp failure modes",
+    "Inline metadata-only discovery and unchanged identity/probe/deny behavior"
+  ],
+  "operations": {
+    "writesOnlyThreeReviewFiles": true,
+    "candidatePriorSourceEdits": 0,
+    "CConnections": 0,
+    "SSHAuthKeysAgentACLAttempts": 0,
+    "accountToolsDeployments": 0,
+    "webResearchProductionReads": 0,
+    "delegationsBackgroundJobs": 0,
+    "mirrorTransfers": 0
+  },
+  "states": {
+    "actualCReceipt": "NOT_OBSERVED_ROOT_CONFIRMATION_REQUIRED",
+    "deployment": "NOT_AUTHORIZED_NOT_RUN",
+    "discovery": "NOT_RUN",
+    "runtimeBusiness": "NOT_VALIDATED",
+    "executionAuthorized": false
+  },
+  "report": "REPORT.md",
+  "stopped": true
+}

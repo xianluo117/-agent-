@@ -1,0 +1,26 @@
+{
+  "task": "pg-sqlite-readonly-probe-20261117",
+  "attempt": "attempt-01",
+  "session_id": "session-b2f69c20-ee2f-4ec5-b1b3-df390a264182",
+  "reviewed_commit": "dd1ca17d55643718161143865fdda061a3645a30",
+  "sync_status": "verified",
+  "source_host": "B-PC",
+  "artifacts": [
+    {
+      "source_path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\sqlite-readonly-probe-20261117T0030Z\\report.md",
+      "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\sqlite-readonly-probe-20261117T0030Z\\report.md",
+      "bytes": 3047,
+      "source_sha256": "3CA7F1D11D74100608FDDAF9184CE743206728A9CF7D1044AD499F1C1C37C02A",
+      "target_sha256": "3CA7F1D11D74100608FDDAF9184CE743206728A9CF7D1044AD499F1C1C37C02A"
+    },
+    {
+      "source_path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\sqlite-readonly-probe-20261117T0030Z\\manifest.json",
+      "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\sqlite-readonly-probe-20261117T0030Z\\manifest.json",
+      "bytes": 1571,
+      "source_sha256": "4EF3AE465873D88A9ECD9E5178C8C974319C30B8CAD4D86E2467DA086D237F45",
+      "target_sha256": "4EF3AE465873D88A9ECD9E5178C8C974319C30B8CAD4D86E2467DA086D237F45"
+    }
+  ],
+  "excluded": ["D:\\TemuData\\manual-backup\\temu-analytics.sqlite", "C:\\ data", "credentials", "environment files", "source code"],
+  "synced_at": "2026-11-17T00:30:30+08:00"
+}

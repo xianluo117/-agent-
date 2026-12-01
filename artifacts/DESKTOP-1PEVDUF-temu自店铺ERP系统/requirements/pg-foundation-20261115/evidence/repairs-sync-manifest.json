@@ -1,0 +1,322 @@
+﻿[
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\typecheck-repair-round2-final.txt",
+        "target_sha256":  "CFBCDBB6D6B10038F7D0EF22E3B2344E597B9296624773286542F4A94516A27C",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "cfbcdbb6d6b10038f7d0ef22e3b2344e597b9296624773286542f4a94516a27c",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/typecheck-repair-round2-final.txt",
+        "synced_at":  "2026-11-15T17:45:33.3571027+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\typecheck-repair-round2.exit.txt",
+        "target_sha256":  "69045F283DD1CD2DBB5C19BDDC3660E6C029ADD2AD239BCE59B9FC570F47E837",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "69045f283dd1cd2dbb5c19bddc3660e6c029add2ad239bce59b9fc570f47e837",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/typecheck-repair-round2.exit.txt",
+        "synced_at":  "2026-11-15T17:45:34.0531252+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\typecheck-repair-round2.txt",
+        "target_sha256":  "CFBCDBB6D6B10038F7D0EF22E3B2344E597B9296624773286542F4A94516A27C",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "cfbcdbb6d6b10038f7d0ef22e3b2344e597b9296624773286542f4a94516a27c",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/typecheck-repair-round2.txt",
+        "synced_at":  "2026-11-15T17:45:34.5867790+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\stop-repair-round2.exit.txt",
+        "target_sha256":  "69045F283DD1CD2DBB5C19BDDC3660E6C029ADD2AD239BCE59B9FC570F47E837",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "69045f283dd1cd2dbb5c19bddc3660e6c029add2ad239bce59b9fc570f47e837",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/stop-repair-round2.exit.txt",
+        "synced_at":  "2026-11-15T17:45:35.1276849+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\stop-repair-round2.txt",
+        "target_sha256":  "596642249F018A30D4A2FDC1436C0CB8E854C7AB4B18741BF9125FC4C6699060",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "596642249f018a30d4a2fdc1436c0cb8e854c7ab4b18741bf9125fc4c6699060",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/stop-repair-round2.txt",
+        "synced_at":  "2026-11-15T17:45:35.6409455+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\typecheck-repair-round2-final.exit.txt",
+        "target_sha256":  "69045F283DD1CD2DBB5C19BDDC3660E6C029ADD2AD239BCE59B9FC570F47E837",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "69045f283dd1cd2dbb5c19bddc3660e6c029add2ad239bce59b9fc570f47e837",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/typecheck-repair-round2-final.exit.txt",
+        "synced_at":  "2026-11-15T17:45:36.1611093+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\implementation-manifest-attempt-03-current-snapshot.json",
+        "target_sha256":  "EBAB3B5E7D28A02B294440E57FB9D9367930E46BB5E9E960D5F01433018DE7EE",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "ebab3b5e7d28a02b294440e57fb9d9367930e46bb5e9e960d5f01433018de7ee",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/implementation-manifest-attempt-03-current-snapshot.json",
+        "synced_at":  "2026-11-15T17:45:36.6807693+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\review-round2.md",
+        "target_sha256":  "804B08FF37A366FF1C77230BA92A7D860C7BF62D4D1BEA1379B0C8C6BBCA3B56",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "804b08ff37a366ff1c77230ba92a7d860c7bf62d4d1bea1379b0c8c6bbca3b56",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/review-round2.md",
+        "synced_at":  "2026-11-15T17:45:37.2028161+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\review-round2.json",
+        "target_sha256":  "DE3487C0142C369D53FCB795E42FEF35F71DD43D0349B65BA9C7FC6FF975CD12",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "de3487c0142c369d53fcb795e42fef35f71dd43d0349b65ba9c7fc6ff975cd12",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/review-round2.json",
+        "synced_at":  "2026-11-15T17:45:37.7190825+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\repair-round2-report.md",
+        "target_sha256":  "06BAF4DD9A4250EEF8B5F6226D8E94A4181E54370566F88CD6D2DCEDF55BD921",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "06baf4dd9a4250eef8b5f6226d8e94a4181e54370566f88cd6d2dcedf55bd921",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/repair-round2-report.md",
+        "synced_at":  "2026-11-15T17:45:38.2492133+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\test-repair-round2.md",
+        "target_sha256":  "ED3824CF5A4253495A51DFDAD1F384DE65CD6F342504FE1D2942AE983E02C299",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "ed3824cf5a4253495a51dfdad1f384de65cd6f342504fe1d2942ae983e02c299",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/test-repair-round2.md",
+        "synced_at":  "2026-11-15T17:45:38.7671736+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\start-repair-round2.txt",
+        "target_sha256":  "CF6A8FF79E12DD4AC943470E60251F9C791A564D235446A206427CF04D7757FD",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "cf6a8ff79e12dd4ac943470e60251f9c791a564d235446a206427cf04d7757fd",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/start-repair-round2.txt",
+        "synced_at":  "2026-11-15T17:45:39.2676063+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\migrations-repair-round2.txt",
+        "target_sha256":  "85B8FA969E348BF3D9677A4A27528EB33E759D12F77B8D29BFE0A339BEE24D62",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "85b8fa969e348bf3d9677a4a27528eb33e759d12f77b8d29bfe0a339bee24d62",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/migrations-repair-round2.txt",
+        "synced_at":  "2026-11-15T17:45:39.7818453+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\service-repair-round2.txt",
+        "target_sha256":  "D2406300A78D796B41606D3315549969875CCDFFE662CE03FBF6C46E0D948D79",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "d2406300a78d796b41606d3315549969875ccdffe662ce03fbf6c46e0d948d79",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/service-repair-round2.txt",
+        "synced_at":  "2026-11-15T17:45:40.3152323+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\initdb-repair-round2.txt",
+        "target_sha256":  "C443C65FBEDE85E48A4E63FCA9DAB8CCEB9B077CA53FB7EB1061BAB17095A7CA",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "c443c65fbede85e48a4e63fca9dab8cceb9b077ca53fb7eb1061bab17095a7ca",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/initdb-repair-round2.txt",
+        "synced_at":  "2026-11-15T17:45:40.8243565+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\status-repair-round2.json",
+        "target_sha256":  "C3DD7FAD941A791D45040C995794294E9BB9D63B0E840FCCB8036F47369B4E4C",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "c3dd7fad941a791d45040c995794294e9bb9d63b0e840fccb8036f47369b4e4c",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/status-repair-round2.json",
+        "synced_at":  "2026-11-15T17:45:41.3330186+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\git-status-repair-round2.txt",
+        "target_sha256":  "7C648F5B5B4A0C920C8CEBC7DA9B330DB3B63780133B09C929EE528B93911BA2",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "7c648f5b5b4a0c920c8cebc7da9b330db3b63780133b09c929ee528b93911ba2",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/git-status-repair-round2.txt",
+        "synced_at":  "2026-11-15T17:45:41.8468615+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\implementation-manifest-repair-round2.json",
+        "target_sha256":  "765CD6DB86D442401B642D58E0827ACFDBBA1FA1ED4BA055E2D7841E6E8550DE",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "765cd6db86d442401b642d58e0827acfdbba1fa1ed4ba055e2d7841e6e8550de",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/implementation-manifest-repair-round2.json",
+        "synced_at":  "2026-11-15T17:45:42.3581232+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\pg-repair-round2.exit.txt",
+        "target_sha256":  "F0EB449A1B79D0AC7F844502A5F193CFF70729297D39D9D4FDF1AD4AE4D0D736",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "f0eb449a1b79d0ac7f844502a5f193cff70729297d39d9d4fdf1ad4ae4d0d736",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/pg-repair-round2.exit.txt",
+        "synced_at":  "2026-11-15T17:45:42.8680012+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\pg-repair-round2.txt",
+        "target_sha256":  "5FC7E2DE69D6C18FD2C9539B10B8D5ADA35FF08DB027259B3F6EE7BA6C864BC5",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "5fc7e2de69d6c18fd2c9539b10b8d5ada35ff08db027259b3f6ee7ba6c864bc5",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/pg-repair-round2.txt",
+        "synced_at":  "2026-11-15T17:45:43.3860921+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\instance-repair-round2.txt",
+        "target_sha256":  "90CD6F2224032F1D2487EC4AF9DC3026B39A5A2BF5D6AD1869EBFEFBF079D532",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "90cd6f2224032f1d2487ec4af9dc3026b39a5a2bf5d6ad1869ebfefbf079d532",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/instance-repair-round2.txt",
+        "synced_at":  "2026-11-15T17:45:43.9023875+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\pg-repair-round2-final.exit.txt",
+        "target_sha256":  "69045F283DD1CD2DBB5C19BDDC3660E6C029ADD2AD239BCE59B9FC570F47E837",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "69045f283dd1cd2dbb5c19bddc3660e6c029add2ad239bce59b9fc570f47e837",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/pg-repair-round2-final.exit.txt",
+        "synced_at":  "2026-11-15T17:45:44.4100832+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\pg-repair-round2-final.txt",
+        "target_sha256":  "35DD431585EB3798A6569AD9AF2918B1407E1ED1FC6ABCE26D384E98FBD721D3",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "35dd431585eb3798a6569ad9af2918b1407e1ed1fc6abce26d384e98fbd721d3",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-04",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/pg-repair-round2-final.txt",
+        "synced_at":  "2026-11-15T17:45:44.8942282+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\repair-round1-report.md",
+        "target_sha256":  "70FC3B02A8906245B4763CDA60AEE5B8282BAAE5E6116D1870DF02B2FE644FEC",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "70FC3B02A8906245B4763CDA60AEE5B8282BAAE5E6116D1870DF02B2FE644FEC",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/repair-round1-report.md",
+        "synced_at":  "2026-11-15T17:45:45.4149453+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\test-repair-round1.md",
+        "target_sha256":  "890827F580F33BC46A59076877EB1454EB5B93EA83607CE8B0A7BD589DF5466F",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "890827F580F33BC46A59076877EB1454EB5B93EA83607CE8B0A7BD589DF5466F",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/test-repair-round1.md",
+        "synced_at":  "2026-11-15T17:45:45.9137824+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\status-repair-round1.json",
+        "target_sha256":  "46415949759BC5C24556386ED3AA43D0AE314B979ACFA6FA572984BD2BE887C3",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "46415949759BC5C24556386ED3AA43D0AE314B979ACFA6FA572984BD2BE887C3",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/status-repair-round1.json",
+        "synced_at":  "2026-11-15T17:45:46.4185101+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\implementation-manifest-repair-round1.json",
+        "target_sha256":  "EBAB3B5E7D28A02B294440E57FB9D9367930E46BB5E9E960D5F01433018DE7EE",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "EBAB3B5E7D28A02B294440E57FB9D9367930E46BB5E9E960D5F01433018DE7EE",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/implementation-manifest-repair-round1.json",
+        "synced_at":  "2026-11-15T17:45:46.9167375+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\pg-repair-round1-final.txt",
+        "target_sha256":  "F0F8E8C882483A89AD84FDCCD5484AE0419D407324614E14817516BFB84CBA6C",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "F0F8E8C882483A89AD84FDCCD5484AE0419D407324614E14817516BFB84CBA6C",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/pg-repair-round1-final.txt",
+        "synced_at":  "2026-11-15T17:45:47.4231512+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\typecheck-repair-round1-final.txt",
+        "target_sha256":  "CFBCDBB6D6B10038F7D0EF22E3B2344E597B9296624773286542F4A94516A27C",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "CFBCDBB6D6B10038F7D0EF22E3B2344E597B9296624773286542F4A94516A27C",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/typecheck-repair-round1-final.txt",
+        "synced_at":  "2026-11-15T17:45:47.9179218+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\node-repair-round1.txt",
+        "target_sha256":  "57CCD438DB2E3E0DF34627B5683064D9796491CB4EC2D7D0D833900AFC14C4AC",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "57CCD438DB2E3E0DF34627B5683064D9796491CB4EC2D7D0D833900AFC14C4AC",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/node-repair-round1.txt",
+        "synced_at":  "2026-11-15T17:45:48.4312190+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\reconcile-repair-round1.txt",
+        "target_sha256":  "3258CA5B5E6A3E933D13BE2894E7D28B9737AE7FB194746110EE886CDC872AAB",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "3258CA5B5E6A3E933D13BE2894E7D28B9737AE7FB194746110EE886CDC872AAB",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/reconcile-repair-round1.txt",
+        "synced_at":  "2026-11-15T17:45:48.9229442+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\logs\\stop-repair-round1.txt",
+        "target_sha256":  "596642249F018A30D4A2FDC1436C0CB8E854C7AB4B18741BF9125FC4C6699060",
+        "task_id":  "pgexec-20261115",
+        "source_sha256":  "596642249F018A30D4A2FDC1436C0CB8E854C7AB4B18741BF9125FC4C6699060",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/logs/stop-repair-round1.txt",
+        "synced_at":  "2026-11-15T17:45:49.4245182+08:00"
+    }
+]

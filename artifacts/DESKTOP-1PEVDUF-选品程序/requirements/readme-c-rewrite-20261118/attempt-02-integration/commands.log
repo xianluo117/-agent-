@@ -1,0 +1,371 @@
+# catalog-readme-c-integration / attempt-02-integration
+# 实际作者 B档案 newapi/gpt-6.1-sol
+# DSH_SESSION_ID=session-8dbf344a-70eb-4198-9e97-1da4d6b02fb1
+# 仅文档；无服务/迁移/外部HTTP/依赖安装/付费/Git写操作。
+
+[现场只读，完整输出已由本会话工具返回；以下为转录]
+Get-Location; git rev-parse HEAD; git status --short; Get-ChildItem Env:DSH_* | Where-Object { $_.Name -match 'SESSION|MODEL|PROVIDER' } | Format-Table -AutoSize
+exit=0
+cwd=D:\Code\xuanping
+HEAD=6c1d349a6bb2eed50127f5ff3e360db007ad6c8e
+DSH_SESSION_ID=session-8dbf344a-70eb-4198-9e97-1da4d6b02fb1
+初始status：.gitignore/docs/catalog-service.md/requirements-catalog-service.txt/catalog_service.py/catalog_service_runtime.py/templates/base.html修改；temuautoimage-main.zip删除；评分及旧供应商实现等untracked均保留。README初始未修改。
+
+[初始18项hash]
+$m = Get-Content -LiteralPath artifacts/us-market-image-scoring-20261118/attempt-02-implementation/SOURCE-HASHES.json -Raw | ConvertFrom-Json; foreach ($f in $m.files) { $h=(Get-FileHash -LiteralPath $f.source_path -Algorithm SHA256).Hash.ToLower(); $n=(Get-Item -LiteralPath $f.source_path).Length; '{0} {1} {2} match={3}' -f $f.source_path,$h,$n,($h -eq $f.sha256 -and $n -eq $f.bytes) }; Get-Command python | Format-List Source; Get-ChildItem -LiteralPath . -File | Select-Object Name
+18/18 hash与bytes一致。Get-Command python 非终止CommandNotFound错误（PATH无python），末尾列表命令成功，不能将整条shell结束状态视为python可用。
+
+$ p说明：下一实际命令无空格变量名，按工具原命令转录如下
+$p=Resolve-Path -LiteralPath .service-pg-20261117-venv/Scripts/python.exe; & $p -B --version; $c=$LASTEXITCODE; 'python_exit='+$c; 'host='+$env:COMPUTERNAME; git branch --show-current; git check-ignore artifacts/readme-c-rewrite-20261118/attempt-02-integration/PLAN.md; 'ignore_exit='+$LASTEXITCODE
+Python 3.12.0
+python_exit=0
+host=DESKTOP-1PEVDUF
+main
+artifacts/readme-c-rewrite-20261118/attempt-02-integration/PLAN.md
+ignore_exit=0
+
+[读取与编辑]
+已用skill/read加载readme-crafter-skill三refs，读取当前README、评分四材料及实际runtime/service/scoring API/store/bridge/vision/schema/secrets/0007/templates、catalog_import/runtime/pg/source_normalization、依赖和示例配置、现有指南。read/edit/write不产生进程退出码。
+安全偏差：多次文件/shell操作误附不需要的sandbox_permissions参数；均在已有danger-full-access下直接执行，无审批提示或实际重试/提权，不把它说成用户批准提升。
+
+[后续完整检查输出追加于下]
+
+>>> & D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B -X utf8 -m selection_pipeline.catalog_service_runtime --help
+usage: catalog_service_runtime.py [-h] --config-env CONFIG_ENV [--port PORT]
+
+Explicit service configuration; no dotenv/discovery, no automatic schema
+changes. python -m selection_pipeline.catalog_service_runtime --config-env
+CATALOG_SERVICE_CONFIG Configuration is supplied by the operator, never
+printed. Default bind is loopback.
+
+options:
+  -h, --help            show this help message and exit
+  --config-env CONFIG_ENV
+  --port PORT
+exit=0
+
+>>> & D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B -X utf8 -m selection_pipeline.catalog_import --help
+usage: catalog_import.py [-h] {import,batch,product,init-task-schema} ...
+
+Offline canonical legacy-field preview. Raw dianleida mapping is UNVERIFIED.
+Run: python -B -m selection_pipeline.catalog_import import --file sample.json
+--org ORG --shop SHOP --mode dry-run No environment, database, rules,
+workflow, or network access.
+
+positional arguments:
+  {import,batch,product,init-task-schema}
+
+options:
+  -h, --help            show this help message and exit
+exit=0
+
+>>> & D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B -X utf8 -m selection_pipeline --help
+usage: __main__.py [-h] [--db DB]
+                   {init,enqueue,run,status,retry-failed,backup-source,check-config,feishu-init,flow-import,flow-run,flow-status,flow-results,flow-evidence,flow-recover,flow-reassess,flow-retry,candidate-sync,flow-sync}
+                   ...
+
+本地基础筛选流水线；采集、执行和同步相互独立
+
+positional arguments:
+  {init,enqueue,run,status,retry-failed,backup-source,check-config,feishu-init,flow-import,flow-run,flow-status,flow-results,flow-evidence,flow-recover,flow-reassess,flow-retry,candidate-sync,flow-sync}
+    init                初始化数据库，显式恢复旧任务和流水线中断任务
+    enqueue             导入 JSON 对象列表，不读取或转换源表
+    run                 执行旧 pending 任务；并发统一读取 .env，不自动重试 failed
+    status              查看旧状态与备份 receipt
+    retry-failed        显式重试旧失败任务，保留远程任务 ID
+    backup-source       xls/xlsx/csv 默认导入 bitable；xls 经官方 Sheet 转换，可按收据恢复
+    check-config        仅输出配置是否存在及安全数值，不访问远端
+    feishu-init         复用或创建飞书结果表，返回表 ID，不修改 .env
+    flow-import         读取并冻结关键词规则，仅导入排队，不执行
+    flow-run            执行指定批次；并发统一读取 .env，不恢复、不重试、不自动同步
+    flow-status         只读本地状态或最新产品摘要，不访问远端
+    flow-results        只读本地状态或最新产品摘要，不访问远端
+    flow-evidence       读取完整本地任务证据；业务数据不可公开
+    flow-recover        显式恢复中断 running；须确认旧执行器已退出
+    flow-reassess       限定批次复用成功SKU创建业务重评代次，不访问远端
+    flow-retry          仅显式重试非终态技术失败，保留检查点
+    candidate-sync      仅同步当前候选镜像及软失效，不改分析结果
+    flow-sync           仅同步待写回项，不触发采集或模型
+
+options:
+  -h, --help            show this help message and exit
+  --db DB               SQLite 数据库路径
+exit=0
+
+>>> & D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B -X utf8 -m selection_pipeline.image_scoring_bridge --help
+usage: image_scoring_bridge.py [-h] --flow-db FLOW_DB --product-key
+                               PRODUCT_KEY --output OUTPUT
+
+Export exact completed legacy prescreen evidence, no API/network.
+
+options:
+  -h, --help            show this help message and exit
+  --flow-db FLOW_DB
+  --product-key PRODUCT_KEY
+  --output OUTPUT
+exit=0
+
+>>> memory-only validation script | D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B -X utf8 -
+import ast, json, re, sys, unittest, hashlib
+from pathlib import Path
+root=Path.cwd()
+def guard(event,args):
+    if event in ('socket.connect','socket.bind','socket.getaddrinfo','sqlite3.connect','subprocess.Popen'):
+        raise RuntimeError('offline documentation check prohibits network/database/subprocess')
+    if event=='open' and isinstance(args[0],(str,bytes)):
+        name=Path(args[0]).name.lower()
+        if name=='.env' or (name.startswith('.env.') and name!='.env.example'):
+            raise RuntimeError('private environment file prohibited')
+sys.addaudithook(guard)
+text=(root/'README.md').read_text(encoding='utf-8-sig')
+def anchors(text):
+    values=set(re.findall(r'<a\s+(?:id|name)="([^"]+)"',text))
+    counts={}
+    for title in re.findall(r'^#{1,6}\s+(.+)$',text,re.M):
+        title=re.sub(r'<[^>]*>','',title).replace('`','').lower()
+        slug=''.join(c for c in title if c.isalnum() or c in '_- ')
+        slug=slug.replace(' ','-')
+        n=counts.get(slug,0); counts[slug]=n+1
+        values.add(slug+('-'+str(n) if n else ''))
+    return values
+links=re.findall(r'(?<!!)\[[^\]]+\]\(([^)]+)\)',text)
+for target in links:
+    if re.match(r'https?://',target): continue
+    file,sep,anchor=target.partition('#')
+    path=(root/file) if file else root/'README.md'
+    assert path.exists(),target
+    if sep:
+        assert anchor in anchors(path.read_text(encoding='utf-8-sig')),target
+print('PASS local links/anchors:',len(links))
+blocks=re.findall(r'^```([^\n]*)\n(.*?)^```\s*$',text,re.M|re.S)
+assert len(re.findall(r'^```',text,re.M))==2*len(blocks),'unbalanced fences'
+python_snippets=[]
+for lang,body in blocks:
+    assert lang in ('powershell','json','dotenv'),lang
+    if lang=='json':
+        cfg=json.loads(body); assert set(cfg)=={'database_url','principals'}
+        assert 'REPLACE_ME' in cfg['database_url']
+        assert next(iter(cfg['principals'].values()))['permissions']==['product:read']
+    if lang=='dotenv':
+        assert all(re.fullmatch(r'[A-Z][A-Z0-9_]*=.*',line) for line in body.splitlines() if line.strip())
+    if lang=='powershell':
+        for snippet in re.findall(r"^@'\n(.*?)^'@ \| python -B -\s*$",body,re.M|re.S):
+            ast.parse(snippet)
+            python_snippets.append(snippet)
+assert len(python_snippets)==2,len(python_snippets)
+print('PASS fenced blocks:',len(blocks),'embedded Python AST:',len(python_snippets))
+# Only execute the exact memory-only README preview, NEVER the migration snippet.
+preview=next(s for s in python_snippets if 'preview_bytes' in s)
+print('EXEC exact README offline preview:')
+exec(compile(preview,'README:offline-preview','exec'),{})
+from selection_pipeline.catalog_import import preview_bytes
+r=preview_bytes(b'[{"product_id":"123456789012"}]','.json',org='demo-org',shop='demo-shop')
+assert (r['mode'],r['input_count'],r['accepted_count'],r['rejected_count'])==('dry-run',1,1,0)
+print('PASS dry-run expected counts; no sample file/database/environment read')
+from tests.catalog.test_catalog_import import CatalogPreviewTests
+names=['test_valid_and_reuse','test_identity_storage_bound_is_row_rejection_with_raw_evidence','test_deterministic_scope_hash_and_raw_bytes','test_missing_bad_duplicate_partial','test_csv_preserves_formula_as_inert_text','test_malformed','test_scope_mapping']
+suite=unittest.TestSuite(CatalogPreviewTests(name) for name in names)
+result=unittest.TextTestRunner(verbosity=2).run(suite)
+assert result.wasSuccessful()
+print('PASS 7 existing pure preview tests; no file fixtures/internal mocks')
+print('README sha256='+hashlib.sha256((root/'README.md').read_bytes()).hexdigest())
+print('README bytes='+str((root/'README.md').stat().st_size))
+test_valid_and_reuse (tests.catalog.test_catalog_import.CatalogPreviewTests.test_valid_and_reuse) ... ok
+test_identity_storage_bound_is_row_rejection_with_raw_evidence (tests.catalog.test_catalog_import.CatalogPreviewTests.test_identity_storage_bound_is_row_rejection_with_raw_evidence) ... ok
+test_deterministic_scope_hash_and_raw_bytes (tests.catalog.test_catalog_import.CatalogPreviewTests.test_deterministic_scope_hash_and_raw_bytes) ... ok
+test_missing_bad_duplicate_partial (tests.catalog.test_catalog_import.CatalogPreviewTests.test_missing_bad_duplicate_partial) ... ok
+test_csv_preserves_formula_as_inert_text (tests.catalog.test_catalog_import.CatalogPreviewTests.test_csv_preserves_formula_as_inert_text) ... ok
+test_malformed (tests.catalog.test_catalog_import.CatalogPreviewTests.test_malformed) ... ok
+test_scope_mapping (tests.catalog.test_catalog_import.CatalogPreviewTests.test_scope_mapping) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 7 tests in 0.010s
+System.Management.Automation.RemoteException
+OK
+PASS local links/anchors: 23
+PASS fenced blocks: 8 embedded Python AST: 2
+EXEC exact README offline preview:
+{"accepted_count":1,"duplicate_count":0,"file_bytes":101,"file_sha256":"534ced6824fd03b6e548f35e7bec602f31e3b3ba4ff2d8198c779f7fb11db5ff","format":".json","input_count":1,"mapping_verification":"canonical_only_raw_dianleida_unverified","mapping_version":"legacy-fields-v1","mode":"dry-run","normalizer_version":"legacy-source-v2-id-bound","org":"demo-org","parser_version":"canonical-json-csv-v1","preview_id":"a362fba32faee960362e7361d54ec5379ad89d9e2747b61482823b721ebcae79","rejected_count":0,"row_range":[1,1],"rows":[{"normalized":{"main_image":"","product_id":"123456789012","product_url":"https://detail.1688.com/offer/123456789012.html","source_platform":"1688","source_record_id":"","title":"\u793a\u4f8b\u725b\u4ed4\u957f\u88e4"},"raw":{"main_image":"","product_id":"123456789012","source_platform":"1688","title":"\u793a\u4f8b\u725b\u4ed4\u957f\u88e4"},"raw_sha256":"d22f5ae789491e737012895ea9b3910c7f750c1b10524138f893fd7bcabc8f0d","row":1,"status":"accepted"}],"shop":"demo-shop","source_type":"dianleida_1688","status":"accepted"}
+PASS dry-run expected counts; no sample file/database/environment read
+PASS 7 existing pure preview tests; no file fixtures/internal mocks
+README sha256=4f8a954a28109d1a91886b21934a92da3e93d69a816f5069b9a844658c804f7e
+README bytes=21770
+exit=0
+
+>>> Parse each README powershell fenced block using System.Management.Automation.Language.Parser.ParseInput (no execution)
+PowerShell fenced blocks=6 syntax_failures=0
+
+>>> git diff --check
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/catalog-service.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'requirements-catalog-service.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'selection_pipeline/catalog_service.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'selection_pipeline/catalog_service_runtime.py', LF will be replaced by CRLF the next time Git touches it
+exit=0
+
+>>> git diff --check -- README.md
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+exit=0
+
+>>> git diff --stat
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/catalog-service.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'requirements-catalog-service.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'selection_pipeline/catalog_service.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'selection_pipeline/catalog_service_runtime.py', LF will be replaced by CRLF the next time Git touches it
+ .gitignore                                    |   1 +
+ README.md                                     | 305 +++++++++++++++-----------
+ docs/catalog-service.md                       |  10 +-
+ requirements-catalog-service.txt              |   3 +
+ selection_pipeline/catalog_service.py         |  41 +++-
+ selection_pipeline/catalog_service_runtime.py |  15 +-
+ selection_pipeline/templates/base.html        |   1 +
+ temuautoimage-main.zip                        | Bin 1425322 -> 0 bytes
+ 8 files changed, 227 insertions(+), 149 deletions(-)
+exit=0
+
+>>> git status --short
+ M .gitignore
+ M README.md
+ M docs/catalog-service.md
+ M requirements-catalog-service.txt
+ M selection_pipeline/catalog_service.py
+ M selection_pipeline/catalog_service_runtime.py
+ M selection_pipeline/templates/base.html
+ D temuautoimage-main.zip
+?? .image-scoring-deps/
+?? catalog-title-rules.example.json
+?? docs/catalog-real-supplier.md
+?? migrations/versions/0007_image_scoring.py
+?? "plan/B-PC-\351\200\211\345\223\201-PG\346\234\215\345\212\241\344\270\216\347\224\237\345\233\276\347\273\223\346\236\234\345\205\245\345\272\223.md"
+?? "plan/B-PC-\351\200\211\345\223\201\347\250\213\345\272\217-\344\272\247\345\223\201\345\272\223\345\257\274\345\205\245\344\270\216\345\271\266\345\217\221\346\224\271\351\200\240.md"
+?? "plan/B-PC-\351\200\211\345\223\201\347\250\213\345\272\217-\347\276\216\345\233\275\345\270\202\345\234\272\345\233\276\347\211\207\346\211\271\351\207\217\346\275\234\345\212\233\350\257\204\345\210\206.md"
+?? plan/billion-context-task/
+?? plan/catalog-20261116-review.md
+?? plan/catalog-20261116-source-inventory.json
+?? selection_pipeline/catalog_supplier.py
+?? selection_pipeline/image_scoring_api.py
+?? selection_pipeline/image_scoring_bridge.py
+?? selection_pipeline/image_scoring_schema.py
+?? selection_pipeline/image_scoring_secrets.py
+?? selection_pipeline/image_scoring_store.py
+?? selection_pipeline/image_scoring_vision.py
+?? selection_pipeline/templates/catalog_products.html
+?? selection_pipeline/templates/catalog_products.js
+?? selection_pipeline/templates/image_scoring.css
+?? selection_pipeline/templates/image_scoring.html
+?? selection_pipeline/templates/image_scoring.js
+?? tests/catalog/test_catalog_real_bridge.py
+?? tests/catalog/test_image_scoring_integration.py
+?? tests/catalog/test_image_scoring_ui.py
+?? tests/catalog/test_image_scoring_vision.py
+?? tests/catalog/test_one_product_recovery.py
+?? tools/one_product_recovery.py
+?? tools/one_product_recovery_host.ps1
+?? tools/one_product_recovery_task.ps1
+?? tools/one_product_runtime.py
+?? tools/one_product_secure.ps1
+exit=0
+
+>>> git rev-parse HEAD
+6c1d349a6bb2eed50127f5ff3e360db007ad6c8e
+exit=0
+
+>>> Final Get-FileHash/Length against 18-item SOURCE-HASHES.json; compare code facts; no source edits
+selection_pipeline/image_scoring_schema.py sha256=e928a7b7f5c40cf40ed46f8f50b9dd047cfc5a134698f711650420ff0eab0e6b bytes=3452 match=True
+selection_pipeline/image_scoring_secrets.py sha256=f0a99fe65d4aed727274b95f3e6f7e40a0a960647badc22e3cbffab3d63faf9f bytes=1988 match=True
+selection_pipeline/image_scoring_bridge.py sha256=d78101f3911915b3698b4e4268a4fcb0ffc4d301e8dfec2197006d90934146c3 bytes=6746 match=True
+selection_pipeline/image_scoring_store.py sha256=8284f98219711c75771769d6ef3bdb162849f174f97bb35b64007d03a437b626 bytes=18029 match=True
+selection_pipeline/image_scoring_api.py sha256=102f35ece1d87b40192489031902450c5275c7e33ca028e56f712e1eeec15f69 bytes=8121 match=True
+selection_pipeline/image_scoring_vision.py sha256=92e5919f27029895e4c3389d714a23ac562f3bd94220f6fac4bfcfd8d6fe7053 bytes=16661 match=True
+migrations/versions/0007_image_scoring.py sha256=566e83b567afc14db506c4cb4b78693e0fb95815b177e3da3cd933c55c07c2e6 bytes=774 match=True
+selection_pipeline/templates/image_scoring.html sha256=689c6273f793fc89a5d930ce6f0c47157274df023664fd26a6fe95b315faaf2b bytes=7078 match=True
+selection_pipeline/templates/image_scoring.js sha256=62d5799d56692f5dd8c385f07361607175d9840f8c4e842fe0b522ffff938776 bytes=22063 match=True
+selection_pipeline/templates/image_scoring.css sha256=87696a8ae06705c221930486bd7b1507490e8a908deeb1fa10dbe3d44ecd6cd0 bytes=3728 match=True
+selection_pipeline/templates/catalog_products.html sha256=774b119c45b240835243bfafcfebf1c6ebd33f26331cfdd0b73cf4eff09da0e6 bytes=1191 match=True
+selection_pipeline/templates/catalog_products.js sha256=008777b3bf0d3380af1146bb58f40d32246c11f3cb5db9905797a8654119d287 bytes=2287 match=True
+selection_pipeline/templates/base.html sha256=9fc609fc0c49eeacabf996217eae6c2e57ef9c28653d78e11ada5176a0c237b0 bytes=2067 match=True
+selection_pipeline/catalog_service.py sha256=243b88b919618f5f7dc273d7eb929df021a9bc1d174af598ace5312447e29a3a bytes=17706 match=True
+tests/catalog/test_image_scoring_vision.py sha256=112a1200e3b37d592ba009f362373ad1db968e2ee141730d9117f0161806b6d7 bytes=8189 match=True
+tests/catalog/test_image_scoring_integration.py sha256=c9c7f14f29165c2f258fc432da8c5a987fbe5125c8f8ff482815d7c52225b5d7 bytes=22361 match=True
+tests/catalog/test_image_scoring_ui.py sha256=7061ccc550e19655485416964a84ca76a5b2fbeaab98f010bdc268e4f7a930df bytes=14168 match=True
+requirements-catalog-service.txt sha256=9dab957fef02d03c141cc77fa5a9ab41221567029d4f9a30af883a53a9d6272b bytes=449 match=True
+18-item mismatches=0
+
+>>> git diff -- README.md (reviewed in tool output; full diff not copied to report log to avoid README source sync)
+diff_exit=0
+
+>>> FINAL validation script | D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B -X utf8 -
+import ast, hashlib, json, re
+from pathlib import Path
+text=Path('README.md').read_text(encoding='utf-8-sig')
+def anchors(t):
+    a=set(re.findall(r'<a\s+(?:id|name)="([^"]+)"',t))
+    for h in re.findall(r'^#{1,6}\s+(.+)$',t,re.M):
+        a.add(''.join(c for c in h.replace('`','').lower() if c.isalnum() or c in '_- ').replace(' ','-'))
+    return a
+links=re.findall(r'(?<!!)\[[^\]]+\]\(([^)]+)\)',text)
+for target in links:
+    if target.startswith(('http://','https://')): continue
+    f,sep,a=target.partition('#'); p=Path(f or 'README.md'); assert p.exists(),target
+    if sep: assert a in anchors(p.read_text(encoding='utf-8-sig')),target
+blocks=re.findall(r'^```([^\n]*)\n(.*?)^```\s*$',text,re.M|re.S)
+assert len(re.findall(r'^```',text,re.M))==len(blocks)*2
+for lang,b in blocks:
+    if lang=='json': json.loads(b)
+    elif lang=='dotenv': assert all(re.fullmatch(r'[A-Z][A-Z0-9_]*=.*',x) for x in b.splitlines() if x.strip())
+    elif lang=='powershell':
+        for snippet in re.findall(r"^@'\n(.*?)^'@ \| python -B -\s*$",b,re.M|re.S): ast.parse(snippet)
+    else: raise AssertionError(lang)
+example=Path('.env.example').read_text(encoding='utf-8-sig')
+keys=re.findall(r'^([A-Z][A-Z0-9_]*)=',example,re.M)
+assert all('`'+key+'`' in text for key in keys)
+print('FINAL PASS links/anchors='+str(len(links))+' fences='+str(len(blocks))+' sample-env-keys='+str(len(keys)))
+for f in json.loads(Path('artifacts/us-market-image-scoring-20261118/attempt-02-implementation/SOURCE-HASHES.json').read_text(encoding='utf-8-sig'))['files']:
+    data=Path(f['source_path']).read_bytes(); assert hashlib.sha256(data).hexdigest()==f['sha256'] and len(data)==f['bytes']
+print('FINAL PASS scoring source hashes/bytes 18/18 unchanged')
+print('README sha256='+hashlib.sha256(Path('README.md').read_bytes()).hexdigest())
+print('README bytes='+str(Path('README.md').stat().st_size))
+FINAL PASS links/anchors=23 fences=8 sample-env-keys=9
+FINAL PASS scoring source hashes/bytes 18/18 unchanged
+README sha256=02575f71452fd261b2ae88fbd82c7c89e483db50935f1051be24904381de2dd0
+README bytes=21873
+exit=0
+FINAL PASS PowerShell ParseInput 6/6 (no execution)
+FINAL git diff --check -- README.md exit=0
+
+>>> importlib.metadata read-only dependency inventory via D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe -B -X utf8 -
+from importlib.metadata import version, PackageNotFoundError
+for name in ('SQLAlchemy','psycopg','alembic','fastapi','uvicorn','httpx','Jinja2','Pillow','pypinyin'):
+    try: print(name+'='+version(name))
+    except PackageNotFoundError: print(name+'=NOT_INSTALLED_IN_SELECTED_INTERPRETER')
+SQLAlchemy=2.0.58
+psycopg=3.3.9
+alembic=1.20.1
+fastapi=0.163.1
+uvicorn=0.54.0
+httpx=0.28.1
+Jinja2=NOT_INSTALLED_IN_SELECTED_INTERPRETER
+Pillow=NOT_INSTALLED_IN_SELECTED_INTERPRETER
+pypinyin=NOT_INSTALLED_IN_SELECTED_INTERPRETER
+exit=0
+
+>>> FINAL delivery audit: git diff --check; git diff --name-only; HEAD; README hash/bytes; four-report inventory (manifest follows, no README/source in sync allowlist)
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/catalog-service.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'requirements-catalog-service.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'selection_pipeline/catalog_service.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'selection_pipeline/catalog_service_runtime.py', LF will be replaced by CRLF the next time Git touches it
+git diff --check exit=0
+.gitignore
+README.md
+docs/catalog-service.md
+requirements-catalog-service.txt
+selection_pipeline/catalog_service.py
+selection_pipeline/catalog_service_runtime.py
+selection_pipeline/templates/base.html
+temuautoimage-main.zip
+git diff --name-only exit=0
+HEAD=6c1d349a6bb2eed50127f5ff3e360db007ad6c8e exit=0
+FINAL README sha256=02575f71452fd261b2ae88fbd82c7c89e483db50935f1051be24904381de2dd0 bytes=21873; scoring source 18/18 unchanged per prior final check; no services/network/PG invoked.
+Manifest generation: ONLY PLAN.md, REPORT.md, CHECKS.md, commands.log; Get-FileHash SHA256 + Get-Item.Length + reviewed HEAD; verify each after writing manifest; no further report edits after hashing.

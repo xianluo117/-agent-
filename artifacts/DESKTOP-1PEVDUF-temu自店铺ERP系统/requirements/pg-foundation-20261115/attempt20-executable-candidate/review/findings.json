@@ -1,0 +1,78 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt20-executable-candidate",
+  "decision": "STATIC_ACCEPT",
+  "scope": "Executable implementation static review only; no C apply/check/rollback authorization",
+  "blockers": [],
+  "requiredFixes": [],
+  "branchObserved": "req/pg-foundation-20261115",
+  "checks": {
+    "fullProvisionLinesRead": 391,
+    "bothHardDisablesRemoved": true,
+    "approvalAndChannelConfigGates": "provision.py:310-314",
+    "lockedAccountCheck": "207-225",
+    "exactRunnerAndBoundedDiagnostics": "30-80",
+    "mailFiniteMetadataOnly": "82-143",
+    "mailPrecheckBeforeMutation": "331 before 343 and 353",
+    "useraddFinallyPrimaryPreserved": "145-163,356",
+    "receiptCollisionRollbackRetained": true,
+    "noKNoFSystem49371": true
+  },
+  "integrity": {
+    "manifestSha256": "956af866af21ccc02ba0ac53aeed8289c8722da807433758cec548712b29b05f",
+    "manifestBytes": 5623,
+    "sealTextMatches": true,
+    "externalDigestSuppliedThisTurn": false,
+    "provisionSha256": "99e2b14d1c5d06c9d8020c497c99edb44dfce094edec84e263b0824c0d765d93",
+    "provisionBytes": 17725,
+    "candidateEntriesVerified": 11,
+    "priorPreservationFilesVerified": 43,
+    "source50Verified": 50,
+    "hashBytesFailures": 0,
+    "sourceManifestSha256": "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+    "sourceManifestBytes": 11487,
+    "fullDiffRegenerated": false
+  },
+  "independentValidation": {
+    "launcher": "C:\\Windows\\py.exe -3 -I -B",
+    "candidateStaticTests": {"methods": 14, "result": "PASS", "exitCode": 0},
+    "candidateMailTests": {"methods": 18, "result": "PASS", "exitCode": 0},
+    "reviewIntegrationTests": {"file": "main_integration_mock.py", "methods": 5, "result": "PASS", "exitCode": 0},
+    "totalMethods": 37,
+    "productionAST": "PASS_BOTH_SCRIPTS",
+    "productionModuleImportedExecuted": false,
+    "actualMainRunnerFunctions": "AST extracted and connected; fake OS/import/parser/filesystem/Popen only",
+    "realLinuxAccountTools": 0
+  },
+  "limitations": [
+    "Mock/AST success is not Debian system/highUID/mail/PAM/SSH runtime acceptance",
+    "Only two fixed mail leaves and necessary parents/aliases covered; another configured location needs separate scope approval",
+    "Group-writable/sticky mail parents can be refused; never automatically relax or repair permissions",
+    "No guarantee against hostile concurrent root mutation or crash atomicity",
+    "Diagnostic retained prefix/output bounded; total drain duration unbounded",
+    "Receipt revision3 describes exact state, not proof of attempt20 deployment",
+    "Installed A and historical rollback observations are inherited relays, not new reviewer C observations",
+    "Root must separately authorize stage, execution window, host trust and channel-only config review"
+  ],
+  "operations": {
+    "candidateEdits": 0,
+    "priorBundleEdits": 0,
+    "sourceEdits": 0,
+    "CConnections": 0,
+    "webSearches": 0,
+    "accountUtilitiesExecuted": 0,
+    "agentKeySSHOperations": 0,
+    "aclPresetGlobalMutations": 0,
+    "mirrorTransfers": 0,
+    "backgroundJobsStarted": 0,
+    "writesOnlyInReview": true
+  },
+  "states": {
+    "candidate": "EXECUTABLE_STATIC_ACCEPT",
+    "C": "UNTOUCHED_BY_REVIEWER_NOT_AUTHORIZED",
+    "runtimeBusiness": "NOT_VALIDATED_NOT_ACCEPTED",
+    "executionAuthorized": false
+  },
+  "report": "REPORT.md",
+  "stopped": true
+}

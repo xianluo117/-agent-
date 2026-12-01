@@ -1,0 +1,63 @@
+{
+  "task": "pgexec-20261116-q2",
+  "attempt": "attempt14-review02",
+  "requirement": "pg-foundation-20261115",
+  "session": "session-547f99ed-59d8-4763-bdc1-ba4feb847564",
+  "cwd": "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "branch": "req/pg-foundation-20261115",
+  "headBaselineOnly": "dd1ca17d55643718161143865fdda061a3645a30",
+  "staticRepairVerdict": "ACCEPTED_STATIC_R01_R02",
+  "overallRuntimeVerdict": "NOT_ACCEPTED",
+  "remainingConfirmedImplementationFindings": [],
+  "closedFindings": [
+    {
+      "id": "Q2-R01",
+      "status": "CLOSED_STATIC",
+      "locations": ["apps/web/src/pages/PgInventoryReviewPage.tsx:9-13,17-29", "apps/web/src/pages/pg-inventory-review-state.ts:9-45"],
+      "basis": "Actual React page subscribes to tested model; independent resources and OR busy; synchronous cancellation/data invalidation; active/ticket/signal/key checks on success, catch and finally; stop/start cannot revive old tickets."
+    },
+    {
+      "id": "Q2-R02",
+      "status": "CLOSED_STATIC",
+      "locations": ["apps/web/src/pages/PgInventoryReviewPage.tsx:25-28,32-37", "apps/web/src/pages/pg-inventory-review-state.ts:42-44", "apps/web/src/api/pg-inventory-review.ts:9"],
+      "basis": "Visible page-size control and explicit budget recovery to limit1; limit change resets cursor; API transmits selected limit; errors keep data null, no automatic retries or subtree truncation."
+    }
+  ],
+  "integrity": {
+    "manifestSha256": "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+    "fullDiff": "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "independentMethod": "raw tracked git diff --binary HEAD plus Ordinal-sorted apps/packages untracked no-index binary diffs",
+    "implementationFiles": 50,
+    "actualDeltaFiles": 3,
+    "original39Unchanged": true,
+    "migrations0001Through0006Unchanged": true,
+    "supportFiles": 3,
+    "testLogs": 2,
+    "allPerFileHashesAndBytesMatched": true,
+    "actualImplementationAndDeltaSetsMatched": true,
+    "directAndTypecheckBindings": "before equals after; exactly 53 paths each; all current hashes match",
+    "testExitFilesMatchManifest": true,
+    "reviewBeforeAfterSeal": "50 implementation, 3 delta, 3 support, 2 test records and manifest unchanged",
+    "exceptions": []
+  },
+  "historicalEvidence": {"controlledPromiseGroupsPassed": 15, "directExit": 0, "typecheckExit": 0, "reviewerReranEither": false},
+  "testLimitations": [
+    "Model tests are not mounted React/AntD/useSyncExternalStore tests",
+    "Budget failures manually injected; partial JavaScript DTO fixtures do not prove actual PG budget triggers or complete schema",
+    "Stop/start models but does not execute browser StrictMode",
+    "Stubbed fetch verifies URL serialization, not HTTP login/session or actual transport",
+    "Historical esbuild EPERM leaves bundle unverified"
+  ],
+  "notValidated": ["PG permissions and view owner semantics", "Real SQL execution", "RR concurrency and faults", "Actual server budget triggers", "HTTP login/session", "Browser UI integration", "Vite bundle and deployment"],
+  "linuxBoundary": {
+    "location": "reports/attempt14-linux-readonly-plan.md:20-21",
+    "aIntermediaryBusinessRead": "NOT_APPROVED_EXCLUDED",
+    "requiredDisposition": "Future plan must remove or explicitly supersede A-intermediary option; do not conceal historical evidence",
+    "cStatus": "PENDING_B_INDEPENDENT_AUTH_OR_CONFIRMED_INSTALLED_C_HARNESS",
+    "executionAuthorizedByThisReview": false,
+    "linuxAccessExecuted": false
+  },
+  "reviewConstraints": {"sourceEdits": false, "testsBuildPGServicesBrowserLinuxExecuted": false, "subagentsCreated": 0, "policyPresetDependencyChanges": false},
+  "report": "reports/attempt14-review02.md",
+  "mirrorPolicy": "Exact sanitized review report and JSON only; no source/patch/raw/database/env/credentials/Linux plan; no transfer."
+}

@@ -1,0 +1,23 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt23-installable-discovery",
+  "kind": "INDEPENDENT_STATIC_REVIEW",
+  "decision": "REQUEST_CHANGES",
+  "destinationRoot": "UNASSIGNED_REQUIRES_ROOT_APPROVAL",
+  "transferred": false,
+  "policy": "Exact public review files only; no recursive copy/source/private/DB/env. No C execution or deployment approval. Allowlist seal reported externally.",
+  "files": [
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/review/REPORT.md",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/review/REPORT.md",
+      "sha256": "39f4f6ef1501cf9ea7fac2ce49aa1d2233e1b388f744e1486d1ba091afdec41a",
+      "bytes": 10752
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/review/findings.json",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/review/findings.json",
+      "sha256": "ec080a63dc2e840aa1a302900c228df24a44ae09b39cecbd439230e4e887595d",
+      "bytes": 4066
+    }
+  ]
+}

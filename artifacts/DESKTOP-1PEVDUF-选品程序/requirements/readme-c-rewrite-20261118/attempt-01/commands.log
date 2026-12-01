@@ -1,0 +1,27 @@
+commands.log — readme-c-rewrite-20261118 / attempt-01
+cwd = <worktree root> (isolated, detached HEAD 6c1d349a6bb2eed50127f5ff3e360db007ad6c8e)
+interpreter: `python` not on PATH on this host; used `py -3.12` (Python 3.12) for all runs below.
+
+[1] git status --short ; git log -1 --format='%H %cI'
+    exit 0 | clean; 6c1d349a6bb2eed50127f5ff3e360db007ad6c8e 2026-11-18T00:55:50+08:00
+[2] py -3.12 -X utf8 -B -m selection_pipeline.catalog_import import --file <TEMP>\selection-demo-<guid>.json --org demo-org --shop demo-shop --mode dry-run
+    exit 0 | {"accepted_count":1,"duplicate_count":0,...,"input_count":1,"mapping_verification":"canonical_only_raw_dianleida_unverified","mode":"dry-run",...,"rejected_count":0,...,"source_type":"dianleida_1688","status":"accepted"}
+    temp sample created under %TEMP% and removed afterwards (Remove-Item)
+[3] py -3.12 -X utf8 -B -m selection_pipeline.catalog_import import --file README.md --org demo-org --shop demo-shop --mode dry-run
+    exit 2 | stderr: catalog command failed: invalid input, scope, mapping or file
+[4] py -3.12 -X utf8 -B -m selection_pipeline --help | Select -First 6
+    exit 0 (help printed; PowerShell reported $LASTEXITCODE=-1 because the pipe closed early through Select-Object -First, not a command failure) | subcommands include check-config, flow-import, flow-run, flow-status, flow-sync
+[5] py -3.12 -X utf8 -B -m selection_pipeline.catalog_service_runtime --help | Select -First 8
+    same note | usage: [-h] --config-env CONFIG_ENV [--port PORT]; "Default bind is loopback"
+[6] py -3.12 -X utf8 -B tools/read_web_demo.py --help | Select -First 6
+    same note | usage: [-h] [--port PORT]; "NOT a production ASGI server ... never opens a database"
+[7] py -3.12 -X utf8 -B -m selection_pipeline.catalog_import --help | Select -First 6
+    same note | {import,batch,product,init-task-schema}
+[8] Static checks (PowerShell script: link tracking/anchors, forbidden words, clone/cd, tracked files, source string hits)
+    exit 0 | see CHECKS.md C1–C5
+[9] Select-String temu_service.py publication_status (grep tool)
+    hit lines 79/89/98 (draft, temu_platform_id=None)
+[10] Get-FileHash README.md SHA256 ; git diff --stat ; git rev-parse HEAD
+    exit 0 | 8253a711fc601d452a2115c273e8065e3af3cc129cf19e0ca577830e4a9c3425, 11414 bytes, 208 lines; README.md only, +126 -138
+
+Not run (by policy): service start, migration, PG, network, model, Feishu, test suites.

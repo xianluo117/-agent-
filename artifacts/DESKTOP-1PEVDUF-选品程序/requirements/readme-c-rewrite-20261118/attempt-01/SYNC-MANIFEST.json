@@ -1,0 +1,40 @@
+﻿{
+    "task_id":  "readme-c-rewrite-20261118",
+    "lane":  "catalog-readme-c",
+    "attempt":  "attempt-01",
+    "worktree_base_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+    "baseline_note":  "Baseline is the committed HEAD only; it does not include the uncommitted (dirty) implementation in the main repo. README is a draft and has not been merged back.",
+    "readme":  {
+                   "path":  "README.md",
+                   "sha256":  "8253a711fc601d452a2115c273e8065e3af3cc129cf19e0ca577830e4a9c3425",
+                   "bytes":  11414
+               },
+    "manifest":  {
+                     "files":  [
+                                   {
+                                       "source_path":  "artifacts/readme-c-rewrite-20261118/attempt-01/PLAN.md",
+                                       "sha256":  "de67a6e74c2bb0aaf864d9ebb8f06581ddb36e08e7ea58de26e275224ff64433",
+                                       "bytes":  1786,
+                                       "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                                   },
+                                   {
+                                       "source_path":  "artifacts/readme-c-rewrite-20261118/attempt-01/REPORT.md",
+                                       "sha256":  "513434a4ba5ee639e97790c4b0db510c493db01cb7ffd70992e018d417601f1b",
+                                       "bytes":  4933,
+                                       "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                                   },
+                                   {
+                                       "source_path":  "artifacts/readme-c-rewrite-20261118/attempt-01/CHECKS.md",
+                                       "sha256":  "061ff51a01579c4bd99e348c67ecd3bf548fefb57a087f16f661318008007f3f",
+                                       "bytes":  4755,
+                                       "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                                   },
+                                   {
+                                       "source_path":  "artifacts/readme-c-rewrite-20261118/attempt-01/commands.log",
+                                       "sha256":  "b6f8ddd223916f2de65879da10ec008c6a98a80d493538cf4648ad3a6a8c4701",
+                                       "bytes":  2436,
+                                       "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                                   }
+                               ]
+                 }
+}

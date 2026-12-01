@@ -1,0 +1,22 @@
+{
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "node":"v26.13.1",
+  "better_sqlite3":"12.11.1",
+  "package_lock_sha256_before":"333D9CC15728BD04CE710CF166F7764D5C0199033761415843803BC3F02706E3",
+  "package_lock_sha256_after":"333D9CC15728BD04CE710CF166F7764D5C0199033761415843803BC3F02706E3",
+  "package_json_sha256_before":"0CBB815EA7DC594578556DAFC390B56190DFD1BEF12D57E734E6472D84457966",
+  "package_json_sha256_after":"0CBB815EA7DC594578556DAFC390B56190DFD1BEF12D57E734E6472D84457966",
+  "checks":[
+    {"command":"npm.cmd rebuild better-sqlite3 --build-from-source --cache artifacts/temp-npm-cache-20261117 --no-audit --no-fund","exit":1,"result":"node-gyp 12.4.0; Node v26.13.1; Visual Studio not found; native binding count remained 0"},
+    {"command":"minimal better-sqlite3 require","run":false,"result":"not run because rebuild produced no binding"},
+    {"command":"docker pull postgres:16-alpine","exit":1,"result":"credential helper error: A specified logon session does not exist"},
+    {"command":"docker ps -a --format ...","exit":0,"result":"no containers"},
+    {"command":"docker image ls postgres:16-alpine --format ...","exit":0,"result":"no image"}
+  ],
+  "temporary_npm_cache_deleted":true,
+  "container_created":false,
+  "pg_tests_run":false,
+  "source_or_lockfile_modified":false,
+  "report_sha256":"552C66827739C33947DA1B51BCF7883D132185ED15620707BF51FCB3962EE22B",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

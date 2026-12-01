@@ -1,0 +1,29 @@
+{
+  "requirement": "imagegen-real-runtime-20261118",
+  "attempt": "attempt-03-adapters",
+  "session_id": "session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f",
+  "workspace": "D:\\Code\\imagegen-standalone",
+  "reviewed_commit": "503c8a83291e17f969bbea8b83df89f5440cbf23",
+  "implementation_commit": null,
+  "implementation_state": "uncommitted new modules and tests; not wired to worker",
+  "source_set_algorithm": "SHA256 of ASCII json.dumps(files, sort_keys=True, separators=(',', ':'), ensure_ascii=True), files sorted by relative path and containing only path/sha256",
+  "source_set_sha256": "d823703fe3b9eb601db3e8b3ff83880411c1fa8f2423bc43b849bb0afde53e7d",
+  "files": [
+    {
+      "path": "imagegen_service/model_adapter.py",
+      "sha256": "01f1a95af7f512cf92f7194c5cb3bb741e47f1303bbd8375c2a2090f15b6873a"
+    },
+    {
+      "path": "imagegen_service/runtime_config.py",
+      "sha256": "ccafec4f5bfdc9a6631f2dde80cdd29f0c7204a3ce1478eff1339b4461b13775"
+    },
+    {
+      "path": "tests/test_model_adapter.py",
+      "sha256": "d4428a784e2e17fc10e3ebad1d93f517c44aca470e02960a970213bcdf602e1b"
+    },
+    {
+      "path": "tests/test_runtime_config.py",
+      "sha256": "55a317f2fb32e7ff26768924cf18cce321036a53e7b01f04992d4809c1701f82"
+    }
+  ]
+}

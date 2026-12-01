@@ -1,0 +1,20 @@
+﻿
+> @temu-analytics/server@1.0.0 test
+> vitest run --no-file-parallelism src/pg-foundation/foundation.test.ts
+
+
+ RUN  v3.2.7 D:/Code/temuproductanlay-pg-foundation-20261115/apps/server
+
+stdout | src/pg-foundation/foundation.test.ts > real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version
+RECONCILIATION [{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"3","on_hand":"20","reserved":"3","version":"0","h":"20","r":"3","active":"3"},{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"1","on_hand":"30","reserved":"17","version":"24","h":"30","r":"17","active":"17"}]
+
+ ✓ src/pg-foundation/foundation.test.ts (10 tests) 4211ms
+   ✓ real isolated PostgreSQL foundation > applies, repeats, rejects checksum and concurrent runner; rolls back failed DDL  734ms
+   ✓ real isolated PostgreSQL foundation > enforces cross-organization FK and immutable opening and direct-only mode  340ms
+   ✓ real isolated PostgreSQL foundation > 100 concurrent requests cannot oversell; 100 retries commit once  2701ms
+
+ Test Files  1 passed (1)
+      Tests  10 passed (10)
+   Start at  16:46:25
+   Duration  7.31s (transform 380ms, setup 0ms, collect 1.89s, tests 4.21s, environment 0ms, prepare 356ms)
+

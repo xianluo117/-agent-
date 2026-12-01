@@ -1,0 +1,19 @@
+Same channel goal. Root approves ONLY new public interactive artifacts under attempt21-mail-parent-candidate/interactive (must not exist before creation). No C connection, NO auth/agent/key/ACL attempt, no source/sealed edit. C root actually applied reviewed provision once: absent->applyexit0->completeexit0; account/group49371 exists, rootowned tree, no mailleaf. Runtime login still unverified. Create exact public files below via write and hash-check. B-C-known_hosts UTF8 LF exact: [94.249.174.107]:2243 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICaP2vMSF817Rm43nbHsSnmSF33+FO+lrz6ACwQ4CLXV followed newline. Expected SHA6b30d391bfcf84463ce7c2c40196fa526adf279c4aba05186b1386dd36284e4c. Create B-C.ssh-config exact UTF8 LF from lines:
+Host temu-c-channel
+    HostName 94.249.174.107
+    Port 2243
+    User pgb_a15_5a6fa776
+    IdentityFile C:/Users/ED/.ssh/temu-migration-b-c3f6f1de2d7647b2be2335ab35dc8ba6
+    IdentitiesOnly yes
+    BatchMode yes
+    PreferredAuthentications publickey
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+    StrictHostKeyChecking yes
+    UserKnownHostsFile D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/interactive/B-C-known_hosts
+    GlobalKnownHostsFile none
+    HostKeyAlgorithms ssh-ed25519
+    RequestTTY no
+    ForwardAgent no
+    ClearAllForwardings yes
+Expected config SHAc7c2374b9436382f04c988334e25bb1ec789caa0c6b626cecb23160e0a9cbe83 including final LF. Create README.md with exact B PowerShell user-manual commands only: ssh.exe -F <absoluteconfig> temu-c-channel identity ; print exit; probe similarly; negative command 'not-allowed' must exit126. No real files negative test. Identity expected hostname=kvm17711 uid/gid49371; probe protocol1. If exit255 report auth/PAM/login unverified, no automatic retry/changes; no need regenerate key. Do not execute ssh, ssh-add, ssh-keygen or agent. Optional config static parsing not needed. Write public manifest for threefiles hashes/bytes plus manifest seal. No broader permissions or C changes. Return exact paths/seals then end normally. Catalog match rule applies.

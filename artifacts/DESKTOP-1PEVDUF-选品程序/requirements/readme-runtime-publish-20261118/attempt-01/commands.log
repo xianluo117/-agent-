@@ -1,0 +1,278 @@
+# 脱敏发布执行日志
+session_id=session-2da7f73f-7e21-4b8e-aa15-2d8bc3e926d3
+cwd=D:\Code\xuanping; host=DESKTOP-1PEVDUF; branch=main
+base_commit=6c1d349a6bb2eed50127f5ff3e360db007ad6c8e
+origin fetch/push=git@github.com:xianluo117/1688xuanpin.git
+
+[01] 现场（已执行，exit0）
+git branch --show-current; git rev-parse HEAD; git remote -v
+git status --short --untracked-files=all; git status --short --ignored --untracked-files=normal
+git diff --stat; git diff --cached --stat; Test-Path .git/index.lock
+main/base如上；staged为空；index.lock=False。tracked/untracked/ignored已审阅，zip删除排除保留。
+list_agents：仅lead；无新增agent。进程仅输出PID/名称及writer/service布尔分类，无命令行或环境值泄露；未停止任何既有进程。
+
+[02] 远端（已执行，exit0）
+git fetch origin
+git ls-remote origin refs/heads/main -> 6c1d349a6bb2eed50127f5ff3e360db007ad6c8e refs/heads/main
+git rev-parse origin/main -> 同base；无远端新提交，无merge/rebase需要。
+git log -4 --format=<author/subject>; git config --get user.name/email -> 既有项目身份可用，不改全局配置。
+
+[03] 证据核验（已执行）
+读取当前README、评分SOURCE-HASHES/REPORT/REVIEW/STARTUP/TESTS、README前轮REPORT及实际源码diff。
+Get-FileHash评分18项 + bytes -> 全部与前轮SOURCE-HASHES精确相同。
+README SHA256=02575f71452fd261b2ae88fbd82c7c89e483db50935f1051be24904381de2dd0。
+旧120项限定回归复用已验收证据，不冒充本轮执行；旧670/16ERROR保留且不重跑。
+必要文档最小修正：公开supplier/service指南不再依赖未发布的本机HANDOFF/runtime工具；规则样例链接闭合。README和18项已验收业务文件不改。
+
+[04] 后续命令实录（只含离线合成结果、路径、hash及Git摘要）
+[TEST] .service-pg-20261117-venv/Scripts/python.exe -B tools/run_isolated_tests.py tests.catalog.test_image_scoring_integration tests.catalog.test_image_scoring_vision tests.catalog.test_image_scoring_ui tests.catalog.test_catalog_real_bridge
+python.exe : D:\Code\xuanping\.service-pg-20261117-venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecation
+Warning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+At line:1 char:541
++ ... og -Append; & .\.service-pg-20261117-venv\Scripts\python.exe -B tools ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\Code\xuanpin...ttpx2` instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_accepted_is_not_prescreen_and_category_is_original (tests.catalog.test_image_scoring_integration.IntegrationTests.
+test_accepted_is_not_prescreen_and_category_is_original) ... ok
+test_actual_pillow_decode_valid_png_and_invalid_image (tests.catalog.test_image_scoring_integration.IntegrationTests.te
+st_actual_pillow_decode_valid_png_and_invalid_image) ... ok
+test_config_real_api_masking_version_and_key_retention (tests.catalog.test_image_scoring_integration.IntegrationTests.t
+est_config_real_api_masking_version_and_key_retention) ... ok
+test_dpapi_real_synthetic_roundtrip_and_scope (tests.catalog.test_image_scoring_integration.IntegrationTests.test_dpapi
+_real_synthetic_roundtrip_and_scope) ... ok
+test_duplicate_claim_and_stale_finish_do_not_overwrite (tests.catalog.test_image_scoring_integration.IntegrationTests.t
+est_duplicate_claim_and_stale_finish_do_not_overwrite) ... ok
+test_existing_app_lifespan_worker_processes_durable_batch (tests.catalog.test_image_scoring_integration.IntegrationTest
+s.test_existing_app_lifespan_worker_processes_durable_batch) ... ok
+test_frontend_route_assets_and_existing_navigation (tests.catalog.test_image_scoring_integration.IntegrationTests.test_
+frontend_route_assets_and_existing_navigation) ... ok
+test_full_source_and_generation_bind_prescreen (tests.catalog.test_image_scoring_integration.IntegrationTests.test_full
+_source_and_generation_bind_prescreen) ... ok
+test_legacy_bridge_exports_completed_results_only (tests.catalog.test_image_scoring_integration.IntegrationTests.test_l
+egacy_bridge_exports_completed_results_only) ... ok
+test_missing_inputs_and_model_information_insufficient_no_text_fallback (tests.catalog.test_image_scoring_integration.I
+ntegrationTests.test_missing_inputs_and_model_information_insufficient_no_text_fallback) ... ok
+test_multi_product_partial_persist_readback_exact_bytes_and_config_freeze (tests.catalog.test_image_scoring_integration
+.IntegrationTests.test_multi_product_partial_persist_readback_exact_bytes_and_config_freeze) ... ok
+test_persistence_roundtrip_new_engine_connection_and_migration_sql (tests.catalog.test_image_scoring_integration.Integr
+ationTests.test_persistence_roundtrip_new_engine_connection_and_migration_sql) ... ok
+test_skipping_has_no_tasks_and_rescore_retains_history (tests.catalog.test_image_scoring_integration.IntegrationTests.t
+est_skipping_has_no_tasks_and_rescore_retains_history) ... ok
+test_source_change_rejects_old_member_and_leaves_history (tests.catalog.test_image_scoring_integration.IntegrationTests
+.test_source_change_rejects_old_member_and_leaves_history) ... ok
+test_viewer_tenant_mismatch_and_idempotency_conflict (tests.catalog.test_image_scoring_integration.IntegrationTests.tes
+t_viewer_tenant_mismatch_and_idempotency_conflict) ... ok
+test_dns_pinned_and_redirect_rejected (tests.catalog.test_image_scoring_vision.VisionTests.test_dns_pinned_and_redirect
+_rejected) ... ok
+test_download_and_decode_fail_closed_before_model (tests.catalog.test_image_scoring_vision.VisionTests.test_download_an
+d_decode_fail_closed_before_model) ... ok
+test_duplicate_input_ids_rejected (tests.catalog.test_image_scoring_vision.VisionTests.test_duplicate_input_ids_rejecte
+d) ... ok
+test_fixed_error_codes (tests.catalog.test_image_scoring_vision.VisionTests.test_fixed_error_codes) ... ok
+test_insufficient_evidence_has_null_total (tests.catalog.test_image_scoring_vision.VisionTests.test_insufficient_eviden
+ce_has_null_total) ... ok
+test_invalid_scores_ids_schema_rejected (tests.catalog.test_image_scoring_vision.VisionTests.test_invalid_scores_ids_sc
+hema_rejected) ... ok
+test_private_mixed_dns_and_non_https_rejected (tests.catalog.test_image_scoring_vision.VisionTests.test_private_mixed_d
+ns_and_non_https_rejected) ... ok
+test_real_bytes_are_sent_and_only_receipts_persist (tests.catalog.test_image_scoring_vision.VisionTests.test_real_bytes
+_are_sent_and_only_receipts_persist) ... ok
+test_response_size_limit_and_public_pin (tests.catalog.test_image_scoring_vision.VisionTests.test_response_size_limit_a
+nd_public_pin) ... ok
+test_round_one_decimal (tests.catalog.test_image_scoring_vision.VisionTests.test_round_one_decimal) ... ok
+test_transport_error_sanitized_unknown (tests.catalog.test_image_scoring_vision.VisionTests.test_transport_error_saniti
+zed_unknown) ... ok
+test_zero_images_never_calls_model (tests.catalog.test_image_scoring_vision.VisionTests.test_zero_images_never_calls_mo
+del) ... ok
+test_controls_and_explained_results (tests.catalog.test_image_scoring_ui.ImageScoringUIContracts.test_controls_and_expl
+ained_results) ... ok
+test_no_credential_persistence_or_untrusted_html (tests.catalog.test_image_scoring_ui.ImageScoringUIContracts.test_no_c
+redential_persistence_or_untrusted_html) ... ok
+test_password_controls_and_local_assets (tests.catalog.test_image_scoring_ui.ImageScoringUIContracts.test_password_cont
+rols_and_local_assets) ... ok
+test_actual_search_url_identity_not_seed (tests.catalog.test_catalog_real_bridge.BridgeTests.test_actual_search_url_ide
+ntity_not_seed) ... ok
+test_default_and_explicit_limits (tests.catalog.test_catalog_real_bridge.BridgeTests.test_default_and_explicit_limits) 
+... ok
+test_hd_http_limit_only_applies_to_results (tests.catalog.test_catalog_real_bridge.BridgeTests.test_hd_http_limit_only_
+applies_to_results) ... ok
+test_hd_proof_hashes_still_required (tests.catalog.test_catalog_real_bridge.BridgeTests.test_hd_proof_hashes_still_requ
+ired) ... ok
+test_prior_upload_failure_never_starts_search (tests.catalog.test_catalog_real_bridge.BridgeTests.test_prior_upload_fai
+lure_never_starts_search) ... ok
+test_runtime_configuration_compatible (tests.catalog.test_catalog_real_bridge.BridgeTests.test_runtime_configuration_co
+mpatible) ... ok
+test_uncertain_search_post_never_resent (tests.catalog.test_catalog_real_bridge.BridgeTests.test_uncertain_search_post_
+never_resent) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 2.786s
+
+OK
+isolated_exit=0
+[TEST] python -B -m unittest tests.catalog.test_image_scoring_ui.ImageScoringUIContracts.js_contract_with_offline_dom_and_fetch_fixtures -v
+python.exe : js_contract_with_offline_dom_and_fetch_fixtures (tests.catalog.test_image_scoring_ui.ImageScoringUIContrac
+ts.js_contract_with_offline_dom_and_fetch_fixtures) ... ok
+At line:1 char:1115
++ ... og -Append; & .\.service-pg-20261117-venv\Scripts\python.exe -B -m un ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (js_contract_wit...ixtures) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+----------------------------------------------------------------------
+Ran 1 test in 0.246s
+
+OK
+js_exit=0
+[STAGE] exact whitelist: 27 paths; only STARTUP explicitly force-added
+ .gitignore                                         |   1 +
+ README.md                                          | 305 +++++++++--------
+ .../attempt-02-implementation/STARTUP.md           | 132 ++++++++
+ catalog-title-rules.example.json                   |  11 +
+ docs/catalog-real-supplier.md                      |  20 ++
+ docs/catalog-service.md                            |  10 +-
+ migrations/versions/0007_image_scoring.py          |  20 ++
+ requirements-catalog-service.txt                   |   3 +
+ selection_pipeline/catalog_service.py              |  41 ++-
+ selection_pipeline/catalog_service_runtime.py      |  15 +-
+ selection_pipeline/catalog_supplier.py             | 214 ++++++++++++
+ selection_pipeline/image_scoring_api.py            | 173 ++++++++++
+ selection_pipeline/image_scoring_bridge.py         | 133 ++++++++
+ selection_pipeline/image_scoring_schema.py         |  60 ++++
+ selection_pipeline/image_scoring_secrets.py        |  42 +++
+ selection_pipeline/image_scoring_store.py          | 313 +++++++++++++++++
+ selection_pipeline/image_scoring_vision.py         | 313 +++++++++++++++++
+ selection_pipeline/templates/base.html             |   1 +
+ selection_pipeline/templates/catalog_products.html |   7 +
+ selection_pipeline/templates/catalog_products.js   |  35 ++
+ selection_pipeline/templates/image_scoring.css     |  30 ++
+ selection_pipeline/templates/image_scoring.html    |  56 ++++
+ selection_pipeline/templates/image_scoring.js      | 279 ++++++++++++++++
+ tests/catalog/test_catalog_real_bridge.py          |  85 +++++
+ tests/catalog/test_image_scoring_integration.py    | 371 +++++++++++++++++++++
+ tests/catalog/test_image_scoring_ui.py             | 162 +++++++++
+ tests/catalog/test_image_scoring_vision.py         | 160 +++++++++
+ 27 files changed, 2843 insertions(+), 149 deletions(-)
+.gitignore sha256=1bbeffac3c735e1899bad66080b1ea904fbf74bba0c16c5525ba3e90938c1088 bytes=395
+README.md sha256=02575f71452fd261b2ae88fbd82c7c89e483db50935f1051be24904381de2dd0 bytes=21873
+artifacts/us-market-image-scoring-20261118/attempt-02-implementation/STARTUP.md sha256=21de40955cde7de58451c4d48f5e8e75ea7361386c31fd89373b1847aa50f6ba bytes=10960
+catalog-title-rules.example.json sha256=d59b1202815201a8b1be832e62df965cff15fb548e852b9b30a883102c36800e bytes=1626
+docs/catalog-real-supplier.md sha256=be202a05f109f4edccdde916537b1a2b9326bb96773a2e6b42b34231d1ff9bdf bytes=2792
+docs/catalog-service.md sha256=612702fd0d40f9589f4aa0be38e7b8c4587764e18e1a4e26f065ba9f1614b532 bytes=10482
+migrations/versions/0007_image_scoring.py sha256=566e83b567afc14db506c4cb4b78693e0fb95815b177e3da3cd933c55c07c2e6 bytes=774
+requirements-catalog-service.txt sha256=9dab957fef02d03c141cc77fa5a9ab41221567029d4f9a30af883a53a9d6272b bytes=449
+selection_pipeline/catalog_service.py sha256=243b88b919618f5f7dc273d7eb929df021a9bc1d174af598ace5312447e29a3a bytes=17706
+selection_pipeline/catalog_service_runtime.py sha256=bcded6284bb749e6d520fb29cc48165fe63a85babe533f246bbee523c2124be5 bytes=3574
+selection_pipeline/catalog_supplier.py sha256=bc5b79ceaf2934f075632137036b0a4ce765d39a88ec10dd7d7fcc47735d26ca bytes=10438
+selection_pipeline/image_scoring_api.py sha256=102f35ece1d87b40192489031902450c5275c7e33ca028e56f712e1eeec15f69 bytes=8121
+selection_pipeline/image_scoring_bridge.py sha256=d78101f3911915b3698b4e4268a4fcb0ffc4d301e8dfec2197006d90934146c3 bytes=6746
+selection_pipeline/image_scoring_schema.py sha256=e928a7b7f5c40cf40ed46f8f50b9dd047cfc5a134698f711650420ff0eab0e6b bytes=3452
+selection_pipeline/image_scoring_secrets.py sha256=f0a99fe65d4aed727274b95f3e6f7e40a0a960647badc22e3cbffab3d63faf9f bytes=1988
+selection_pipeline/image_scoring_store.py sha256=8284f98219711c75771769d6ef3bdb162849f174f97bb35b64007d03a437b626 bytes=18029
+selection_pipeline/image_scoring_vision.py sha256=92e5919f27029895e4c3389d714a23ac562f3bd94220f6fac4bfcfd8d6fe7053 bytes=16661
+selection_pipeline/templates/base.html sha256=9fc609fc0c49eeacabf996217eae6c2e57ef9c28653d78e11ada5176a0c237b0 bytes=2067
+selection_pipeline/templates/catalog_products.html sha256=774b119c45b240835243bfafcfebf1c6ebd33f26331cfdd0b73cf4eff09da0e6 bytes=1191
+selection_pipeline/templates/catalog_products.js sha256=008777b3bf0d3380af1146bb58f40d32246c11f3cb5db9905797a8654119d287 bytes=2287
+selection_pipeline/templates/image_scoring.css sha256=87696a8ae06705c221930486bd7b1507490e8a908deeb1fa10dbe3d44ecd6cd0 bytes=3728
+selection_pipeline/templates/image_scoring.html sha256=689c6273f793fc89a5d930ce6f0c47157274df023664fd26a6fe95b315faaf2b bytes=7078
+selection_pipeline/templates/image_scoring.js sha256=62d5799d56692f5dd8c385f07361607175d9840f8c4e842fe0b522ffff938776 bytes=22063
+tests/catalog/test_catalog_real_bridge.py sha256=02a764d3c519ecc6ffb03b4fb553f891f29a980c08795b738aa59455dee343e9 bytes=5672
+tests/catalog/test_image_scoring_integration.py sha256=c9c7f14f29165c2f258fc432da8c5a987fbe5125c8f8ff482815d7c52225b5d7 bytes=22361
+tests/catalog/test_image_scoring_ui.py sha256=7061ccc550e19655485416964a84ca76a5b2fbeaab98f010bdc268e4f7a930df bytes=14168
+tests/catalog/test_image_scoring_vision.py sha256=112a1200e3b37d592ba009f362373ad1db968e2ee141730d9117f0161806b6d7 bytes=8189
+INDEX .gitignore sha256=3709abab2af17e48fb3644597cd95eea20592d7e332c098e4af07fe753c193c7 bytes=371
+python.exe : Traceback (most recent call last):
+At line:68 char:6
++ '@ | & .\.service-pg-20261117-venv\Scripts\python.exe -B - 2>&1 | Tee ...
++      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<stdin>", line 28, in <module>
+AssertionError: ('URL credential review required; value suppressed', 'tests/catalog/test_image_scoring_vision.py')
+INDEX README.md sha256=02575f71452fd261b2ae88fbd82c7c89e483db50935f1051be24904381de2dd0 bytes=21873
+INDEX artifacts/us-market-image-scoring-20261118/attempt-02-implementation/STARTUP.md sha256=21de40955cde7de58451c4d48f5e8e75ea7361386c31fd89373b1847aa50f6ba bytes=10960
+INDEX catalog-title-rules.example.json sha256=d59b1202815201a8b1be832e62df965cff15fb548e852b9b30a883102c36800e bytes=1626
+INDEX docs/catalog-real-supplier.md sha256=be202a05f109f4edccdde916537b1a2b9326bb96773a2e6b42b34231d1ff9bdf bytes=2792
+INDEX docs/catalog-service.md sha256=612702fd0d40f9589f4aa0be38e7b8c4587764e18e1a4e26f065ba9f1614b532 bytes=10482
+INDEX migrations/versions/0007_image_scoring.py sha256=566e83b567afc14db506c4cb4b78693e0fb95815b177e3da3cd933c55c07c2e6 bytes=774
+INDEX requirements-catalog-service.txt sha256=9dab957fef02d03c141cc77fa5a9ab41221567029d4f9a30af883a53a9d6272b bytes=449
+INDEX selection_pipeline/catalog_service.py sha256=243b88b919618f5f7dc273d7eb929df021a9bc1d174af598ace5312447e29a3a bytes=17706
+INDEX selection_pipeline/catalog_service_runtime.py sha256=bcded6284bb749e6d520fb29cc48165fe63a85babe533f246bbee523c2124be5 bytes=3574
+INDEX selection_pipeline/catalog_supplier.py sha256=bc5b79ceaf2934f075632137036b0a4ce765d39a88ec10dd7d7fcc47735d26ca bytes=10438
+INDEX selection_pipeline/image_scoring_api.py sha256=102f35ece1d87b40192489031902450c5275c7e33ca028e56f712e1eeec15f69 bytes=8121
+INDEX selection_pipeline/image_scoring_bridge.py sha256=d78101f3911915b3698b4e4268a4fcb0ffc4d301e8dfec2197006d90934146c3 bytes=6746
+INDEX selection_pipeline/image_scoring_schema.py sha256=e928a7b7f5c40cf40ed46f8f50b9dd047cfc5a134698f711650420ff0eab0e6b bytes=3452
+INDEX selection_pipeline/image_scoring_secrets.py sha256=f0a99fe65d4aed727274b95f3e6f7e40a0a960647badc22e3cbffab3d63faf9f bytes=1988
+INDEX selection_pipeline/image_scoring_store.py sha256=8284f98219711c75771769d6ef3bdb162849f174f97bb35b64007d03a437b626 bytes=18029
+INDEX selection_pipeline/image_scoring_vision.py sha256=92e5919f27029895e4c3389d714a23ac562f3bd94220f6fac4bfcfd8d6fe7053 bytes=16661
+INDEX selection_pipeline/templates/base.html sha256=c7b5fde31e2654e63462dc39f0b1532c7bb8e617293fd81e062ec2e748505e69 bytes=2034
+INDEX selection_pipeline/templates/catalog_products.html sha256=774b119c45b240835243bfafcfebf1c6ebd33f26331cfdd0b73cf4eff09da0e6 bytes=1191
+INDEX selection_pipeline/templates/catalog_products.js sha256=008777b3bf0d3380af1146bb58f40d32246c11f3cb5db9905797a8654119d287 bytes=2287
+INDEX selection_pipeline/templates/image_scoring.css sha256=87696a8ae06705c221930486bd7b1507490e8a908deeb1fa10dbe3d44ecd6cd0 bytes=3728
+INDEX selection_pipeline/templates/image_scoring.html sha256=689c6273f793fc89a5d930ce6f0c47157274df023664fd26a6fe95b315faaf2b bytes=7078
+INDEX selection_pipeline/templates/image_scoring.js sha256=62d5799d56692f5dd8c385f07361607175d9840f8c4e842fe0b522ffff938776 bytes=22063
+INDEX tests/catalog/test_catalog_real_bridge.py sha256=02a764d3c519ecc6ffb03b4fb553f891f29a980c08795b738aa59455dee343e9 bytes=5672
+INDEX tests/catalog/test_image_scoring_integration.py sha256=c9c7f14f29165c2f258fc432da8c5a987fbe5125c8f8ff482815d7c52225b5d7 bytes=22361
+INDEX tests/catalog/test_image_scoring_ui.py sha256=7061ccc550e19655485416964a84ca76a5b2fbeaab98f010bdc268e4f7a930df bytes=14168
+INDEX tests/catalog/test_image_scoring_vision.py sha256=112a1200e3b37d592ba009f362373ad1db968e2ee141730d9117f0161806b6d7 bytes=8189
+staged_scan_exit=1
+[SCAN REVIEW] First scan exit1: synthetic forbidden-userinfo URL in test_image_scoring_vision.py:135; reviewed negative fixture, not credential. Source unchanged. Narrow exact-fixture allowance below.
+PASS: 27 staged blobs match reviewed working files (Git CRLF normalization only); secret signatures/URL credentials reviewed; AST/local imports closed
+PASS: 26 relative markdown links/anchors resolve in Git index; ignored STARTUP included exactly
+PASS: template resources, 0006 parent, offline runner, sample JSON and all 18 original evidence hashes/lengths verified
+staged_scan_final_exit=0
+[COMMIT] git commit -m "feat: publish catalog image scoring and supplier runtime guide"
+[main 901f1a3] feat: publish catalog image scoring and supplier runtime guide
+ 27 files changed, 2843 insertions(+), 149 deletions(-)
+ create mode 100644 artifacts/us-market-image-scoring-20261118/attempt-02-implementation/STARTUP.md
+ create mode 100644 catalog-title-rules.example.json
+ create mode 100644 docs/catalog-real-supplier.md
+ create mode 100644 migrations/versions/0007_image_scoring.py
+ create mode 100644 selection_pipeline/catalog_supplier.py
+ create mode 100644 selection_pipeline/image_scoring_api.py
+ create mode 100644 selection_pipeline/image_scoring_bridge.py
+ create mode 100644 selection_pipeline/image_scoring_schema.py
+ create mode 100644 selection_pipeline/image_scoring_secrets.py
+ create mode 100644 selection_pipeline/image_scoring_store.py
+ create mode 100644 selection_pipeline/image_scoring_vision.py
+ create mode 100644 selection_pipeline/templates/catalog_products.html
+ create mode 100644 selection_pipeline/templates/catalog_products.js
+ create mode 100644 selection_pipeline/templates/image_scoring.css
+ create mode 100644 selection_pipeline/templates/image_scoring.html
+ create mode 100644 selection_pipeline/templates/image_scoring.js
+ create mode 100644 tests/catalog/test_catalog_real_bridge.py
+ create mode 100644 tests/catalog/test_image_scoring_integration.py
+ create mode 100644 tests/catalog/test_image_scoring_ui.py
+ create mode 100644 tests/catalog/test_image_scoring_vision.py
+commit_exit=0
+[PUSH] git push origin main
+git : To github.com:xianluo117/1688xuanpin.git
+At line:1 char:1152
++ ...  Tee-Object -FilePath $log -Append; git push origin main 2>&1 | Tee-O ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To github.com:xianluo117/1688xuanpin.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   6c1d349..901f1a3  main -> main
+push_exit=0
+ls_remote_exit=0
+901f1a392d04e2ca5a2cefe20909f0971d1cf1ec	refs/heads/main
+VERIFIED local_HEAD=remote_refs/heads/main=901f1a392d04e2ca5a2cefe20909f0971d1cf1ec
+staged_residue=0
+
+[05] 推送后最终复核（exit0）
+git diff-tree --no-commit-id --name-only -r HEAD -> 正好27个审阅白名单路径。
+对每条记录 git show HEAD:<path>，SHA256/bytes 全部精确等于上列 INDEX 记录；与工作树仅Git CRLF规范化差异。
+git rev-parse HEAD^ -> base_commit；git diff --cached --name-only -> 空。
+git ls-tree HEAD temuautoimage-main.zip -> 历史blob仍在commit；工作树原删除仍在，不恢复、不提交。
+git status --short --untracked-files=normal -> 仅原zip删除、依赖目录、plan与one_product本机工具/测试保留。
+再次 git ls-remote origin refs/heads/main -> 901f1a392d04e2ca5a2cefe20909f0971d1cf1ec，精确等于本地HEAD，exit0。
+日志曾因Windows PowerShell Tee-Object追加产生混合UTF-8/UTF-16；读取失败后按字节边界无损转UTF-8，保留首次扫描失败和实际stderr/退出码，未改业务或隐藏失败。
+参数偏差：工具多次误附sandbox_permissions，当前danger-full-access直接执行，无审批提示/提权；不视作额外授权。
+最终四报告仅供A按manifest scp；manifest生成后再核四报告SHA256/bytes，不再改四报告。
+

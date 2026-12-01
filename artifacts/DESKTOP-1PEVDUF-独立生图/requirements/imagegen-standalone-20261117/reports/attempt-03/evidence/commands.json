@@ -1,0 +1,264 @@
+[
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "01.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "validate-input",
+      "fixtures/two-colors"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "02.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\sample-state",
+      "submit",
+      "fixtures/two-colors"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "03.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\sample-state",
+      "worker-once",
+      "--task-id",
+      "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "04.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\sample-state",
+      "status",
+      "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "05.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\sample-state",
+      "submit",
+      "fixtures/two-colors"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "06.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\sample-state",
+      "worker-once",
+      "--task-id",
+      "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "07.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\sample-state",
+      "export",
+      "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\sample-export"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "08.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "verify-export",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\sample-export"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "09.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\sample-state",
+      "worker-once",
+      "--task-id",
+      "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65",
+      "--mode",
+      "real"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 2,
+    "expected_exit": 2,
+    "log": "10.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\unknown-state",
+      "submit",
+      "fixtures/two-colors"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "11.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\unknown-state",
+      "worker-once",
+      "--task-id",
+      "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65",
+      "--fault",
+      "storage"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "12.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\unknown-state",
+      "worker-once",
+      "--task-id",
+      "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "13.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\unknown-state",
+      "reconcile",
+      "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "14.log"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-03\\evidence\\unknown-state",
+      "worker-once",
+      "--task-id",
+      "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "15.log"
+  }
+]

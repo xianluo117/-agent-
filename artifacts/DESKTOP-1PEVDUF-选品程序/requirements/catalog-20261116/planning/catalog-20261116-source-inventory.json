@@ -1,0 +1,489 @@
+﻿{
+    "requirement_id":  "catalog-20261116",
+    "task_id":  "catalog-20261116-plan",
+    "attempt_id":  "attempt-01",
+    "captured_at":  "2026-11-16T23:14:44.9332086+08:00",
+    "host_name":  "DESKTOP-1PEVDUF",
+    "session_id":  "session-fdec2426-681a-42ce-8436-2d846d2ee7d0",
+    "source_root":  "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+    "base_commit":  "d1ba56de982677c89e6f663ddb73643f85cfa91b",
+    "scope":  "Scoped source inventory, not full repository/backup/runtime inventory. Hashing only; no source copied. Excludes env/database/credentials/backup/venv/reports.",
+    "entry_count":  95,
+    "entries":  [
+                    {
+                        "path":  ".gitignore",
+                        "bytes":  203,
+                        "sha256":  "829E6FA7E86DA30573954D5CF2F926A7BD6AD99B0864C71710950FF01173850E"
+                    },
+                    {
+                        "path":  "alembic.ini",
+                        "bytes":  208,
+                        "sha256":  "19E1CEAAB0454AB685FB3BD2108FD84271D005AB42995B8881EDDCDA2D2CE4B9"
+                    },
+                    {
+                        "path":  "migrations/env.py",
+                        "bytes":  1117,
+                        "sha256":  "745FB2BEEF0903978BC995D6EDA9A2862A5A16CF7A5926688178F954F55C4D3F"
+                    },
+                    {
+                        "path":  "migrations/versions/0001_read_projection.py",
+                        "bytes":  3200,
+                        "sha256":  "F15AEB1D3FEAE38CB0E0CA57ABE78685C14BF04BCA1122999FC386ECD6D7EF74"
+                    },
+                    {
+                        "path":  "migrations/versions/0002_product_numbers.py",
+                        "bytes":  1280,
+                        "sha256":  "E5F06BF220BEFC763325255A0CA02C0DFC18719EC5B960B3042E9680EC88D7ED"
+                    },
+                    {
+                        "path":  "migrations/versions/0003_delivery_receipts.py",
+                        "bytes":  1106,
+                        "sha256":  "75A1E1CA473212BFF2632D1DE720AC9CE81E49F313BCB9F023E20395E889D3AF"
+                    },
+                    {
+                        "path":  "migrations/versions/0004_backup_receipts.py",
+                        "bytes":  860,
+                        "sha256":  "1CB459A580BEF415AE67A4034DDED55249ACB9DCBC7AFBA3784170CB4CE20AD4"
+                    },
+                    {
+                        "path":  "requirements-read-web.txt",
+                        "bytes":  172,
+                        "sha256":  "81B7366AD04D8F6F4A4BB797D594AF836D693DAC820D11B7BA5DDC890F67EE95"
+                    },
+                    {
+                        "path":  "selection_pipeline/__init__.py",
+                        "bytes":  65,
+                        "sha256":  "778060F185395BF28350C0340DAB20E7FF2E9032950AF116B4D232C3DC3C18AD"
+                    },
+                    {
+                        "path":  "selection_pipeline/__main__.py",
+                        "bytes":  51,
+                        "sha256":  "482B8693E2FE6DBD732E3D7961E03827D3EFA187BAD11D29DA188BE580EBBEEA"
+                    },
+                    {
+                        "path":  "selection_pipeline/autoexcel/__init__.py",
+                        "bytes":  585,
+                        "sha256":  "D0780395F9AA401F6D967228E966CB7BCCA23338087151EF5313E7497A1FA1BC"
+                    },
+                    {
+                        "path":  "selection_pipeline/autoexcel/__main__.py",
+                        "bytes":  3162,
+                        "sha256":  "F4315945A82B8FE71BF08C4192829CCE37A21E2B4029FA5293DF1DD0D5FE4FC0"
+                    },
+                    {
+                        "path":  "selection_pipeline/autoexcel/adapter.py",
+                        "bytes":  21234,
+                        "sha256":  "A74CA8CB3CD94E547E84E35AC694F39B74A7D3A7C18B592694E8F39AF58FB374"
+                    },
+                    {
+                        "path":  "selection_pipeline/autoexcel/delivery.py",
+                        "bytes":  29575,
+                        "sha256":  "11FC463005CE338C600801D88D3A3969FD1248FB47C46F305A5E852D57ACE6D8"
+                    },
+                    {
+                        "path":  "selection_pipeline/backup.py",
+                        "bytes":  11486,
+                        "sha256":  "56D3A8A789EB7CA4022FBEBC636CE13555AA9505A721E47B5C67DF6FCC9D4758"
+                    },
+                    {
+                        "path":  "selection_pipeline/batch_preflight.py",
+                        "bytes":  9250,
+                        "sha256":  "608AABD7F806E94839AD2A048E0EB45B9FE6D8B252A889C4E8D3BF54AF674BC4"
+                    },
+                    {
+                        "path":  "selection_pipeline/candidate.py",
+                        "bytes":  14186,
+                        "sha256":  "AF5C49CF7DBE997B38CACE23E48725A1FCFF1269A2DDD3B7CA72E303A7CBB2E9"
+                    },
+                    {
+                        "path":  "selection_pipeline/cli.py",
+                        "bytes":  20130,
+                        "sha256":  "E475167B5DBB7D4EB46B79C866AD63620D7E8274FC75D1986D4F5FD007378174"
+                    },
+                    {
+                        "path":  "selection_pipeline/config.py",
+                        "bytes":  10129,
+                        "sha256":  "4C5688FBBB853B70692DF69FA232466D1B23D96593FE89A4B89F8EFB449B0DEF"
+                    },
+                    {
+                        "path":  "selection_pipeline/continuous_delivery.py",
+                        "bytes":  56176,
+                        "sha256":  "4865837D2D1F9667557BD35A1164D32B163192E55897069D26F3AFE985E9122D"
+                    },
+                    {
+                        "path":  "selection_pipeline/delivery_manifest.py",
+                        "bytes":  23112,
+                        "sha256":  "13236F2C6718380ACE655DB574830B5C8D47C6319011F1DED7641C2193941A9A"
+                    },
+                    {
+                        "path":  "selection_pipeline/delivery_runner.py",
+                        "bytes":  41117,
+                        "sha256":  "EA1F24DD04D165E80D4555FC92551FFA69CE9897E1D04C511697971989AF20CD"
+                    },
+                    {
+                        "path":  "selection_pipeline/feishu.py",
+                        "bytes":  39118,
+                        "sha256":  "C1153680D978D1EA8704E3E5B25C4175EEC26F22A9F825B9C8882354C2648F49"
+                    },
+                    {
+                        "path":  "selection_pipeline/guarded_resume.py",
+                        "bytes":  4943,
+                        "sha256":  "89CB7B0977BF505799352ACAA95215EEB5B53B25286D6DB612DBD2AA9FD3F0F7"
+                    },
+                    {
+                        "path":  "selection_pipeline/handlers.py",
+                        "bytes":  25135,
+                        "sha256":  "0C8EFA66051C217BCA94CD0EA2CF3D6D1C1C000B755CA35F6E4F5179E88FBFD5"
+                    },
+                    {
+                        "path":  "selection_pipeline/image_delivery.py",
+                        "bytes":  25857,
+                        "sha256":  "06516079523705A22CE4F41A7CABCB300FE3EEB8BDF4B39F5E22D0F5F407749D"
+                    },
+                    {
+                        "path":  "selection_pipeline/image_executor.py",
+                        "bytes":  34091,
+                        "sha256":  "94DB8DA8A58C941D265621C923DDE40EC8F192C741C77214A7ECBE47FA0D2551"
+                    },
+                    {
+                        "path":  "selection_pipeline/image_smoke.py",
+                        "bytes":  10688,
+                        "sha256":  "D3B162F5BD05DEED82607BE67D3921F2567CF1CE2BCA09CF794713F557E169D9"
+                    },
+                    {
+                        "path":  "selection_pipeline/llm.py",
+                        "bytes":  7438,
+                        "sha256":  "FCAA02E19C0970F7B8565D0041F0696AB468C2C0C15E6CDC037A1A95641430A2"
+                    },
+                    {
+                        "path":  "selection_pipeline/migration_audit.py",
+                        "bytes":  7098,
+                        "sha256":  "9C47DD1BE28346F8444353F42616A9CC3E516A0F994EFE18B4434102F488CA5E"
+                    },
+                    {
+                        "path":  "selection_pipeline/pg_backup_receipt.py",
+                        "bytes":  4886,
+                        "sha256":  "C018CD70B9F03C6017DCC1FF4C98BDAAEA5BFF78BD8BA4C0D629264519FFE551"
+                    },
+                    {
+                        "path":  "selection_pipeline/pg_delivery_receipt.py",
+                        "bytes":  8322,
+                        "sha256":  "E27483AC7BFE30DE643C928EE7AB0BA1C2EA0530F7A7C277313B0C9DEA72D705"
+                    },
+                    {
+                        "path":  "selection_pipeline/pg_product_number.py",
+                        "bytes":  9682,
+                        "sha256":  "160C2A16D42A8911565830C29F97B35CF9FAB1E2C1CB305B4C558F3AFE5450A5"
+                    },
+                    {
+                        "path":  "selection_pipeline/pg_read.py",
+                        "bytes":  7309,
+                        "sha256":  "1F99CC9783D9C0E62EC8E329730406F501E61F139A7895C9C6D8177DE709DB15"
+                    },
+                    {
+                        "path":  "selection_pipeline/pg_schema.py",
+                        "bytes":  2767,
+                        "sha256":  "DE5289EE6751DE8648683A9D5F67585BFD1C94796F364FA8F0A66D3FC8440A56"
+                    },
+                    {
+                        "path":  "selection_pipeline/product_number.py",
+                        "bytes":  3323,
+                        "sha256":  "2E63CDC60A6EFDF182EE7D96CCDC100A61DC32328F77018D3690B4CC6CA80113"
+                    },
+                    {
+                        "path":  "selection_pipeline/query_contracts.py",
+                        "bytes":  2328,
+                        "sha256":  "3710E7BB6D59DED59F453053836E0E6876E31ED45973F8FA63557185B838D662"
+                    },
+                    {
+                        "path":  "selection_pipeline/read_demo.py",
+                        "bytes":  2168,
+                        "sha256":  "018E479FD2A46B93519F80414DB764E6E53FEC5283E0601C0661C90CE87A4E0E"
+                    },
+                    {
+                        "path":  "selection_pipeline/reassess.py",
+                        "bytes":  12166,
+                        "sha256":  "F6226E4EF038D9ECDEA1846190DBE94F5C75673A28F2CFB8CC52C2667CB85A4E"
+                    },
+                    {
+                        "path":  "selection_pipeline/recovery.py",
+                        "bytes":  4133,
+                        "sha256":  "A4B3846C4B8D4E5D39A609220DC1ADCF9276F2A7172C94938B70C377EAF591AA"
+                    },
+                    {
+                        "path":  "selection_pipeline/rules.py",
+                        "bytes":  26880,
+                        "sha256":  "5676464C5E618A8175F0886A47BEC30B19EE469C792E110F313E274258634C28"
+                    },
+                    {
+                        "path":  "selection_pipeline/runner.py",
+                        "bytes":  2873,
+                        "sha256":  "D96DF94BC44F61737C0AC2086881AA73A46D8439AAC73531292A61507BB9387B"
+                    },
+                    {
+                        "path":  "selection_pipeline/size_mapping.py",
+                        "bytes":  4115,
+                        "sha256":  "FFF63C38A831CADBA4CC08C6F382B475A2BB445EBFC40C5C8FD47AE4B4C52929"
+                    },
+                    {
+                        "path":  "selection_pipeline/stages.py",
+                        "bytes":  14883,
+                        "sha256":  "3B66F1AD1913CAB49AD10E7178999F9D8B0027D980EACFD3894A1A91B6FF88CF"
+                    },
+                    {
+                        "path":  "selection_pipeline/storage.py",
+                        "bytes":  52897,
+                        "sha256":  "47DF96D3D1C570F7E667D0F98B5076AA447A1DE2F001350CFE8DB6153BB6461C"
+                    },
+                    {
+                        "path":  "selection_pipeline/templates/base.html",
+                        "bytes":  1839,
+                        "sha256":  "E75152BAE5F6EAC269A9306072FA556126C6F2BF498389108B8EF05F97491959"
+                    },
+                    {
+                        "path":  "selection_pipeline/templates/read.css",
+                        "bytes":  9036,
+                        "sha256":  "FA326642B518F162F4381D7F06C373F0BA96B12F2576E8CBD4A2146E8CCD1F11"
+                    },
+                    {
+                        "path":  "selection_pipeline/templates/read_detail.html",
+                        "bytes":  1245,
+                        "sha256":  "F4BC340370A316232334D38C5D3801EAA7AE262EA0AEA1836F0DB32F9E57D0B0"
+                    },
+                    {
+                        "path":  "selection_pipeline/templates/read_error.html",
+                        "bytes":  406,
+                        "sha256":  "520C8F1C2D97B48549B07CE1444ADD6AEF1F8E38DED5D68A021B66851541359C"
+                    },
+                    {
+                        "path":  "selection_pipeline/templates/read_export.html",
+                        "bytes":  514,
+                        "sha256":  "9AA99690C103FDCE648DAE41ADB92C4E11170BD8B9EDFB2457C4F21BC82F6718"
+                    },
+                    {
+                        "path":  "selection_pipeline/templates/read_list.html",
+                        "bytes":  4117,
+                        "sha256":  "66F499C604CD17416399C7817FB3FD0E5FB0DB528D015C0E2287105AC8C5AF5B"
+                    },
+                    {
+                        "path":  "selection_pipeline/templates/read_progress.html",
+                        "bytes":  1735,
+                        "sha256":  "30A09A3E3664E638A9F8BB77C653E6434526885F31C456DD203217D2F2A52D99"
+                    },
+                    {
+                        "path":  "selection_pipeline/web_read.py",
+                        "bytes":  19072,
+                        "sha256":  "F2C0D870F7B63EA3DC93DC31344F0AF50823768B46658A2BD7E9D2634D31DD6E"
+                    },
+                    {
+                        "path":  "selection_pipeline/workflow.py",
+                        "bytes":  4155,
+                        "sha256":  "5A7F2A4BBDC81C62E1985E90DE411E84AAFE52C8E5B240FFAFD9AE5E0F473706"
+                    },
+                    {
+                        "path":  "test_autoexcel.py",
+                        "bytes":  43483,
+                        "sha256":  "D1E93098F6583407A3A20D9B7EF121D5E0F6D8AF067358DDA6E36FF27993713F"
+                    },
+                    {
+                        "path":  "test_backup.py",
+                        "bytes":  13562,
+                        "sha256":  "D2C0A214E4267A3011121153DA96FC8AB31BF57D9BE63BD17BFAEFAEFA08AEDC"
+                    },
+                    {
+                        "path":  "test_batch_stop.py",
+                        "bytes":  25529,
+                        "sha256":  "5BA7F16CE9F10F43B7EE0FC65D3665CA175FA46CA6AB8E84161D07F40AFFAB10"
+                    },
+                    {
+                        "path":  "test_candidate.py",
+                        "bytes":  5759,
+                        "sha256":  "9695BB4898513F9F85BCA2B36FF3FB8CF1900BC5CA6FBA588C9791C143D0E512"
+                    },
+                    {
+                        "path":  "test_continuous_delivery.py",
+                        "bytes":  52497,
+                        "sha256":  "4B13DBC8CD3168817B55243B6447DA02A074E324080238EAB0EBC1BC60DA2172"
+                    },
+                    {
+                        "path":  "test_delivery_manifest.py",
+                        "bytes":  31549,
+                        "sha256":  "3544CB6951C66EAB5882D59E0E7B84B4BA365DB16A78FE14655F23914C6D534E"
+                    },
+                    {
+                        "path":  "test_delivery_runner.py",
+                        "bytes":  35330,
+                        "sha256":  "9EF8303D47BC11EF9C4C2DB8BB6EE6AAF5DAA443575201E37F6536D8DFE1DE20"
+                    },
+                    {
+                        "path":  "test_feishu_incremental.py",
+                        "bytes":  34706,
+                        "sha256":  "DC34FC11CFE750F41F6B78AE9FABFD8583048CBAFC818364B76AC9FD0E509362"
+                    },
+                    {
+                        "path":  "test_frontend_redesign.py",
+                        "bytes":  7402,
+                        "sha256":  "F141FFD7CBD2902B066E1CFC1666068D62C0CB5BFFDAE1A4C8D9E681FE2ACF5D"
+                    },
+                    {
+                        "path":  "test_guarded_resume.py",
+                        "bytes":  5920,
+                        "sha256":  "97BC9A9FB1327424AFCAE346A3678DC3E4C38DC424AE811A1131F44833AD1634"
+                    },
+                    {
+                        "path":  "test_image_delivery.py",
+                        "bytes":  16836,
+                        "sha256":  "858EDF11510AD486586FEF56068810F3FA329381DAA3FA2B1EA0A1D8F7B2CCCE"
+                    },
+                    {
+                        "path":  "test_image_executor.py",
+                        "bytes":  27550,
+                        "sha256":  "2464048451E68CB71C7A202E222207EECA40360CD454623D0AD6170DB1DE8B74"
+                    },
+                    {
+                        "path":  "test_image_smoke.py",
+                        "bytes":  8261,
+                        "sha256":  "21DD210810F7A839FEEFA16887DC35C3FE0138C1C36FA521A8513C474348EE1D"
+                    },
+                    {
+                        "path":  "test_migration_audit.py",
+                        "bytes":  5008,
+                        "sha256":  "1B162B1D9B174E4EF6D6CBEB60968D1E88613BEB24CD8338A39B6BB213D7BC8B"
+                    },
+                    {
+                        "path":  "test_number_snapshot.py",
+                        "bytes":  1636,
+                        "sha256":  "2F89B3691B5DC301242C11D90BE8B36BA34070F40CFEA0FE17895E18B4FD5B20"
+                    },
+                    {
+                        "path":  "test_password_file_preflight.py",
+                        "bytes":  1894,
+                        "sha256":  "B187A11C2AF5983CBF4FE54D83091A548DE93A18819D42B903EEE72F3BF8020C"
+                    },
+                    {
+                        "path":  "test_pg_backup_receipt.py",
+                        "bytes":  9610,
+                        "sha256":  "4ABDB57DF32CADA891A12D87A93B005911BF1D0A1254DF6DF5EA4F3439E23620"
+                    },
+                    {
+                        "path":  "test_pg_delivery_receipt.py",
+                        "bytes":  8960,
+                        "sha256":  "31ACF70D704423814F4393DEEC8914F78901AFEDEF5122FFB60417C4E0599F75"
+                    },
+                    {
+                        "path":  "test_pg_live_gate.py",
+                        "bytes":  14148,
+                        "sha256":  "13CCD50B1FB448657503370799FDBE13DEBBCC287B6E5EF6DDA28981B29CA49D"
+                    },
+                    {
+                        "path":  "test_pg_product_number.py",
+                        "bytes":  11997,
+                        "sha256":  "F1729034B3AD05CB9B8F0E73A4A047AE4A5336968DA12FE12DB716B32325F11A"
+                    },
+                    {
+                        "path":  "test_pg_read.py",
+                        "bytes":  8942,
+                        "sha256":  "2A361D513A20AA30F0560288EEB0F6499D2BFFBE11BFF3344B86A7D296F6D414"
+                    },
+                    {
+                        "path":  "test_product_number.py",
+                        "bytes":  2247,
+                        "sha256":  "AFD8D0256432211435D7D142CE91DAD8D343C56C1D3DA44FBC6C485EC7DD3280"
+                    },
+                    {
+                        "path":  "test_read_bridge.py",
+                        "bytes":  8764,
+                        "sha256":  "5ADB3DFF2C71D6F0E8ABD41CDD438FD172F8BB0D2880E589F3938BE30C9838EE"
+                    },
+                    {
+                        "path":  "test_read_form.py",
+                        "bytes":  2680,
+                        "sha256":  "FB359158490EF2A0CD22723482720490F25F51B97C061DC11DB9C9D74DF83BFC"
+                    },
+                    {
+                        "path":  "test_read_http.py",
+                        "bytes":  4589,
+                        "sha256":  "D3750C861F432D83726615E7AFD48AA71F142D9C518F1A21B0A7DDA8A25CFD00"
+                    },
+                    {
+                        "path":  "test_reassess.py",
+                        "bytes":  15576,
+                        "sha256":  "71164B7B45587E07D7D20444CECC0E8616C45D8D22F28D8C3BFDFBAC49C3BC50"
+                    },
+                    {
+                        "path":  "test_recovery.py",
+                        "bytes":  8188,
+                        "sha256":  "70B9EB61678A74DDA6BAF82988ECDF1E646FA517973BE9840E1B91E2674DF226"
+                    },
+                    {
+                        "path":  "test_size_mapping.py",
+                        "bytes":  4442,
+                        "sha256":  "D6C467E8DDA905E472D262EA265CE1588BC50E46F6E33E474A28C25CC3FCB2B6"
+                    },
+                    {
+                        "path":  "test_task_pg_cluster.py",
+                        "bytes":  864,
+                        "sha256":  "4368E86E177187C19095C106051FD5E8C66CF6B96C90AA17762A215890D8B1C6"
+                    },
+                    {
+                        "path":  "test_task_tmp_acl_plan.py",
+                        "bytes":  869,
+                        "sha256":  "30181B1AD534485BD69EB4494F5484D176A6E7E2F19CC15EE5486489155C0F9B"
+                    },
+                    {
+                        "path":  "test_text_business_rules.py",
+                        "bytes":  20547,
+                        "sha256":  "C680AAAD1CADFFD4FEA24F7357EBA3444726CFA1429818C04531DC26FD936631"
+                    },
+                    {
+                        "path":  "test_web_read.py",
+                        "bytes":  12236,
+                        "sha256":  "47DD30121BB5AAA1EC48957364E0321BB3285B5333CBD8ADAEA710C69C0A2722"
+                    },
+                    {
+                        "path":  "tools/check_number_snapshot.py",
+                        "bytes":  2382,
+                        "sha256":  "01C4968E08764B883D9CE96939BF29A8DA7A6672F618327CDA439361E7AA7B31"
+                    },
+                    {
+                        "path":  "tools/frontend_preview_20261116.py",
+                        "bytes":  1847,
+                        "sha256":  "AC4A879FE4507919B5FBFD3D199EE67B7C92783CBB1F70871CAD2B8DEDBADF37"
+                    },
+                    {
+                        "path":  "tools/harden_task_tmp.ps1",
+                        "bytes":  2637,
+                        "sha256":  "D9EDB0B93561C68D8375F75BAA11A1499008F6412B6862FF81F058341495246B"
+                    },
+                    {
+                        "path":  "tools/password_file_preflight.py",
+                        "bytes":  2153,
+                        "sha256":  "FB8FAD59EB8D5CDC8B38A20EDE83C72F65CE125A14B86D7625E4F34B6C1FC861"
+                    },
+                    {
+                        "path":  "tools/read_web_demo.py",
+                        "bytes":  9543,
+                        "sha256":  "4591C371F1918F3CC234E16814E16DFCEE6F459E12FD4B0CF3E8D22FDCEC6FED"
+                    },
+                    {
+                        "path":  "tools/run_isolated_tests.py",
+                        "bytes":  3471,
+                        "sha256":  "102EDF2879015C6017E69F55A16BA69F03DAE37932663A402FDE20EA5EADBAE8"
+                    },
+                    {
+                        "path":  "tools/run_task_pg_cluster.py",
+                        "bytes":  1011,
+                        "sha256":  "3F6D69A7651749991919E64BC3EE249303F5A4413635B50E1DF3F8B8EF524DEF"
+                    },
+                    {
+                        "path":  "tools/validate_pg_live.py",
+                        "bytes":  17982,
+                        "sha256":  "43CC376C22BC22FE6EA5F1710CAF4AFDD257D37E31899353F0B509B9D4039C0A"
+                    },
+                    {
+                        "path":  "tools/verify_migration_snapshot.py",
+                        "bytes":  1825,
+                        "sha256":  "234559829102CB386A0B828C1FD4F8F0E639595464F32A22A0064903E4EB9EDF"
+                    }
+                ]
+}

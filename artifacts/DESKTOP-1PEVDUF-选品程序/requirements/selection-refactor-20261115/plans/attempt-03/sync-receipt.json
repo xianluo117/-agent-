@@ -1,0 +1,22 @@
+﻿[
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\plans\\attempt-03\\B-PC-选品程序-选品流程改造.md",
+        "target_sha256":  "221EBBE161DB04EFF02B90925645AE960A931BB948083869DF9C1FD573B8E3CE",
+        "sync_time":  "2026-11-15T17:27:32.3427384+08:00",
+        "task_id":  "selection-plan-20261115",
+        "source_sha256":  "221EBBE161DB04EFF02B90925645AE960A931BB948083869DF9C1FD573B8E3CE",
+        "reviewed_commit":  "d1ba56de982677c89e6f663ddb73643f85cfa91b",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:\\Code\\xuanping\\plan\\B-PC-选品程序-选品流程改造.md"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\plans\\attempt-03\\B-PC-选品程序-选品流程改造-实施简报-attempt-03.md",
+        "target_sha256":  "6436C3F1F9DDCD073657908D0F89041EA30CB8A6A0452F74E2B4E373BB9491E7",
+        "sync_time":  "2026-11-15T17:27:32.8653343+08:00",
+        "task_id":  "selection-plan-20261115",
+        "source_sha256":  "6436C3F1F9DDCD073657908D0F89041EA30CB8A6A0452F74E2B4E373BB9491E7",
+        "reviewed_commit":  "d1ba56de982677c89e6f663ddb73643f85cfa91b",
+        "attempt_id":  "attempt-03",
+        "source_path":  "D:\\Code\\xuanping\\plan\\B-PC-选品程序-选品流程改造-实施简报-attempt-03.md"
+    }
+]

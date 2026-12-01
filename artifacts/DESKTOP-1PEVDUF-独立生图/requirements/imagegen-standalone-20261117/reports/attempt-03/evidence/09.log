@@ -1,0 +1,4 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -X utf8 -m imagegen_service verify-export D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-03\evidence\sample-export
+{"authentication": "not-provided", "jobs": 6, "result_sha256": "3435165374d3585d9737d6887d50364882b13ff1b911c5b06b0c5f44bbd674e7", "valid": true}
+
+EXIT: 0

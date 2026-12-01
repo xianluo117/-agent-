@@ -1,0 +1,300 @@
+Actual two-service HTTP/PG functional-cycle evidence. No secrets, no image bytes.
+
+
+=== run-03/cycle-result.json sha256=35416ca4a87b337c89fa3b9dffbf60668afe29333089221e827b35655f1896d5 ===
+{
+  "status": "passed",
+  "scope": "one sequential real two-service HTTP/PG cycle; external model/host are offline substitutes",
+  "http": [
+    {
+      "service": "catalog",
+      "method": "PUT",
+      "path": "/api/v1/products/123/source",
+      "status": 201
+    },
+    {
+      "service": "catalog",
+      "method": "GET",
+      "path": "/api/v1/products/123?tenant_id=cycle-tenant",
+      "status": 200
+    },
+    {
+      "service": "imagegen",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "service": "imagegen",
+      "method": "POST",
+      "path": "/v1/prepare",
+      "status": 200
+    },
+    {
+      "service": "imagegen",
+      "method": "POST",
+      "path": "/v1/tasks",
+      "status": 202
+    },
+    {
+      "service": "imagegen",
+      "method": "POST",
+      "path": "/v1/tasks/6835b0f3-d1d3-440f-a4ba-e1d811fdc379/activate",
+      "status": 200
+    },
+    {
+      "service": "imagegen",
+      "method": "GET",
+      "path": "/v1/tasks/6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+      "status": 200
+    },
+    {
+      "service": "imagegen",
+      "method": "GET",
+      "path": "/v1/tasks/6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+      "status": 200
+    },
+    {
+      "service": "imagegen",
+      "method": "GET",
+      "path": "/v1/tasks/6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+      "status": 200
+    },
+    {
+      "service": "imagegen",
+      "method": "GET",
+      "path": "/v1/tasks/6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+      "status": 200
+    },
+    {
+      "service": "imagegen",
+      "method": "GET",
+      "path": "/v1/tasks/6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+      "status": 200
+    },
+    {
+      "service": "imagegen",
+      "method": "GET",
+      "path": "/v1/tasks/6835b0f3-d1d3-440f-a4ba-e1d811fdc379/result",
+      "status": 200
+    },
+    {
+      "service": "catalog",
+      "method": "GET",
+      "path": "/api/v1/products/123?tenant_id=cycle-tenant",
+      "status": 200
+    }
+  ],
+  "processes": [
+    {
+      "name": "catalog-api",
+      "pid": 2404,
+      "port": 64153
+    },
+    {
+      "name": "imagegen-api",
+      "pid": 17652,
+      "port": 8787
+    },
+    {
+      "name": "imagegen-worker",
+      "pid": 17876,
+      "port": null
+    }
+  ],
+  "cleanup": [
+    {
+      "name": "imagegen-worker",
+      "pid": 17876,
+      "stopped": true,
+      "port_closed": true,
+      "method": "owned_live_process_tree"
+    },
+    {
+      "name": "imagegen-api",
+      "pid": 17652,
+      "stopped": true,
+      "port_closed": true,
+      "method": "owned_live_process_tree"
+    },
+    {
+      "name": "catalog-api",
+      "pid": 2404,
+      "stopped": true,
+      "port_closed": true,
+      "method": "owned_live_process_tree"
+    },
+    {
+      "name": "catalog-pg",
+      "pid": 14796,
+      "port": 64148,
+      "port_closed": true,
+      "stopped": true
+    },
+    {
+      "name": "imagegen-pg",
+      "pid": 11296,
+      "port": 25437,
+      "port_closed": true,
+      "stopped": true
+    }
+  ],
+  "imagegen_pg_initial": "not live; restored existing project cluster",
+  "imagegen_pg": {
+    "port": 25437,
+    "data_directory": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\private-pg",
+    "system_identifier": "7709081893201798068",
+    "version": "PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+    "pid": 11296
+  },
+  "catalog_pg": {
+    "port": 64148,
+    "data_directory": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-02-functional-cycle\\run-03\\catalog-pg",
+    "system_identifier": "7709101387787531812",
+    "version": "PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+    "pid": 14796
+  },
+  "tenant_id": "cycle-tenant",
+  "product_id": "123",
+  "source_generation": 1,
+  "request_id": "functional-ff7403c9df4e4e76af246c284ab99bc6",
+  "task_id": "6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+  "result_id": "51f435fd3db9dcb479f2daeb35fe10d0873728e6aecdfeec73274f74567e4779",
+  "input_digest": "924239ecfccfd0e95306212423c952ceafaff07b176a43b95a026d14d8f25405",
+  "payload_sha256": "54042adccd793088e2d83a1015841494014ba7eb345456b5a975311f2f0f2a49",
+  "delivery_status": "delivered",
+  "local_jobs": 3,
+  "catalog_assets": 6,
+  "product_query": {
+    "tenant_id": "cycle-tenant",
+    "product_id": "123",
+    "source_generation": 1,
+    "normalized": {
+      "product_id": "123",
+      "source_platform": "1688",
+      "product_url": "https://detail.1688.com/offer/123.html",
+      "title": "Synthetic cross-service functional product",
+      "main_image": ""
+    },
+    "results": [
+      {
+        "result_id": "51f435fd3db9dcb479f2daeb35fe10d0873728e6aecdfeec73274f74567e4779",
+        "task_id": "6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+        "source_generation": 1,
+        "assets": [
+          {
+            "role": "j8693478960599e615b079580c5493c130876f078_original",
+            "sha256": "37f7037bffccc235ad2a5894dcc5c5bdf7452b32e3aa415a8307307d3b641600",
+            "url": "https://assets.example.invalid/offline/37f7037bffccc235ad2a5894dcc5c5bdf7452b32e3aa415a8307307d3b641600.png"
+          },
+          {
+            "role": "j8693478960599e615b079580c5493c130876f078_processed",
+            "sha256": "37f7037bffccc235ad2a5894dcc5c5bdf7452b32e3aa415a8307307d3b641600",
+            "url": "https://assets.example.invalid/offline/37f7037bffccc235ad2a5894dcc5c5bdf7452b32e3aa415a8307307d3b641600.png"
+          },
+          {
+            "role": "j4e8998cc44a224d57014647fc11a4944bb6d2c39_original",
+            "sha256": "5240e3ac8620ceab9e9f5ec1fd182353f0023eb8af793c32e3e9df14792daddf",
+            "url": "https://assets.example.invalid/offline/5240e3ac8620ceab9e9f5ec1fd182353f0023eb8af793c32e3e9df14792daddf.png"
+          },
+          {
+            "role": "j4e8998cc44a224d57014647fc11a4944bb6d2c39_processed",
+            "sha256": "5240e3ac8620ceab9e9f5ec1fd182353f0023eb8af793c32e3e9df14792daddf",
+            "url": "https://assets.example.invalid/offline/5240e3ac8620ceab9e9f5ec1fd182353f0023eb8af793c32e3e9df14792daddf.png"
+          },
+          {
+            "role": "j7583feb76b7702a12ff5602d454504acf7e64785_original",
+            "sha256": "79de39b2406d3ee3f5acc8b045666c92bc1fc665d17c63151ee2f91c3ecb891e",
+            "url": "https://assets.example.invalid/offline/79de39b2406d3ee3f5acc8b045666c92bc1fc665d17c63151ee2f91c3ecb891e.png"
+          },
+          {
+            "role": "j7583feb76b7702a12ff5602d454504acf7e64785_processed",
+            "sha256": "79de39b2406d3ee3f5acc8b045666c92bc1fc665d17c63151ee2f91c3ecb891e",
+            "url": "https://assets.example.invalid/offline/79de39b2406d3ee3f5acc8b045666c92bc1fc665d17c63151ee2f91c3ecb891e.png"
+          }
+        ]
+      }
+    ],
+    "result_limit": 100
+  },
+  "imagegen_db_verified": true,
+  "catalog_db_verified": true,
+  "outbound_http": [
+    {
+      "path": "/api/v1/generation-tasks",
+      "status": 201,
+      "tenant_id": "cycle-tenant",
+      "task_id": "6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+      "result_id": null
+    },
+    {
+      "path": "/api/v1/generation-results",
+      "status": 201,
+      "tenant_id": "cycle-tenant",
+      "task_id": "6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+      "result_id": "51f435fd3db9dcb479f2daeb35fe10d0873728e6aecdfeec73274f74567e4779"
+    }
+  ],
+  "external_supplier_integration": "not executed; offline PNG8x8 model and identity image-host; URLs intentionally nonreachable"
+}
+
+=== run-03/catalog-db-verification.json sha256=4adfd1f4763c0d67dab7e8b99e15022c923bd18557aa05647190be0733fb51de ===
+{
+  "org_id": "cycle-org",
+  "shop_id": "cycle-shop",
+  "product_id": "123",
+  "source_generation": 1,
+  "task_id": "6835b0f3-d1d3-440f-a4ba-e1d811fdc379",
+  "result_id": "51f435fd3db9dcb479f2daeb35fe10d0873728e6aecdfeec73274f74567e4779",
+  "payload_sha256": "54042adccd793088e2d83a1015841494014ba7eb345456b5a975311f2f0f2a49",
+  "matching_database_rows": 1
+}
+
+=== run-03/catalog-fixture-receipt.json sha256=5b31b928c74f52a518f841ab27ff311d78618d9699be1e1f802b756dce417a64 ===
+{"batch_id": "b7bef30c3e21f6dc0e257b93e1961f35f52087b688c5a5f02f0c65c0cbee193d", "accepted_count": 1, "product_id": "123", "source_generation": 1, "tenant_id": "cycle-tenant", "org_id": "cycle-org", "shop_id": "cycle-shop"}
+
+=== run-03/api-outbound-http.jsonl sha256=32bfeaf4042544d00ca49a83dcb7c48573a8ebfad062e746568ca4a6c1de8545 ===
+{"path": "/api/v1/generation-tasks", "status": 201, "tenant_id": "cycle-tenant", "task_id": "6835b0f3-d1d3-440f-a4ba-e1d811fdc379", "result_id": null}
+
+
+=== run-03/worker-outbound-http.jsonl sha256=f71f44fdde310ce796190baa698168c18e568dfc9200582b19642d86728e3b21 ===
+{"path": "/api/v1/generation-results", "status": 201, "tenant_id": "cycle-tenant", "task_id": "6835b0f3-d1d3-440f-a4ba-e1d811fdc379", "result_id": "51f435fd3db9dcb479f2daeb35fe10d0873728e6aecdfeec73274f74567e4779"}
+
+
+=== run-03/imagegen-worker.stdout.log sha256=39fa0de538fa38221fb9982a0a76d6bfba4fb5fafa1550a214d92f75e0944ef5 ===
+{"concurrency": 1, "event": "worker_started", "lease_seconds": 30, "owner": "18812-a6cc1b9193b94c2e920dc3cdabd1bd4c", "pid": 18812}
+{"event": "execution_started", "fence": 1, "pid": 18812, "task_id": "6835b0f3-d1d3-440f-a4ba-e1d811fdc379"}
+{"event": "execution_succeeded", "fence": 1, "pid": 18812, "result_id": "51f435fd3db9dcb479f2daeb35fe10d0873728e6aecdfeec73274f74567e4779", "task_id": "6835b0f3-d1d3-440f-a4ba-e1d811fdc379"}
+
+
+=== run-03/catalog-prepare.stdout.log sha256=cad7bedc028c49b9d3f507611f6b6d8ed5153127146ae90bb76779a138d44e02 ===
+CATALOG_ACCEPTED_ROW_PREPARED
+
+
+=== run-03/catalog-db-verify.stdout.log sha256=8e97db17882dde8fbc4134929317e6740dde38fa5dd32d0cee19b657fb1d7af8 ===
+CATALOG_DB_ASSOCIATION_VERIFIED count=1
+
+
+=== run-03/imagegen-worker-stop.stdout.log sha256=48b3ea40a593dd3850f95916a120ebd1f11c0612008dc1a2857f72e5bed1452e ===
+SUCCESS: The process with PID 18812 (child process of PID 17876) has been terminated.
+SUCCESS: The process with PID 17876 (child process of PID 2104) has been terminated.
+
+
+=== run-03/imagegen-api-stop.stdout.log sha256=911ede516308c0212118b6f0dcf4c39fb0816ca419a9f3eb43e0ae17941de03e ===
+SUCCESS: The process with PID 5816 (child process of PID 17652) has been terminated.
+SUCCESS: The process with PID 17652 (child process of PID 2104) has been terminated.
+
+
+=== run-03/catalog-api-stop.stdout.log sha256=5f06acc411a92bee530f9504afddbed1e68f48f53fbcf61bc6b0184ccef75fe3 ===
+SUCCESS: The process with PID 9492 (child process of PID 2404) has been terminated.
+SUCCESS: The process with PID 2404 (child process of PID 2104) has been terminated.
+
+
+=== run-03/catalog-pg-stop.stdout.log sha256=3589d2bd01f8295cc7c9ec3f5e07625fcd347ccb6f33f2d80edafe5f5217c1fb ===
+waiting for server to shut down.... done
+server stopped
+
+
+=== run-03/imagegen-pg-stop.stdout.log sha256=3589d2bd01f8295cc7c9ec3f5e07625fcd347ccb6f33f2d80edafe5f5217c1fb ===
+waiting for server to shut down.... done
+server stopped

@@ -1,0 +1,465 @@
+﻿
+> @temu-analytics/server@1.0.0 test
+> vitest run --no-file-parallelism src/inventory/y2-binding-identity-repair.test.ts src/zhihou-erp/stock-pick-performance.test.ts
+
+
+ RUN  v3.2.7 D:/Code/temuproductanlay-pg-foundation-20261115/apps/server
+
+ ❯ src/zhihou-erp/stock-pick-performance.test.ts (11 tests | 11 failed) 73ms
+   × 订单库存配货隔离回归 > 共享库存、多SPU、重复点击及已有占用 21ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 无库存不创建空配货批次 7ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 手工配货不能绕过其他SPU占用 6ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 中途写入失败回滚配货、批次和订单快照 5ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 已扣库存不重复计占用；失效订单已匹配量不算当前需求 5ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 看板图片和关联订单不计算库存；默认不输出逐规格日志 5ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 批量匹配与旧查询一致，包括显式多SPU、尺码转换和SKU优先 4ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 保存转换、绑定颜色别名和SKU冲突与旧查询一致 4ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 同一订单多规格总需求完整，失效目标整批拒绝 4ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 450规格旧逐规格查询与批量上下文的结果和SQL计数对照 5ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+   × 订单库存配货隔离回归 > 450规格超过单组参数边界：一次库存读取，不随目标逐次重建汇总 4ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+     → Cannot read properties of null (reading 'close')
+ ❯ src/inventory/y2-binding-identity-repair.test.ts (4 tests | 4 failed) 36ms
+   × 库存绑定身份修复 > 按平台ID恢复，重复货号不干扰，空SKU保留，重复执行无变化 19ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+   × 库存绑定身份修复 > 捕获第二SPU平台身份，同步删除重建后仍恢复到同一个库存格 6ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+   × 库存绑定身份修复 > 运行时不从主库存兼容字段恢复显式清空 5ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+   × 库存绑定身份修复 > 平台ID缺失及多个候选不按货号猜测，跨店铺候选不串绑 4ms
+     → Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_sqlite3.node
+npm.cmd : 
+At line:1 char:233
++ ... ttempt-02'; npm.cmd run test -w @temu-analytics/server -- src/invento ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⎯⎯⎯⎯⎯⎯ Failed Tests 15 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/inventory/y2-binding-identity-repair.test.ts > 库存绑定身份修复 > 按平台ID恢复，重复货号不干扰，空SKU保留，重复执行无变化
+Error: Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite
+3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sq
+lite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_s
+qlite3.node
+ ❯ bindings ../../node_modules/bindings/bindings.js:126:9
+ ❯ new Database ../../node_modules/better-sqlite3/lib/database.js:48:64
+ ❯ fixture src/inventory/y2-binding-identity-repair.test.ts:5:14
+      3| import { ensureBindingIdentityColumns, planBindingRepair, applyBinding…
+      4| function fixture() {
+      5|   const db = new Database(":memory:");
+       |              ^
+      6|   db.exec(`CREATE TABLE y2_inventory_product_spu_specs (id INTEGER PRI…
+      7|     CREATE TABLE y2_inventory_product_spus (id INTEGER, inventory_prod…
+ ❯ src/inventory/y2-binding-identity-repair.test.ts:27:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/26]⎯
+
+ FAIL  src/inventory/y2-binding-identity-repair.test.ts > 库存绑定身份修复 > 捕获第二SPU平台身份，同步删除重建后仍恢复到同一个库存格
+Error: Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite
+3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sq
+lite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_s
+qlite3.node
+ ❯ bindings ../../node_modules/bindings/bindings.js:126:9
+ ❯ new Database ../../node_modules/better-sqlite3/lib/database.js:48:64
+ ❯ fixture src/inventory/y2-binding-identity-repair.test.ts:5:14
+      3| import { ensureBindingIdentityColumns, planBindingRepair, applyBinding…
+      4| function fixture() {
+      5|   const db = new Database(":memory:");
+       |              ^
+      6|   db.exec(`CREATE TABLE y2_inventory_product_spu_specs (id INTEGER PRI…
+      7|     CREATE TABLE y2_inventory_product_spus (id INTEGER, inventory_prod…
+ ❯ src/inventory/y2-binding-identity-repair.test.ts:38:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/26]⎯
+
+ FAIL  src/inventory/y2-binding-identity-repair.test.ts > 库存绑定身份修复 > 运行时不从主库存兼容字段恢复显式清空
+Error: Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite
+3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sq
+lite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_s
+qlite3.node
+ ❯ bindings ../../node_modules/bindings/bindings.js:126:9
+ ❯ new Database ../../node_modules/better-sqlite3/lib/database.js:48:64
+ ❯ fixture src/inventory/y2-binding-identity-repair.test.ts:5:14
+      3| import { ensureBindingIdentityColumns, planBindingRepair, applyBinding…
+      4| function fixture() {
+      5|   const db = new Database(":memory:");
+       |              ^
+      6|   db.exec(`CREATE TABLE y2_inventory_product_spu_specs (id INTEGER PRI…
+      7|     CREATE TABLE y2_inventory_product_spus (id INTEGER, inventory_prod…
+ ❯ src/inventory/y2-binding-identity-repair.test.ts:49:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/26]⎯
+
+ FAIL  src/inventory/y2-binding-identity-repair.test.ts > 库存绑定身份修复 > 平台ID缺失及多个候选不按货号猜测，跨店铺候选不串绑
+Error: Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite
+3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sq
+lite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_s
+qlite3.node
+ ❯ bindings ../../node_modules/bindings/bindings.js:126:9
+ ❯ new Database ../../node_modules/better-sqlite3/lib/database.js:48:64
+ ❯ fixture src/inventory/y2-binding-identity-repair.test.ts:5:14
+      3| import { ensureBindingIdentityColumns, planBindingRepair, applyBinding…
+      4| function fixture() {
+      5|   const db = new Database(":memory:");
+       |              ^
+      6|   db.exec(`CREATE TABLE y2_inventory_product_spu_specs (id INTEGER PRI…
+      7|     CREATE TABLE y2_inventory_product_spus (id INTEGER, inventory_prod…
+ ❯ src/inventory/y2-binding-identity-repair.test.ts:55:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/26]⎯
+
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 共享库存、多SPU、重复点击及已有占用
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 无库存不创建空配货批次
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 手工配货不能绕过其他SPU占用
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 中途写入失败回滚配货、批次和订单快照
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 已扣库存不重复计占用；失效订单已匹配量不算当前需求
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 看板图片和关联订单不计算库存；默认不输出逐规格日志
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 批量匹配与旧查询一致，包括显式多SPU、尺码转换和SKU优先
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 保存转换、绑定颜色别名和SKU冲突与旧查询一致
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 同一订单多规格总需求完整，失效目标整批拒绝
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 450规格旧逐规格查询与批量上下文的结果和SQL计数对照
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 450规格超过单组参数边界：一次库存读取，不随目标逐次重建汇总
+Error: Could not locate the bindings file. Tried:
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\Release\better_sqlite3.node
+
+ Test Files  2 failed (2)
+      Tests  15 failed (15)
+   Start at  16:45:21
+   Duration  2.10s (transform 525ms, setup 0ms, collect 733ms, tests 109ms, environment 1ms, prepare 399ms)
+
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Debug\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\out\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\Release\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\build\default\better_sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\compiled\26.13.1\win32\x64\better_sqlite
+3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\release\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\debug\install-root\better_sq
+lite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\addon-build\default\install-root\better_
+sqlite3.node
+ → D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\better-sqlite3\lib\binding\node-v147-win32-x64\better_s
+qlite3.node
+ ❯ bindings ../../node_modules/bindings/bindings.js:126:9
+ ❯ new Database ../../node_modules/better-sqlite3/lib/database.js:48:64
+ ❯ reset src/zhihou-erp/stock-pick-performance.test.ts:18:14
+     16| function reset(count = 2, shared = true) {
+     17|   state.db?.close();
+     18|   state.db = new Database(":memory:", { verbose: (sql) => state.sql.pu…
+       |              ^
+     19|   seedStockPickFixture(state.db, count, shared);
+     20|   state.sql = [];
+ ❯ src/zhihou-erp/stock-pick-performance.test.ts:27:20
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/26]⎯
+
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 共享库存、多SPU、重复点击及已有占用
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 无库存不创建空配货批次
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 手工配货不能绕过其他SPU占用
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 中途写入失败回滚配货、批次和订单快照
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 已扣库存不重复计占用；失效订单已匹配量不算当前需求
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 看板图片和关联订单不计算库存；默认不输出逐规格日志
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 批量匹配与旧查询一致，包括显式多SPU、尺码转换和SKU优先
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 保存转换、绑定颜色别名和SKU冲突与旧查询一致
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 同一订单多规格总需求完整，失效目标整批拒绝
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 450规格旧逐规格查询与批量上下文的结果和SQL计数对照
+ FAIL  src/zhihou-erp/stock-pick-performance.test.ts > 订单库存配货隔离回归 > 450规格超过单组参数边界：一次库存读取，不随目标逐次重建汇总
+TypeError: Cannot read properties of null (reading 'close')
+ ❯ src/zhihou-erp/stock-pick-performance.test.ts:28:30
+     26| describe("订单库存配货隔离回归", () => {
+     27|   beforeEach(() => reset());
+     28|   afterEach(() => { state.db.close(); state.db = null as unknown as Da…
+       |                              ^
+     29| 
+     30|   it("共享库存、多SPU、重复点击及已有占用", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/26]⎯
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path D:\Code\temuproductanlay-pg-foundation-20261115\apps\server
+npm error workspace @temu-analytics/server@1.0.0
+npm error location D:\Code\temuproductanlay-pg-foundation-20261115\apps\server
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c vitest run --no-file-parallelism src/inventory/y2-binding-identi
+ty-repair.test.ts src/zhihou-erp/stock-pick-performance.test.ts

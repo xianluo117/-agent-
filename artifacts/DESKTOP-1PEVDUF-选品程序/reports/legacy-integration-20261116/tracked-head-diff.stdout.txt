@@ -1,0 +1,10 @@
+diff --git a/.gitignore b/.gitignore
+index c353738..f723032 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -1,4 +1,5 @@
+ __pycache__/
++.test-tmp/
+ *.py[cod]
+ .venv/
+ .env

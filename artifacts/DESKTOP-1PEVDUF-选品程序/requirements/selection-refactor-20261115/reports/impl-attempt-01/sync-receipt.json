@@ -1,0 +1,32 @@
+﻿[
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\impl-attempt-01\\selection-impl-20261115-report.md",
+        "target_sha256":  "C92C3CA05AA531C3CC412DDAEDD3B1F6DE126F2BB6C6267D24EDDE37721927F4",
+        "task_id":  "selection-impl-20261115",
+        "source_sha256":  "C92C3CA05AA531C3CC412DDAEDD3B1F6DE126F2BB6C6267D24EDDE37721927F4",
+        "reviewed_commit":  "d1ba56de982677c89e6f663ddb73643f85cfa91b (base only; uncommitted changes)",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/selection-impl-20261115-report.md",
+        "synced_at":  "2026-11-15T18:10:41.8674251+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\impl-attempt-01\\git-status-final.txt",
+        "target_sha256":  "D2AD06FAC1B40787C2CB499F9E06874E5B17C11AA48187FFDAF5E885BD013C8F",
+        "task_id":  "selection-impl-20261115",
+        "source_sha256":  "D2AD06FAC1B40787C2CB499F9E06874E5B17C11AA48187FFDAF5E885BD013C8F",
+        "reviewed_commit":  "d1ba56de982677c89e6f663ddb73643f85cfa91b (base only; uncommitted changes)",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/git-status-final.txt",
+        "synced_at":  "2026-11-15T18:10:42.4006149+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\impl-attempt-01\\tests-final.txt",
+        "target_sha256":  "7E496667A2BD5474289AA51AB0A22E967E84AABCA953E333E724E0E5EEC4DC6D",
+        "task_id":  "selection-impl-20261115",
+        "source_sha256":  "7E496667A2BD5474289AA51AB0A22E967E84AABCA953E333E724E0E5EEC4DC6D",
+        "reviewed_commit":  "d1ba56de982677c89e6f663ddb73643f85cfa91b (base only; uncommitted changes)",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/tests-final.txt",
+        "synced_at":  "2026-11-15T18:10:42.9278530+08:00"
+    }
+]

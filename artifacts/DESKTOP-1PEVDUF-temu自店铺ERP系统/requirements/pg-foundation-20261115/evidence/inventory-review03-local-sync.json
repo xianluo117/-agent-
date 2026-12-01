@@ -1,0 +1,22 @@
+﻿[
+    {
+        "time":  "2026-11-15T21:04:42.9545701+08:00",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\inventory-review-03.md",
+        "target_sha256":  "fb9cec63a9102bb63dd4e9df9c264343655407073925edf1780cf94c896bfa2f",
+        "task_id":  "pgexec-20261115-next",
+        "source_sha256":  "fb9cec63a9102bb63dd4e9df9c264343655407073925edf1780cf94c896bfa2f",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "inventory-review-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/inventory-review-03.md"
+    },
+    {
+        "time":  "2026-11-15T21:04:43.4556165+08:00",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\inventory-review-03.json",
+        "target_sha256":  "149df0bc1538c078efd6475b91a2257ee243c62ce73003b567c70ec7baa3063d",
+        "task_id":  "pgexec-20261115-next",
+        "source_sha256":  "149df0bc1538c078efd6475b91a2257ee243c62ce73003b567c70ec7baa3063d",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "attempt_id":  "inventory-review-03",
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/inventory-review-03.json"
+    }
+]

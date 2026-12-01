@@ -1,0 +1,27 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt23-installable-discovery",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "base":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "fullDiff":  "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "source50Verified":  50,
+    "priorFilesVerified":  125,
+    "preservation":  "UNCHANGED_HASH_BYTES",
+    "AST":  "PASS",
+    "mockTests":  12,
+    "mockResult":  "PASS_NO_LINUX_RUNTIME",
+    "oldReceiptDerivedSha256":  "86268a26e89cff4354e4bad71df2e0f8b880b0fd50f7a8868953c36063bfec39",
+    "missingPreinstallInput":  "Root independent infrastructure-only confirmation actual C receipt matches derived pinned hash; no C receipt observation here",
+    "fourStates":  {
+                       "channel":  "USER_EVIDENCE_NOT_HARNESS_AUTH",
+                       "business":  "NOT_VALIDATED",
+                       "CUpdate":  "NOT_AUTHORIZED_NOT_RUN",
+                       "implementation":  "PENDING_C41_AND_ROOT_REVIEW"
+                   },
+    "CConnections":  0,
+    "accountChanges":  0,
+    "privateAccess":  false,
+    "agentAttempts":  0,
+    "deployments":  0,
+    "selfApproved":  false
+}

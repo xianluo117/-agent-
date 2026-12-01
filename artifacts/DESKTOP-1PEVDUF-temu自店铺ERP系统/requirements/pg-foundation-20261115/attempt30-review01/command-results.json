@@ -1,0 +1,14 @@
+{
+  "node":"v26.13.1",
+  "candidateManifest":"24821 bytes 98e306d7ac458650f2f0a900f0c07556a8f60d621321559b69fb1607e3dc00aa",
+  "candidateEntries":"50/50",
+  "prior":"256/256",
+  "source50":"50/50",
+  "tests":"42 named cases PASS",
+  "cli":"exit2; valid JSON; status UNKNOWN; reason PLATFORM_UNSUPPORTED; paths[]",
+  "syntax":"node --check exit0",
+  "currentParser":{"sha256":"3fd6e8ddd43f5ee10b6a92e97a2ec3915d08d338237465dbcbf0bfb4c86a7c07","bytes":5076},
+  "currentTests":{"sha256":"bf1eab0c5349c187493bb091111bc18a0b9c7a5ecb9e1467c49bb7550a3bb2ff","bytes":5958},
+  "constraints":"No C/SSH/auth/agent/key/ACL/DB/env/network/dependency/git/model operations; no target config execution; no active jobs",
+  "interpretation":"Static/mock only; no Linux filesystem, active DB, capacity, backup or business acceptance"
+}

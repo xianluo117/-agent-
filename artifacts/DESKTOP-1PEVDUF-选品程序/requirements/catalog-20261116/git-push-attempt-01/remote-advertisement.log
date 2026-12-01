@@ -1,0 +1,25 @@
+git : 17:20:57.029911 pkt-line.c:85           packet:    ls-remote< version 2
+At line:1 char:269
++ ... PACKET='1'; git ls-remote --symref origin > "$out/remote-advertisemen ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (17:20:57.029911...mote< version 2:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote< agent=git/github-f351b52fe3d7-Linux
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote< ls-refs=unborn
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote< fetch=shallow wait-for-done filter
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote< server-option
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote< object-format=sha1
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote< 0000
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote> command=ls-refs
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote> agent=git/2.56.0.windows.4-Windows
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote> object-format=sha1
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote> 0001
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote> peel
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote> symrefs
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote> unborn
+17:20:57.031300 pkt-line.c:85           packet:    ls-remote> 0000
+17:20:57.345648 pkt-line.c:85           packet:    ls-remote< unborn HEAD symref-target:refs/heads/main
+17:20:57.346153 pkt-line.c:85           packet:    ls-remote< 0000
+17:20:57.346153 pkt-line.c:85           packet:    ls-remote> 0000
+硥瑩〽਍

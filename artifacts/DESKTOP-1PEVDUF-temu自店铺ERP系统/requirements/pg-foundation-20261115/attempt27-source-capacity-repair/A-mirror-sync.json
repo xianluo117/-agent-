@@ -1,0 +1,50 @@
+﻿[
+    {
+        "verified":  true,
+        "sha256":  "732e96d1e24bf2ad6abed0a0173abe99a7657394677a048ad4199fea37758a03",
+        "file":  "REPORT.md",
+        "bytes":  6652
+    },
+    {
+        "verified":  true,
+        "sha256":  "faa731ddca744a0279946cc4939c5f0bdf43433123d8d0ba44fd19e9a9a62629",
+        "file":  "scripts/parse-config.mjs",
+        "bytes":  3051
+    },
+    {
+        "verified":  true,
+        "sha256":  "593939ba832ea1127dc1802fd0450b9f029c79ad289a97eaab7fb809cef4b80e",
+        "file":  "tests/ts-parser.test.mjs",
+        "bytes":  1618
+    },
+    {
+        "verified":  true,
+        "sha256":  "725db6103ba0398bdf2f26e373b0003446ea5f8dc0f3cf71837e3a34d4f88626",
+        "file":  "fixtures/config-traps.ts",
+        "bytes":  1008
+    },
+    {
+        "verified":  true,
+        "sha256":  "9d99fef59cfb6f777586ed464dda1d7d3f74e3cc512a1ee3c4f8e62f4f0afc36",
+        "file":  "evidence/preservation.json",
+        "bytes":  30030
+    },
+    {
+        "verified":  true,
+        "sha256":  "66aaebe573e8bfe0d9eeab53d19cb22e8ba5c55283a655d71d14bb6686a5aca6",
+        "file":  "evidence/status.json",
+        "bytes":  1000
+    },
+    {
+        "verified":  true,
+        "sha256":  "7f6bbc8f355e50b847cf4db8ac0b3cb483db2d626eb66ed1f01861666096b243",
+        "file":  "evidence/ts-parser-tests.txt",
+        "bytes":  174
+    },
+    {
+        "verified":  true,
+        "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "file":  "evidence/node-syntax.txt",
+        "bytes":  0
+    }
+]

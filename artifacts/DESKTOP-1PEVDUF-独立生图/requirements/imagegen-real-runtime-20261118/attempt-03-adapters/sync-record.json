@@ -1,0 +1,62 @@
+﻿[
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-03-adapters\\PLAN.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-03-adapters\\PLAN.md",
+        "source_sha256":  "aaec9b27522b36f83a6ad2de2bca7785d568184e6ef8b616a9afd49f89b07745",
+        "target_sha256":  "aaec9b27522b36f83a6ad2de2bca7785d568184e6ef8b616a9afd49f89b07745",
+        "synced_at":  "2026-11-18T02:05:41.7056635+08:00",
+        "task_id":  "imagegen-real-runtime",
+        "attempt_id":  "attempt-03-adapters",
+        "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-03-adapters\\REPORT.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-03-adapters\\REPORT.md",
+        "source_sha256":  "58dcd40a4112fbc81a3c0e8448978780769bf6969bc8c39d674dd33a130c5215",
+        "target_sha256":  "58dcd40a4112fbc81a3c0e8448978780769bf6969bc8c39d674dd33a130c5215",
+        "synced_at":  "2026-11-18T02:05:42.2925773+08:00",
+        "task_id":  "imagegen-real-runtime",
+        "attempt_id":  "attempt-03-adapters",
+        "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-03-adapters\\TESTS.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-03-adapters\\TESTS.md",
+        "source_sha256":  "0c46993c1ad70e4aa8decfdb5bfcfb7fa6cff1c0056cb8a1da71989985477fd0",
+        "target_sha256":  "0c46993c1ad70e4aa8decfdb5bfcfb7fa6cff1c0056cb8a1da71989985477fd0",
+        "synced_at":  "2026-11-18T02:05:42.8902680+08:00",
+        "task_id":  "imagegen-real-runtime",
+        "attempt_id":  "attempt-03-adapters",
+        "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-03-adapters\\REVIEW.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-03-adapters\\REVIEW.md",
+        "source_sha256":  "ad923a69b4f592f0efa1c3e88589e50a954c95274448d812d41c660284ccd5e2",
+        "target_sha256":  "ad923a69b4f592f0efa1c3e88589e50a954c95274448d812d41c660284ccd5e2",
+        "synced_at":  "2026-11-18T02:05:43.5027850+08:00",
+        "task_id":  "imagegen-real-runtime",
+        "attempt_id":  "attempt-03-adapters",
+        "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-03-adapters\\commands.log",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-03-adapters\\commands.log",
+        "source_sha256":  "940e025d7982ac074fd42194922d54abf1ca6637516a1776969cce033bdb6e78",
+        "target_sha256":  "940e025d7982ac074fd42194922d54abf1ca6637516a1776969cce033bdb6e78",
+        "synced_at":  "2026-11-18T02:05:44.0894086+08:00",
+        "task_id":  "imagegen-real-runtime",
+        "attempt_id":  "attempt-03-adapters",
+        "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-03-adapters\\SOURCE-HASHES.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-03-adapters\\SOURCE-HASHES.json",
+        "source_sha256":  "cabfae1c95366a719b1816ad3f226f33cbf973f26ee483c354320ff543584dda",
+        "target_sha256":  "cabfae1c95366a719b1816ad3f226f33cbf973f26ee483c354320ff543584dda",
+        "synced_at":  "2026-11-18T02:05:44.5980983+08:00",
+        "task_id":  "imagegen-real-runtime",
+        "attempt_id":  "attempt-03-adapters",
+        "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+    }
+]

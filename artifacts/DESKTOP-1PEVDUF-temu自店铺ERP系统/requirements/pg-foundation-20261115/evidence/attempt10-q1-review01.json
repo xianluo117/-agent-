@@ -1,0 +1,111 @@
+{
+  "review": "attempt10-q1-review01",
+  "requirement": "pg-foundation-20261115",
+  "task": "pgexec-20261115-next",
+  "session": "session-28ba4575-5fb7-4488-bf54-bf75c5f05754",
+  "host": "DESKTOP-1PEVDUF",
+  "cwd": "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "branch": "req/pg-foundation-20261115",
+  "head": "dd1ca17d55643718161143865fdda061a3645a30",
+  "verdict": "PASS_Q1_PURE_LOGIC",
+  "overall": "NOT_RUNTIME_ACCEPTED",
+  "manifest": {
+    "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt10-q1-manifest.json",
+    "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt10-q1-manifest.json",
+    "sha256": "b9640b927c2aaa9d8d45623a6ceb720dfd612096395cc02fd2e8aaf4120a638a",
+    "bytes": 135693
+  },
+  "integrity": {
+    "sourceCount": 39,
+    "supportCount": 275,
+    "sourceSetEqual": true,
+    "supportSetEqual": true,
+    "beforeAfterEqual": true,
+    "manifestSnapshotEqual": true,
+    "inherited38HashAndPreservedBytesEqual": true,
+    "migrations0001to0006Unchanged": true,
+    "onlyAddedSource": "apps/server/src/pg-foundation/inventory-query-dto.ts",
+    "fullDiffSha256": "8a2ee4faced7e1a4bc50f4eb78cec6746ef2b314a9920d4d45811d0663aac86f",
+    "fullDiffBytes": 423431,
+    "independentlyRebuiltFullBinaryDiffByteEqual": true,
+    "independentlyRebuiltDeltaByteEqual": true,
+    "deltaSha256": "6e34c9179504bbf9fbc17eeb0a41fdc3326003ec734c360caaa75936f8835cae",
+    "inheritedDiffSha256": "dfbff83cb1df559ee76fb9a712b6f22c2ae4a7167484ba8408ffc72ea4885c06",
+    "startEndHashesUnchanged": true,
+    "endMismatches": []
+  },
+  "existingEvidence": {
+    "directPassed": 61,
+    "directFailed": 0,
+    "directExit": 0,
+    "rootTypecheckExit": 0,
+    "rerunByReviewer": false,
+    "logs": [
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/logs/attempt10-q1-direct-1.txt",
+        "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\logs\\attempt10-q1-direct-1.txt",
+        "sha256": "b31c0d69ff648c627bcbf6e568c7afd9c0552fca4b14a1d7fdb506c89afbe869",
+        "bytes": 2084
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/logs/attempt10-q1-typecheck-1.txt",
+        "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\logs\\attempt10-q1-typecheck-1.txt",
+        "sha256": "5ec2255cd0dae2dda691c85c44c07973ea3a859a5d6d1ef14ac70457daa4ad08",
+        "bytes": 377
+      }
+    ],
+    "fingerprints": [
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt10-q1-before-1.json",
+        "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt10-q1-before-1.json",
+        "sha256": "ead46e6b1fe2686194f41b0677fd105d6cbd33af5633e40212bc733ece0e7721",
+        "bytes": 133713
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt10-q1-after-1.json",
+        "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt10-q1-after-1.json",
+        "sha256": "ead46e6b1fe2686194f41b0677fd105d6cbd33af5633e40212bc733ece0e7721",
+        "bytes": 133713
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q1-R01",
+      "severity": "LOW",
+      "blocking": false,
+      "file": "apps/server/src/pg-foundation/inventory-query-dto.ts",
+      "lines": [
+        29,
+        30,
+        50,
+        51
+      ],
+      "summary": "Structural TrustedInventoryContext permits plain-object compile-time misuse; runtime WeakSet rejects unregistered objects.",
+      "minimalRemediation": "Consider private nominal brand; retain WeakSet; do not claim brand rejects spreads without proving its type behavior.",
+      "acceptance": "Future compile-time ordinary-object negative and factory positive; retain runtime clone rejection; explicitly document spread-brand limitation."
+    }
+  ],
+  "boundaries": [
+    "Factory is not authentication or authorization",
+    "No business TTL; immutable snapshot/query binding and key rotation policy only",
+    "G1, production, real authorization adapter and runtime gates remain open",
+    "Coverage omissions are not demonstrated runtime defects"
+  ],
+  "operations": {
+    "implementationModified": false,
+    "testsRun": false,
+    "typecheckRun": false,
+    "pgAccess": false,
+    "permissionChanges": false,
+    "bypass": false,
+    "commit": false,
+    "transfer": false
+  },
+  "report": {
+    "path": "artifacts/requirements/pg-foundation-20261115/reports/attempt10-q1-review01.md",
+    "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\attempt10-q1-review01.md",
+    "sha256": "7e1931bb95b403597780885dad771dc82246767d70e0fbbc7c4c4b62ad12c6ee",
+    "bytes": 8756
+  }
+}

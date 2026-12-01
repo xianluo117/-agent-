@@ -1,0 +1,25 @@
+﻿{
+    "time":  "2026-11-16T15:22:59.0203739+08:00",
+    "verified":  3,
+    "state":  "OFFLINE_DOCUMENTATION_ONLY",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt25-backup-runbook/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt25-backup-runbook/REPORT.md",
+                      "sha256":  "3d16bcdb64b79aceefe47550dbd0cb10339224d90618f08ef2342f8be5d225d9",
+                      "bytes":  12351
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt25-backup-runbook/checklist.template.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt25-backup-runbook/checklist.template.md",
+                      "sha256":  "438de1d3dd36f9262efd8f0dfa2c3c3a12cc12de43789cba213f7839bc551d5e",
+                      "bytes":  2353
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt25-backup-runbook/preservation.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt25-backup-runbook/preservation.json",
+                      "sha256":  "74592f1f4a868374db0b76d364942bfc4946d73548737eddf0b0dc3162803843",
+                      "bytes":  3410
+                  }
+              ]
+}

@@ -1,0 +1,46 @@
+﻿{
+    "files":  [
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-02-implementation/PLAN.md",
+                      "sha256":  "98c8d7aa171ff9a083905f9e7598dd0cba10dbe61e5ed20057004e05f4daf576",
+                      "bytes":  6999,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  },
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-02-implementation/REPORT.md",
+                      "sha256":  "b539b2ebcad93f9c0491410a09a94917ae17fafa827fba3586041a3b4c45ad99",
+                      "bytes":  10107,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  },
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-02-implementation/TESTS.md",
+                      "sha256":  "3068e377e7afa51bddba5a58da9cb56be56d0504ef56b5720ffad608ba6b97e0",
+                      "bytes":  8965,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  },
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-02-implementation/REVIEW.md",
+                      "sha256":  "0452382b90bc511bf211ebaa3415b060aac36dfa49a06730d75d3d45696d3354",
+                      "bytes":  5466,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  },
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-02-implementation/STARTUP.md",
+                      "sha256":  "21de40955cde7de58451c4d48f5e8e75ea7361386c31fd89373b1847aa50f6ba",
+                      "bytes":  10960,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  },
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-02-implementation/commands.log",
+                      "sha256":  "470b708884b669806051e01d492e97ac526d060a4ec1952e0690ae22fe81b7d4",
+                      "bytes":  11386,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  },
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-02-implementation/SOURCE-HASHES.json",
+                      "sha256":  "b174784b04896de54f12160500526c261228651c8ce72b42b249a3f5cb7b1b30",
+                      "bytes":  6289,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  }
+              ]
+}

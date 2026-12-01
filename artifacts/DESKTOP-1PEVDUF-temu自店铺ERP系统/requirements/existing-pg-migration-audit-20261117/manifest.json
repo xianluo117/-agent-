@@ -1,0 +1,250 @@
+﻿{
+    "audit":  "existing-pg-migration-audit-20261117",
+    "cwd":  "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+    "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "branch":  "req/pg-foundation-20261115",
+    "scope":  "working-tree source inspection plus local PostgreSQL service/listener/version/readiness and credential-free authentication probe",
+    "created_utc":  "2026-11-17T02:53:02.5702500Z",
+    "report":  {
+                   "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\existing-pg-migration-audit-20261117\\report.md",
+                   "bytes":  18601,
+                   "sha256":  "b196b6f13da69cde6ab371cdb2195dbb15067e91a9fc1390d8f5104f5b244de8"
+               },
+    "manifest_self_hash":  "External final response only; no self-referential hash",
+    "postgres":  {
+                     "service":  "postgresql-x64-18",
+                     "service_state":  "Running",
+                     "service_pid":  4940,
+                     "server_pid":  6232,
+                     "bin":  "D:\\Program Files\\PostgreSQL\\18\\bin",
+                     "version":  "18.7",
+                     "listeners":  [
+                                       "0.0.0.0:5432",
+                                       "[::]:5432"
+                                   ],
+                     "path_resolved":  false,
+                     "sql_authenticated":  false,
+                     "connection_gap":  "psql exit 2: fe_sendauth: no password supplied; explicit postgres role/database candidate unverified"
+                 },
+    "command_exits":  {
+                          "git_branch":  0,
+                          "git_head":  0,
+                          "git_status":  0,
+                          "postgres_version":  0,
+                          "psql_version":  0,
+                          "pg_isready_version":  0,
+                          "ipv4_readiness":  0,
+                          "ipv6_readiness":  0,
+                          "psql_probe":  2,
+                          "missing_scripts_glob":  2,
+                          "initial_absent_artifact_glob":  2,
+                          "missing_candidate_daily_sync_service":  2
+                      },
+    "tests_executed":  false,
+    "application_started":  false,
+    "database_writes_executed":  false,
+    "preservation":  "No reset/commit/source/config edit; pre-existing edits retained; pre-audit content hashes unavailable",
+    "worktree_status_before_manifest":  [
+                                            " M apps/server/package.json",
+                                            " M apps/server/src/index.ts",
+                                            " M apps/web/src/App.tsx",
+                                            " M package-lock.json",
+                                            " M packages/shared/src/index.ts",
+                                            "?? apps/server/src/pg-foundation/",
+                                            "?? apps/web/src/api/pg-inventory-review.ts",
+                                            "?? apps/web/src/pages/PgInventoryReviewPage.tsx",
+                                            "?? apps/web/src/pages/pg-inventory-review-state.ts",
+                                            "?? artifacts/",
+                                            "?? packages/shared/src/pg-inventory-review.ts"
+                                        ],
+    "reviewed_source_fingerprints":  [
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\package.json",
+                                             "bytes":  1147,
+                                             "sha256":  "0cbb815ea7dc594578556dafc390b56190dfd1bef12d57e734e6472d84457966"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\auth\\auth-service.ts",
+                                             "bytes":  7939,
+                                             "sha256":  "94e78917b00865772fe73c97dcd53cc152bbf99549036d53824194fe31c7bcb2"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\auth\\middleware.ts",
+                                             "bytes":  2320,
+                                             "sha256":  "3c7413acb608e7602bbdb5cf5d3985cac1824ce04126b177261c35e41e3ad8aa"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\bitable\\projections\\collect.ts",
+                                             "bytes":  546,
+                                             "sha256":  "f9cda25b7f25178e61438bddc06406c05bdf69423ba1b7722428e7ad4a2e166b"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\database\\index.ts",
+                                             "bytes":  8930,
+                                             "sha256":  "83b6148b48f8b0974ca7fd9dbe34f10de95d1b3fe0ead63f575de5e35061c45e"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\database\\migrations.test.ts",
+                                             "bytes":  6160,
+                                             "sha256":  "c7f331a2a91766642e871668901800fe53a55ac8c78e25fc3a01fb9f8a21a9a8"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\import\\import-service.ts",
+                                             "bytes":  10810,
+                                             "sha256":  "5c0bc403392f1286ae45cb758eab5a3af55a96a2c4348f41fd57e8131697ca29"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\index.ts",
+                                             "bytes":  5647,
+                                             "sha256":  "61a6f29edf1b3c5bb8451d4735db0460d6540090c87ab8deed29e86d1843ee5f"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\inventory\\y2-inventory-service.test.ts",
+                                             "bytes":  5906,
+                                             "sha256":  "734a99ef69b8ee9e4d645e1ac8160e62f37749cd053a9490dc787d097f278c69"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\inventory\\y2-inventory-service.ts",
+                                             "bytes":  53080,
+                                             "sha256":  "1f3c5edd24d87ca9226eb562405479ed76dd3b8d8293a7461b9b5f8bab431e26"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\foundation.test.ts",
+                                             "bytes":  9568,
+                                             "sha256":  "8d3304669f1ff7e6b2bf8a63c812d20d7f3edcfc5c4e61d354e2247f0c9afade"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\import.ts",
+                                             "bytes":  6192,
+                                             "sha256":  "e37c616018e42188b9a45d44247ceac6ce878e4561ffd3998037c05089901b9c"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\inventory-import.ts",
+                                             "bytes":  17287,
+                                             "sha256":  "9ed34b4cde77f73dcf08475d59a1c4c49894f169612bf27b84691781cd6e51ac"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\inventory-offline.ts",
+                                             "bytes":  6907,
+                                             "sha256":  "adb08011782d52f983c084700d47647c47471fd3d6489863ff35aec155f13740"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\inventory-review-config.ts",
+                                             "bytes":  1544,
+                                             "sha256":  "0cf7809e4aa21b6921814cb8058136747a10f6fc70b6487324fff3c9b2b99c0f"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\inventory-review-query.ts",
+                                             "bytes":  10650,
+                                             "sha256":  "5a0c57abba8cc77dd8640dc725596065d482bebda260d458fba84cb4f3f38279"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\inventory-review-routes.ts",
+                                             "bytes":  1554,
+                                             "sha256":  "b122c4a8399da9d7ec8f743b89236c91453125ec4c0d290ac4a366ce81235a3d"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\migrate.ts",
+                                             "bytes":  3320,
+                                             "sha256":  "05652e7f8157d8f6452973d1c16db92a46552b19813f7cae60e5d424a38727c5"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\migrations\\0001_foundation.sql",
+                                             "bytes":  7786,
+                                             "sha256":  "043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\migrations\\0003_inventory_slice.sql",
+                                             "bytes":  4092,
+                                             "sha256":  "7cb4150594eabe8427e89b79ed4e09d4a46f914b67ac011e563ab80a1ea6c3ab"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\migrations\\0005_inventory_evidence_access.sql",
+                                             "bytes":  2233,
+                                             "sha256":  "c063d51e30942ee125ae0231833d0e8e7f289899aee3a36c8584a6c21f5cac5c"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\migrations\\0006_inventory_legacy_status.sql",
+                                             "bytes":  704,
+                                             "sha256":  "f776af1814b77de6135f1370815751d08c522a9651ee834e38263a8e6762b982"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\repair.test.ts",
+                                             "bytes":  12408,
+                                             "sha256":  "e2e886628ab0ad136cccc58ae96785b84dd5f93e8bc2499943a22d440c1f0880"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\pg-foundation\\repository.ts",
+                                             "bytes":  9218,
+                                             "sha256":  "94fa15aad3ba26388061a15947434b41563586a4fe4ae4d43f5c67f7a3260871"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\product-management\\product-management-service.ts",
+                                             "bytes":  37628,
+                                             "sha256":  "27102b598a93dad1bc2b345e5622b02f38b85ae0e741aef4d912b6a3a203fd4d"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\temu-shops\\traffic-sync-service.ts",
+                                             "bytes":  43519,
+                                             "sha256":  "09d3833a4b5e553a4749c421e3342d36e44c7e6fe43b47cb1438f4c816024b32"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\zhihou-erp\\inbound\\service.ts",
+                                             "bytes":  11138,
+                                             "sha256":  "2e3337ce238192e11c76abff0637957483bef256cc77ba8815b42dab07c47156"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\zhihou-erp\\order-sync-service.ts",
+                                             "bytes":  11917,
+                                             "sha256":  "8e32dc9a3b11755f369c7db36a3230fc7a5ff85ca15171f4e2808ca0ca1edc7d"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\server\\src\\zhihou-erp\\stock-pick-service.ts",
+                                             "bytes":  24037,
+                                             "sha256":  "84c5602fa86c0f21a8af6c28271d8e25434e52c20c0ef64aa1128a8e02c004cb"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\web\\package.json",
+                                             "bytes":  774,
+                                             "sha256":  "09a9833d4ae962fc4e8cb6f762a8e58ea7cfa3ab548451717d856decb37d37e0"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\web\\src\\api\\pg-inventory-review.ts",
+                                             "bytes":  834,
+                                             "sha256":  "5a348d1d5a43539430bdcb187d378eb583d951d50731275ab9d85a9e2998318f"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\web\\src\\App.tsx",
+                                             "bytes":  14240,
+                                             "sha256":  "37ceba7ab2284de5527e0ab64878070db77bdc96a09a69cf7989d28567bc41f5"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\apps\\web\\src\\pages\\PgInventoryReviewPage.tsx",
+                                             "bytes":  5035,
+                                             "sha256":  "9a2bc723f9eaa025e4d5c860c4f7338fb5f32621c60957a140508c86fb8d2e0c"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\package.json",
+                                             "bytes":  904,
+                                             "sha256":  "d4c01f5ee196d53ddd790fca3affb37e924eaa37e67814456712fd5145aa40e9"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\packages\\shared\\src\\pg-inventory-review.ts",
+                                             "bytes":  2121,
+                                             "sha256":  "20731601054a074a192414ff762ca2924784cb1d2ee78be7c6fd797f3807a117"
+                                         },
+                                         {
+                                             "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\tools\\run-project.ps1",
+                                             "bytes":  3654,
+                                             "sha256":  "57f8b110dd209a36d6f0c1a0c6d68e826217d298979991c198fb444166d287e8"
+                                         }
+                                     ],
+    "limitations":  [
+                        "No credentials/config values inspected",
+                        "No authenticated schema/grants/migration deployment verification",
+                        "No build/tests or HTTP calls",
+                        "PG mutation library is not ERP application write integration",
+                        "Several calls included unnecessary sandbox fields; no escalation prompt occurred",
+                        "Initial cwd API supplied expected directory; runtime snapshot and exact check agreed"
+                    ]
+}

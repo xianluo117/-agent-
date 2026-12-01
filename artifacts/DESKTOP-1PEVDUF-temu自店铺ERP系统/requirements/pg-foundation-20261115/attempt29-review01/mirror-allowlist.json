@@ -1,0 +1,78 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "review":  "attempt29-review01",
+    "decision":  "REQUEST_CHANGES",
+    "fileCount":  11,
+    "destinationRoot":  "UNASSIGNED_REQUIRES_APPROVAL",
+    "transferred":  false,
+    "policy":  "Exact public review reports, targeted tests/results and UTF8-derived public logs only; no source/env/DB/private material; external seal avoids recursion",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/REPORT.md",
+                      "sha256":  "9fa5898ceea985d4bf9849e5fdae7cb37accef2296d0f647cc74e2e25d38007d",
+                      "bytes":  8260
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/findings.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/findings.json",
+                      "sha256":  "77e7a4578927f9e86212ee105d835ca57734295ac44cf548ad1a2587f27f67fc",
+                      "bytes":  3871
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/command-results.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/command-results.json",
+                      "sha256":  "cc22b559a15b6772c0aa6f48c56be833325c8406eac38f11367972e4263d1673",
+                      "bytes":  1160
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/targeted-tests.mjs",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/targeted-tests.mjs",
+                      "sha256":  "17a54ac0c4db13250fd7af94c26e9f3bb5eb15e57dab5a9f2dc9027c65053a60",
+                      "bytes":  4078
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/targeted-results.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/targeted-results.json",
+                      "sha256":  "970ebbbfd5e70239d51cad2ca66c715bc78875991a64056127b165fc88675de2",
+                      "bytes":  17086
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/short-run-results.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/short-run-results.json",
+                      "sha256":  "6beae5bc08c3f37ab748a04620323c4d24468ea095007f74fa06fbe1c806a68e",
+                      "bytes":  1250
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-test-run01.stderr.txt.utf8.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-test-run01.stderr.txt.utf8.txt",
+                      "sha256":  "3bec525abf296fb7dd2ec63904e014e5d65ca3b8de90651eff6b92f74b3ac297",
+                      "bytes":  1264
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-test-run02.stderr.txt.utf8.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-test-run02.stderr.txt.utf8.txt",
+                      "sha256":  "759be0e668b04ca65b71b695c3d519630bac4c74b079c8ff8e1c466bb7762b8d",
+                      "bytes":  1369
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-test-run03.stderr.txt.utf8.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-test-run03.stderr.txt.utf8.txt",
+                      "sha256":  "02d9fb21deb2518cf4a00dd98bd5c0bf09e0f7269c6149738787c53cb624cb95",
+                      "bytes":  1342
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-test-run05.stdout.txt.utf8.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-test-run05.stdout.txt.utf8.txt",
+                      "sha256":  "8edf08eb24eb7ad4d03e26f4860e51fbd2cac4028f323d82859db47aebe9388a",
+                      "bytes":  77
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-exits-run05.json.utf8.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01/derived-exits-run05.json.utf8.txt",
+                      "sha256":  "6c57b56b3c418f21b4f607e738a0a6b3909894b868e992bd7d1843fbf3a40798",
+                      "bytes":  72
+                  }
+              ]
+}
+

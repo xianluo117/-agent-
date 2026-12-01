@@ -1,0 +1,9 @@
+{
+  "method": "POST",
+  "path": "/api/v1/exports",
+  "headers": {
+    "Authorization": "exporter",
+    "Origin": "http://127.0.0.1:57136",
+    "X-CSRF-Token": "296720.0d3efdfa77bc09f4ae4eff59c7619cb7bbc9709b211a376449872c3b7451f9ec"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\readme-runtime-publish-20261118\\attempt-01\\PLAN.md",
+      "sha256": "d0f442a7d59539486546a843218b644266f4689ba99a95dc2fe080aa643d8dcc",
+      "bytes": 2066,
+      "reviewed_commit": "901f1a392d04e2ca5a2cefe20909f0971d1cf1ec"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\readme-runtime-publish-20261118\\attempt-01\\REPORT.md",
+      "sha256": "2eb415d1b0b8b9bfb1f5da70f98af7ce04ca7765bfb666c16a59e373545fbd1c",
+      "bytes": 5963,
+      "reviewed_commit": "901f1a392d04e2ca5a2cefe20909f0971d1cf1ec"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\readme-runtime-publish-20261118\\attempt-01\\CHECKS.md",
+      "sha256": "c3e0d8618d82d79dcea248b356c24c8159a752ad31220aba6659cc754c9e0836",
+      "bytes": 5803,
+      "reviewed_commit": "901f1a392d04e2ca5a2cefe20909f0971d1cf1ec"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\readme-runtime-publish-20261118\\attempt-01\\commands.log",
+      "sha256": "06a8aec939f2a0843a7f5fbcf8a76eba8b5b503d196a6fdb3b0f6f3037d85381",
+      "bytes": 22919,
+      "reviewed_commit": "901f1a392d04e2ca5a2cefe20909f0971d1cf1ec"
+    }
+  ]
+}

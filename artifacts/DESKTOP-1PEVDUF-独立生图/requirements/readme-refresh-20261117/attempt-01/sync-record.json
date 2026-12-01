@@ -1,0 +1,35 @@
+﻿[
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-refresh-20261117\\attempt-01\\REPORT.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\readme-refresh-20261117\\attempt-01\\REPORT.md",
+        "source_sha256":  "abb70b9715ffe00108745570ce2c6939f878ef620741332256b771a11ba52745",
+        "target_sha256":  "abb70b9715ffe00108745570ce2c6939f878ef620741332256b771a11ba52745",
+        "time":  "2026-11-17T17:55:27.3322252+08:00",
+        "task_id":  "imagegen-readme-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "3d4ebfd7965b80736031e7781c3752b7a7b805e7",
+        "verified":  true
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-refresh-20261117\\attempt-01\\CHECKS.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\readme-refresh-20261117\\attempt-01\\CHECKS.md",
+        "source_sha256":  "8a70d74e34366d78e56011f1ed392656efe26f5f9219480a6d96a629420cbc26",
+        "target_sha256":  "8a70d74e34366d78e56011f1ed392656efe26f5f9219480a6d96a629420cbc26",
+        "time":  "2026-11-17T17:55:27.8694114+08:00",
+        "task_id":  "imagegen-readme-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "3d4ebfd7965b80736031e7781c3752b7a7b805e7",
+        "verified":  true
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-refresh-20261117\\attempt-01\\commands.log",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\readme-refresh-20261117\\attempt-01\\commands.log",
+        "source_sha256":  "655b31511c85bec1bae43065e602e849528166c3eef3d510e79d55a4f1b73571",
+        "target_sha256":  "655b31511c85bec1bae43065e602e849528166c3eef3d510e79d55a4f1b73571",
+        "time":  "2026-11-17T17:55:28.3984979+08:00",
+        "task_id":  "imagegen-readme-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "3d4ebfd7965b80736031e7781c3752b7a7b805e7",
+        "verified":  true
+    }
+]

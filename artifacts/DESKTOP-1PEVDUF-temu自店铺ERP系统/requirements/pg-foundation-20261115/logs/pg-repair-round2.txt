@@ -1,0 +1,112 @@
+﻿
+> @temu-analytics/server@1.0.0 test
+> vitest run --no-file-parallelism src/pg-foundation
+
+
+ RUN  v3.2.7 D:/Code/temuproductanlay-pg-foundation-20261115/apps/server
+
+stdout | src/pg-foundation/foundation.test.ts > real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version
+RECONCILIATION [{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"3","on_hand":"20","reserved":"3","version":"0","h":"20","r":"3","active":"3"},{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"1","on_hand":"30","reserved":"17","version":"24","h":"30","r":"17","active":"17"}]
+
+ ✓ src/pg-foundation/foundation.test.ts (10 tests) 33098ms
+   ✓ real isolated PostgreSQL foundation > applies, repeats, rejects checksum and concurrent runner; rolls back failed DDL  1960ms
+   ✓ real isolated PostgreSQL foundation > imports fixed snapshot, retries across run IDs without another opening, gates changes  1072ms
+   ✓ real isolated PostgreSQL foundation > rolls back an interrupted import and resumes without duplicate logical IDs  337ms
+   ✓ real isolated PostgreSQL foundation > enforces cross-organization FK and immutable opening and direct-only mode  535ms
+   ✓ real isolated PostgreSQL foundation > handles idempotent retries, conflicts and partial ship/release  755ms
+   ✓ real isolated PostgreSQL foundation > 100 concurrent requests cannot oversell; 100 retries commit once  25959ms
+   ✓ real isolated PostgreSQL foundation > legacy confirmation writes zero ledger; reversal requires approval and respects net limit  630ms
+   ✓ real isolated PostgreSQL foundation > retains manual note, shared identity and explicit unbound after recrawl  974ms
+   ✓ real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version  586ms
+ ❯ src/pg-foundation/repair.test.ts (6 tests | 2 failed) 10663ms
+   ✓ review repair real PG > initializes repair fixture  2199ms
+   ✓ review repair real PG > H1 rejects malformed JSON before acquiring any client and leaves all tables unchanged 54ms
+   ✓ review repair real PG > H2 preserves multiple same-balance sources, partial confirms, retries and reconstructs controls  2186ms
+   ✓ review repair real PG > M2 rejects cross-org run, same-org wrong snapshot and mismatched legacy opening  1003ms
+   × review repair real PG > M1 destroys failed transaction connection, preserves primary and rollback error 207ms
+     → expected AssertionError: expected '127.0.0.1/32' t… { …(4) } to be Error: primary-work-failure // Object.is equality
+   × review repair real PG > M1 migration disconnect preserves SQL error, releases pool and does not leak session settings 5010ms
+     → Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+stdout | src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > valid
+UPGRADE_EVIDENCE {"mode":"valid","database":"upgrade_round2_valid","oldDataUnchanged":true,"trigger":"O","outcome":"applied-idempotent"}
+
+stdout | src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > history
+UPGRADE_EVIDENCE {"mode":"history","database":"upgrade_round2_history","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+stdout | src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-org
+UPGRADE_EVIDENCE {"mode":"wrong-org","database":"upgrade_round2_wrong_org","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+stdout | src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-snapshot
+UPGRADE_EVIDENCE {"mode":"wrong-snapshot","database":"upgrade_round2_wrong_snapshot","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+ ✓ src/pg-foundation/upgrade.test.ts (4 tests) 5135ms
+   ✓ 0001 nonempty upgrade > valid  1523ms
+   ✓ 0001 nonempty upgrade > history  1191ms
+   ✓ 0001 nonempty upgrade > wrong-org  1194ms
+   ✓ 0001 nonempty upgrade > wrong-snapshot  1223ms
+ ✓ src/pg-foundation/boundary.test.ts (20 tests) 74ms
+npm.cmd : 
+At line:1 char:683
++ ... de_round2'; npm.cmd run test -w @temu-analytics/server -- src/pg-foun ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/pg-foundation/repair.test.ts > review repair real PG > M1 destroys failed transaction connection, preserves 
+primary and rollback error
+AssertionError: expected AssertionError: expected '127.0.0.1/32' t… { …(4) } to be Error: primary-work-failure // Objec
+t.is equality
+
+- Expected
++ Received
+
+- Error {
+-   "message": "primary-work-failure",
++ AssertionError {
++   "message": "expected '127.0.0.1/32' to be '127.0.0.1' // Object.is equality",
++   "actual": "127.0.0.1/32",
++   "expected": "127.0.0.1",
++   "showDiff": true,
++   "operator": "strictEqual",
+  }
+
+ ❯ src/pg-foundation/repair.test.ts:105:19
+    103|     throw primary;
+    104|    }); } catch(e){caught=e;}
+    105|    expect(caught).toBe(primary); expect((primary as any).cleanupErrors…
+       |                   ^
+    106|    expect(single.totalCount).toBe(0); expect(single.waitingCount).toBe…
+    107|    expect((await single.query('SELECT 1 AS ok')).rows[0].ok).toBe(1);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/pg-foundation/repair.test.ts > review repair real PG > M1 migration disconnect preserves SQL error, releases
+ pool and does not leak session settings
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ src/pg-foundation/repair.test.ts:110:2
+    108|   } finally {await single.end();}
+    109|  });
+    110|  it('M1 migration disconnect preserves SQL error, releases pool and do…
+       |  ^
+    111|   const single=new Pool({...config,max:1}); const files=await migratio…
+    112|   try {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  2 failed | 38 passed (40)
+   Start at  17:30:30
+   Duration  62.08s (transform 893ms, setup 0ms, collect 9.32s, tests 48.97s, environment 3ms, prepare 1.23s)
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path D:\Code\temuproductanlay-pg-foundation-20261115\apps\server
+npm error workspace @temu-analytics/server@1.0.0
+npm error location D:\Code\temuproductanlay-pg-foundation-20261115\apps\server
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c vitest run --no-file-parallelism src/pg-foundation

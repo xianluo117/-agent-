@@ -1,0 +1,36 @@
+{
+  "status": "NOT_RUNTIME_ACCEPTED",
+  "policy": "Exact files only; metadata source fields are paths, not source code; no patches/raw/vault/databases/credentials/log export; no transfer performed",
+  "files": [
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/reports/attempt09-recovery-final.md",
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\attempt09-recovery-final.md",
+      "sha256": "cf855a6f9a6d8992cf6846da58405ac89ed8fb4de56e3997c9d99256044e1df2",
+      "bytes": 2507
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt09-recovery-final-manifest.json",
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt09-recovery-final-manifest.json",
+      "sha256": "0c37eaf044d73f76359a52778222f9d23395294f41e7604508a4ccf60d3d35ae",
+      "bytes": 146769
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/reports/attempt09-typecheck-final.md",
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\attempt09-typecheck-final.md",
+      "sha256": "1cbd80ac111526dee7e7f00b6213109a073ab0f9ff31ea931d794e594711fefe",
+      "bytes": 766
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt09-typecheck-final.json",
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt09-typecheck-final.json",
+      "sha256": "009292e02e2c79bfc940b42d166d20c9426a709c053c7c9f359e57bb3d82b860",
+      "bytes": 13800
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/reports/attempt09-environment-todo.md",
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\attempt09-environment-todo.md",
+      "sha256": "ed985f9e71a829a466848be588d97b755067a6ea52c7cbc768d2feea442c25d2",
+      "bytes": 1894
+    }
+  ]
+}

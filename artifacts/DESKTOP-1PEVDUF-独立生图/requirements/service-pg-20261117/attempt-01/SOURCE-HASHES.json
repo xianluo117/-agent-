@@ -1,0 +1,141 @@
+{
+  "stage": "implementation-freeze-awaiting-real-catalog-functional-cycle",
+  "created_at": "2026-11-17T11:00:43.337589+00:00",
+  "source_set_sha256": "0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+  "algorithm": "sha256 of ASCII canonical JSON sorted files list; sort_keys=True separators=(comma,colon)",
+  "files": [
+    {
+      "source_path": "contracts/cancel.schema.json",
+      "sha256": "059ead3fbed76718be0c96cc950de41851269540a85039735e253f780308ce7f"
+    },
+    {
+      "source_path": "contracts/input.schema.json",
+      "sha256": "41171d7c0979bb6b26ed1ac32cba89f39f52f09b03d6bf0a19a642e48a9431d1"
+    },
+    {
+      "source_path": "contracts/result.schema.json",
+      "sha256": "62aa2acad76ec1702c58d59c36dccc7c426733bf97f8bd12af6e371c41cfab5c"
+    },
+    {
+      "source_path": "examples/service-config.example.json",
+      "sha256": "6295680810b5193ad77dae8c3f77e7eb5bf804f61af7cefa4d636d9b46b7cc63"
+    },
+    {
+      "source_path": "handoff_tool.py",
+      "sha256": "096c76a54b85642797d2defe0947948668690b87424c87cb6857727333297357"
+    },
+    {
+      "source_path": "imagegen_service/__init__.py",
+      "sha256": "e68d5e4bcf924e68a6b194a4f1e9e897bcbadcdf2fba8982243ce8ba00b13c21"
+    },
+    {
+      "source_path": "imagegen_service/__main__.py",
+      "sha256": "5a5d83c80c86258c3fb8c786999fa170005ca6b94360c5cbbcdc38134f4a20de"
+    },
+    {
+      "source_path": "imagegen_service/adapters.py",
+      "sha256": "a36895d0fba59f6139f3db4dcd57d608ef054c2c5268587d28e4fdbaf4983a68"
+    },
+    {
+      "source_path": "imagegen_service/api.py",
+      "sha256": "68be5ef370a83ca27af1a2b02059354339bf0dd96b3295b90d02448767ecf59a"
+    },
+    {
+      "source_path": "imagegen_service/business.py",
+      "sha256": "3b1d4e457e7f932b8066f2bf5b85e792b56ce1d2891fee931d727f4fc18da61f"
+    },
+    {
+      "source_path": "imagegen_service/consumer.py",
+      "sha256": "56b9d22945b5507e8156648dc498bde5df8be9a0723ebd6bf4d5ecd0591ef94f"
+    },
+    {
+      "source_path": "imagegen_service/contracts.py",
+      "sha256": "a3d59baf6fcffff884cca7cf6ed9d7abd2e2b12f5955ae7aeef5ddd90279c6bb"
+    },
+    {
+      "source_path": "imagegen_service/delivery.py",
+      "sha256": "133cf79959494c26b2fc53b4d92b6d3c7a0d78dac1aabaea6e40a422d89cfe82"
+    },
+    {
+      "source_path": "imagegen_service/host_adapter.py",
+      "sha256": "c2462df4544426b178cfafe057fc19bc507a33a8d06c4fdee53db434956f0312"
+    },
+    {
+      "source_path": "imagegen_service/pg_store.py",
+      "sha256": "84903e30f022bd7058b743f448161b53625af22017bdb776b670b33ea6e860c4"
+    },
+    {
+      "source_path": "imagegen_service/self_hosted.py",
+      "sha256": "cb1629a9bf057af49fa1cc1fbd0617b1ee5df40f8619d452795e8023f7cf34fc"
+    },
+    {
+      "source_path": "imagegen_service/service.py",
+      "sha256": "672363f75ed1f3e4da87204376a1dd85263a762f78c24dbfed11338b350cad1f"
+    },
+    {
+      "source_path": "imagegen_service/web/app.js",
+      "sha256": "ae9509c782b6729b673998ea6b2808c84d901999867aac4373a1fad298eb6c60"
+    },
+    {
+      "source_path": "imagegen_service/web/index.html",
+      "sha256": "15b23089644ce6efc4ab90d3239ad9f5cb2c569011792a4586d0f46a63d72c1e"
+    },
+    {
+      "source_path": "imagegen_service/web/styles.css",
+      "sha256": "03912a2cee289b258c4a92212541fe7079ad37ae2b80e72b3e005530f73d41d9"
+    },
+    {
+      "source_path": "imagegen_service/worker.py",
+      "sha256": "6eeb6723ddb8a8c6ae2ac1322c9f09c90d2199c6b007966874f95c576bfedf10"
+    },
+    {
+      "source_path": "make_fixture.py",
+      "sha256": "dffed0d3f39641761dc39c5945a35529d9d7a901a866ead2f84934451c2426b6"
+    },
+    {
+      "source_path": "migrations/001_task_queue.down.sql",
+      "sha256": "e5731fdda4114ccc6cfa40b4da336bf66632e234edb1f500d4813504e1445001"
+    },
+    {
+      "source_path": "migrations/001_task_queue.up.sql",
+      "sha256": "1914f13fde2ff2b5b7ac4feeba890f0257a3753a2e79998b193acb548a01c8f4"
+    },
+    {
+      "source_path": "requirements-service.lock",
+      "sha256": "36f015cc617c3cbabb19d7e98d5b3d6309e31de6e6be7c5ebb7c7b1a2a4d97c2"
+    },
+    {
+      "source_path": "requirements.lock",
+      "sha256": "73dbed4aecfd3ed68ff374c4962c7f2fbca1afea4044e0c16da73a2723a7beb1"
+    },
+    {
+      "source_path": "tests/run_core_regression.py",
+      "sha256": "a48469382b8f75f6ffffdc7a85618f7e77947047465fa871beec0eb3640b1a51"
+    },
+    {
+      "source_path": "tests/run_service_core.py",
+      "sha256": "1d2eebe2b366b690877687ecd17c7563cb9520ba9df9f7f366feb5c81460651a"
+    },
+    {
+      "source_path": "tests/test_pg_api.py",
+      "sha256": "0248289e1aaf54fcf7dfc60206ffbe5a4f04e98fca62258553bf28e9c73118c2"
+    },
+    {
+      "source_path": "tests/test_pg_business.py",
+      "sha256": "1e2200dd4bc7afd7796d06d68b724b4ddfc15535f8b996e85756508bb20ed36f"
+    },
+    {
+      "source_path": "tests/test_pg_concurrency.py",
+      "sha256": "62619568772b527e322d1126c99f5a852f304a3ca21607bb51b1c725e409ed47"
+    },
+    {
+      "source_path": "tests/test_service.py",
+      "sha256": "b2ed27fe8f43f011354acb4fbba8682fd90a34998d57232a2445d0537617668c"
+    }
+  ],
+  "excluded": [
+    "artifacts runtime/credentials/database",
+    "browser profiles/screenshots",
+    "reports/documentation"
+  ]
+}

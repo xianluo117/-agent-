@@ -1,0 +1,1 @@
+﻿& ".venv\\Scripts\\python.exe" "tools/run_isolated_tests.py" "test_product_number" "test_pg_product_number" "test_image_executor"

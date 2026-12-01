@@ -1,0 +1,26 @@
+# catalog-service-pg-20261117 attempt-01; stage command ledger (not a verbatim shell transcript)
+2026-11-17T18:10:33+08:00 Get-Date; hostname; git status --short --branch; git log -4 --oneline
+Observed DESKTOP-1PEVDUF; main; HEAD4da9df4; tracked clean, historical untracked retained.
+Get-Command python,uv,docker,psql,pg_ctl: only docker on PATH; optional missing commands caused initial exit1; investigated via explicit project Python/binary path.
+Get-Process python*,node*,postgres*,docker*: multiple existing processes; no process stopped.
+Get-NetTCPConnection -State Listen: existing PG5432 PID6232; not connected.
+.venv/Scripts/python.exe dependency probe: Python3.12.0; PackageNotFoundError fastapi. Shell overall status did not prove success; explicitly treated as missing dependency.
+.venv/Scripts/python.exe -m venv .service-pg-20261117-venv
+.service-pg-20261117-venv/Scripts/python.exe -m pip --isolated install SQLAlchemy[2.0,2.1) psycopg[binary][3.2,4) alembic[1.13,2) fastapi[0.115,1) uvicorn[0.30,1) httpx[0.27,1)
+Background job pwsh-3cc07410b7e54858; not yet collected as completed at stage ledger creation.
+Read-only source inventory through git ls-files/read/glob; no A path, credential file, old Temp or independent imagegen checkout accessed.
+Created stage plan/contract/report; initial service schema/API/migration drafted. No live tests or production migration executed at this stage.
+
+# Resumed scope: human 18:22 cancellation of load/fault/special review suites.
+2026-11-17T18:28+08:00 list_agents: lead only; job_list: no previous jobs. Old interruption/cancellation was not a business test failure.
+AST parse: catalog_service.py/catalog_service_schema.py/0005_catalog_service.py/tools/service_pg_live.py OK. Task venv dependencies initially missing.
+Installation jobs: pwsh-4a6be2d6dcfa4cc5 and pwsh-dc226f9feac04de9 cancelled after installer stalled. Python stack located pip cache adjacent temporary-file creation; no old Temp inspection.
+Final dependency install pwsh-7d806bf8466c49a8: task TEMP/TMP, PIP_CONFIG_FILE=NUL, python -I -u -m pip --disable-pip-version-check --no-cache-dir --timeout 20 --retries 1 install --index-url https://pypi.org/simple -r requirements-catalog-service.txt ; exit0, collected.
+Dependency versions: fastapi0.163.1 SQLAlchemy2.0.58 psycopg3.3.9 alembic1.20.1 uvicorn0.54.0 httpx0.28.1.
+Normal result validation OK; catalog_pg.metadata table count2 after service imports.
+First core run: python -B tools/service_pg_live.py --execute --core ; job pwsh-4986268cbb12403d exit2. All normal business HTTP operations passed; cleanup_failed HTTP immediate port-close check. PG stopped. Independent follow-up found no HTTP listener60950 / parent19680 / PG19016. Original evidence retained in root live-result.json.
+Fixed bounded port-close wait and used formal catalog_service_runtime CLI, not special app factory.
+Second core run: CATALOG_SERVICE_SYNTHETIC_RUN=core-02; python -B tools/service_pg_live.py --execute --core ; job pwsh-ce0d055b0cfa496d exit0, collected. core-02/live-result.json passed, source201/task201/result201/replay200/query200, PG result count1, loads empty.
+Owned HTTP PID17680 port61053 stopped=true; owned PG PID17424 port61048 stopped=true/pid_exited=true/port_closed=true. HTTP returncode1 is intentional process termination during cleanup, not business failure.
+No cancelled 5/24 load/fault suite or new independent review ran. No external model/bucket/image-host calls, no production migration, no commit/push.
+

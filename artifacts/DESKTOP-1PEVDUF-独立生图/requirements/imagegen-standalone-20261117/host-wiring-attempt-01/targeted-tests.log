@@ -1,0 +1,45 @@
+2026-11-17T16:45:52.1826589+08:00
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_host*.py -v
+python.exe : test_pending_resume_never_reposts (test_host_transport.PublicationTests.test_pending_resume_never_reposts)
+ ... ok
+At line:1 char:386
++ ... tests.log"; & .\.venv\Scripts\python.exe -B -m unittest discover -s t ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_pending_re...reposts) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_processed_output_and_offline_replay (test_host_transport.PublicationTests.test_processed_output_and_offline_replay
+) ... ok
+test_unknown_upload_is_not_retried (test_host_transport.PublicationTests.test_unknown_upload_is_not_retried) ... ok
+test_wrong_employee_cannot_save_remote_id (test_host_transport.PublicationTests.test_wrong_employee_cannot_save_remote_
+id) ... ok
+test_cross_origin_http_and_redirect_response (test_host_transport.TransportTests.test_cross_origin_http_and_redirect_re
+sponse) ... ok
+test_no_environment_proxy_or_redirect (test_host_transport.TransportTests.test_no_environment_proxy_or_redirect) ... ok
+test_response_bound_and_sanitization (test_host_transport.TransportTests.test_response_bound_and_sanitization) ... ok
+test_timeout_no_retry (test_host_transport.TransportTests.test_timeout_no_retry) ... ok
+test_bad_metadata_binary_and_timeouts_never_succeed_or_repost (test_host_wiring.HostWiringTests.test_bad_metadata_binar
+y_and_timeouts_never_succeed_or_repost) ... ok
+test_cli_injected_transport_worker_export_verify_consume (test_host_wiring.HostWiringTests.test_cli_injected_transport_
+worker_export_verify_consume) ... ok
+test_cli_missing_config_or_wrong_mode_blocks_all_effects (test_host_wiring.HostWiringTests.test_cli_missing_config_or_w
+rong_mode_blocks_all_effects) ... ok
+test_consumer_rejects_hash_source_and_url_tampering_with_resealed_ready (test_host_wiring.HostWiringTests.test_consumer
+_rejects_hash_source_and_url_tampering_with_resealed_ready) ... {"error": "SelfHostedError", "detail": "SELF_HOSTED_OPE
+RATION_FAILED"}
+{"error": "SelfHostedError", "detail": "SELF_HOSTED_OPERATION_FAILED"}
+{"error": "SelfHostedError", "detail": "SELF_HOSTED_OPERATION_FAILED"}
+ok
+test_known_id_query_recovers_only_with_get (test_host_wiring.HostWiringTests.test_known_id_query_recovers_only_with_get
+) ... ok
+test_lost_upload_response_without_id_never_posts_on_query (test_host_wiring.HostWiringTests.test_lost_upload_response_w
+ithout_id_never_posts_on_query) ... ok
+test_six_jobs_real_upload_processed_export_verify_and_consume (test_host_wiring.HostWiringTests.test_six_jobs_real_uplo
+ad_processed_export_verify_and_consume) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 15.330s
+
+OK
+EXIT_CODE=0
+2026-11-17T16:46:08.6105192+08:00

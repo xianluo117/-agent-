@@ -1,0 +1,2019 @@
+{
+  "requirement": "pg-foundation-20261115",
+  "task": "pgexec-20261115-next",
+  "review": "inventory-review-05-static",
+  "implementation": "attempt09",
+  "verdict": "NOT_RUNTIME_ACCEPTED",
+  "projectVerdict": "NOT_ACCEPTED",
+  "staticVerdict": "R4_A01_A02_A03_T01_MINIMUM_STATIC_FIXES_RECOGNIZED_RUNTIME_UNVERIFIED",
+  "space": {
+    "host": "DESKTOP-1PEVDUF",
+    "cwd": "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+    "head": "dd1ca17d55643718161143865fdda061a3645a30",
+    "branch": "req/pg-foundation-20261115"
+  },
+  "recovery_manifest": {
+    "path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt09-recovery-final-manifest.json",
+    "sha256": "0c37eaf044d73f76359a52778222f9d23395294f41e7604508a4ccf60d3d35ae",
+    "bytes": 146769
+  },
+  "report": {
+    "path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\inventory-review-05-static.md",
+    "sha256": "7a125af8bb43622636cc4fc12fccd8da54883c577ca3403a5607f1fdd2ee037b",
+    "bytes": 12516
+  },
+  "source": {
+    "count": 38,
+    "full_diff_sha256": "dfbff83cb1df559ee76fb9a712b6f22c2ae4a7167484ba8408ffc72ea4885c06",
+    "diff_bytes": 416421,
+    "manifest_hash": "c9facb7f5b5d6ef858fe96d9fbadafaaa974b6f6e22bb5dc7a53e7fb1cd92d4a",
+    "files": [
+      {
+        "path": "apps/server/package.json",
+        "sha256": "0cbb815ea7dc594578556dafc390b56190dfd1bef12d57e734e6472d84457966",
+        "bytes": 1147
+      },
+      {
+        "path": "apps/server/src/pg-foundation/boundary.test.ts",
+        "sha256": "25e52c2394f09f4deca8ebdd166400a4e87a775b8e4920542817cec0220ecc2f",
+        "bytes": 3844
+      },
+      {
+        "path": "apps/server/src/pg-foundation/client-lifecycle.ts",
+        "sha256": "80550cc016c14f099b2aefabdbf11e461f97df31b90a947779d71b5750b259c0",
+        "bytes": 1312
+      },
+      {
+        "path": "apps/server/src/pg-foundation/foundation.test.ts",
+        "sha256": "8d3304669f1ff7e6b2bf8a63c812d20d7f3edcfc5c4e61d354e2247f0c9afade",
+        "bytes": 9568
+      },
+      {
+        "path": "apps/server/src/pg-foundation/import.ts",
+        "sha256": "e37c616018e42188b9a45d44247ceac6ce878e4561ffd3998037c05089901b9c",
+        "bytes": 6192
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-audit.ts",
+        "sha256": "ef98e5fe94f9fb6c6ceeec2309c3b8973e61766b2e71b556498f7c018c295401",
+        "bytes": 5985
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-extract.py",
+        "sha256": "465c8077a513887d81499cf4fb2a73e885a443fcf64f78e46dc2feeb3258183b",
+        "bytes": 10109
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-import.ts",
+        "sha256": "9ed34b4cde77f73dcf08475d59a1c4c49894f169612bf27b84691781cd6e51ac",
+        "bytes": 17287
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-lifecycle.ts",
+        "sha256": "9319b4e386c71a6fa5f1e5f7ba3ca19ad9bfa9ee00e804948f340b9ab0484bbb",
+        "bytes": 2198
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-ndjson.ts",
+        "sha256": "ada4ce70acbeb677e67d3a8d48e3271829935033f246dae79264607f59c9d7f0",
+        "bytes": 2769
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-offline.ts",
+        "sha256": "adb08011782d52f983c084700d47647c47471fd3d6489863ff35aec155f13740",
+        "bytes": 6907
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-projections.ts",
+        "sha256": "169215347ae1084ba0aae9350ffe90d0b2e5b981d844b36d69a6cdc9f221a4e1",
+        "bytes": 3753
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-repair.test.ts",
+        "sha256": "9130418b10392020195605a0f16f9afff02921b0dcc4145f7aded6e0c2122cd5",
+        "bytes": 11605
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-repair02-upgrade.test.ts",
+        "sha256": "53a4221997b2739dc5c143bf5f215a84750d60c359f1d02df59fc6aa56f2d461",
+        "bytes": 6542
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-repair02.test.ts",
+        "sha256": "bece3d08b7efdaedad2021d859f56ee1ae8971838348ec4a617fa2cda0ad3a1e",
+        "bytes": 8999
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-repair03-outcome.test.ts",
+        "sha256": "f3745e7ed103261a64e0e098555e3f17adc1284e7859a54e197b4de658221951",
+        "bytes": 2035
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-repair03.test.ts",
+        "sha256": "3e3683c8a2dbdb22ce4ea534c54e913b7588973532ba1a71acd9cd91920c3eaf",
+        "bytes": 11064
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-repair04-static.test.ts",
+        "sha256": "1b695d7dc5ecb78cdb1b40c78f50f4764d31e11a30f5eafe8e79adba37c45883",
+        "bytes": 3136
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-schema-registry.json",
+        "sha256": "9abfea5096f7cfb86ff408b0af468738ac23920974dd3af2d020c8c05f4f91a4",
+        "bytes": 197337
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-schema.ts",
+        "sha256": "ce0f8fef462d7bf5059788832e0587fd761f0013bcc76f00f461d7905f592438",
+        "bytes": 1812
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-slice.test.ts",
+        "sha256": "4bcef8b157e3a34dcda90441d2f38d04ba5a61d8f6c11ff4e849022477f0dcec",
+        "bytes": 7260
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-transport.test.ts",
+        "sha256": "df2002e6cb0d2f4b484cc643dac5b6f75f4701d4724880a9d43c708e160a0abd",
+        "bytes": 2378
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-upgrade.test.ts",
+        "sha256": "1a2fd819aeff033fcd6b726c388a899f9cccf744df6175b229eef01edd40eda6",
+        "bytes": 3547
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory-vault.ts",
+        "sha256": "46adab4814ed50788984095204173797a818208bfeef9d2a58ae8c48b913a162",
+        "bytes": 2076
+      },
+      {
+        "path": "apps/server/src/pg-foundation/inventory_resources.py",
+        "sha256": "36f01e5e198dd93ad466fb622d8d351b376b349cb3d4bfc9c1ee259413e32fb4",
+        "bytes": 3445
+      },
+      {
+        "path": "apps/server/src/pg-foundation/migrate.ts",
+        "sha256": "05652e7f8157d8f6452973d1c16db92a46552b19813f7cae60e5d424a38727c5",
+        "bytes": 3320
+      },
+      {
+        "path": "apps/server/src/pg-foundation/migrations/0001_foundation.sql",
+        "sha256": "043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700",
+        "bytes": 7786
+      },
+      {
+        "path": "apps/server/src/pg-foundation/migrations/0002_review_repair.sql",
+        "sha256": "3fc662a9da16137da6022aaa81d5308966d89e0225a3a8b72ad981b6b4514092",
+        "bytes": 4931
+      },
+      {
+        "path": "apps/server/src/pg-foundation/migrations/0003_inventory_slice.sql",
+        "sha256": "7cb4150594eabe8427e89b79ed4e09d4a46f914b67ac011e563ab80a1ea6c3ab",
+        "bytes": 4092
+      },
+      {
+        "path": "apps/server/src/pg-foundation/migrations/0004_inventory_review_repair.sql",
+        "sha256": "71623a761d8d594c5cb610d89e0746865342ee87f99eaf79a38124bb6436465f",
+        "bytes": 4887
+      },
+      {
+        "path": "apps/server/src/pg-foundation/migrations/0005_inventory_evidence_access.sql",
+        "sha256": "c063d51e30942ee125ae0231833d0e8e7f289899aee3a36c8584a6c21f5cac5c",
+        "bytes": 2233
+      },
+      {
+        "path": "apps/server/src/pg-foundation/migrations/0006_inventory_legacy_status.sql",
+        "sha256": "f776af1814b77de6135f1370815751d08c522a9651ee834e38263a8e6762b982",
+        "bytes": 704
+      },
+      {
+        "path": "apps/server/src/pg-foundation/repair.test.ts",
+        "sha256": "e2e886628ab0ad136cccc58ae96785b84dd5f93e8bc2499943a22d440c1f0880",
+        "bytes": 12408
+      },
+      {
+        "path": "apps/server/src/pg-foundation/repository.ts",
+        "sha256": "94fa15aad3ba26388061a15947434b41563586a4fe4ae4d43f5c67f7a3260871",
+        "bytes": 9218
+      },
+      {
+        "path": "apps/server/src/pg-foundation/schema.ts",
+        "sha256": "c3013e281b8108bcf19bbcd737e1f68c0c3e56a171a7558a59982b97d7afc7cb",
+        "bytes": 1716
+      },
+      {
+        "path": "apps/server/src/pg-foundation/upgrade.test.ts",
+        "sha256": "8588440a6ed2d393c2b2c1d14ea210b2303ea11e7a2596ee83efe79b285667d1",
+        "bytes": 6929
+      },
+      {
+        "path": "apps/server/src/pg-foundation/validation.ts",
+        "sha256": "b3f7cecae6b23f42c037615fc2fbfb26dbde23c2af6ab57074bcac05586f6227",
+        "bytes": 2396
+      },
+      {
+        "path": "package-lock.json",
+        "sha256": "333d9cc15728bd04ce710cf166f7764d5c0199033761415843803bc3f02706e3",
+        "bytes": 274894
+      }
+    ],
+    "all_manifest_hashes_match": true
+  },
+  "support": {
+    "count": 272,
+    "scope": "all requirement scripts plus recursive evidence top-level fixture/python-tests directories; includes historical outputs; symlinks not followed",
+    "roots": [
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures-v2",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-lifecycle-fixtures",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-2",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-resource-fixtures",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3",
+      "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4"
+    ],
+    "manifest_hash": "b7d69d0dc12b31d9a616025cf1d9da747e036dae1e5b3e579c82ea760ae24487",
+    "files": [
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures-v2/nullable/packet.json",
+        "type": "file",
+        "sha256": "9146a047afcc7504a622e46a2ec8bad4cdb5aa724a0ffa2c30789b8208ca5ece",
+        "bytes": 40621
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures-v2/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "1768269a334aeb4609d813c9e4a4ab572579ee099706dc4e6599e0734007871c",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures-v2/strict/packet.json",
+        "type": "file",
+        "sha256": "5ac2b7dfd93c9b73997b4b07cb1bccba7b3cfa6cf2a6edfbe6057344e2515667",
+        "bytes": 40914
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures-v2/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "918997d1a02c5785488cd70030aa26457b1d03d2190b36d1d867238f9de5f711",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures/nullable/packet.json",
+        "type": "file",
+        "sha256": "a4d9aa66db00b839c9c8c02a12db97114aa58bdfa97965ace131034e06ecb653",
+        "bytes": 40604
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "9af734fb6b9445d0f61619c4f84ec0433c0434ef1d62cb36a48fe40de2545008",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures/strict/packet.json",
+        "type": "file",
+        "sha256": "2b470ab7ca06ab22c160372f5429ae49c0c6928b1e298425b3511602979c823c",
+        "bytes": 40897
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-fixtures/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "37231228ae6533b9dac959fabf4ffe011370d630a6f01e6c940fd57cef12c6d8",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-lifecycle-fixtures/100/packet.json",
+        "type": "file",
+        "sha256": "f691858d2aedb3ce7a50540f4f50a814249688d650fa13d157a90c0bccfb3f57",
+        "bytes": 41564
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-lifecycle-fixtures/100/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "deee69543a538ed33bf7176e1d8c6f90641edb8d7b9ca330e14a5360a13727ae",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-lifecycle-fixtures/900/packet.json",
+        "type": "file",
+        "sha256": "ee193011970a636534259734ccab86fc5bd02c1eb5000987895b7fe2fdfc747a",
+        "bytes": 41564
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-lifecycle-fixtures/900/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "2cac1037b41b07f9932e20063c0248b26b387cad90948acc7f56b0a331758edc",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-2/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "9eec650a9aeaef567fc2afc69a0285f87563a568311a49b4fe2bfba574c4512b",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-2/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "7f54cda520e2c39338547e026cb817c748731603f33dc2f3ac023890e8f1ef2f",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-2/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "4578f7d2d1993234020b9eeb8ee571e1680ee7e77e77a864273c6b2a1f6c43dd",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-2/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-2/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "a2aeba2c52cc23e7ba06945567c14a95cd68c7400ee953c492abdf6c1e84bdc4",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-2/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "073f9b44a9aedd90f8a09718bb055a5d5ab46c8386ada1f1057f11275732ff45",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-2/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "e3d794fe82279b64a228fc8e96c6a532344c0ff23886f34ac3e4d036605e4cd3",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-2/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "c591cbd0eb3f37324333383076eedb99ca9a9d91c09e81606ff3f0bc8262ba5d",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "863de9e4dd2204cfaa65c9b47bf28a18691a809e891b41a3125dbad9f24e11b5",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/business/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "152c07257d2b71481f4b141218f25e9e35835b7735eeccec73ea7a07120c63a6",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "24f4acb894764b946a94ebaef3982ba7d2876d8076ad8ec771331d0f7cd78660",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "d0c057167e6e5e614f0bbb4e1bb3810d55576626373d20b226be39ac86370390",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "1d81d45de4cdd10207f34f168c95c2df0cd57fad9917a372bf5682ea4bf1e777",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "12b4bb8d0f4578d5f8144238559e5e5aa710924223fcc30f263bd3947f733278",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/resources/outside.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/resources/resources/link.png",
+        "type": "symlink",
+        "target": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-repair01-python-tests-3\\resources\\outside.png"
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/resources/resources/valid.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/resources/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "1d81d45de4cdd10207f34f168c95c2df0cd57fad9917a372bf5682ea4bf1e777",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "3f404bdcf121e60f516754def35be9a134025726ca98839a184fe6be56e8e551",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "b98ed89547e0fcbd4ec76525ae24c2021387e949800f4afe1d336cffaad4d55a",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/wal/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "3ce35ec3bbcdf8794dd96cf9c1c75e0c084943821ab22df157f9980a22279164",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-3/wal/合成 # %3F.sqlite-wal",
+        "type": "file",
+        "sha256": "1a13219717f054087cd885f0d0689f8682e7081b39d38f8f53c4b1eaf3453527",
+        "bytes": 15
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "7f6e427a3041b53141bf5ae34d4e593e467d7ae733265deb04de4a491b2de623",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/business/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "079fd99e267c721c2d8f48228cef40d6a15ac28baed58f50ba6d82fc94dc7b72",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "b4a687d358b6dd436637f408aba52fa50d6270498601ac0d451b9d4288f61afb",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "76a2aee507e6218deda7500906cc4401dd0331fa2f40208faae37867d326a762",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "0c6374438e998b4278002e42633ca5a0112937b7c33262a15ab02f23d9bd9b35",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "0c6374438e998b4278002e42633ca5a0112937b7c33262a15ab02f23d9bd9b35",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/resource-metadata/resources/image.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/resource-metadata/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "3b17bb3da46aeb8f6cfd9e54a721b3553f40eee8294077cac7529a5e9e92281b",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/resources/outside.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/resources/resources/link.png",
+        "type": "symlink",
+        "target": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-repair01-python-tests-4\\resources\\outside.png"
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/resources/resources/valid.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/resources/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "de8ef68334cabd07eeea09dd4528ce0223f9dd174b67e72c86735342dace51b6",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "fab6e221b989c321ea627c4f60d74d62cd68a3911c82aee2476b6a0eb63e5a0e",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "c5d77aa824e3056d5f5b4f93d0ceca7004e5a6254897d1d52b913a045b587b57",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/wal/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "74b72b3572fb7ee9dad24775ba5f853fe1cc05fbb91f1876649193129976e5ef",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/wal/合成 # %3F.sqlite-wal",
+        "type": "file",
+        "sha256": "1a13219717f054087cd885f0d0689f8682e7081b39d38f8f53c4b1eaf3453527",
+        "bytes": 15
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-4/wrong-constraint/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "b851b4565e85a6f9711cd0521aeb3feb62b6e1f33c070724c4b91ad704367701",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "fd1dffd57a786ff840255a1a13327d5a25a8df80a7a0d11acd098ce4a9e7110a",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/business/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "5380a09b19460a90294c6e7333ccafaac1460dc916c52c7173fc7e9810fd4518",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "c6b36b39dd7a53f0e5a90f8a5bc699ed79e83a45b93b2dbe30e2ab5a018b6178",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "b70654083d676dde1fbda06af84a6910a40a4acb0aabeb127a750ceef76e8f0e",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "32eb3e2f1da953f813519e711d101917752fc3edfcb7d8c11a52fcb6e41f6408",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "8cd7516a19c06cfb8ee462ad1ddf97c2e0ac00984eb82e4a63574169102acbff",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/resource-metadata/resources/image.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/resource-metadata/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "e38e954f688e7491d9cd9e40c08dd766089998ae696c0b35900a2d04669763d9",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/resources/outside.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/resources/resources/link.png",
+        "type": "symlink",
+        "target": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-repair01-python-tests-5\\resources\\outside.png"
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/resources/resources/valid.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/resources/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "32eb3e2f1da953f813519e711d101917752fc3edfcb7d8c11a52fcb6e41f6408",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "8753a4da4a5818f0a73316cf7d85b529fd1e99d1bd89987a9a2c216e70428e27",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "20d9067367b85bcf452be608b55daacc890ee9878c3b14b63f779b348e496cad",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/wal/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "5b1bc8db39f820d3ba20c3613b01529fdb5c02905896747784baafe8e37b75c1",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/wal/合成 # %3F.sqlite-wal",
+        "type": "file",
+        "sha256": "1a13219717f054087cd885f0d0689f8682e7081b39d38f8f53c4b1eaf3453527",
+        "bytes": 15
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-5/wrong-constraint/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "68380ed290aadf9c91fe3b55bbed403d9cdd3bd9902a3530b4cfc8c036aa3651",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "d3cc6e12133ff6bc848376f8a0156297960f5328722f1b33773cd360cf517bba",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/business/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "37dc1efc3e7ef6523fc0f2b8a7ebb3e4fdaa8e7edec905460aa8db7e88e44c1b",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "f324d8c298da7de95446fa749e33ac8f27c081e6fabfb214c95d2eb34037846f",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "aacdb712c82b9411b8344cc12bc966dc92394f1828538c3c83e0f1d00c15ed74",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "4f6f92b2dd8237acb7c35eb75088c8e20093552ab8c307dca3e340804d6954e0",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "4f6f92b2dd8237acb7c35eb75088c8e20093552ab8c307dca3e340804d6954e0",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/resource-metadata/resources/image.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/resource-metadata/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "8a3e21cbc924ede84adc950916b2cdc11f90e5875cc0d23d59890f52cbe7bbe9",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/resources/outside.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/resources/resources/valid.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/resources/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "043976bdd977411f4ee2372006b622f5c2330726cdb19a75b059a87f0c7c2597",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "93888bb429592f5dfe7ed30d1bc8faffca2cdc33c966023196283b174a2ad4a4",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "1195f0bf0d4a9b125e27cc1abd603c2f8c899e4b6f7211095d0fce30fd679ed9",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/wal/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "223913ec6c9eff273a313e3d6bb7c0900e016d080eaf8a0adb62efcf87ac165d",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/wal/合成 # %3F.sqlite-wal",
+        "type": "file",
+        "sha256": "1a13219717f054087cd885f0d0689f8682e7081b39d38f8f53c4b1eaf3453527",
+        "bytes": 15
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-attempt08-repair03-python2/wrong-constraint/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "4a3e828dcea8fe205a0dde0dee1c9cab8f8ede10dc472e9484f508f1c5a4ea6f",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "c90ff5db10c09d4bf03fbc2d92e744dac93c89d83253da7bad626371e778a7f6",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/business/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "de13948f6d546c77fe656b66b18361d581ab37b3cf995926da3b28cdc3650006",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "097da04ba4a0ee9e8354a34d618fa1961e50b28dc3ebc49c98336038548d1d0d",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "d57c8286240d11b7856ca9f31997933ef7ffd7ad3569f23a481e63167df55836",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "972d90573ec1dcf346f052391312aef676c61745b6172207fd2158b24b43ce76",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "88951f128b357626581c1ef87c7d3e44e9a6699c24c2cefc52070cc51c5214ad",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/resource-metadata/resources/image.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/resource-metadata/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "bfecc3b9e75a1a392daa275ff0cbd1cb62569e9740dc884636abb4b83b215cea",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/resources/outside.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/resources/resources/link.png",
+        "type": "symlink",
+        "target": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-repair01-python-tests-repair02-1\\resources\\outside.png"
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/resources/resources/valid.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/resources/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "972d90573ec1dcf346f052391312aef676c61745b6172207fd2158b24b43ce76",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "510df01db1ed126e1e9970811326ec961dd14a478f8adbd54b40a672c99e7d4f",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "6e3412a92301591242138e5f7631abed9ab9b5359051abdee65193c385ccb44e",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/wal/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "4a06d82c61c25621893ad7a7bf1979d0b7605316aeb429faf585a427e7bdc062",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/wal/合成 # %3F.sqlite-wal",
+        "type": "file",
+        "sha256": "1a13219717f054087cd885f0d0689f8682e7081b39d38f8f53c4b1eaf3453527",
+        "bytes": 15
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-1/wrong-constraint/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "c8ed2102ca736e388bfd329f6066b09ce26dc4d57a25b205103113f104cdac32",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "e497afd7a2cfb12a2e1c6071d0dd2de8a3669d48c279adfbb4a3cff78e38419d",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/business/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "f793b1ea661ab5e4300c79765bb22708b8d8887f41234ad87bde8d496cda118d",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "823b0e59e801cf0bb5b4ac2e1342ef754506e723fe4f28acf4cec496271bdf0b",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "95dcf6eb1fbbb1e9c67284adedee090208650b3668b49725058d4a379ca70956",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "b4ccce54497eb2cd6a6f9feec21743e67fadbb7076046482a2f24590af0abd1d",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "b4ccce54497eb2cd6a6f9feec21743e67fadbb7076046482a2f24590af0abd1d",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/resource-metadata/resources/image.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/resource-metadata/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "c19d4978a0668a0faf797c8603011574d9116689e2e8f7454d03ecedd3c6fcb9",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/resources/outside.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/resources/resources/link.png",
+        "type": "symlink",
+        "target": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-repair01-python-tests-repair02-2\\resources\\outside.png"
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/resources/resources/valid.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/resources/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "b770c37d7c7d0e1f8521ee0c47f58af71d2da5ffe85a78db8f6c6eb4b3773d14",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "b9d3571f8f48914b3864dead78e239839012765b0e612c83c724bba76cca3892",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "4623927e799115486f65a9df545a3632e7f6c95f298315c1506681ce6394c07d",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/wal/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "dfaf5da8dc9e2b75b65c3ac12e917c7078880d4108958aebb82ed6ff52758223",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/wal/合成 # %3F.sqlite-wal",
+        "type": "file",
+        "sha256": "1a13219717f054087cd885f0d0689f8682e7081b39d38f8f53c4b1eaf3453527",
+        "bytes": 15
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-2/wrong-constraint/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "386095cdfb5db8f38392f042625d5571393aaaac0e747b0e99edde0c191d5095",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "25419698b23bce0b8d432514c0fc14ae5d6b999c29c089ce9e0d36b0ae53b7c9",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/business/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "b9a5d220d314ce068a6c7e85e632b0a2015686bd408bd34676c4da698e0ad0d1",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "d3e9d26024cab8940cc7b4f1e27c014cda17639a901e98b321feb75d56ef7ec1",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "426737e9628f70f0bf3108adef373efdb1bf40b2d864e589a6503805701599e9",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "a3e427728da5c5953d66493ce38361776e3c4b9de401b05033f1853ed7035ff1",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "c9eb88a1d9bf6eb71913566efe9db3779c95db43e671cf84672e84c0ce6d1172",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/resource-metadata/resources/image.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/resource-metadata/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "d3d1e9660a66b5cc86a927004aae7e1e2b786b4d25a672fd7ab34b715d2d2cbc",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/resources/outside.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/resources/resources/link.png",
+        "type": "symlink",
+        "target": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-repair01-python-tests-repair02-3\\resources\\outside.png"
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/resources/resources/valid.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/resources/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "a3e427728da5c5953d66493ce38361776e3c4b9de401b05033f1853ed7035ff1",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "5090fe11badeae7e8b8697447ed9fe7f13d363afe0f3b4a1da1972d256e06d47",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "e41afc0918151402fe05845ec598d81d15fefd3e3019bda3e3c4da5784f827e9",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/wal/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "3cd53a7bd848cf9e264b2c6720f0812d978372698162ae5b72e04e5847a58645",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/wal/合成 # %3F.sqlite-wal",
+        "type": "file",
+        "sha256": "1a13219717f054087cd885f0d0689f8682e7081b39d38f8f53c4b1eaf3453527",
+        "bytes": 15
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-3/wrong-constraint/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "6f5078e2fd522f2b42d22f7b18b74e51c65dad2f8cff6c64fd5e5a0e93f40d65",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "bb913b4c99b15ac9c2801ed6b134578fc349db2d67440d721ebab0e35618bda2",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/business/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "9104996040251858151489a7483932023fad7f6a0189190eb34b9a1ab6785bb9",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "f8487ec5921a67d5862a6e272c0e382a840c35589ebbb113ee6d24d1c9b121fa",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "94c62f961d37b9faf8a5eb27655c7efbcf52344d81a99ad95168e1d2f2aff6a1",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "4e88c4ec054f8d23e15a48e46b30e1c89e58b4c9c7edeb8d74afba83d18f1a19",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "e51d2d74989b4ec77c6b0260bad1ba42b38b88decccdfed58f8efe7001c0b5a2",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/resource-metadata/resources/image.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/resource-metadata/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "7406601bb95ffd1ef86b477a81ec69e2ab18c84a2b626ae8144b908fd4aba5cc",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/resources/outside.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/resources/resources/link.png",
+        "type": "symlink",
+        "target": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-repair01-python-tests-repair02-4\\resources\\outside.png"
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/resources/resources/valid.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/resources/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "4e88c4ec054f8d23e15a48e46b30e1c89e58b4c9c7edeb8d74afba83d18f1a19",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "8fe66c6c16752360780a8872b2a4d917bb2814cd96cf7a3fe3f21f7e9b39ef5c",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "1ec8aa3e9c29a0bc4ff197fffd3f2609a0a9d803354d8b4e469e0d63c49836c4",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/wal/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "473997f7ff7c301a87935c67b5bd2aabd57dfafc3301df1d5f799ea137580d04",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/wal/合成 # %3F.sqlite-wal",
+        "type": "file",
+        "sha256": "1a13219717f054087cd885f0d0689f8682e7081b39d38f8f53c4b1eaf3453527",
+        "bytes": 15
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-4/wrong-constraint/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "180b4cbe4d5bb5e9458607134dffe8edcef6269199263dfb9eab780b70d093c4",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "f32e27a4a793b4152a9d096750ada45b45584e2f87f98768df54e425665e6ee6",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/business/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "7f9f47a85c9dcdb7a26c5e964aade47cc3926dc55975dc478a75954956b3ff30",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "6c400f5102037c2e83b858dd5ce92f8f8e88037bd8c9541208eb620ee284bf4b",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "f981e8a93d137b6a6d54e874d2417c6288b28c8e3111604fb2fa2d237bff4f3c",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "7b86ef19370377551cee8f5437f829d8b80adafbcced01585440c5ff81b10f17",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "19208c2f8a03334a422164145a9c845bf4c856e1b91ed5715ca6aea07f7ac5bb",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/resource-metadata/resources/image.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/resource-metadata/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "69e173b136fc9ac99896678dd3503ae5fe626572dd5cf25a5a20a13f2bc4305f",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/resources/outside.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/resources/resources/link.png",
+        "type": "symlink",
+        "target": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-repair01-python-tests-repair02-5\\resources\\outside.png"
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/resources/resources/valid.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/resources/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "7b86ef19370377551cee8f5437f829d8b80adafbcced01585440c5ff81b10f17",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "bad92a0ce47b06cb9e6aba84415c4602cb37452c1eb2d1c321a54ec443c71d09",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "c67662c582fa4a811ab0f3030a2e9341f47f8b3895989c6bb215aa9bb9c747b5",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/wal/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "230b27ba0ae765ec85e8498e7c4660df6bbbf54f335a244d0d6dcf71ad036ad6",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/wal/合成 # %3F.sqlite-wal",
+        "type": "file",
+        "sha256": "1a13219717f054087cd885f0d0689f8682e7081b39d38f8f53c4b1eaf3453527",
+        "bytes": 15
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests-repair02-5/wrong-constraint/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "35e53f454f10757c44bfa3359534473a3833d70dd1e05fb0dfe4f513e24025d4",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests/blob/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "38be9776e252dca69d6b85d253ffb924f49d5076cf784e0fa9152caa5f3f29f5",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests/column/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "7c3d6007e94d19621db6ad89d3a17d80480d8ae78bc63d9a6c3b7eb4ce7eb40d",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests/index/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "f9e111f5fc620cb03ed667036293dd2827049fabc1f2b78a25cc439db54b8020",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests/large.bin",
+        "type": "file",
+        "sha256": "c28a8f34a7efbd4cffe424a21e4a6e4d5bfa8b5daccc381f9eb3c1dc5bac689c",
+        "bytes": 34603008
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests/nullable/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "197d572e96f6a012405d08039752456cda2c79ecc1aabcf374ff30cc78b72237",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests/readonly/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "ad80882e7f97c45fb544f92c1660e08cc7997f74829344f68a90af542cfe9c65",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests/strict/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "0b9f7c2630bf82418df88b9d85f1405fb3cc284cc7a7683c8418babe0f79f197",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-python-tests/table/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "f2bfe35e0eca8bed691889e214a01807e99e47c5f6937fa6020bf3700070f100",
+        "bytes": 241664
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-resource-fixtures/resource/authorization.json",
+        "type": "file",
+        "sha256": "5beb029d0bcaaf06244950b3115030eab67a1ca563b3f0e3a25b3fb4d552497a",
+        "bytes": 111
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-resource-fixtures/resource/packet.json",
+        "type": "file",
+        "sha256": "0f32ac354b10834f94f48cf34169f069bfd3e11b2868034cc66343cf80842ecd",
+        "bytes": 41752
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-resource-fixtures/resource/resources/fixture.png",
+        "type": "file",
+        "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair01-resource-fixtures/resource/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "ed662c38c66783eb7a08909cd465db3230db1874240835cdd1765b9551fd9d16",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/100/packet.json",
+        "type": "file",
+        "sha256": "488bcccddb3ceaa76ec17bd7c49faafd46142968903cc04f447fb63d162ded91",
+        "bytes": 41572
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/100/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "351934b86db9a0f63a2e4d42a187ab28a41bbc26519b9f0e5562ec60b45143b8",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/900/packet.json",
+        "type": "file",
+        "sha256": "d3d865ec742f6087c01583866726d88b6b3c27c265df12b351c4979604100956",
+        "bytes": 41572
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/900/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "fa0058b7cbc0f0eee6d729179d28fdfe2ff4c432971a3e095665f5bcb5b32859",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/cross-shop/packet.json",
+        "type": "file",
+        "sha256": "15a5624c1851cab92288f643e0c6f4d9443a348ab159b382bc063b2a4ab6765a",
+        "bytes": 42255
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/cross-shop/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "0a5f16dc0a21d8a9157721aec82fd0f32cf2935bf94a8eb4f91a0eb4e798c9ff",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/cross-spu/packet.json",
+        "type": "file",
+        "sha256": "47688fe0bfd7b3f01c5b2a4725a737b78a632db32390bf558fe2e063c2280636",
+        "bytes": 42042
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/cross-spu/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "f9bda8f8f4b0230e6cd078697ef07409d55488fa9354583b358c7cfba73804bc",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/raw-mismatch/packet.json",
+        "type": "file",
+        "sha256": "f1980818f4cc2e8c432b6f14b8d5b4a7d9bd510a9afff2bb4849ab80bd3a244d",
+        "bytes": 41570
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/raw-mismatch/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "5ec62af164710358c5cca6399a4c80355254eecd588b38c19d3b464c177a4e4e",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/same-spu-wrong-skc/packet.json",
+        "type": "file",
+        "sha256": "ff12957a552ace1bed766f746b298585f3d6ad4d4cf8a003997ec75778241b68",
+        "bytes": 41832
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/same-spu-wrong-skc/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "656738eb20b777453e6c406d078b1ac4aa3627b92a87182f37e00a7956d5e213",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/shared/packet.json",
+        "type": "file",
+        "sha256": "c364bfe1efb1ec64380a5172095eff0f71ec91a4ec399c400dd496135f5b4def",
+        "bytes": 42318
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-lifecycle-fixtures/shared/合成 # %3F.sqlite",
+        "type": "file",
+        "sha256": "27502e7b94b53f03641e542c7133d0957cae0de0462704314340672b721b7626",
+        "bytes": 237568
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/authorization/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/column/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "578b0a81c4a99f194069d418a3740e027b3f2b5a2df582b739ca13d68cd2b4d1",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/escape/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/extra/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "a2f318f1a325df99d31179d4525de2a4ba6cce747f354358ac246deafe3adf95",
+        "bytes": 45056
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/missing-column/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "aa95be9211ebc67914120cff652a00c62f0fb412e75ffdfd61cf73ec5a6d79e0",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/nullable/packet.json",
+        "type": "file",
+        "sha256": "048aa506f9cb9fe51ce9b822edad94224c78d93a3e58f6f4104e89ee79187948",
+        "bytes": 11109
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/nullable/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/readonly/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/strict/packet.json",
+        "type": "file",
+        "sha256": "fb3986ecd01816d490bc7979a10299276608ec620495390f247b754b980aca75",
+        "bytes": 11270
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/strict/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "dbba65f6c6f824907342f7db04a37055182150710b7badf5ead39af1037e8faf",
+        "bytes": 45056
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/wal/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-2/wal/合成 # percent%3F.sqlite-wal",
+        "type": "file",
+        "sha256": "243d6b1b02e4edd23f7fb5208088121d1d72e2bde1dc9d86c61c218c03921bfd",
+        "bytes": 17
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/authorization/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/column/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "578b0a81c4a99f194069d418a3740e027b3f2b5a2df582b739ca13d68cd2b4d1",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/escape/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "5c689fb649fb24725c8a453ccc78e56297bf24c3d8a9e2c62c178098af7f6ba2",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/extra/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "a2f318f1a325df99d31179d4525de2a4ba6cce747f354358ac246deafe3adf95",
+        "bytes": 45056
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/missing-column/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "aa95be9211ebc67914120cff652a00c62f0fb412e75ffdfd61cf73ec5a6d79e0",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/nullable/packet.json",
+        "type": "file",
+        "sha256": "048aa506f9cb9fe51ce9b822edad94224c78d93a3e58f6f4104e89ee79187948",
+        "bytes": 11109
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/nullable/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/readonly/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/strict/packet.json",
+        "type": "file",
+        "sha256": "fb3986ecd01816d490bc7979a10299276608ec620495390f247b754b980aca75",
+        "bytes": 11270
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/strict/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "dbba65f6c6f824907342f7db04a37055182150710b7badf5ead39af1037e8faf",
+        "bytes": 45056
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/wal/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-3/wal/合成 # percent%3F.sqlite-wal",
+        "type": "file",
+        "sha256": "243d6b1b02e4edd23f7fb5208088121d1d72e2bde1dc9d86c61c218c03921bfd",
+        "bytes": 17
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/authorization/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/column/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "578b0a81c4a99f194069d418a3740e027b3f2b5a2df582b739ca13d68cd2b4d1",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/escape/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "5c689fb649fb24725c8a453ccc78e56297bf24c3d8a9e2c62c178098af7f6ba2",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/extra/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "a2f318f1a325df99d31179d4525de2a4ba6cce747f354358ac246deafe3adf95",
+        "bytes": 45056
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/image/resources/fixture.png",
+        "type": "file",
+        "sha256": "a930c2bb4e61c0682068f71c4ef427eefbb07098ecea9390e445e7af4b66a384",
+        "bytes": 24
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/image/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "25986b5c89d56b335ad67e3dcba94413d731b5b82f6d26962c516aa098f487ca",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/link/outside.png",
+        "type": "file",
+        "sha256": "31207a2065f46a5b948fce6fe5c13e85abaf5631e2f894b47dcd4fce14f6c57b",
+        "bytes": 7
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/link/resources/link.png",
+        "type": "symlink",
+        "target": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-slice-fixtures-4\\link\\outside.png"
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/link/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "26af5111519baac5c8e9e34f8bd0f2c9e026727034e71fe0dfa00d1a8cd9baf2",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/missing-column/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "aa95be9211ebc67914120cff652a00c62f0fb412e75ffdfd61cf73ec5a6d79e0",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/nullable/packet.json",
+        "type": "file",
+        "sha256": "048aa506f9cb9fe51ce9b822edad94224c78d93a3e58f6f4104e89ee79187948",
+        "bytes": 11109
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/nullable/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/readonly/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/strict/packet.json",
+        "type": "file",
+        "sha256": "fb3986ecd01816d490bc7979a10299276608ec620495390f247b754b980aca75",
+        "bytes": 11270
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/strict/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "dbba65f6c6f824907342f7db04a37055182150710b7badf5ead39af1037e8faf",
+        "bytes": 45056
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/wal/合成 # percent%3F.sqlite",
+        "type": "file",
+        "sha256": "2dbb01105a06b471b5035581c580a8f8f98f25220726bf0c97333a3e0eee0025",
+        "bytes": 40960
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-slice-fixtures-4/wal/合成 # percent%3F.sqlite-wal",
+        "type": "file",
+        "sha256": "243d6b1b02e4edd23f7fb5208088121d1d72e2bde1dc9d86c61c218c03921bfd",
+        "bytes": 17
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/hash-implementation.mjs",
+        "type": "file",
+        "sha256": "3915590d95ede675bfe037912c7faac43881b5e216ceb576b53fc0d277b0ed02",
+        "bytes": 1653
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/hash-repair-round1.mjs",
+        "type": "file",
+        "sha256": "9558fb280c2c800506018d76b765965562ad54236142cc73e88a5968985134cf",
+        "bytes": 2286
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/hash-repair-round2.mjs",
+        "type": "file",
+        "sha256": "d87d10779a9b48a724e43869893520caf3387a3febe84282cb0fc5cff29cf9aa",
+        "bytes": 2137
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair01-fixtures.py",
+        "type": "file",
+        "sha256": "469832eda73499c5800c53e2ecd20b412142fae839be6a03f0dc3ebe00e31fad",
+        "bytes": 2572
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair01-lifecycle-fixture.py",
+        "type": "file",
+        "sha256": "f7141ee8c767c8e65a6d867a178c25b985784b2b518261616280f8feeaef93df",
+        "bytes": 1823
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair01-preserve.mjs",
+        "type": "file",
+        "sha256": "089dd3d91c2dcd4f834e6dfb38210e3bc0f0cb798b3e18298053832010c5228a",
+        "bytes": 2211
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair01-python-tests.py",
+        "type": "file",
+        "sha256": "65f7c61a4b90bbc791ae49c4cee8d9fe5aadd05637bc1a93afa8bd4d1b747b81",
+        "bytes": 6062
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair01-register.py",
+        "type": "file",
+        "sha256": "5ee0caa4f6e3a51cf0e5212b6c623c8ea5d14ea9aa01989b22e6cb791a48a6d7",
+        "bytes": 3058
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair01-resource-fixture.py",
+        "type": "file",
+        "sha256": "3f1563b919021dc4a4b366c46cd20bb128202973eec84dfd77a82a524a939a14",
+        "bytes": 1257
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair01-run.mjs",
+        "type": "file",
+        "sha256": "a3a02e690b458e25294cce077f576f76159c9875a5d9f253cee380b79a32e1c6",
+        "bytes": 2992
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair01-seal.mjs",
+        "type": "file",
+        "sha256": "8dbee9d00233560870ac5cf8621eb4f3870b17d8454583ffb9fd5a79ca86c6e4",
+        "bytes": 2894
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair02-fingerprint.mjs",
+        "type": "file",
+        "sha256": "68634317110432366625504f699f2bd0f308fabe7db7ac1bec9b705551b5a227",
+        "bytes": 1134
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair02-lifecycle-fixtures.py",
+        "type": "file",
+        "sha256": "8f670a2014186fcd21b62119adb751dbba851f04ff30bf072d018abb7842295a",
+        "bytes": 2840
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair02-preserve.mjs",
+        "type": "file",
+        "sha256": "d534b3a540d8f5ea4dd9870daf657361832b21205f920ca217a0e703606d6d08",
+        "bytes": 2214
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair02-run.mjs",
+        "type": "file",
+        "sha256": "55633589fb6ddf54eb2bf41f4b787937b5cbc2e90b04d5f7b25177a823ef543c",
+        "bytes": 3461
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair02-seal.mjs",
+        "type": "file",
+        "sha256": "58f8c131169ab3c7ce0f72eae3d5aaf1bca70dc52532a231ce696d120c7c0da9",
+        "bytes": 2858
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair03-fingerprint.mjs",
+        "type": "file",
+        "sha256": "3845e7c62dfcabf8cf3c5f43c1cbc3498bb1bbc5f3bc03e70b53b4c0d81fa639",
+        "bytes": 1443
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair03-preserve.mjs",
+        "type": "file",
+        "sha256": "e70856078c40c878f457bf11645013c13acaa7ac5ff7903953a7be28ef9869e8",
+        "bytes": 3157
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair03-run.mjs",
+        "type": "file",
+        "sha256": "848c592a35e8b9ad8511196fcd2d5ab5bda28b05f3a44d72aa0f485e0e7a6b34",
+        "bytes": 3529
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair03-seal.mjs",
+        "type": "file",
+        "sha256": "2a316ff4c88cbc3558c73a488ff724f11015e075b04d18f26a517f1500c54ca4",
+        "bytes": 4258
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-repair04-static.mjs",
+        "type": "file",
+        "sha256": "6f7e27f91a447bf13df36fef2fb0041db926271ed9866b3558cf0e1f7b938ae2",
+        "bytes": 5124
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-slice-fixtures.py",
+        "type": "file",
+        "sha256": "18c6ead0b70ac1b352428510f8090ff3edc8578a95074d8e602512c6a195276c",
+        "bytes": 6340
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-slice-preserve.mjs",
+        "type": "file",
+        "sha256": "cacff71e33588a6c807907d447a5182c37a5d3b849382da56cbe639af716e708",
+        "bytes": 1344
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-slice-run.ps1",
+        "type": "file",
+        "sha256": "e28b6b028b6733b8b9df093fe3a07e654e3515c10ed971b49b6c184b50cb97c0",
+        "bytes": 2121
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/inventory-slice-seal.mjs",
+        "type": "file",
+        "sha256": "c91bd5032acf2265b112032838bee08b2c77f142b1b9fdbf67cb468b2d291b21",
+        "bytes": 2659
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/start-isolated.ps1",
+        "type": "file",
+        "sha256": "90e5fec5ee7c0192a85a805c6d58efc8a44003388504f51ab7ba24d653698f5d",
+        "bytes": 955
+      },
+      {
+        "path": "artifacts/requirements/pg-foundation-20261115/scripts/stop-isolated.ps1",
+        "type": "file",
+        "sha256": "ec3f65a39ed7502f979bbd20e921fc2703a2ec979310cbf46e11a6ae8a9b8e54",
+        "bytes": 462
+      }
+    ],
+    "all_recovery_manifest_entries_match": true
+  },
+  "start_end": {
+    "start": {
+      "fullDiff": "dfbff83cb1df559ee76fb9a712b6f22c2ae4a7167484ba8408ffc72ea4885c06",
+      "source": "c9facb7f5b5d6ef858fe96d9fbadafaaa974b6f6e22bb5dc7a53e7fb1cd92d4a",
+      "support": "b7d69d0dc12b31d9a616025cf1d9da747e036dae1e5b3e579c82ea760ae24487"
+    },
+    "end": {
+      "fullDiff": "dfbff83cb1df559ee76fb9a712b6f22c2ae4a7167484ba8408ffc72ea4885c06",
+      "source": "c9facb7f5b5d6ef858fe96d9fbadafaaa974b6f6e22bb5dc7a53e7fb1cd92d4a",
+      "support": "b7d69d0dc12b31d9a616025cf1d9da747e036dae1e5b3e579c82ea760ae24487"
+    },
+    "no_drift": true
+  },
+  "migrations": [
+    {
+      "path": "apps/server/src/pg-foundation/migrations/0001_foundation.sql",
+      "sha256": "043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700",
+      "unchanged": true
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrations/0002_review_repair.sql",
+      "sha256": "3fc662a9da16137da6022aaa81d5308966d89e0225a3a8b72ad981b6b4514092",
+      "unchanged": true
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrations/0003_inventory_slice.sql",
+      "sha256": "7cb4150594eabe8427e89b79ed4e09d4a46f914b67ac011e563ab80a1ea6c3ab",
+      "unchanged": true
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrations/0004_inventory_review_repair.sql",
+      "sha256": "71623a761d8d594c5cb610d89e0746865342ee87f99eaf79a38124bb6436465f",
+      "unchanged": true
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrations/0005_inventory_evidence_access.sql",
+      "sha256": "c063d51e30942ee125ae0231833d0e8e7f289899aee3a36c8584a6c21f5cac5c",
+      "unchanged": true
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrations/0006_inventory_legacy_status.sql",
+      "sha256": "f776af1814b77de6135f1370815751d08c522a9651ee834e38263a8e6762b982",
+      "unchanged": true
+    }
+  ],
+  "typecheck": {
+    "evidence": {
+      "path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt09-typecheck-final.json",
+      "sha256": "009292e02e2c79bfc940b42d166d20c9426a709c053c7c9f359e57bb3d82b860",
+      "bytes": 13800
+    },
+    "log": {
+      "path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\logs\\attempt09-typecheck-final.txt",
+      "sha256": "5ec2255cd0dae2dda691c85c44c07973ea3a859a5d6d1ef14ac70457daa4ad08",
+      "bytes": 377
+    },
+    "exit": 0,
+    "exit_file": {
+      "path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\logs\\attempt09-typecheck-final.txt.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "before_after_source_count": 38,
+    "before_after_equal": true,
+    "all_current_match": true,
+    "old_exit": "2",
+    "support_final_typecheck_before_after_claim": false,
+    "runtime_test_pass_claim": false
+  },
+  "findings": [
+    {
+      "id": "R4-A01",
+      "status": "STATIC_FIX_RECOGNIZED_RUNTIME_PENDING",
+      "locations": [
+        "repository.ts:18-39",
+        "inventory-audit.ts:49-61"
+      ]
+    },
+    {
+      "id": "R4-A02",
+      "status": "STATIC_MINIMUM_FIX_RECOGNIZED_RUNTIME_PENDING",
+      "locations": [
+        "inventory-audit.ts:31-70",
+        "inventory-offline.ts:24-57"
+      ],
+      "boundaries": [
+        "rootAttemptId is current invocation root, retryOf links predecessor",
+        "reconciled records current retry completion, not proof original request committed",
+        "committed transaction is distinct from published business state",
+        "pre-publication failure recovery may require new authorized attempt/path",
+        "unknown errors are not marked reconciled"
+      ]
+    },
+    {
+      "id": "R4-A03",
+      "status": "STATIC_FIX_RECOGNIZED_RUNTIME_PENDING",
+      "locations": [
+        "inventory-audit.ts:25"
+      ]
+    },
+    {
+      "id": "R4-T01",
+      "status": "STATIC_FIX_RECOGNIZED_RUNTIME_PENDING",
+      "locations": [
+        "inventory-repair02.test.ts:16-19,27-41",
+        "inventory-offline.ts:36"
+      ]
+    }
+  ],
+  "new_blocking_findings": [],
+  "pending_runtime": [
+    "acknowledged COMMIT release fault",
+    "primary error plus audit failure",
+    "unknown commit reconciliation on actual database state",
+    "same offline options authenticated vault reuse and mismatch refusal",
+    "nonce path parent replacement behavior",
+    "full inherited regression"
+  ],
+  "review04_sync_report": {
+    "path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\inventory-review-04-static.md",
+    "sha256": "d98b803f3380e437c40bfd40e717c5057cd32667ebbb939ab2a650e574c3c83d",
+    "bytes": 13431
+  },
+  "constraints": {
+    "source_execution": false,
+    "tests": false,
+    "PG": false,
+    "fork_or_symlink_tests": false,
+    "implementation_modification": false,
+    "permissions_or_policy_changes": false,
+    "bypass": false,
+    "commit": false,
+    "agents_started": 0
+  },
+  "open": [
+    "G1",
+    "production source",
+    "business integration",
+    "runtime acceptance",
+    "overall acceptance"
+  ],
+  "mirror_policy": "exact allowlist only; hashes and paths, no source contents/patches/databases/secrets; no transfer performed"
+}

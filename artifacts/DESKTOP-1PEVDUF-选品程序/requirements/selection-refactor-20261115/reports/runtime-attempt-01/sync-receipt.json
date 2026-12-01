@@ -1,0 +1,42 @@
+﻿[
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\runtime-attempt-01\\selection-runtime-20261115-report.md",
+        "target_sha256":  "0EFC629B20E5DE952E3BE23AF5F39B15211D3E9880A413CEE1D75D8C568AF9B6",
+        "sync_time":  "2026-11-15T18:37:03.4418148+08:00",
+        "task_id":  "selection-runtime-20261115",
+        "source_sha256":  "0EFC629B20E5DE952E3BE23AF5F39B15211D3E9880A413CEE1D75D8C568AF9B6",
+        "reviewed_commit":  "uncommitted snapshot; fingerprint 9D48F588C8B18A64D2092FA8ECD11918FF523B354A01C33F4BCD8009238A38F3",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/selection-runtime-20261115-report.md"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\runtime-attempt-01\\selection-runtime-20261115-evidence-sha256.txt",
+        "target_sha256":  "B5A2E4151E8FC863FB4595877A1E2123B9DE5DFE358F0F0662106F4018D86508",
+        "sync_time":  "2026-11-15T18:37:03.9584361+08:00",
+        "task_id":  "selection-runtime-20261115",
+        "source_sha256":  "B5A2E4151E8FC863FB4595877A1E2123B9DE5DFE358F0F0662106F4018D86508",
+        "reviewed_commit":  "uncommitted snapshot; fingerprint 9D48F588C8B18A64D2092FA8ECD11918FF523B354A01C33F4BCD8009238A38F3",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/selection-runtime-20261115-evidence-sha256.txt"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\runtime-attempt-01\\runtime-browser-evidence.md",
+        "target_sha256":  "A5FD801FB4B979A7E6D043091550FFAF999DFA2FC9D7944ACC1C8E15BBC92307",
+        "sync_time":  "2026-11-15T18:37:04.4804218+08:00",
+        "task_id":  "selection-runtime-20261115",
+        "source_sha256":  "A5FD801FB4B979A7E6D043091550FFAF999DFA2FC9D7944ACC1C8E15BBC92307",
+        "reviewed_commit":  "uncommitted snapshot; fingerprint 9D48F588C8B18A64D2092FA8ECD11918FF523B354A01C33F4BCD8009238A38F3",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/runtime-browser-evidence.md"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\runtime-attempt-01\\runtime-cleanup.json",
+        "target_sha256":  "A9EF104067F454EB358B5CEBB87F38B6E23686696C780EB636248362E13E349C",
+        "sync_time":  "2026-11-15T18:37:04.9884958+08:00",
+        "task_id":  "selection-runtime-20261115",
+        "source_sha256":  "A9EF104067F454EB358B5CEBB87F38B6E23686696C780EB636248362E13E349C",
+        "reviewed_commit":  "uncommitted snapshot; fingerprint 9D48F588C8B18A64D2092FA8ECD11918FF523B354A01C33F4BCD8009238A38F3",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/runtime-cleanup.json"
+    }
+]

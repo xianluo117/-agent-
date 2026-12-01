@@ -1,0 +1,42 @@
+# 阶段命令摘录；输出源为本会话工具；无凭据。时区+08。
+18:10 Get-Date/hostname/git status --short/git branch/git log/git diff --stat
+=> DESKTOP-1PEVDUF; main; clean; HEAD 3d4ebfd7965b80736031e7781c3752b7a7b805e7
+Get-CimInstance Win32_Process project-path filter => only current command runner observed; not exclusive lock proof.
+git ls-files; .venv/Scripts/python.exe -m pip list => Pillow13.0.0 pip23.2.1
+python --version => Python3.12.0
+Get-Service postgresql-x64-18 => Running
+Test-Path C:\Program Files\PostgreSQL\18\bin\initdb.exe => False
+Get-CimInstance Win32_Service Name=postgresql-x64-18 => binary D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe (existing data not accessed)
+git archive --format=zip --output=artifacts/service-pg-20261117/attempt-01/preservation/baseline.zip HEAD => success
+initdb.exe --version; pg_ctl.exe --version => PostgreSQL18.7
+initdb.exe -D <project>/artifacts/service-pg-20261117/attempt-01/private-pg -U imagegen_test --auth=trust --encoding=UTF8 --locale=C => success; synthetic-only, local-loopback trust, never public.
+18:15:16 pg_ctl ... -o '-h 127.0.0.1 -p 55437' -w start => FAILED exit1; log: bind Permission denied, database shutdown
+netsh interface ipv4 show excludedportrange protocol=tcp => 55423..55522 reserved (includes55437); no system change
+pg_ctl ... -o '-h 127.0.0.1 -p 25437' -w start => success
+psql -h127.0.0.1 -p25437 -Uimagegen_test -dpostgres -vON_ERROR_STOP=1 -c 'SELECT version(), inet_server_addr(), inet_server_port();'
+=> PostgreSQL18.7 / 127.0.0.1 / 25437 (1 row)
+Get-NetTCPConnection -State Listen -LocalPort25437 => 127.0.0.1 25437 PID5568
+Cleanup command (NOT YET RUN): & 'D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe' -D 'D:\Code\imagegen-standalone\artifacts\service-pg-20261117\attempt-01\private-pg' -m fast -w stop
+No HTTP/worker started. No tests run. No real model/storage/image-host requests.
+Timestamp correction: stage documents labelled18:17/18:18 were drafting labels ahead of actual clock; actual tool Get-Date was2026-11-17T18:15:32.8945918+08:00. Treat tool timestamps as authoritative, not those draft headings.
+
+# 18:30..19:00 continuation, supersedes initial runtime statuses above
+User approved FastAPI/Uvicorn+psycopg3/nativeSQL; no Redis/ORM. User18:22 canceled concurrency/load/extra fault matrices;18:24 added Web UI.
+skill('design-taste-frontend') => loaded tasteskill2.5; frontend agent also loaded it.
+py_compile business.py delivery.py worker.py api.py => exit0 after interruption.
+pip install initial jobs interrupted/canceled after sustained no output; PyPI GET metadata => HTTP200. One faulthandler stack after20s identified pip network cache adjacent_tmp_file -> tempfile._mkstemp_inner. No system Temp investigation/cleanup.
+python -m pip --isolated install --no-cache-dir --no-input --disable-pip-version-check --index-url https://pypi.org/simple --timeout15 --retries0 --progress-bar off -r requirements-service.lock (project-local TMP/TEMP) => exit0; all locked dependencies installed.
+import fastapi,uvicorn,psycopg,httpx => 0.115.12 / 0.34.2 / 3.2.9 / 0.28.1; pip freeze recorded into service lock.
+PG direct postgres attempt => exit1 administrative identity forbidden. Subsequent duplicate pg_ctl start => log Permission denied; pg_ctl status then proved existing server PID14460 in project private-pg. No ACL change was attempted; reused existing live instance.
+18:42:59 psql SELECT current_user,inet_server_addr(),inet_server_port() => imagegen_test /127.0.0.1/25437, exit0.
+PG agent basic smoke => migration[1]; PG_BASIC_SMOKE_OK 9b1dd328-e055-4ab1-9a74-b34ae99daaca; exit0. Internal store smoke only, not external model/catalog proof.
+api-tests original core suite => 6 tests OK in3.651s, exit0; log concurrency-api-core.log (legacy filename only, not concurrency).
+python tests/run_core_regression.py => CORE_REGRESSION PASS tests=8; log core-regression.log; explicit suite excludes test_pg_concurrency. Re-run after serial integration also8PASS.
+python artifacts/service-pg-20261117/attempt-01/freeze_sources.py => SOURCE_SET_SHA256=0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed
+py_compile new5modules; node --check web/app.js => exit0.
+Initial real API PID19232 at127.0.0.1:8787, stopped after whitelist/product-id integration. Restart current API job pwsh-a801adf418c34dc9 PID9220 port8787. Access log disabled, no token logged.
+Actual HTTP GET / =>200 text/html; /static/styles.css=>200 text/css; /static/app.js=>200 text/javascript.
+Actual HTTP prepare seed42 / submit202 / GET held => task0b835483-a24a-43e6-9756-a5a335ac7671, product10001; intentionally not activated without existing catalog registration.
+Skill shoot foreground http://127.0.0.1:8787 width1440 =>exit0; screenshot web/shots/api-1440.png, visually checked. Original GATE FAIL30 recorded honestly, no claim PASS.
+Current worker job pwsh-6c557d12cc3c4827 => worker_started PID18880 concurrency1 lease30. No pressure test.
+Runtime cleanup pending: stop only current API/worker job IDs (or verified exact PIDs9220/18880); PG shutdown only project-specific pg_ctl -D path above. No real model/bucket/image-host requests. Catalog true cross-service cycle remains pending counterpart configuration.

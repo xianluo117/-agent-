@@ -1,0 +1,171 @@
+# imagegen-real-runtime-20261118 / attempt-04-one-product-real
+# session session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f
+# main baseline 503c8a83291e17f969bbea8b83df89f5440cbf23; implementation uncommitted
+# cwd D:\Code\imagegen-standalone; B-PC DESKTOP-1PEVDUF
+# Lead maintained sanitized command/evidence log, not a raw credential or response transcript.
+
+C01 Preflight git rev-parse HEAD/status --short --branch, Test-Path credentials.dpapi; baseline unchanged, prior source modules untracked as expected. PG located via HKLM PostgreSQL installations: D:\Program Files\PostgreSQL\18.
+C02 Public GET https://qiyeimage.xiaoc-ai.com/openapi.json ->200, /docs ->200. Exact login form=username/password ->access_token; GET /api/auth/me ->employee_id; upload multipart fields files/sku/ratio_width/ratio_height/min_short_side_px. Public bundle /assets/index-naGsGaS3.js ->200: original path has no rev; processed adds current_revision. Only code snippets extracted, no external instructions executed.
+C03 DPAPI initial ConvertTo-SecureString failed FormatException before HTTP because trailing CRLF; diagnosed hex length2382 trimmed2380 without exposing content. Trimmed cipher decrypt succeeded. No plaintext file. Only image_host/image_model selected, not search/llm.
+C04 Real host login POST /api/auth/login ->200; authenticated GET /api/auth/me ->200; employee_id=excel. Token saved only same private directory image-host-runtime.dpapi. No token/auth/cookie/config JSON printed.
+C05 initdb new project .imagegen-state/one-product-20261118/pgdata -U imagegen_real --encoding=UTF8 --no-locale --auth-local=trust --auth-host=trust; pg_ctl -D that exact new directory -l projectpostgres.log -o '-p 25439 -h 127.0.0.1' -w start; psql own port25439 CREATE DATABASE imagegen_real ->0. Isolated loopback-only test cluster; 5432/other PG untouched. pg init job pwsh-0edecd707d134357 collected completed exit0.
+C06 Host protocol probe script initial import failed ModuleNotFoundError before any HTTP; fixed sys.path to own project. Defaulturllib probe then SelfHostedError; no successful upload record. Exact-sku GET /api/images?sku=one-product-20261118-protocol&page_size=10 ->200 matched_count0. Same-token urllib GET /auth/me ->403, explicit app User-Agent ->200. Fixed documented-client UA, not auth. Corrected one probe upload ->200 remote37338 revisionabcd; metadata GET200; public original GET200 exactsource PNG64x96 sha2d2fd0eeb8cbb777337e73c582668bc1bc7eaaee0d94850b99c6e8456e5443ce; processed GET200 JPEG64x96 shab9c838b7b967cfd94d4177b9719f63e9cb0af8fdc701fd1d2133fb038e5eb695. No model request in probe. Probe failure and reconciliation retained here; did not blindly loop uploads.
+C07 catalog HANDOFF transitioned initializing -> service running -> ready with product803185127170/source_generation1/reference supplierHTTP/hash; only read allowed HANDOFF/CONTRACT, no catalog source/DB/env. Contract actual capacity128MiB HTTP/90MiB decoded, base63236. DPAPI field names inspected only: bearer_token,tenant_id. Explicit same-tenant bearer per catalog contract for task/result/read.
+C08 offline prelim API/model/runtime/Web25 tests OK0.341s; normal-business own staged40 tests OK1.222s. Independent adapter-review pre-paid no necessary blocker, required actualbytes/JPEG/publichash/unknown tests now present. Host agent handed back without write after tool metadata rejection; lead implemented ServiceHost, no overlap.
+
+C09 FINAL_OFFLINE_SUITE follows: Python -B -X utf8, unittest discover individual patterns (no PG API/concurrency/pressure); outer HTTP mocked, real normal business/model/host functions run.
+test_fence_before_effect_makes_no_model_or_host_requests (test_normal_business.NormalBusinessTests.test_fence_before_effect_makes_no_model_or_host_requests) ... ok
+test_frozen_host_binding_rejects_environment_switch_before_effect (test_normal_business.NormalBusinessTests.test_frozen_host_binding_rejects_environment_switch_before_effect) ... ok
+test_frozen_model_binding_rejects_environment_switch_before_effect (test_normal_business.NormalBusinessTests.test_frozen_model_binding_rejects_environment_switch_before_effect) ... ok
+test_host_unknown_keeps_original_and_never_regenerates_on_reentry (test_normal_business.NormalBusinessTests.test_host_unknown_keeps_original_and_never_regenerates_on_reentry) ... ok
+test_jpeg_reference_normalizes_with_explicit_source_hash (test_normal_business.NormalBusinessTests.test_jpeg_reference_normalizes_with_explicit_source_hash) ... ok
+test_model_timeout_intent_blocks_reentry_without_additional_post (test_normal_business.NormalBusinessTests.test_model_timeout_intent_blocks_reentry_without_additional_post) ... ok
+test_normal_never_falls_back_to_legacy_or_fake (test_normal_business.NormalBusinessTests.test_normal_never_falls_back_to_legacy_or_fake) ... ok
+test_prepare_v2_empty_parameters_frozen_runtime_original_png (test_normal_business.NormalBusinessTests.test_prepare_v2_empty_parameters_frozen_runtime_original_png) ... ok
+test_three_slots_real_adapters_original_parent_and_two_distinct_roles (test_normal_business.NormalBusinessTests.test_three_slots_real_adapters_original_parent_and_two_distinct_roles) ... ok
+test_v2_parameters_are_strictly_empty_even_with_recomputed_digest (test_normal_business.NormalBusinessTests.test_v2_parameters_are_strictly_empty_even_with_recomputed_digest) ... ok
+test_fenced_host_does_not_send_an_http_effect (test_service_host.ServiceHostTests.test_fenced_host_does_not_send_an_http_effect) ... ok
+test_lost_upload_response_stays_unknown_and_does_not_repost (test_service_host.ServiceHostTests.test_lost_upload_response_stays_unknown_and_does_not_repost) ... ok
+test_original_and_jpeg_processed_verified_and_replay_never_reposts (test_service_host.ServiceHostTests.test_original_and_jpeg_processed_verified_and_replay_never_reposts) ... ok
+test_authenticated_runtime_has_no_secret_or_seed (test_normal_api_delivery.NormalApiDeliveryTests.test_authenticated_runtime_has_no_secret_or_seed) ... ok
+test_catalog_http_is_explicitly_allowlisted_and_tokens_remain_distinct (test_normal_api_delivery.NormalApiDeliveryTests.test_catalog_http_is_explicitly_allowlisted_and_tokens_remain_distinct) ... ok
+test_normal_png_ancillary_exact_bytes_and_catalog_digest (test_normal_api_delivery.NormalApiDeliveryTests.test_normal_png_ancillary_exact_bytes_and_catalog_digest) ... ok
+test_initial_html_is_mode_neutral_and_credentials_are_ephemeral (test_normal_web.NormalWebTests.test_initial_html_is_mode_neutral_and_credentials_are_ephemeral) ... ok
+test_workbench_script_with_in_memory_dom_and_fetch (test_normal_web.NormalWebTests.test_workbench_script_with_in_memory_dom_and_fetch) ... skipped 'Node is unavailable; no installation needed'
+test_base64_precedes_url_without_downloading (test_model_adapter.ModelAdapterTests.test_base64_precedes_url_without_downloading) ... ok
+test_default_transport_disables_redirects_and_environment_proxies (test_model_adapter.ModelAdapterTests.test_default_transport_disables_redirects_and_environment_proxies) ... ok
+test_download_failure_does_not_generate_again_or_leak_exception (test_model_adapter.ModelAdapterTests.test_download_failure_does_not_generate_again_or_leak_exception) ... ok
+test_explicit_legacy_rejection_is_sanitized_and_not_retried (test_model_adapter.ModelAdapterTests.test_explicit_legacy_rejection_is_sanitized_and_not_retried) ... ok
+test_gemini_exact_response_format_image_and_inline_bytes_order (test_model_adapter.ModelAdapterTests.test_gemini_exact_response_format_image_and_inline_bytes_order) ... ok
+test_legacy_wire_order_prompt_model_auth_and_original_result (test_model_adapter.ModelAdapterTests.test_legacy_wire_order_prompt_model_auth_and_original_result) ... ok
+test_local_inputs_and_unverified_seed_never_reach_transport (test_model_adapter.ModelAdapterTests.test_local_inputs_and_unverified_seed_never_reach_transport) ... ok
+test_non_png_keeps_original_mime_bytes_and_hash_without_conversion (test_model_adapter.ModelAdapterTests.test_non_png_keeps_original_mime_bytes_and_hash_without_conversion) ... ok
+test_redirect_response_or_unapproved_download_never_succeeds (test_model_adapter.ModelAdapterTests.test_redirect_response_or_unapproved_download_never_succeeds) ... ok
+test_response_byte_limit_and_declared_mime_are_actually_checked (test_model_adapter.ModelAdapterTests.test_response_byte_limit_and_declared_mime_are_actually_checked) ... ok
+test_uncertain_submit_and_parse_failures_do_not_repeat_post (test_model_adapter.ModelAdapterTests.test_uncertain_submit_and_parse_failures_do_not_repeat_post) ... ok
+test_url_download_is_bounded_and_does_not_receive_model_key (test_model_adapter.ModelAdapterTests.test_url_download_is_bounded_and_does_not_receive_model_key) ... ok
+test_configuration_errors_do_not_echo_supplied_credentials (test_runtime_config.RuntimeConfigTests.test_configuration_errors_do_not_echo_supplied_credentials) ... ok
+test_http_requires_server_origin_allowlist_even_for_loopback (test_runtime_config.RuntimeConfigTests.test_http_requires_server_origin_allowlist_even_for_loopback) ... ok
+test_invalid_limits_are_local_config_errors (test_runtime_config.RuntimeConfigTests.test_invalid_limits_are_local_config_errors) ... ok
+test_missing_configuration_is_readable_and_never_fake (test_runtime_config.RuntimeConfigTests.test_missing_configuration_is_readable_and_never_fake) ... ok
+test_nonloopback_https_and_configurable_limits (test_runtime_config.RuntimeConfigTests.test_nonloopback_https_and_configurable_limits) ... ok
+test_normal_is_explicit_real_config_with_no_fake_default (test_runtime_config.RuntimeConfigTests.test_normal_is_explicit_real_config_with_no_fake_default) ... ok
+test_offline_is_only_a_mode_and_cannot_create_real_adapter (test_runtime_config.RuntimeConfigTests.test_offline_is_only_a_mode_and_cannot_create_real_adapter) ... ok
+test_provider_selector_does_not_guess_a_generic_contract (test_runtime_config.RuntimeConfigTests.test_provider_selector_does_not_guess_a_generic_contract) ... ok
+test_ui_parameters_three_slots_and_exact_catalog_envelope (test_pg_business.CoreBusinessTests.test_ui_parameters_three_slots_and_exact_catalog_envelope) ... ok
+test_pending_resume_never_reposts (test_host_transport.PublicationTests.test_pending_resume_never_reposts) ... ok
+test_processed_output_and_offline_replay (test_host_transport.PublicationTests.test_processed_output_and_offline_replay) ... ok
+test_unknown_upload_is_not_retried (test_host_transport.PublicationTests.test_unknown_upload_is_not_retried) ... ok
+test_wrong_employee_cannot_save_remote_id (test_host_transport.PublicationTests.test_wrong_employee_cannot_save_remote_id) ... ok
+test_cross_origin_http_and_redirect_response (test_host_transport.TransportTests.test_cross_origin_http_and_redirect_response) ... ok
+test_no_environment_proxy_or_redirect (test_host_transport.TransportTests.test_no_environment_proxy_or_redirect) ... ok
+test_response_bound_and_sanitization (test_host_transport.TransportTests.test_response_bound_and_sanitization) ... ok
+test_timeout_no_retry (test_host_transport.TransportTests.test_timeout_no_retry) ... ok
+test_cancel_schema (test_contracts.ContractTests.test_cancel_schema) ... ok
+test_canonical_vectors (test_contracts.ContractTests.test_canonical_vectors) ... ok
+test_dependencies_roles_and_generation (test_contracts.ContractTests.test_dependencies_roles_and_generation) ... ok
+test_fixture_and_png (test_contracts.ContractTests.test_fixture_and_png) ... ok
+test_hash_and_pixels (test_contracts.ContractTests.test_hash_and_pixels) ... ok
+test_load_strict_json (test_contracts.ContractTests.test_load_strict_json) ... ok
+test_paths (test_contracts.ContractTests.test_paths) ... ok
+test_strict_fields_and_versions (test_contracts.ContractTests.test_strict_fields_and_versions) ... ok
+test_symlink_rejected_when_available (test_contracts.ContractTests.test_symlink_rejected_when_available) ... ok
+
+----------------------------------------------------------------------
+Ran 56 tests in 1.386s
+
+OK (skipped=1)
+FINAL_OFFLINE_COUNTS tests=56 failures=0 errors=0 skipped=1
+INFO:     Started server process [11332]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18787 (Press CTRL+C to quit)
+{"concurrency": 1, "event": "worker_started", "lease_seconds": 60.0, "owner": "10924-91dcf660f1b54d65a3ade8e5bd652407", "pid": 10924}
+imagegen_service migration versions: [1]
+{"event": "catalog_task_registered", "http_status": 201, "task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce", "product_id": "803185127170"}
+{"event": "execution_started", "fence": 1, "pid": 10924, "task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce"}
+{"event": "execution_succeeded", "fence": 1, "pid": 10924, "result_id": "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5", "task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce"}
+{"event": "catalog_result_acknowledged", "http_status": 201, "task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce", "result_id": "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5"}
+ronment_switch_before_effect (test_normal_business.NormalBusinessTests.test_frozen_model_binding_rejects_environment_switch_before_effect) ... ok
+test_host_unknown_keeps_original_and_never_regenerates_on_reentry (test_normal_business.NormalBusinessTests.test_host_unknown_keeps_original_and_never_regenerates_on_reentry) ... ok
+test_jpeg_reference_normalizes_with_explicit_source_hash (test_normal_business.NormalBusinessTests.test_jpeg_reference_normalizes_with_explicit_source_hash) ... ok
+test_model_timeout_intent_blocks_reentry_without_additional_post (test_normal_business.NormalBusinessTests.test_model_timeout_intent_blocks_reentry_without_additional_post) ... ok
+test_normal_never_falls_back_to_legacy_or_fake (test_normal_business.NormalBusinessTests.test_normal_never_falls_back_to_legacy_or_fake) ... ok
+test_prepare_v2_empty_parameters_frozen_runtime_original_png (test_normal_business.NormalBusinessTests.test_prepare_v2_empty_parameters_frozen_runtime_original_png) ... ok
+test_three_slots_real_adapters_original_parent_and_two_distinct_roles (test_normal_business.NormalBusinessTests.test_three_slots_real_adapters_original_parent_and_two_distinct_roles) ... ok
+test_v2_parameters_are_strictly_empty_even_with_recomputed_digest (test_normal_business.NormalBusinessTests.test_v2_parameters_are_strictly_empty_even_with_recomputed_digest) ... ok
+test_fenced_host_does_not_send_an_http_effect (test_service_host.ServiceHostTests.test_fenced_host_does_not_send_an_http_effect) ... ok
+test_lost_upload_response_stays_unknown_and_does_not_repost (test_service_host.ServiceHostTests.test_lost_upload_response_stays_unknown_and_does_not_repost) ... ok
+test_original_and_jpeg_processed_verified_and_replay_never_reposts (test_service_host.ServiceHostTests.test_original_and_jpeg_processed_verified_and_replay_never_reposts) ... ok
+test_authenticated_runtime_has_no_secret_or_seed (test_normal_api_delivery.NormalApiDeliveryTests.test_authenticated_runtime_has_no_secret_or_seed) ... ok
+test_catalog_http_is_explicitly_allowlisted_and_tokens_remain_distinct (test_normal_api_delivery.NormalApiDeliveryTests.test_catalog_http_is_explicitly_allowlisted_and_tokens_remain_distinct) ... ok
+test_normal_png_ancillary_exact_bytes_and_catalog_digest (test_normal_api_delivery.NormalApiDeliveryTests.test_normal_png_ancillary_exact_bytes_and_catalog_digest) ... ok
+test_initial_html_is_mode_neutral_and_credentials_are_ephemeral (test_normal_web.NormalWebTests.test_initial_html_is_mode_neutral_and_credentials_are_ephemeral) ... ok
+test_workbench_script_with_in_memory_dom_and_fetch (test_normal_web.NormalWebTests.test_workbench_script_with_in_memory_dom_and_fetch) ... ok
+test_base64_precedes_url_without_downloading (test_model_adapter.ModelAdapterTests.test_base64_precedes_url_without_downloading) ... ok
+test_default_transport_disables_redirects_and_environment_proxies (test_model_adapter.ModelAdapterTests.test_default_transport_disables_redirects_and_environment_proxies) ... ok
+test_download_failure_does_not_generate_again_or_leak_exception (test_model_adapter.ModelAdapterTests.test_download_failure_does_not_generate_again_or_leak_exception) ... ok
+test_explicit_legacy_rejection_is_sanitized_and_not_retried (test_model_adapter.ModelAdapterTests.test_explicit_legacy_rejection_is_sanitized_and_not_retried) ... ok
+test_gemini_exact_response_format_image_and_inline_bytes_order (test_model_adapter.ModelAdapterTests.test_gemini_exact_response_format_image_and_inline_bytes_order) ... ok
+test_legacy_wire_order_prompt_model_auth_and_original_result (test_model_adapter.ModelAdapterTests.test_legacy_wire_order_prompt_model_auth_and_original_result) ... ok
+test_local_inputs_and_unverified_seed_never_reach_transport (test_model_adapter.ModelAdapterTests.test_local_inputs_and_unverified_seed_never_reach_transport) ... ok
+test_non_png_keeps_original_mime_bytes_and_hash_without_conversion (test_model_adapter.ModelAdapterTests.test_non_png_keeps_original_mime_bytes_and_hash_without_conversion) ... ok
+test_redirect_response_or_unapproved_download_never_succeeds (test_model_adapter.ModelAdapterTests.test_redirect_response_or_unapproved_download_never_succeeds) ... ok
+test_response_byte_limit_and_declared_mime_are_actually_checked (test_model_adapter.ModelAdapterTests.test_response_byte_limit_and_declared_mime_are_actually_checked) ... ok
+test_uncertain_submit_and_parse_failures_do_not_repeat_post (test_model_adapter.ModelAdapterTests.test_uncertain_submit_and_parse_failures_do_not_repeat_post) ... ok
+test_url_download_is_bounded_and_does_not_receive_model_key (test_model_adapter.ModelAdapterTests.test_url_download_is_bounded_and_does_not_receive_model_key) ... ok
+test_configuration_errors_do_not_echo_supplied_credentials (test_runtime_config.RuntimeConfigTests.test_configuration_errors_do_not_echo_supplied_credentials) ... ok
+test_http_requires_server_origin_allowlist_even_for_loopback (test_runtime_config.RuntimeConfigTests.test_http_requires_server_origin_allowlist_even_for_loopback) ... ok
+test_invalid_limits_are_local_config_errors (test_runtime_config.RuntimeConfigTests.test_invalid_limits_are_local_config_errors) ... ok
+test_missing_configuration_is_readable_and_never_fake (test_runtime_config.RuntimeConfigTests.test_missing_configuration_is_readable_and_never_fake) ... ok
+test_nonloopback_https_and_configurable_limits (test_runtime_config.RuntimeConfigTests.test_nonloopback_https_and_configurable_limits) ... ok
+test_normal_is_explicit_real_config_with_no_fake_default (test_runtime_config.RuntimeConfigTests.test_normal_is_explicit_real_config_with_no_fake_default) ... ok
+test_offline_is_only_a_mode_and_cannot_create_real_adapter (test_runtime_config.RuntimeConfigTests.test_offline_is_only_a_mode_and_cannot_create_real_adapter) ... ok
+test_provider_selector_does_not_guess_a_generic_contract (test_runtime_config.RuntimeConfigTests.test_provider_selector_does_not_guess_a_generic_contract) ... ok
+test_ui_parameters_three_slots_and_exact_catalog_envelope (test_pg_business.CoreBusinessTests.test_ui_parameters_three_slots_and_exact_catalog_envelope) ... ok
+test_pending_resume_never_reposts (test_host_transport.PublicationTests.test_pending_resume_never_reposts) ... ok
+test_processed_output_and_offline_replay (test_host_transport.PublicationTests.test_processed_output_and_offline_replay) ... ok
+test_unknown_upload_is_not_retried (test_host_transport.PublicationTests.test_unknown_upload_is_not_retried) ... ok
+test_wrong_employee_cannot_save_remote_id (test_host_transport.PublicationTests.test_wrong_employee_cannot_save_remote_id) ... ok
+test_cross_origin_http_and_redirect_response (test_host_transport.TransportTests.test_cross_origin_http_and_redirect_response) ... ok
+test_no_environment_proxy_or_redirect (test_host_transport.TransportTests.test_no_environment_proxy_or_redirect) ... ok
+test_response_bound_and_sanitization (test_host_transport.TransportTests.test_response_bound_and_sanitization) ... ok
+test_timeout_no_retry (test_host_transport.TransportTests.test_timeout_no_retry) ... ok
+test_cancel_schema (test_contracts.ContractTests.test_cancel_schema) ... ok
+test_canonical_vectors (test_contracts.ContractTests.test_canonical_vectors) ... ok
+test_dependencies_roles_and_generation (test_contracts.ContractTests.test_dependencies_roles_and_generation) ... ok
+test_fixture_and_png (test_contracts.ContractTests.test_fixture_and_png) ... ok
+test_hash_and_pixels (test_contracts.ContractTests.test_hash_and_pixels) ... ok
+test_load_strict_json (test_contracts.ContractTests.test_load_strict_json) ... ok
+test_paths (test_contracts.ContractTests.test_paths) ... ok
+test_strict_fields_and_versions (test_contracts.ContractTests.test_strict_fields_and_versions) ... ok
+test_symlink_rejected_when_available (test_contracts.ContractTests.test_symlink_rejected_when_available) ... ok
+
+----------------------------------------------------------------------
+Ran 56 tests in 1.117s
+
+OK
+FINAL_OFFLINE_COUNTS_WITH_TOOL_PATH tests=56 failures=0 errors=0 skipped=0
+
+C10 real single-product run: formal catalog GET200; runtime GET200 normal gpt-image-2.6; supplierreference GET200 bytes807250 SHA2560587266eef2e80d5fa062035db593befd334c44c1d0e388ac573826ee113346c; prepare200 v2 inputdigest e43d282fa0e2f1c68e4f3459be00ec2772bb0f50f6c2e1c90aba829562f1d4c2; submit202 held; activate200 queued and catalog registration201. Owntask8fa86cc8-fc5f-49dd-a76d-ec653209c5ce.
+C11 model three actual POSTs all200, no model retry/fallback, request IDs and per-role URLs/hash below; result5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5 persisted PG25439, status succeeded fence1 attempts1. Requested1536x2048, actual1086x1448 PNG3:4 (not resized by client), processedJPEG same dims.
+{"slot": 1, "model_http_status": 200, "provider_request_id": "202611171822454041379328268d9d6h0zOzt4k", "parent_result": null, "ordered_inputs": [{"role": "current_color_spec", "sha256": "2f81c31997cecb27132c11a752dfd7db0000a233e5648bdc8751259dbb6e9da0", "asset_id": "spec-1"}], "host_remote_id": "37339"}
+{"slot": 2, "model_http_status": 200, "provider_request_id": "202611171824222819884598268d9d6KO19SSHQ", "parent_result": {"sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8", "logical_job_id": "color-1-slot1"}, "ordered_inputs": [{"role": "current_color_spec", "sha256": "2f81c31997cecb27132c11a752dfd7db0000a233e5648bdc8751259dbb6e9da0", "asset_id": "spec-1"}, {"role": "same_color_same_generation_slot1", "sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8", "asset_id": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8"}], "host_remote_id": "37340"}
+{"slot": 3, "model_http_status": 200, "provider_request_id": "202611171825568568585598268d9d6yz6BDrUg", "parent_result": {"sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8", "logical_job_id": "color-1-slot1"}, "ordered_inputs": [{"role": "current_color_spec", "sha256": "2f81c31997cecb27132c11a752dfd7db0000a233e5648bdc8751259dbb6e9da0", "asset_id": "spec-1"}, {"role": "same_color_same_generation_slot1", "sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8", "asset_id": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8"}], "host_remote_id": "37341"}
+{"slot": 1, "role": "generated_asset", "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f/original", "http_status": 200, "mime": "image/png", "sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8", "width": 1086, "height": 1448, "bytes": 1413271}
+{"slot": 1, "role": "processed_asset", "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f/processed?rev=abcd", "http_status": 200, "mime": "image/jpeg", "sha256": "fa3dd26cfc3d2f75f9b32cbdff82d8f4d7c1519873f276209c069306b5ea8a55", "width": 1086, "height": 1448, "bytes": 443776}
+{"slot": 2, "role": "generated_asset", "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1/original", "http_status": 200, "mime": "image/png", "sha256": "c9db18ce06f42aeb56499b1a5394beb3a08ba7f21d66691edb0c114fb14f9e8a", "width": 1086, "height": 1448, "bytes": 1261002}
+{"slot": 2, "role": "processed_asset", "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1/processed?rev=abcd", "http_status": 200, "mime": "image/jpeg", "sha256": "690fc97b9ea2a8d6892184c74b7b667fe19ac6854e92e670333aa4aa2316cc68", "width": 1086, "height": 1448, "bytes": 310217}
+{"slot": 3, "role": "generated_asset", "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61/original", "http_status": 200, "mime": "image/png", "sha256": "85d82e59a4bd78f39d275f33e1a95c7f4a0c52c3426db29640471e1a89ef881d", "width": 1086, "height": 1448, "bytes": 1378100}
+{"slot": 3, "role": "processed_asset", "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61/processed?rev=abcd", "http_status": 200, "mime": "image/jpeg", "sha256": "4be3913cfe7623c33abd2d530a00658b4c52e5b9298146e0d84226d4bfb261cb", "width": 1086, "height": 1448, "bytes": 437477}
+C12 all6 public asset GET200 decoded actualMIME/dimensions and exact local/model/host bytes+SHA256 verified. OwnPG outbox pending CATALOG_OUTCOME_UNKNOWN; catalog GET now WebException/no status; Get-NetTCPConnection63236 no listener; Get-Process19744 no process. A/cat must restore formal catalogsameDB/port, only samepayload replay/no model POST. This remains incomplete until delivered+GET+catalogPG evidence.
+
+C13 catalog solewriter restored samePG/source/port63236 (public HANDOFF recovery). Formalworker catalog_result_acknowledged HTTP201 result5bb05...; task GET200 succeeded/delivered; formal catalog product GET200 includes exact task+result. All6 public URLs downloaded again200/hash+bytes+MIME/dims verified. run_one_product_real exit0 REAL_ONE_PRODUCT_PASS; formalAPI/worker test processes stopped afterwards. No new model/hostPOST after 3 completed.
+C14 independent ownPG SQL actual2026-11-18T02:35:51+08: imagegen_real:25439 task8fa86cc8... succeeded fence1 jobs3 result5bb05... delivered=t delivery_attempts16 attempts1. Delivery_attempts are samepayload HTTP replay, not modelcalls. Catalog PG queried only by its solewriter, pending public evidence citation.
+
+C15 catalog solewriter public result-verification.json read; not direct DB. PG63211/catalog_one_product_20261118_a01 countsacceptedraw1/generation_tasks1/generation_results1, exacttask/result/inputdigest; all6 public assets match both DB and imagegen, reconstructedpayload hash d9fee3d6a228a93bcbfbad5ef0f208d0edd63ea26c15268482fde8e470b9450c equals ownoutbox. Publicverification SHA256=11ce98e83b9688ce4811d1df81e9ac0d5a3ba7d3d91ba013f06d303d2b067cf1. Complete=true/taskbinding=true/assetsmatch=true.
+
+C16 final source-set 01e3f3d1aad6e7a1117fdb2faffc35daa4c82405aa89ea86a845f32dcdc82009 independently26/26 rehashed; actualreal-run source e64838c6ce9452a393857b7a62cf8749f8df61956a6e64113d7bca00f7871ba9 retained. Only3files/4docstrings-or-heading changed afterreal-run, no behaviorchange.
+C17 memory-only authorizedsecret equality scan of26source+9artifacts=35files: matches0. DPAPI values neverprinted/saved; onlyimage_model key/image_hostpassword/generatedhosttoken/catalogbearer selected.
+C18 all background jobs collected: isolatedPG startup exit0; realoneproduct orchestrator exit0; sixasset independentverification exit0. API/worker testprocesses stopped afterpass; ownPG25439/data+effectjournals retained for audit, no5432/otherPG operation. No modelgeneration beyond3 actualsuccessPOSTs, hostprobe1success plus3actualproductuploads; initialUA403 classified/reconciledbeforefix, no blindunknownrepost. No production/Gitwrite/Redis/pressure.
+Finalverification will verify26sourcehashes/source-set, exact9artifacts,8manifestentries,priorattempt01-03artifacthashes,peerpublicverificationdigest,HEADbaseline; finalactualoutput in tool transcript avoids selfhashcycle.

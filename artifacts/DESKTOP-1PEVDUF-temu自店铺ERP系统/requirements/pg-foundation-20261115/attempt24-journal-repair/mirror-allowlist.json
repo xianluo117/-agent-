@@ -1,0 +1,106 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt24-journal-repair",
+    "fileCount":  16,
+    "destinationRoot":  "UNASSIGNED_ROOT_APPROVAL_REQUIRED",
+    "transferred":  false,
+    "policy":  "Exact public infrastructure paths only; no app source/db/env/private",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/REPORT.md",
+                      "sha256":  "6830e326ee5ed3b90b5a34859c2ecdd5d4d686f818ffa4a2a16cbb3dbf55b472",
+                      "bytes":  6885
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/upgrade.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/upgrade.py",
+                      "sha256":  "52f078be72acccb3f5e0d73e80444f44831d0e4db744920b4e3190772687e34e",
+                      "bytes":  25196
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/restricted-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/restricted-wrapper.py",
+                      "sha256":  "50a379a28ae82501e3d8890c44f57131ab0ce431b21d28edbb6ebbe633db12a4",
+                      "bytes":  7522
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/old-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/old-wrapper.py",
+                      "sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+                      "bytes":  831
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/old-receipt.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/old-receipt.json",
+                      "sha256":  "86268a26e89cff4354e4bad71df2e0f8b880b0fd50f7a8868953c36063bfec39",
+                      "bytes":  567
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/new-receipt.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/new-receipt.json",
+                      "sha256":  "894424a45d9e1736812017df1358c8ae31bc73311a46a575ed91e075717b7e5a",
+                      "bytes":  569
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/authorized_keys.expected",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/scripts/authorized_keys.expected",
+                      "sha256":  "714b1f186601250ea46e32b3623347320bf24ccb3412081de3e7d31c488e4730",
+                      "bytes":  266
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/tests/transaction_mock.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/tests/transaction_mock.py",
+                      "sha256":  "86f4ff2e2837f52ba079d5fc11a73735dc990e4eba79fcaa0e15256d11dda18b",
+                      "bytes":  6564
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/tests/pending_journal_mock.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/tests/pending_journal_mock.py",
+                      "sha256":  "95d1849e5fca74ea6084ed12bfa3b30f1e6ec569e52f409f80a8b070bc8fc691",
+                      "bytes":  5090
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/preservation-before.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/preservation-before.json",
+                      "sha256":  "2fbb5ba06fb38ebab72bddc14c89e737ab62576b255bd19954de60fa90901020",
+                      "bytes":  43404
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/status.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/status.json",
+                      "sha256":  "7be30acbb01784213a72a001cefa9ca9c26c6be69e02b525f651d37cee7d2928",
+                      "bytes":  1290
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/repair.diff",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/repair.diff",
+                      "sha256":  "5909e5b35fdd4739d1e45f3ba6617f2bbf5708595265e66b8e9a900403f630e3",
+                      "bytes":  1859
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/scope.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/scope.json",
+                      "sha256":  "dd3ada5f9e4116534b47eb991a8d25b1054e43763c544b4f5b7b5d8ec7f9f1c9",
+                      "bytes":  123
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/syntax.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/syntax.txt",
+                      "sha256":  "48fbd2a9a3f689aaad450dfcfdd7b7e85fdc25ad5f80a80afd8fd40c8cc559fc",
+                      "bytes":  83
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/transaction_mock.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/transaction_mock.txt",
+                      "sha256":  "4f7f57a59558e3724c1e2557c16f7b92a5b3e11309c159bf853129cdeea385a8",
+                      "bytes":  1479
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/pending_journal_mock.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/pending_journal_mock.txt",
+                      "sha256":  "5b9bf5a888c138598b09da27434d37ea6c282a3c51674fc600698f311d1eb4f4",
+                      "bytes":  1079
+                  }
+              ]
+}

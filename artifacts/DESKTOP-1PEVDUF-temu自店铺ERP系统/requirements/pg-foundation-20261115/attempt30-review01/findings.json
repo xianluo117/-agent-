@@ -1,0 +1,20 @@
+{
+  "task":"pg-channel-20261116",
+  "review":"attempt30-review01",
+  "candidate":"attempt30-literal-observation-final",
+  "decision":"STATIC_ACCEPT_SCOPED_OFFLINE_LITERAL_OBSERVATION",
+  "R29_2":"RETAIN_PRIOR_ADDENDUM_CLOSED",
+  "findings":[
+    {"id":"R29-1","status":"CLOSED_STATIC_MOCK","basis":"initializer guard before object test; noInitializer/nonObject named cases pass"},
+    {"id":"R29-3","status":"CLOSED_STATIC_MOCK","basis":"fixed entry; explicit no-O_NOFOLLOW PLATFORM_UNSUPPORTED; opened/final regular/non-symlink and identity checks; MAX+1 bounded read; named IO cases pass"},
+    {"id":"R29-4","status":"CLOSED_STATIC_MOCK","basis":"close failure becomes CLOSE_FAILED/UNKNOWN/exit2, overrides prior error deterministically; close failure and growth-close cases pass"},
+    {"id":"R29-5","status":"CLOSED_STATIC_MOCK","basis":"fixed CONFIG_SOURCE output; SECRET_FILENAME not echoed; named case passes"}
+  ],
+  "integrity":{"manifestSha256":"98e306d7ac458650f2f0a900f0c07556a8f60d621321559b69fb1607e3dc00aa","manifestBytes":24821,"candidateEntries":50,"candidateMatches":50,"priorEntries":256,"priorMatches":256,"source50Matches":50,"failures":0},
+  "artifacts":{"scriptSha256":"3fd6e8ddd43f5ee10b6a92e97a2ec3915d08d338237465dbcbf0bfb4c86a7c07","scriptBytes":5076,"testSha256":"bf1eab0c5349c187493bb091111bc18a0b9c7a5ecb9e1467c49bb7550a3bb2ff","testBytes":5958,"reportSha256":"50b8f8be57f9f9eb434750f84145aa8e8a798d286b15cf3481afda276e3f5f00","reportBytes":5253},
+  "validation":{"node":"v26.13.1","namedCases":42,"testResult":"PASS","cliExit":2,"cliReason":"PLATFORM_UNSUPPORTED","cliPaths":0,"syntaxExit":0,"targetConfigExecuted":false,"realTargetIO":"NOT_RUN","runtime":"UNKNOWN"},
+  "scopeLimits":["Mock contract is not Linux filesystem/C runtime evidence","No capacity collector/active DB/backup validation","No C/env/DB/network/auth/dependency/git/model operations","Remote DB stopped-writing report not technically verified"],
+  "operations":{"candidateEdits":0,"priorEdits":0,"sourceEdits":0,"jobs":0,"transfers":0,"deployments":0},
+  "report":"REPORT.md",
+  "stopped":true
+}

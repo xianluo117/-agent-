@@ -1,0 +1,13 @@
+{
+    "readiness":  "real_single_product_delivered_verified",
+    "overall_complete":  true,
+    "result_id":  "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5",
+    "own_worker_operated_by_catalog":  false,
+    "paid_posts_started":  3,
+    "delivery_status":  "delivered",
+    "catalog_result_ack_http_status":  201,
+    "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\HANDOFF.json",
+    "task_id":  "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce",
+    "source_sha256":  "45064726d8d87a180e1853cf8a8278ff8c6a350ac099cfc1bbe6e70cb2031f23",
+    "observed_at_utc":  "2026-11-17T18:45:15.2519839Z"
+}

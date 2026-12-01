@@ -1,0 +1,62 @@
+﻿[
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\mirror-allowlist.json",
+        "sha256":  "87f7d57f6548a7f9cf26a36873175851b936a9c7e9e0e0042de5c76496a1e621",
+        "bytes":  3630
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\mirror-allowlist.seal.txt",
+        "sha256":  "bbcdfb45751000e0f825df5b735f7a3dff3157b19ed712307ad1f79f47e65528",
+        "bytes":  159
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\PLAN.md",
+        "sha256":  "677cb2a70e59ca003f8ba2ff69ba2cfbb6e0b1a6cc940fe0db55d64237c3cae0",
+        "bytes":  16394
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\evidence\\readonlyidentityevidence.json",
+        "sha256":  "8b46ca193cbe920f2f333be619564eb43efc9d1d54c88b7d9710b21cdef5b00b",
+        "bytes":  539
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\evidence\\revision2-preservation.json",
+        "sha256":  "2debe4392daa47a5424a37283c26cec5abb88b00db6d37956656ac992bb7e7e5",
+        "bytes":  3237
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\evidence\\status.json",
+        "sha256":  "de795b071d45485b7def685734daeeb53a09490792ba8c0e92542740f9772346",
+        "bytes":  1689
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\review\\findings.json",
+        "sha256":  "4314d75cac21db0859a429242e22b3884d75d860e8d023f42b8f3940bd93e1fd",
+        "bytes":  3450
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\review\\mirror-allowlist.json",
+        "sha256":  "982f59f658b1bcbc04199bd922be386705cc91d4a14fd64aa25906b97d377d32",
+        "bytes":  1097
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\review\\REPORT.md",
+        "sha256":  "ee5d7bcd3f0edd27ae42225a5c30958530fbb6512eb642fc1d45a4510e49b900",
+        "bytes":  7633
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\scripts\\generate-B-key.ps1",
+        "sha256":  "28011453f7adeaf8924305b4eb5cdd19cd21d04cd2d42b281cfe0b8e47da6c56",
+        "bytes":  6451
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\scripts\\provision.py",
+        "sha256":  "d317944fdb15377f942ebbed23fb88b360aa27fe4d3bba04227c294a6aa11aa1",
+        "bytes":  12183
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-revision3\\scripts\\restricted-wrapper.py",
+        "sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+        "bytes":  831
+    }
+]

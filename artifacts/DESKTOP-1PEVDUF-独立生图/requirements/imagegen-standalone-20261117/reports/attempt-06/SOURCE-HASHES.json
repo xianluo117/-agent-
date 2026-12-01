@@ -1,0 +1,23 @@
+{
+  "contracts/cancel.schema.json": "059ead3fbed76718be0c96cc950de41851269540a85039735e253f780308ce7f",
+  "contracts/input.schema.json": "41171d7c0979bb6b26ed1ac32cba89f39f52f09b03d6bf0a19a642e48a9431d1",
+  "contracts/result.schema.json": "62aa2acad76ec1702c58d59c36dccc7c426733bf97f8bd12af6e371c41cfab5c",
+  "examples/handoff/assets/spec-blue.png": "59bec2dfdb20c47f5240fcf16c2e50aae71859b7b19ea47c4e40e0d02f052bbb",
+  "examples/handoff/assets/spec-red.png": "1317a00746ee51b522203186d965d7c0e08d001ed57c405cefb009c25bd53367",
+  "examples/handoff/draft.json": "ef70f2e2da5de3eeb7c4dcb44239e74e4a7409ff33295989c279eaf30809f510",
+  "HANDOFF.md": "506bf50a4f08461207a7c9c4b411a937b6212d4c4eef9398282dacef24b8cc62",
+  "handoff_tool.py": "9790f2ceb4998fc2f7ec94e50a48eaf7bed345c6ba0efb5eded7f7e40aa5f36f",
+  "imagegen_service/__init__.py": "e68d5e4bcf924e68a6b194a4f1e9e897bcbadcdf2fba8982243ce8ba00b13c21",
+  "imagegen_service/__main__.py": "019029b80389710a2cfe20deae021f1eda8a78e0f4066fe20e02ea6a40b96613",
+  "imagegen_service/adapters.py": "e32b578fc15cdc5e5919ff598f62905244fd599dc57c7d0aea8ef7c843267658",
+  "imagegen_service/consumer.py": "15ca7f7b27e6f396e9f3a641b048fae5f507594e97e7f555391122a8ba1a852f",
+  "imagegen_service/contracts.py": "a3d59baf6fcffff884cca7cf6ed9d7abd2e2b12f5955ae7aeef5ddd90279c6bb",
+  "imagegen_service/service.py": "b2937c1a467020dbb5b77ae638f20fa3c4e724a6c27cc97ceba692832718a321",
+  "README.md": "01a56226633c8a1ced0512fe1543987b481038afdcc1910d6949030d59f26518",
+  "requirements.lock": "73dbed4aecfd3ed68ff374c4962c7f2fbca1afea4044e0c16da73a2723a7beb1",
+  "run_handoff06.py": "2afc3a9fc1049d298b3ac2adc005ce2ece27fa80ec51a3137ece8e79486bd44c",
+  "tests/test_contracts.py": "b867827d3063e4a09b94c6321db55c7aa78ff373ba7f45a77db1bd3a8c1b9944",
+  "tests/test_handoff.py": "ee413b67a5c43ea44ab95a6cfa6953635e9b36e7cf3339c898d99bcc430918a7",
+  "tests/test_review_regressions.py": "accb5d1e24945c34ea8cf1796e7b55ca0ae83dfe7a69ad73d9bee2111af3906a",
+  "tests/test_service.py": "b2ed27fe8f43f011354acb4fbba8682fd90a34998d57232a2445d0537617668c"
+}

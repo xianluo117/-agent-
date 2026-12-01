@@ -1,0 +1,21 @@
+{
+  "review":"attempt32-review01",
+  "decision":"STATIC_ACCEPT_SCOPED",
+  "sourceMachine":"B-PC / DESKTOP-1PEVDUF",
+  "sourceSession":"session-c41ae019-16fa-44f3-9d2b-4e7d3d301468",
+  "sourceTurn":16,
+  "processExitCode":0,
+  "transport":"native scp.exe BatchMode; exact public files only",
+  "verifiedFiles":4,
+  "files":[
+    {"name":"REPORT.md","bytes":6864,"sha256":"7bf7ebecf81a084f15b539c949abd2688deac1e1b6b891a22002ccba0e7dfee0"},
+    {"name":"findings.json","bytes":1998,"sha256":"8f89eb9dfa9f1d95ba0d52f78df06334b61191a9e502ad048a52d697b737ef8d"},
+    {"name":"command-results.json","bytes":732,"sha256":"7cc5a71e73835c510b005c90bc96193adc35fb440543102c097e392593e99d95"},
+    {"name":"mirror-allowlist.json","bytes":1667,"sha256":"16b9d3adca6b4e32b6619e0863b2a008b155212285f05373d0972b30b2309857"}
+  ],
+  "candidatePublicEntriesVerified":18,
+  "reportReadBack":"full 53 lines",
+  "feishu":{"revision":209,"range":"hMk8M3 G12:S12","writeOk":true,"readbackOk":true},
+  "limitations":"No Linux/C runtime, installation, business DB content, export, transfer of business data, backup, or auth retry. User-confirmed DB path and no-image-byte scope unchanged.",
+  "jobs":"all collected; no outstanding job"
+}

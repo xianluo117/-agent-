@@ -1,0 +1,158 @@
+{
+  "changes": [
+    {
+      "path": "migrations/README.md",
+      "status": "modified",
+      "before": {
+        "path": "migrations/README.md",
+        "size": 3308,
+        "sha256": "51200bd0c639bbbcf00b057e94ad70a5d7f55e2a829d3f3f4b0bb711ebd0b3b7"
+      },
+      "after": {
+        "path": "migrations/README.md",
+        "size": 3787,
+        "sha256": "000614e1130746cfef4713b05af4c9f729a7350257c0d3be607eaf3db7b5dcad"
+      }
+    },
+    {
+      "path": "plan/B-PC-选品程序-旧成果集成提交前验收.md",
+      "status": "modified",
+      "before": {
+        "path": "plan/B-PC-选品程序-旧成果集成提交前验收.md",
+        "size": 3662,
+        "sha256": "17bc96566bbc77828b2045502d8246a4a20247027aa4b8ba1e8eab48bb4cbe2a"
+      },
+      "after": {
+        "path": "plan/B-PC-选品程序-旧成果集成提交前验收.md",
+        "size": 3638,
+        "sha256": "4dc67e96c3e54e4e0203ffd9937ef4cb9f816b3279541c3c60486dc719752196"
+      }
+    },
+    {
+      "path": "reports/legacy-integration-20261116/capture_acceptance.py",
+      "status": "newly-fingerprinted-existing-input",
+      "before": null,
+      "after": {
+        "path": "reports/legacy-integration-20261116/capture_acceptance.py",
+        "size": 14767,
+        "sha256": "7e6ed41c85e4c9fa709d4b5a24192026a6e9908922378d7dc31b62dd6887a92f"
+      }
+    },
+    {
+      "path": "selection_pipeline/pg_product_number.py",
+      "status": "modified",
+      "before": {
+        "path": "selection_pipeline/pg_product_number.py",
+        "size": 9682,
+        "sha256": "160c2a16d42a8911565830c29f97b35cf9fab1e2c1cb305b4c558f3afe5450a5"
+      },
+      "after": {
+        "path": "selection_pipeline/pg_product_number.py",
+        "size": 9764,
+        "sha256": "06d4218d712d96ad6e5c85822aa2491ca25b3bac06175e449eba2efb691ec600"
+      }
+    },
+    {
+      "path": "selection_pipeline/pg_read.py",
+      "status": "modified",
+      "before": {
+        "path": "selection_pipeline/pg_read.py",
+        "size": 7309,
+        "sha256": "1f99cc9783d9c0e62ec8e329730406f501e61f139a7895c9c6d8177de709db15"
+      },
+      "after": {
+        "path": "selection_pipeline/pg_read.py",
+        "size": 7391,
+        "sha256": "8536f1b0512e4e38325de7ecffd1ce02438eaddbeeb03121f8b9fe07f59e1166"
+      }
+    },
+    {
+      "path": "temuautoimage-main.zip",
+      "status": "scope-excluded",
+      "before": {
+        "path": "temuautoimage-main.zip",
+        "size": 1425322,
+        "sha256": "26ad943441cd4c0cbbde01de0b19bdb3b6df5f59ba2014e7fa22e74c1c226fc7"
+      },
+      "after": null
+    },
+    {
+      "path": "test_password_file_preflight.py",
+      "status": "newly-fingerprinted-existing-input",
+      "before": null,
+      "after": {
+        "path": "test_password_file_preflight.py",
+        "size": 1894,
+        "sha256": "b187a11c2af5983cbf4fe54d83091a548de93a18819d42b903eee72f3bf8020c"
+      }
+    },
+    {
+      "path": "test_pg_product_number.py",
+      "status": "modified",
+      "before": {
+        "path": "test_pg_product_number.py",
+        "size": 11997,
+        "sha256": "f1729034b3ad05cb9b8f0e73a4a047ae4a5336968da12fe12db716b32325f11a"
+      },
+      "after": {
+        "path": "test_pg_product_number.py",
+        "size": 12936,
+        "sha256": "4d6b59d649fc15c14cf6fd6c45783cf765657180adf492fea255ba344ef6a6d9"
+      }
+    },
+    {
+      "path": "test_pg_read.py",
+      "status": "modified",
+      "before": {
+        "path": "test_pg_read.py",
+        "size": 8942,
+        "sha256": "2a361d513a20aa30f0560288eeb0f6499d2bffbe11bff3344b86a7d296f6d414"
+      },
+      "after": {
+        "path": "test_pg_read.py",
+        "size": 10442,
+        "sha256": "fab38ad22aedd6a46acee5d2da98721349e224860aee46cff2643a4431d44db9"
+      }
+    },
+    {
+      "path": "tools/harden_task_tmp.ps1",
+      "status": "newly-fingerprinted-existing-input",
+      "before": null,
+      "after": {
+        "path": "tools/harden_task_tmp.ps1",
+        "size": 2637,
+        "sha256": "d9edb0b93561c68d8375f75baa11a1499008f6412b6862ff81f058341495246b"
+      }
+    },
+    {
+      "path": "tools/password_file_preflight.py",
+      "status": "newly-fingerprinted-existing-input",
+      "before": null,
+      "after": {
+        "path": "tools/password_file_preflight.py",
+        "size": 2153,
+        "sha256": "fb8fad59eb8d5cdc8b38a20ede83c72f65ce125a14b86d7625e4f34b6c1fc861"
+      }
+    },
+    {
+      "path": "tools/run_task_pg_cluster.py",
+      "status": "newly-fingerprinted-existing-input",
+      "before": null,
+      "after": {
+        "path": "tools/run_task_pg_cluster.py",
+        "size": 1011,
+        "sha256": "3f6d69a7651749991919e64bc3ee249303f5a4413635b50e1df3f8b8ef524def"
+      }
+    },
+    {
+      "path": "tools/validate_pg_live.py",
+      "status": "newly-fingerprinted-existing-input",
+      "before": null,
+      "after": {
+        "path": "tools/validate_pg_live.py",
+        "size": 17982,
+        "sha256": "43cc376c22bc22fe6ea5f1710caf4afdd257d37e31899353f0b509b9d4039c0a"
+      }
+    }
+  ]
+}

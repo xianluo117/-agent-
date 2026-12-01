@@ -1,0 +1,10 @@
+﻿{
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "branch":  "req/pg-foundation-20261115",
+    "attempt30WasAbsent":  true,
+    "reviewManifestHash":  "e4bdd1268aec6cce9baf33ab9b68923b82ddaedfc6930ca6412c74e32234a61d",
+    "reviewManifestBytes":  5397,
+    "reviewReportHash":  "9fa5898ceea985d4bf9849e5fdae7cb37accef2296d0f647cc74e2e25d38007d",
+    "reviewReportBytes":  8260,
+    "modelRoute":  "No provider/model event exposed; no claim"
+}

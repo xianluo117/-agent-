@@ -1,0 +1,64 @@
+{
+  "task": "pgexec-20261116-q2",
+  "attempt": "attempt13-review01",
+  "requirement": "pg-foundation-20261115",
+  "session": "session-547f99ed-59d8-4763-bdc1-ba4feb847564",
+  "cwd": "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "branch": "req/pg-foundation-20261115",
+  "headBaselineOnly": "dd1ca17d55643718161143865fdda061a3645a30",
+  "staticVerdict": "REQUEST_CHANGES",
+  "overallRuntimeVerdict": "NOT_ACCEPTED",
+  "fullDiff": "c111bdf6a9ba28d0769a3468a8c41d3eb3a11bf1705926508e014217c72519ae",
+  "integrity": {
+    "manifestSha256": "fc6fbd54f6eb0115c511249da196727519faf33dae2c1afbcea091383e3f69af",
+    "implementationFiles": 49,
+    "deltaFiles": 10,
+    "inheritedUnchanged": 39,
+    "migrations0001Through0006Unchanged": true,
+    "supportFiles": 6,
+    "testLogs": 4,
+    "manifestSetsHashesBytesVerified": true,
+    "inheritedSnapshotHasBytes": false,
+    "independentDiffMethod": "raw tracked binary diff HEAD plus ordinal-sorted apps/packages untracked no-index binary diffs",
+    "beforeAfterSourceHashesEqual": true,
+    "historicalTestFingerprintsEqualAndCurrent": true,
+    "exceptions": []
+  },
+  "findings": [
+    {
+      "id": "Q2-R01",
+      "severity": "medium",
+      "file": "apps/web/src/pages/PgInventoryReviewPage.tsx",
+      "lines": "9-11,16-21",
+      "problem": "Concurrent batch and product refreshes share busy/error. The first completion clears busy while another request remains pending; product selection can erase an unrecovered batch-list error.",
+      "requiredFix": "Separate loading/error and request identity per resource; aggregate busy with OR; guard all result/error/finally updates and bind product results to org/batch/cursor.",
+      "acceptance": "Controlled delayed responses in both completion orders and failure orders preserve loading and independent errors; rapid selection/pagination and late responses cannot overwrite current results."
+    },
+    {
+      "id": "Q2-R02",
+      "severity": "medium",
+      "file": "apps/web/src/api/pg-inventory-review.ts",
+      "lines": "9",
+      "relatedLocations": ["apps/web/src/pages/PgInventoryReviewPage.tsx:9-11,15-16,31", "apps/server/src/pg-foundation/inventory-review-query.ts:62,69"],
+      "problem": "Product limit is fixed at 20 with no UI recovery when a combined page exceeds the budget but smaller complete product pages would succeed.",
+      "requiredFix": "Offer smaller page sizes or an explicit reduce-size/reset-to-first-page action; pass limit to API and clear cursor on limit changes. Never truncate subtrees.",
+      "acceptance": "A 20-product over-budget response recovers with limit 1 and complete pagination; old-limit cursors are discarded; an individually oversized product remains an explicit error."
+    }
+  ],
+  "staticAcceptable": [
+    "Real authentication and administrator guards precede config/pool on both GET endpoints",
+    "Dedicated configuration, disabled 503, lazy pool, sanitized errors and no automatic PG migration",
+    "Fixed parameterized SQL on one RR READ ONLY client with primary-error-preserving cleanup",
+    "SQL columns and JSON paths statically correspond to migrations and importer, not proven executable",
+    "Frozen opening quantities, text IDs, signed ordering, NULL/empty preservation and full relation parents",
+    "Keyset limit+1, signed scope-bound cursors and explicit subtree/response budgets",
+    "Independent admin read-only UI preserves Y2/SQLite and explicitly handles legacy/rejected batches"
+  ],
+  "historicalEvidenceOnly": {"directPassedGroups": 30, "typecheckExit": 0, "buildExit": 1, "buildFailure": "esbuild spawn EPERM", "sessionStorageInjected": true, "realHttpLoginValidated": false},
+  "notValidated": ["PG permissions and view owner semantics", "Real SQL execution", "PG concurrency, faults, network and timeouts", "Browser and real HTTP login integration", "Vite bundle and deployment"],
+  "reviewerExecutedTestsBuildServicesPG": false,
+  "subagentsCreated": 0,
+  "businessFilesModified": false,
+  "report": "reports/attempt13-q2-review01.md",
+  "mirrorPolicy": "Only this sanitized report and review JSON; no source, patch, raw, database, env or credentials; no transfer executed."
+}

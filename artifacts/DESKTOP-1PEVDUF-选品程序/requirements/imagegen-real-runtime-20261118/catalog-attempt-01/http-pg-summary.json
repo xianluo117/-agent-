@@ -1,0 +1,24 @@
+{
+  "source_put_status": {
+    "product_id": "803185127170",
+    "source_generation": 1,
+    "reused": true
+  },
+  "get_status": 200,
+  "product": {
+    "tenant_id": "one-product-20261118",
+    "product_id": "803185127170",
+    "source_generation": 1,
+    "normalized": {
+      "product_id": "803185127170",
+      "source_platform": "1688",
+      "product_url": "https://detail.1688.com/offer/803185127170.html",
+      "title": "2025秋季蓝色条纹棉麻长袖衬衫宽松薄款亚麻衬衣女休闲上衣",
+      "main_image": "https://cbu01.alicdn.com/img/ibank/O1CN01FRBkw928CQIY5R6Lv_!!2216345727896-0-cib.jpg"
+    },
+    "results": [],
+    "result_limit": 100
+  },
+  "batch_id": "e9e6c4dd58639ab32bc2b3b0d7b1cbd75e2dfb61521fe0be9f66bfa9dac4506b",
+  "accepted_count": 1
+}

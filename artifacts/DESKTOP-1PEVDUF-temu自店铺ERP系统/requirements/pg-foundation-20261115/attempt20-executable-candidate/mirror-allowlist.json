@@ -1,0 +1,76 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt20-executable-candidate",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "destinationRoot":  "UNASSIGNED_REQUIRES_ROOT_APPROVAL",
+    "transferred":  false,
+    "policy":  "Exact listed public-safe paths only; no source/db/env/private material; executable candidate pending independent review and C authorization",
+    "files":  [
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/REPORT.md",
+                      "sha256":  "5db14c44a834b4bdfa1f0113ac6df09d9549134fa174c054dc8a0d738a83fd87",
+                      "bytes":  8702
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/scripts/provision.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/scripts/provision.py",
+                      "sha256":  "99e2b14d1c5d06c9d8020c497c99edb44dfce094edec84e263b0824c0d765d93",
+                      "bytes":  17725
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/scripts/restricted-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/scripts/restricted-wrapper.py",
+                      "sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+                      "bytes":  831
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/scripts/PUBLICkey.pub",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/scripts/PUBLICkey.pub",
+                      "sha256":  "16f23a656e32365893acb9d97f2bd5fc955fadaa8981c15225a905f4297fc94b",
+                      "bytes":  102
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/tests/static_unit.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/tests/static_unit.py",
+                      "sha256":  "e037c4c835bb1f8174a58952a41c583999623ce6a503324e87b403646543b1e8",
+                      "bytes":  7469
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/tests/mail_unit.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/tests/mail_unit.py",
+                      "sha256":  "5dd9772bef6ef1e92b802de08ef18dcae669fb23a1c8425ff3c4c963679c5309",
+                      "bytes":  7641
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/preservation-before.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/preservation-before.json",
+                      "sha256":  "cb30832e1513bdc59e9aa34e2ce00176906fbdffcade90b98d9e0dee37c2bb5a",
+                      "bytes":  12835
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/status.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/status.json",
+                      "sha256":  "437ea131854fcecdb47a5f65c8fc6d2e0fd1a42563bd4ff8d28db170f7bc2d74",
+                      "bytes":  1478
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/syntax-final.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/syntax-final.txt",
+                      "sha256":  "8687511f9fc1d366a34a7eb26e5f3a6749f1c807e5f78c0fdd7f0e17864d106f",
+                      "bytes":  20
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/static_unit-final.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/static_unit-final.txt",
+                      "sha256":  "62417f8a82a101e3bec98cf641c83e5853320b70c27a461cafdca6d86f77b272",
+                      "bytes":  1291
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/mail_unit-final.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/evidence/mail_unit-final.txt",
+                      "sha256":  "ed21c04771c33be4c07a6a8dc1ed07ad39cc1b47e56d1865c5d94b25342cf3bc",
+                      "bytes":  1685
+                  }
+              ]
+}

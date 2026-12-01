@@ -1,0 +1,76 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt21-mail-parent-candidate",
+  "decision": "STATIC_ACCEPT",
+  "scope": "Exact approved mail-parent exception; static implementation and isolated mocks only",
+  "blockers": [],
+  "requiredFixes": [],
+  "branchObserved": "req/pg-foundation-20261115",
+  "writerCompletion": "Requester supplied turn11 completed normally; not process-verified",
+  "checks": {
+    "fullProvisionLinesRead": 408,
+    "exactException": "provision.py:92-118 root real /var/mail gid8 exact02775 plus getgrnam('mail').gr_gid==8",
+    "strictUnwritableAcceptanceRetained": true,
+    "exactAlias": "95-106 root /var/spool/mail symlink literal ../mail only",
+    "groupLookupErrorDrift": "111-116,152-157 fail closed; no mail-member access",
+    "parentIdentityAndLeaf": "119-160 stable parent snapshots and deduplicated leaf lstat only",
+    "onlyProductionASTNodeChanged": "mail_snapshot",
+    "otherTopLevelASTNodesIdentical": true,
+    "exactTextualDeltaRecomputedMatches": true,
+    "staticTestsBytesUnchanged": true,
+    "noMailTrustTransfer": true,
+    "approvalExactArgv49371SystemNoKNoFReceiptRollbackUnchanged": true
+  },
+  "integrity": {
+    "manifestSha256": "294bd6606e0693f77f4b78c59f7ed83e888738baf8ac6972eccd6684e09685b8",
+    "manifestBytes": 8438,
+    "provisionSha256": "dfc05faa23120ebecb44cec6be50619a66597b5f09bbae45143909a70bf964b1",
+    "provisionBytes": 18354,
+    "deltaSha256": "9967575ff04f44ecc44888f8017dcf13620654ddfbf5f300f6a72492da057398",
+    "deltaBytes": 9871,
+    "requesterSuppliedSealsMatch": true,
+    "candidateEntriesVerified": 17,
+    "priorFilesVerified": 81,
+    "source50Verified": 50,
+    "hashBytesFailures": 0,
+    "sourceManifestSha256": "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+    "sourceManifestBytes": 11487
+  },
+  "independentTests": {
+    "launcher": "C:\\Windows\\py.exe -3 -I -B",
+    "static": {"methods": 14, "result": "PASS", "exitCode": 0},
+    "mail": {"methods": 26, "result": "PASS", "exitCode": 0},
+    "integration": {"methods": 5, "result": "PASS", "exitCode": 0},
+    "totalCandidateMethods": 45,
+    "productionAST": "PASS",
+    "productionModuleImportedExecuted": false,
+    "realAccountOSOperations": 0,
+    "coverage": "Integration mocks mail_snapshot/OS/Popen; separate mail suite runs actual AST mail_snapshot on fake metadata. Not real end-to-end OS behavior.",
+    "writerOld32": "Preserved evidence, not independently rerun this turn"
+  },
+  "limitations": [
+    "Malicious mail-group members can create/remove same-name leaves between observations; continuous absence and attribution are not proven",
+    "Real channel trust remains independent root-owned /var/lib tree, never the writable mail tree",
+    "No new C/NSS/PAM/SSH/highUID/system-mail runtime verification; no C authorization",
+    "Receipt revision3 is a state receipt, not proof of attempt21 deployment",
+    "Root concurrency/crash/manual recovery and unbounded total tool-drain time limits remain",
+    "Existing dedicated-account supplementary-group audit remains unchanged; mail-specific code adds no member enumeration"
+  ],
+  "operations": {
+    "writesOnlyInReview": true,
+    "candidatePriorSourceEdits": 0,
+    "CConnections": 0,
+    "authAgentKeyPrivateACLAttempts": 0,
+    "research": 0,
+    "realAccountUtilitiesExecuted": 0,
+    "mirrorTransfers": 0,
+    "backgroundJobsStarted": 0
+  },
+  "states": {
+    "runtimeBusiness": "NOT_VALIDATED_NOT_ACCEPTED",
+    "C": "UNTOUCHED_BY_REVIEWER_NOT_AUTHORIZED",
+    "executionAuthorized": false
+  },
+  "report": "REPORT.md",
+  "stopped": true
+}

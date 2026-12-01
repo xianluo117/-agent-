@@ -1,0 +1,66 @@
+{
+  "task": "pg-channel-20261116",
+  "revision": 2,
+  "reviewType": "INDEPENDENT_STATIC_ONLY",
+  "decision": "REQUEST_CHANGES",
+  "writerStoppedExit0": "USER_SUPPLIED_NOT_PROCESS_VERIFIED",
+  "reviewedManifest": {
+    "path": "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/mirror-allowlist.json",
+    "sha256": "5c108c7756fe73ed79260234e1b5b1bcd55092046e019e5f672a68a48aab2929",
+    "bytes": 3171,
+    "suppliedHashMatches": true,
+    "verifiedEntries": 6,
+    "hashBytesFailures": 0
+  },
+  "preservation": {
+    "priorBundleVerified": 7,
+    "source50Verified": 50,
+    "hashBytesFailures": 0,
+    "sourceManifestSha256": "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+    "sourceManifestBytes": 11487,
+    "rawPatchRegenerated": false
+  },
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "HIGH",
+      "file": "scripts/generate-B-key.ps1",
+      "lines": "7-10,22,26,40-45",
+      "title": "Approved ED SID is not pinned",
+      "issue": "Name-component ED authorizes any same-named account; ACL generation and verification both trust that account's unchecked SID. USERPROFILE has no approved identity binding.",
+      "requiredFix": "Pin independently approved ED SID/profile binding and compare before mutation; fail closed without it. Preserve SYSTEM/Admin exact entries and no ancestor edits. Submit a new sealed revision."
+    },
+    {
+      "id": "R2",
+      "severity": "MEDIUM",
+      "file": "scripts/provision.py",
+      "lines": "35-38,44-47,118-125,134,165-178",
+      "title": "Required root group ownership not established before mutation",
+      "issue": "Root UID does not imply GID 0; nonzero effective GID or accepted setgid parent can create wrong-group state. No creation-time ownership assignment occurs; rejection follows account creation and prevents ordinary rollback inspection.",
+      "requiredFix": "Establish and verify UID/GID 0 on exclusively created channel inodes before account changes, or reject effective-GID/setgid-parent conditions before mutation and verify ownership before account creation. Never change ancestors/preexisting objects. Review nonzero-GID/setgid-parent static cases in a new sealed revision."
+    }
+  ],
+  "knownBInstallationMetadata": [
+    {"path": "C:\\Program Files\\OpenSSH\\ssh-keygen.exe", "exists": true, "bytes": 990000, "fileVersion": "10.4.0.0", "executed": false},
+    {"path": "C:\\Program Files\\OpenSSH\\ssh-add.exe", "exists": true, "bytes": 729392, "fileVersion": "10.4.0.0", "executed": false}
+  ],
+  "states": {
+    "staticAcceptance": "REQUEST_CHANGES",
+    "runtime": "NOT_TESTED_NOT_ACCEPTED",
+    "business": "NOT_VALIDATED_NOT_ACCEPTED",
+    "publicKeyAtRevision2Root": "ABSENT",
+    "C": "UNTOUCHED_BY_REVIEWER_STATE_UNVERIFIED",
+    "executionAuthorized": false
+  },
+  "reviewerOperations": {
+    "sourceEdits": 0,
+    "scriptExecutions": 0,
+    "aclOperations": 0,
+    "keyOperations": 0,
+    "CConnections": 0,
+    "mirrorTransfers": 0,
+    "writesRestrictedToReviewDirectory": true
+  },
+  "report": "REPORT.md",
+  "stopped": true
+}

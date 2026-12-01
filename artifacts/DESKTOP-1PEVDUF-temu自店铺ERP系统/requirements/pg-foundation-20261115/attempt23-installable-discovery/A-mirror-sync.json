@@ -1,0 +1,103 @@
+﻿{
+    "verified":  16,
+    "time":  "2026-11-16T15:03:15.8367974+08:00",
+    "source":  "B-PC sealed public allowlists",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/REPORT.md",
+                      "sha256":  "32ad49359ffe3e904c70352745ab6cba3f6743456e4a127a542529c0c557afbb",
+                      "bytes":  12805
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/upgrade.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/upgrade.py",
+                      "sha256":  "3bf09843034dc8a742538bb356b1d89b546b5b5635077b035abc07a9d5556572",
+                      "bytes":  24798
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/restricted-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/restricted-wrapper.py",
+                      "sha256":  "50a379a28ae82501e3d8890c44f57131ab0ce431b21d28edbb6ebbe633db12a4",
+                      "bytes":  7522
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/old-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/old-wrapper.py",
+                      "sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+                      "bytes":  831
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/old-receipt.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/old-receipt.json",
+                      "sha256":  "86268a26e89cff4354e4bad71df2e0f8b880b0fd50f7a8868953c36063bfec39",
+                      "bytes":  567
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/new-receipt.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/new-receipt.json",
+                      "sha256":  "894424a45d9e1736812017df1358c8ae31bc73311a46a575ed91e075717b7e5a",
+                      "bytes":  569
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/authorized_keys.expected",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/scripts/authorized_keys.expected",
+                      "sha256":  "714b1f186601250ea46e32b3623347320bf24ccb3412081de3e7d31c488e4730",
+                      "bytes":  266
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/tests/transaction_mock.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/tests/transaction_mock.py",
+                      "sha256":  "86f4ff2e2837f52ba079d5fc11a73735dc990e4eba79fcaa0e15256d11dda18b",
+                      "bytes":  6564
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/preservation-before.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/preservation-before.json",
+                      "sha256":  "907199c19217adb82d42bc34d43f3d6aee23a4c5b5c166fcaeeea7c549b37127",
+                      "bytes":  37603
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/status.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/status.json",
+                      "sha256":  "2802ad9ce429e4718d12bca646b469a36e7094a398a7d60be5123dd9a2c2f959",
+                      "bytes":  1231
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/package.diff",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/package.diff",
+                      "sha256":  "e5c795e172886968d07cb3a5200af7266620724d70c5a88d205dcede5ba41e1a",
+                      "bytes":  32661
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/inline-scope.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/inline-scope.json",
+                      "sha256":  "a3e6a8cdd74d3643461193c864afdce46e628d26b571238f2cad4e09c28507f8",
+                      "bytes":  140
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/syntax.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/syntax.txt",
+                      "sha256":  "290cf83f7554e4b46d1c066581ccb6578e547f4c2c08e62f0e9a5cf32c70c6a3",
+                      "bytes":  13
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/tests.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/evidence/tests.txt",
+                      "sha256":  "509ead95b3be6eadccf935b28cd52f5efbb903e137efeb7d71822af4ce3eb540",
+                      "bytes":  1479
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/review/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/review/REPORT.md",
+                      "sha256":  "39f4f6ef1501cf9ea7fac2ce49aa1d2233e1b388f744e1486d1ba091afdec41a",
+                      "bytes":  10752
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/review/findings.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt23-installable-discovery/review/findings.json",
+                      "sha256":  "ec080a63dc2e840aa1a302900c228df24a44ae09b39cecbd439230e4e887595d",
+                      "bytes":  4066
+                  }
+              ]
+}

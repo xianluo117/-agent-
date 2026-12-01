@@ -1,0 +1,68 @@
+[
+  {
+    "label": "unauthorized",
+    "status": 401,
+    "bytes": 36,
+    "sha256": "ab8fc6cf92b3c2ec0e49303b46c9c71d50f00f2139868b728f95363d1d5f054c"
+  },
+  {
+    "label": "homepage",
+    "status": 200,
+    "bytes": 16056,
+    "sha256": "172f098632a88c10d94c7b37fca1ccb3aba4535cfc4c08532facf48739c1fe1b"
+  },
+  {
+    "label": "list",
+    "status": 200,
+    "bytes": 16056,
+    "sha256": "44ae91f7d1826450c19fbb4d50e92de1ddeae6c82961ce6cd1e5b803a9cbce7c"
+  },
+  {
+    "label": "detail",
+    "status": 200,
+    "bytes": 2570,
+    "sha256": "3538ec584c8a62c829be1b71c7b02314b8a88a9f3922fd30b1acee1ed0e085f4"
+  },
+  {
+    "label": "api-list",
+    "status": 200,
+    "bytes": 3336,
+    "sha256": "d916225993b2ff23cc0d9601787bc226a671d52769a53556b6bb4597d7382f25"
+  },
+  {
+    "label": "csrf-denied",
+    "status": 403,
+    "bytes": 26,
+    "sha256": "0fa7b36f5e4ee5418174b77452498b539646497e1cd96f63a71eb91d007480dd"
+  },
+  {
+    "label": "csrf",
+    "status": 200,
+    "bytes": 88,
+    "sha256": "95a417d96acc2b465576f7142d8732ccbc5abf26dadc64306c88c3701b0ec44d"
+  },
+  {
+    "label": "export-create",
+    "status": 201,
+    "bytes": 146,
+    "sha256": "929a3474740b1456be2eb73361116f59543b9b94879898dc1c5e0367db8af6e3"
+  },
+  {
+    "label": "export-download",
+    "status": 200,
+    "bytes": 1888,
+    "sha256": "ae38b434f58964ba9b637827dd5f6f4cf56ed13636772ec25a11ff85d19bcf33"
+  },
+  {
+    "label": "export-viewer-denied",
+    "status": 403,
+    "bytes": 26,
+    "sha256": "9f3a010846bd8524e9fa12ef5a0f9bc6d20b965f0daf6aba9b11f30b2de8a89d"
+  },
+  {
+    "label": "outsider-detail-denied",
+    "status": 404,
+    "bytes": 22,
+    "sha256": "e18daaf1c86644fe28ed81295e1b85e1aceb7286141d29560ac866bad6670324"
+  }
+]

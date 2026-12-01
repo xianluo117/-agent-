@@ -1,0 +1,6 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B -X utf8 handoff_tool.py consume D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\exported-result D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\external-request D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\downstream-consumed.json
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T06:21:56.746723+00:00
+{"items": 6, "receipt": "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\downstream-consumed.json", "result_id": "42a824d47d28cd38f4697dc84662bd5089fd082327b0cdd4a2bc039ae3c59996", "reused": false}
+
+EXIT: 0

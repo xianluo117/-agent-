@@ -1,0 +1,31 @@
+{"candidate_batch": "long_pants", "written": 2}
+{"candidate_batch": "long_pants", "written": 2}
+{"candidate_batch": "long_pants", "written": 1}
+{"candidate_batch": "long_pants", "written": 1}
+{"candidate_batch": "shorts", "written": 1}
+{"candidate_batch": "long_pants", "written": 1}
+{"candidate_batch": "long_pants", "written": 1}
+{"candidate_batch": "long_pants", "written": 1}
+{
+  "products": 0
+}
+{"sync_batch": "products", "batch_count": 2, "total": 2, "outbox_confirmed": 2}
+{"sync_batch": "products", "batch_count": 2, "total": 4, "outbox_confirmed": 4}
+{"sync_batch": "products", "batch_count": 1, "total": 5, "outbox_confirmed": 5}
+{"sync_batch": "events", "batch_count": 2, "total": 2, "outbox_confirmed": 7}
+{"sync_batch": "events", "batch_count": 2, "total": 4, "outbox_confirmed": 9}
+{"sync_batch": "events", "batch_count": 1, "total": 5, "outbox_confirmed": 10}
+{"sync_batch": "products", "batch_count": 1, "total": 1, "outbox_confirmed": 1}
+{"sync_batch": "events", "batch_count": 1, "total": 1, "outbox_confirmed": 2}
+{"sync_batch": "products", "batch_count": 2, "total": 2, "outbox_confirmed": 2}
+{"sync_batch": "events", "batch_count": 2, "total": 2, "outbox_confirmed": 4}
+{"event": "sku_finished", "task_id": "one", "success": false, "consecutive_failures": 1, "guard_stopped": false}
+{"event": "sku_finished", "task_id": "one", "success": true, "consecutive_failures": 0, "guard_stopped": false}
+{"event": "sku_finished", "task_id": "one", "success": false, "consecutive_failures": 1, "guard_stopped": false}
+{"event": "sku_finished", "task_id": "one", "success": false, "consecutive_failures": 2, "guard_stopped": true}
+{"event": "deferred", "task_id": "local", "remote_id": null, "reason": "missing_remote_id_no_post"}
+{"event": "deferred", "task_id": "local", "remote_id": null, "reason": "missing_remote_id_no_post"}
+{"event": "deferred", "task_id": "local", "remote_id": "original", "reason": "sku:handler"}
+{"event": "reconciled", "task_id": "local", "remote_id": "original"}
+{"event": "deferred", "task_id": "first", "remote_id": "first", "reason": "sku:timeout"}
+{"event": "reconciled", "task_id": "second", "remote_id": "second"}

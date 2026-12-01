@@ -1,0 +1,32 @@
+﻿[
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/attempt12-q2-approved-plan.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\attempt12-q2-approved-plan.json",
+        "source_sha256":  "6492cd8d5051ffa73163d72065adae1a01f999532349bda458b1c2e42c56fccd",
+        "target_sha256":  "6492cd8d5051ffa73163d72065adae1a01f999532349bda458b1c2e42c56fccd",
+        "sync_time":  "2026-11-16T09:15:30.1301127+08:00",
+        "task_id":  "pgexec-20261116-q2",
+        "attempt_id":  "attempt12-plan",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30"
+    },
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/attempt12-q2-approved-plan-mirror-allowlist.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\attempt12-q2-approved-plan-mirror-allowlist.json",
+        "source_sha256":  "19bf83f0c21597a8ae5c0c4487eeae3c8c258b06286fc4d32f7c6e9d8a17fb6f",
+        "target_sha256":  "19bf83f0c21597a8ae5c0c4487eeae3c8c258b06286fc4d32f7c6e9d8a17fb6f",
+        "sync_time":  "2026-11-16T09:15:30.1341651+08:00",
+        "task_id":  "pgexec-20261116-q2",
+        "attempt_id":  "attempt12-plan",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30"
+    },
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/attempt12-q2-approved-plan.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\attempt12-q2-approved-plan.md",
+        "source_sha256":  "8ce4806015de2b49bfd425aaf08f9794d06133cfa36a0af23c874ecfd5cbb336",
+        "target_sha256":  "8ce4806015de2b49bfd425aaf08f9794d06133cfa36a0af23c874ecfd5cbb336",
+        "sync_time":  "2026-11-16T09:15:30.1351651+08:00",
+        "task_id":  "pgexec-20261116-q2",
+        "attempt_id":  "attempt12-plan",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30"
+    }
+]

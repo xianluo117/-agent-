@@ -1,0 +1,126 @@
+﻿{
+    "files":  [
+                  {
+                      "verified":  true,
+                      "sha256":  "3a77a9052bbfd818bdd837b6e449d4697d486a60f4b09ca58361e97e9c38cbc9",
+                      "file":  "REPORT.md",
+                      "bytes":  4911
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "a3a18b0c2ece6648a5b968f2cbc09c33750a4fb3da240093d4e7200667cac69b",
+                      "file":  "scripts/literal-observation.mjs",
+                      "bytes":  5090
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "92b03ad46ae8d9ef999df09de24739bd41293ee24564ce1300fe7bdeb9bfc3f3",
+                      "file":  "tests/literal-observation.test.mjs",
+                      "bytes":  4400
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "3ca8229cf1c6e8d47801114bd5ef3b1b549320893785416a80a72ee74854f791",
+                      "file":  "fixtures/adversarial.ts",
+                      "bytes":  1142
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "a1a2d30715b0560172a996b6f5ace99b2926d057c929b01a77eb2dc83d0e09f0",
+                      "file":  "evidence/preservation-before.json",
+                      "bytes":  66055
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "c0cb6b44a717b7c58acc1f2cabc10983def5df4b69003dd59eb8872f1b5ff9aa",
+                      "file":  "evidence/session.json",
+                      "bytes":  346
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "9e8209121bedcf6cd7f0583f533eb17051c8f427266966c317e17ad13f2b2304",
+                      "file":  "evidence/status.json",
+                      "bytes":  1109
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file":  "evidence/test-run01.stdout.txt",
+                      "bytes":  0
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "811dc4162861381a19f06389da033837747b4160679e63cc1f4b04aa450020ad",
+                      "file":  "evidence/test-run01.stderr.txt",
+                      "bytes":  2530
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file":  "evidence/test-run02.stdout.txt",
+                      "bytes":  0
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "34faf32674ab770080301f9ff53a42f54cb25dd2e05f76777e869f4955f89b16",
+                      "file":  "evidence/test-run02.stderr.txt",
+                      "bytes":  2740
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file":  "evidence/test-run03.stdout.txt",
+                      "bytes":  0
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "96ba2cc68eec340f9f20a7c5e3f4b6ae8fbad67631836ca2d924c75008edbd1d",
+                      "file":  "evidence/test-run03.stderr.txt",
+                      "bytes":  2686
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "f209b3abab0a02836fd3f3051b9f923d55b2622a83833a0fbee8185f7ae691ab",
+                      "file":  "evidence/test-run05.stdout.txt",
+                      "bytes":  156
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file":  "evidence/test-run05.stderr.txt",
+                      "bytes":  0
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "f35cdea0ca3ddd6fc981b4cfc284858d367de213c45bb68bc2c45387de5c8163",
+                      "file":  "evidence/cli-run05.json",
+                      "bytes":  1734
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file":  "evidence/cli-run05.stderr.txt",
+                      "bytes":  0
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file":  "evidence/node-syntax-run05.txt",
+                      "bytes":  0
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "file":  "evidence/node-syntax-run05.stderr.txt",
+                      "bytes":  0
+                  },
+                  {
+                      "verified":  true,
+                      "sha256":  "6c57b56b3c418f21b4f607e738a0a6b3909894b868e992bd7d1843fbf3a40798",
+                      "file":  "evidence/exits-run05.json",
+                      "bytes":  72
+                  }
+              ],
+    "verifiedCount":  20,
+    "manifestSha256":  "140821cfc6c8fbb2d581d73c1ecbb20559e6ea4a744ffae89af3d99850c79714"
+}

@@ -1,0 +1,8 @@
+{
+  "productionFunctionsChanged": [
+    "mail_snapshot"
+  ],
+  "otherProductionFunctions": "AST_IDENTICAL",
+  "diff": "delta.diff",
+  "integrationPath": "parents[1]/scripts/provision.py now resolves from attempt21/tests to attempt21/scripts; existing five cases retained; stdout runner only"
+}

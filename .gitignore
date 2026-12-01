@@ -1,0 +1,36 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+*.tmp
+
+# Runtime data
+*.sqlite
+*.db
+*.dump
+*-wal
+*-shm
+
+# Python / tooling caches
+.venv/
+.uv-cache/
+__pycache__/
+*.pyc
+node_modules/
+
+# Third-party binaries kept only locally
+artifacts/**/wheelhouse/
+
+# Contains a real local database connection string; kept locally only
+artifacts/DESKTOP-1PEVDUF-独立生图/requirements/deployer-docs-git-release-20261118/attempt-01/commands.log
+
+# Large local tools and third-party sources (not governance content)
+tools/
+external/
+.codebuddy/
+.ccg/

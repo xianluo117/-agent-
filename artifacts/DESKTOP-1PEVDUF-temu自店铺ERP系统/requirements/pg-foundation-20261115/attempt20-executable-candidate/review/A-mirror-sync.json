@@ -1,0 +1,32 @@
+﻿{
+    "C_execution":  0,
+    "time":  "2026-11-16T13:52:11.6580881+08:00",
+    "files":  [
+                  {
+                      "source_sha256":  "6407707d990da06a8ef7170e4e0143e9078a08236b189a1495e8992c0a54206d",
+                      "source_path":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/review/REPORT.md",
+                      "target_sha256":  "6407707d990da06a8ef7170e4e0143e9078a08236b189a1495e8992c0a54206d",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt20-executable-candidate\\review\\REPORT.md",
+                      "bytes":  7977
+                  },
+                  {
+                      "source_sha256":  "ff299c858161190ec79f808be00a06237356582afd35b1cbbb77490c3505734f",
+                      "source_path":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/review/findings.json",
+                      "target_sha256":  "ff299c858161190ec79f808be00a06237356582afd35b1cbbb77490c3505734f",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt20-executable-candidate\\review\\findings.json",
+                      "bytes":  3385
+                  },
+                  {
+                      "source_sha256":  "43f1a7773c0b44f591d64f4941689ac68426790121e2f9f2f03558d325e01f01",
+                      "source_path":  "artifacts/requirements/pg-foundation-20261115/attempt20-executable-candidate/review/main_integration_mock.py",
+                      "target_sha256":  "43f1a7773c0b44f591d64f4941689ac68426790121e2f9f2f03558d325e01f01",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt20-executable-candidate\\review\\main_integration_mock.py",
+                      "bytes":  4982
+                  }
+              ],
+    "runtime":  "NOT_VALIDATED",
+    "task_id":  "pg-channel-20261116",
+    "review":  "STATIC_ACCEPT",
+    "status":  "3_EXACT_HASH_BYTES_MATCH",
+    "attempt_id":  "attempt20-executable-candidate"
+}

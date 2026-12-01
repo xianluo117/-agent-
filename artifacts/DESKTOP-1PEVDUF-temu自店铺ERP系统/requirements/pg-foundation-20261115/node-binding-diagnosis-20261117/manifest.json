@@ -1,0 +1,11 @@
+{
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "scope":"read-only runtime/package inspection",
+  "runtimes":{"node":"v26.13.1","npm":"11.20.0","node22":false,"node24":false,"node26_named_executable":false,"nvm":false,"fnm":false,"volta":false},
+  "node_entrypoints":["C:\\Program Files\\nodejs\\node.exe","C:\\Program Files\\nodejs\\npm","C:\\Program Files\\nodejs\\npm.cmd"],
+  "better_sqlite3":{"version":"12.11.1","native_binding_files":[],"compatible_existing_binding":false},
+  "full_tests_run":false,
+  "blocker":"Only Node v26.13.1 is available and installed better-sqlite3 has no native .node binding; no Node 22/24 runtime exists",
+  "report_sha256":"42D7F898B566ECF1CC5EC44485738708C5ABB61B49F29D12AF37BC36B1C4A364",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

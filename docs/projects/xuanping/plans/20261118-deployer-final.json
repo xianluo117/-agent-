@@ -1,0 +1,6 @@
+[
+ {"sheet_id":"hMk8M3","range":"G69","cells":[[{"value":"已完成；限定离线验收通过；4/4报告哈希一致"}],[{"value":"已完成；限定离线验收通过；4/4报告哈希一致"}]]},
+ {"sheet_id":"hMk8M3","range":"K69","cells":[[{"value":"目标43/43通过；双解释器迁移前后逐例0差异；旧31/50错误保留；Web help缺Jinja2未通过；未真实联调"}],[{"value":"发现81前后不变；离线75运行=73通过+2旧skip；6个PG未运行；未真实联调"}]]},
+ {"sheet_id":"hMk8M3","range":"O69:R70","cells":[[{"value":3},{"value":"B档案newapi/gpt-6.1-sol收口；README部署七段无venv；41测试迁六组，根test0；无删除/新增skip"},{"value":"SSH/Harness已结束exit0；A报告回读与SHA256通过；无commit/push/部署"},{"value":"main；HEAD ab99a746082e8aecc49f37f3520c8d42ef85751e未变"}],[{"value":2},{"value":"C档案Claude完成部署README；开发说明分流；原根test0无需迁移"},{"value":"SSH/Harness已结束exit0；A报告回读与SHA256通过；未启动服务或迁移"},{"value":"main；HEAD d1bb65ea19f98e989b6ea630876cc6ce731bc40d未变"}]]},
+ {"sheet_id":"hMk8M3","range":"T69:U70","cells":[[{"value":"artifacts/DESKTOP-1PEVDUF-选品程序/requirements/deployer-readme-cleanup-20261117/attempt-01；4/4 SHA256一致；sync-record.json"},{"value":"本轮完成；新docs及7包标记尚未提交，未来发布须一并纳入；旧错误/依赖缺失保留；无自动Git部署"}],[{"value":"artifacts/DESKTOP-1PEVDUF-独立生图/requirements/deployer-readme-cleanup-20261117/attempt-01；4/4 SHA256一致；sync-record.json"},{"value":"本轮完成；docs/TESTING.md尚未提交，未来发布须一并纳入；真实模型图床/浏览器未验，不声明生产可用"}]]}
+]

@@ -1,0 +1,35 @@
+﻿{
+    "artifact_host":  "DESKTOP-1PEVDUF",
+    "artifact_project":  "temu自店铺ERP系统",
+    "requirement_id":  "pg-foundation-20261115",
+    "task_id":  "pgexec-20261115-next",
+    "attempt_id":  "attempt-plan-01",
+    "algorithm":  "SHA256",
+    "policy":  "Mirror exact listed files only; exclude SQLite fixture, source and old local-only patches",
+    "files":  [
+                  {
+                      "path":  "plans/next-slice-plan.md",
+                      "sha256":  "1ebd63284b6f62be0e03e80686db596c170a188fdc37cd5452bace2f3739ee13"
+                  },
+                  {
+                      "path":  "reports/next-slice-environment.md",
+                      "sha256":  "6438efd3f867679517e2ec1ece10d1b5e45d5ed1356f003d1afb51f031a9ea89"
+                  },
+                  {
+                      "path":  "status-next-slice.json",
+                      "sha256":  "7bc50ca5449e6b2022e952c01e35a8e3eb38780ff23733ed67007df2edb49a43"
+                  },
+                  {
+                      "path":  "probes/next-slice-freeze.mjs",
+                      "sha256":  "22e68f1863d877c35a3d1f446743acd49f060c1acf4d6061cb4da92d740500ca"
+                  },
+                  {
+                      "path":  "probes/next-slice-sqlite-ro.py",
+                      "sha256":  "c12ae2fc8c8f7c3c9df64523e4acd0435aba16eb7a026736575b66bdc85cf708"
+                  }
+              ],
+    "local_only_probe":  {
+                             "sha256":  "d5203c0b17c939afd5037673a372d5bb6d2f2ec94afb8ed5df3f5c5ec844d258",
+                             "path":  "probes/next-slice-uri-fixture.sqlite"
+                         }
+}

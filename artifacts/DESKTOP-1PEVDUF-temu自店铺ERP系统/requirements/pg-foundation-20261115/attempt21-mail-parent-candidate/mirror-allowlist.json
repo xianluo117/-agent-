@@ -1,0 +1,113 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt21-mail-parent-candidate",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "fileCount":  17,
+    "destinationRoot":  "UNASSIGNED_REQUIRES_ROOT_APPROVAL",
+    "transferred":  false,
+    "policy":  "Exact listed public-safe paths only; delta limited to channel scripts/tests; no business-source/db/env/private material",
+    "files":  [
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/REPORT.md",
+                      "sha256":  "6a317c6ad1bcd6d804f170ab2732565e1b5f22d1126823ca793b3f04edb04cf0",
+                      "bytes":  9709
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/scripts/provision.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/scripts/provision.py",
+                      "sha256":  "dfc05faa23120ebecb44cec6be50619a66597b5f09bbae45143909a70bf964b1",
+                      "bytes":  18354
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/scripts/restricted-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/scripts/restricted-wrapper.py",
+                      "sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+                      "bytes":  831
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/scripts/PUBLICkey.pub",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/scripts/PUBLICkey.pub",
+                      "sha256":  "16f23a656e32365893acb9d97f2bd5fc955fadaa8981c15225a905f4297fc94b",
+                      "bytes":  102
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/tests/static_unit.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/tests/static_unit.py",
+                      "sha256":  "e037c4c835bb1f8174a58952a41c583999623ce6a503324e87b403646543b1e8",
+                      "bytes":  7469
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/tests/mail_unit.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/tests/mail_unit.py",
+                      "sha256":  "8e0325d145d47c4882bc121043753dd6a297395e5ca07a5b58b0ff97388e0afe",
+                      "bytes":  11406
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/tests/main_integration_mock.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/tests/main_integration_mock.py",
+                      "sha256":  "9e3e62349c21602dff9b9c0f9392080e28207991be0a1571b80ee1ec3ed9676b",
+                      "bytes":  5052
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/preservation-before.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/preservation-before.json",
+                      "sha256":  "2bee5823b094cddce721e55e84551999f1b8b7b1188b9fa0d66b5535374a7339",
+                      "bytes":  24182
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/status.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/status.json",
+                      "sha256":  "b9628bd631dddbc5fff3503550695827812df3c900dd08f049b72d7ef9a6270a",
+                      "bytes":  1455
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/delta.diff",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/delta.diff",
+                      "sha256":  "9967575ff04f44ecc44888f8017dcf13620654ddfbf5f300f6a72492da057398",
+                      "bytes":  9871
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/delta-scope.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/delta-scope.json",
+                      "sha256":  "fb454a8d931d2229bd6aef0b74cbc55eea771ce888e8b47c4343f1637d1553e9",
+                      "bytes":  302
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/syntax.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/syntax.txt",
+                      "sha256":  "8687511f9fc1d366a34a7eb26e5f3a6749f1c807e5f78c0fdd7f0e17864d106f",
+                      "bytes":  20
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/old-static.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/old-static.txt",
+                      "sha256":  "ba09b1c84ab33446d9fe8f17c3062339419d365eb19146202a5b1080c9c6fd2f",
+                      "bytes":  1291
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/old-mail.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/old-mail.txt",
+                      "sha256":  "ed21c04771c33be4c07a6a8dc1ed07ad39cc1b47e56d1865c5d94b25342cf3bc",
+                      "bytes":  1685
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/static.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/static.txt",
+                      "sha256":  "ba09b1c84ab33446d9fe8f17c3062339419d365eb19146202a5b1080c9c6fd2f",
+                      "bytes":  1291
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/mail.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/mail.txt",
+                      "sha256":  "215524b62927c77ce82fe3ba454165dc2eb57d4254a52af92c7c522b2b369165",
+                      "bytes":  2483
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/integration.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/evidence/integration.txt",
+                      "sha256":  "562e4f1b460e9d6c7ceb4906762078344c3b28d257e77a56838e3da2abfe42c6",
+                      "bytes":  701
+                  }
+              ]
+}

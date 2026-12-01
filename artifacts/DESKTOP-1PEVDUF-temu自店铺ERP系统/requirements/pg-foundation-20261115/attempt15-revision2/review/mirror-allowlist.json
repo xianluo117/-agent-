@@ -1,0 +1,23 @@
+{
+  "task": "pg-channel-20261116",
+  "revision": 2,
+  "kind": "INDEPENDENT_STATIC_REVIEW",
+  "decision": "REQUEST_CHANGES",
+  "destinationRoot": "UNASSIGNED_REQUIRES_EXACT_LEAD_APPROVAL",
+  "transferred": false,
+  "policy": "Only these exact public-safe review artifacts; no recursive copy, source, credentials, private keys or runtime evidence claims. Manifest seal reported externally; no self-hash recursion.",
+  "files": [
+    {
+      "source": "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/review/REPORT.md",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/review/REPORT.md",
+      "sha256": "acdece6cd40ad3b5463b795e6e7dce6620951ae6dc29a25807a65da4a9ca214f",
+      "bytes": 9673
+    },
+    {
+      "source": "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/review/findings.json",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/review/findings.json",
+      "sha256": "a353b18738caa4f7fe8d09e53ee34342837c39cfcb1d05f2b645eec318e04784",
+      "bytes": 3070
+    }
+  ]
+}

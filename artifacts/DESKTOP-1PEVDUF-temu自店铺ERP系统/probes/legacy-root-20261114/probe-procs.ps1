@@ -1,0 +1,1 @@
+﻿Get-CimInstance Win32_Process | Where-Object { $_.Name -notmatch 'postgres|System|Idle|svchost|services|lsass|csrss|wininit|smss|dwm|conhost|ssh|powershell' } | Select-Object Name,ProcessId,CommandLine

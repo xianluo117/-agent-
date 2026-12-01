@@ -1,0 +1,23 @@
+{
+  "name": "staged-name-status",
+  "cwd": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+  "argv": [
+    "git",
+    "--no-optional-locks",
+    "-c",
+    "core.quotepath=false",
+    "diff",
+    "--cached",
+    "--name-status"
+  ],
+  "command": "git --no-optional-locks -c core.quotepath=false diff --cached --name-status",
+  "started_at": "2026-11-17T00:05:40.388685+08:00",
+  "ended_at": "2026-11-17T00:05:40.619195+08:00",
+  "seconds": 0.23399999999674037,
+  "exit_code": 0,
+  "expected_exit_codes": [
+    0
+  ],
+  "stdout": "staged-name-status.stdout.txt",
+  "stderr": "staged-name-status.stderr.txt"
+}

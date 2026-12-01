@@ -1,0 +1,25 @@
+﻿{
+    "verified":  true,
+    "files":  [
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\deployer-docs-git-release-20261118\\attempt-01\\REPORT.md",
+                      "target_sha256":  "99371b3a4d7bb9028c84eddc7323ee7434a08427673ccfab85301d43914cbf29",
+                      "sync_time":  "2026-11-18T00:59:03.7305273+08:00",
+                      "task_id":  "catalog-docs-push",
+                      "source_sha256":  "99371b3a4d7bb9028c84eddc7323ee7434a08427673ccfab85301d43914cbf29",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\deployer-docs-git-release-20261118\\attempt-01\\REPORT.md"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\deployer-docs-git-release-20261118\\attempt-01\\commands.log",
+                      "target_sha256":  "334b250d70e92b4fa4a6a17b37657549aedf9c761cbd008f3ed2ae108daaccc9",
+                      "sync_time":  "2026-11-18T00:59:03.7401215+08:00",
+                      "task_id":  "catalog-docs-push",
+                      "source_sha256":  "334b250d70e92b4fa4a6a17b37657549aedf9c761cbd008f3ed2ae108daaccc9",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\deployer-docs-git-release-20261118\\attempt-01\\commands.log"
+                  }
+              ]
+}

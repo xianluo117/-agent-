@@ -1,0 +1,14 @@
+{
+  "artifact_host": "DESKTOP-1PEVDUF",
+  "session_id": "session-aa6aeb38-4376-4996-9fc8-081e995137f1",
+  "project": "xuanping",
+  "cwd": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+  "python_executable": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115\\.venv\\Scripts\\python.exe",
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "requirement_id": "selection-refactor-20261115",
+  "task_id": "selection-legacy-integration-review-20261116",
+  "attempt_id": "attempt-02",
+  "branch": "refactor/selection-refactor-20261115",
+  "base_HEAD": "d1ba56de982677c89e6f663ddb73643f85cfa91b",
+  "note": "Branch/HEAD are validated by separate captured Git commands, not inferred from this constant."
+}

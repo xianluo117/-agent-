@@ -1,0 +1,6 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B -X utf8 -m imagegen_service --state D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\private-imagegen-state export 12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194 D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\exported-result
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T06:21:55.678658+00:00
+{"export": "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\exported-result", "jobs": 6, "result_sha256": "081eb9cbba0f0f27d8c72b0985829e6c426f717557e46febf68514886a3856c3"}
+
+EXIT: 0

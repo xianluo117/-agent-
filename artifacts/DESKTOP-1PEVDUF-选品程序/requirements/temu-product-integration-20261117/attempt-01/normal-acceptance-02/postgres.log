@@ -1,0 +1,13 @@
+2026-11-17 19:28:55.701 CST [5184] LOG:  starting PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-17 19:28:55.703 CST [5184] LOG:  listening on IPv4 address "127.0.0.1", port 64068
+2026-11-17 19:28:56.248 CST [20268] LOG:  database system was shut down at 2026-11-17 19:28:53 CST
+2026-11-17 19:28:56.271 CST [5184] LOG:  database system is ready to accept connections
+2026-11-17 19:29:01.906 CST [10900] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-17 19:29:02.558 CST [5184] LOG:  received fast shutdown request
+2026-11-17 19:29:02.562 CST [5184] LOG:  aborting any active transactions
+2026-11-17 19:29:02.569 CST [5184] LOG:  background worker "logical replication launcher" (PID 19776) exited with exit code 1
+2026-11-17 19:29:02.569 CST [18252] LOG:  shutting down
+2026-11-17 19:29:02.572 CST [18252] LOG:  checkpoint starting: shutdown immediate
+2026-11-17 19:29:03.286 CST [18252] LOG:  checkpoint complete: wrote 1080 buffers (6.6%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.057 s, sync=0.644 s, total=0.717 s; sync files=387, longest=0.003 s, average=0.002 s; distance=5317 kB, estimate=5317 kB; lsn=0/1D2C228, redo lsn=0/1D2C228
+2026-11-17 19:29:03.324 CST [5184] LOG:  database system is shut down

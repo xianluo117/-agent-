@@ -1,0 +1,22 @@
+﻿[
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-05\\INTEGRATION-READINESS.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-05\\INTEGRATION-READINESS.md",
+        "source_sha256":  "714d3ec0e458fb9ad1122a7372a1b24d641077cc824baa4c96f94fdb3dd2588f",
+        "target_sha256":  "714D3EC0E458FB9AD1122A7372A1B24D641077CC824BAA4C96F94FDB3DD2588F",
+        "synced_at":  "2026-11-17T13:03:57.1623168+08:00",
+        "task_id":  "imagegen-standalone-20261117",
+        "attempt_id":  "attempt-05",
+        "reviewed_commit":  null
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-05\\SHA256SUMS.txt",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-05\\SHA256SUMS.txt",
+        "source_sha256":  "7e1cd2e920fc6bc01e0c9ff94d36ac1ef6a522907c8a2b69dead73d1429a4c3b",
+        "target_sha256":  "7E1CD2E920FC6BC01E0C9FF94D36AC1EF6A522907C8A2B69DEAD73D1429A4C3B",
+        "synced_at":  "2026-11-17T13:03:57.1643166+08:00",
+        "task_id":  "imagegen-standalone-20261117",
+        "attempt_id":  "attempt-05",
+        "reviewed_commit":  null
+    }
+]

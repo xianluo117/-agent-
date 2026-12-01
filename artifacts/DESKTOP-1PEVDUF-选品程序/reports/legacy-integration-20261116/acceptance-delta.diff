@@ -1,0 +1,175 @@
+--- before/migrations/README.md
++++ after/migrations/README.md
+@@ -19,8 +19,15 @@
+ 
+ cfg = Config('alembic.ini')
+ cfg.attributes['url'] = 'postgresql+psycopg://offline.invalid/compile_only'
+-command.upgrade(cfg, 'head', sql=True)
++command.upgrade(cfg, '0001_read_projection', sql=True)
+ ```
++
++The pinned example reviews only the five-table projection revision. `head` now
++also includes `0002_product_numbers`, `0003_delivery_receipts`, and
++`0004_backup_receipts`: three separate business-write tables, eight application
++tables in total. Those adapters are not a completed 26-store migration, data
++import, writer cutover, or live PostgreSQL validation. To review the complete
++chain offline, explicitly use `command.upgrade(cfg, 'head', sql=True)` instead.
+ 
+ No URL is read from the environment or INI. Online execution additionally requires
+ `cfg.attributes['allow_online'] = True` and an explicitly injected URL from an
+--- before/plan/B-PC-选品程序-旧成果集成提交前验收.md
++++ after/plan/B-PC-选品程序-旧成果集成提交前验收.md
+@@ -26,12 +26,12 @@
+ 
+ ## 执行顺序
+ 
+-- [ ] 记录身份、HEAD、分支、Git 状态、解释器与依赖；保存初始清单。
+-- [ ] 在当前测试中证明超时参数 bool 校验缺陷；若证明则最小修复并补回归。明确 migrations README 的 0001/head 范围。
+-- [ ] 冻结白名单、逐文件大小/哈希、当前基线差异和新增文件 diff；不要 stage 或修改共享 Git 元数据。
+-- [ ] 新运行相关测试与完整隔离回归；原始 stdout/stderr、命令、退出码、摘要落盘；冻结后源码漂移则重新测试。
+-- [ ] 独立只读审查白名单、diff、hash、测试、秘密边界、依赖、base HEAD 与复现方式，收齐结果。
+-- [ ] 输出 legacy-integration-acceptance.md 和最终哈希清单。最终不提交，停在可审查产物。
++- 记录身份、HEAD、分支、Git 状态、解释器与依赖；保存初始清单。
++- 在当前测试中证明超时参数 bool 校验缺陷；若证明则最小修复并补回归。明确 migrations README 的 0001/head 范围。
++- 冻结白名单、逐文件大小/哈希、当前基线差异和新增文件 diff；不要 stage 或修改共享 Git 元数据。
++- 新运行相关测试与完整隔离回归；原始 stdout/stderr、命令、退出码、摘要落盘；冻结后源码漂移则重新测试。
++- 独立只读审查白名单、diff、hash、测试、秘密边界、依赖、base HEAD 与复现方式，收齐结果。
++- 输出 legacy-integration-acceptance.md 和最终哈希清单。最终不提交，停在可审查产物。
+ 
+ ## 验收口径
+ 
+Previously existing input newly fingerprinted: reports/legacy-integration-20261116/capture_acceptance.py (see delta manifest)
+--- before/selection_pipeline/pg_product_number.py
++++ after/selection_pipeline/pg_product_number.py
+@@ -45,7 +45,7 @@
+         raise ValueError('PostgreSQL psycopg3 URL required')
+     if not 1 <= pool_size <= 20 or not 0 < pool_timeout <= 30:
+         raise ValueError('invalid pool bounds')
+-    if not 1 <= statement_timeout_ms <= 30000:
++    if type(statement_timeout_ms) is not int or not 1 <= statement_timeout_ms <= 30000:
+         raise ValueError('invalid statement timeout')
+     return sa.create_engine(parsed, poolclass=QueuePool, pool_size=pool_size,
+         max_overflow=0, pool_timeout=pool_timeout, hide_parameters=True,
+@@ -72,7 +72,7 @@
+         if (not isinstance(engine.pool, QueuePool) or not 1 <= engine.pool.size() <= 20
+                 or engine.pool._max_overflow != 0 or not 0 < engine.pool.timeout() <= 30):
+             raise ValueError('bounded QueuePool required; use create_number_engine')
+-        if not 1 <= statement_timeout_ms <= 30000:
++        if type(statement_timeout_ms) is not int or not 1 <= statement_timeout_ms <= 30000:
+             raise ValueError('invalid statement timeout')
+         self.engine = engine
+         self.scope = scope
+--- before/selection_pipeline/pg_read.py
++++ after/selection_pipeline/pg_read.py
+@@ -22,7 +22,7 @@
+         raise ValueError('PostgreSQL psycopg3 URL required')
+     if not 1 <= pool_size <= 20 or not 0 < pool_timeout <= 30:
+         raise ValueError('invalid pool bounds')
+-    if not 1 <= statement_timeout_ms <= 30000:
++    if type(statement_timeout_ms) is not int or not 1 <= statement_timeout_ms <= 30000:
+         raise ValueError('invalid statement timeout')
+     return sa.create_engine(parsed, poolclass=QueuePool, pool_size=pool_size,
+         max_overflow=0, pool_timeout=pool_timeout, hide_parameters=True,
+@@ -82,7 +82,7 @@
+         # SQLAlchemy exposes overflow bounds only on QueuePool itself.
+         if engine.pool._max_overflow != 0 or not 0 < engine.pool.timeout() <= 30:
+             raise ValueError('bounded QueuePool required; use create_read_engine')
+-        if not 1 <= statement_timeout_ms <= 30000:
++        if type(statement_timeout_ms) is not int or not 1 <= statement_timeout_ms <= 30000:
+             raise ValueError('invalid statement timeout')
+         self.engine = engine
+         self.statement_timeout_ms = statement_timeout_ms
+Previously existing input newly fingerprinted: test_password_file_preflight.py (see delta manifest)
+--- before/test_pg_product_number.py
++++ after/test_pg_product_number.py
+@@ -73,6 +73,24 @@
+                 pg.create_number_engine('postgresql+psycopg://offline.invalid/db', **kwargs)
+         with self.assertRaises(ValueError):
+             pg.create_number_engine('sqlite://')
++
++    def test_timeout_rejects_non_integer_before_engine_creation(self):
++        for value in (True, False, 1.5, '5000', None):
++            with self.subTest(value=value):
++                with patch.object(pg.sa, 'create_engine') as create:
++                    with self.assertRaises(ValueError):
++                        pg.create_number_engine(
++                            'postgresql+psycopg://offline.invalid/compile_only',
++                            statement_timeout_ms=value)
++                    create.assert_not_called()
++
++    def test_store_timeout_rejects_non_integer_without_io(self):
++        for value in (True, False, 1.5, '5000', None):
++            with self.subTest(value=value):
++                with self.assertRaises(ValueError):
++                    pg.ProductNumberStore(self.engine, scope='instance-a',
++                                          statement_timeout_ms=value)
++        self.engine.connect.assert_not_called()
+ 
+     def test_scoped_text_schema(self):
+         ddl = self.sql(CreateTable(pg.product_numbers))
+--- before/test_pg_read.py
++++ after/test_pg_read.py
+@@ -71,6 +71,28 @@
+             pg_read.create_read_engine('sqlite://')
+         with self.assertRaises(ValueError):
+             pg_read.create_read_engine('postgresql+psycopg://localhost/test', pool_size=0)
++
++    def test_timeout_rejects_non_integer_before_engine_creation(self):
++        for value in (True, False, 1.5, '5000', None):
++            with self.subTest(value=value):
++                with patch.object(pg_read.sa, 'create_engine') as create:
++                    with self.assertRaises(ValueError):
++                        pg_read.create_read_engine(
++                            'postgresql+psycopg://offline.invalid/compile_only',
++                            statement_timeout_ms=value)
++                    create.assert_not_called()
++
++    def test_repository_timeout_rejects_non_integer_without_io(self):
++        from sqlalchemy.pool import QueuePool
++        engine = MagicMock()
++        engine.dialect.name = 'postgresql'
++        engine.dialect.driver = 'psycopg'
++        engine.pool = QueuePool(lambda: None, pool_size=2, max_overflow=0, timeout=5)
++        for value in (True, False, 1.5, '5000', None):
++            with self.subTest(value=value):
++                with self.assertRaises(ValueError):
++                    pg_read.PgReadRepository(engine, statement_timeout_ms=value)
++        engine.connect.assert_not_called()
+ 
+     def repository(self):
+         repo = object.__new__(pg_read.PgReadRepository)
+@@ -158,16 +180,20 @@
+     def test_offline_revision_emits_pg_sql_without_connection(self):
+         from alembic.config import Config
+         from alembic import command
+-        output = io.StringIO()
+-        cfg = Config(str(Path(__file__).parent / 'alembic.ini'), output_buffer=output)
+-        cfg.attributes['url'] = 'postgresql+psycopg://offline.invalid/compile_only'
+-        with patch('sqlalchemy.create_engine', side_effect=AssertionError('no engine offline')):
+-            command.upgrade(cfg, 'head', sql=True)
+-        sql = output.getvalue()
+-        self.assertIn('CREATE SCHEMA selection_read', sql)
+-        self.assertIn('0001_read_projection', sql)
+-        self.assertIn('TIMESTAMP WITH TIME ZONE', sql)
+-        self.assertNotIn('flow_products', sql)
++        for revision, tables in (('0001_read_projection', 5), ('head', 8)):
++            with self.subTest(revision=revision):
++                output = io.StringIO()
++                cfg = Config(str(Path(__file__).parent / 'alembic.ini'), output_buffer=output)
++                cfg.attributes['url'] = 'postgresql+psycopg://offline.invalid/compile_only'
++                with patch('sqlalchemy.create_engine', side_effect=AssertionError('no engine offline')):
++                    command.upgrade(cfg, revision, sql=True)
++                sql = output.getvalue()
++                self.assertIn('CREATE SCHEMA selection_read', sql)
++                self.assertIn('0001_read_projection', sql)
++                self.assertIn('TIMESTAMP WITH TIME ZONE', sql)
++                self.assertNotIn('flow_products', sql)
++                self.assertEqual(sql.count('CREATE TABLE selection_'), tables)
++                self.assertEqual('0004_backup_receipts' in sql, revision == 'head')
+ 
+     def test_missing_explicit_url_fails_closed(self):
+         from alembic.config import Config
+Previously existing input newly fingerprinted: tools/harden_task_tmp.ps1 (see delta manifest)
+Previously existing input newly fingerprinted: tools/password_file_preflight.py (see delta manifest)
+Previously existing input newly fingerprinted: tools/run_task_pg_cluster.py (see delta manifest)
+Previously existing input newly fingerprinted: tools/validate_pg_live.py (see delta manifest)

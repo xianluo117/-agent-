@@ -1,0 +1,58 @@
+﻿[
+    {
+        "range":  "G71",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "复测完成；系统环境两项通过；旧测试venv仍缺包"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "K71",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "系统py3 Jinja2 3.1.6；help exit0；模板1test OK exit0；旧venv失败单列；真实联调未执行"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "O71:R71",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  2
+                          },
+                          {
+                              "value":  "系统安装后help/真实离线模板通过；原独立测试环境失败不覆盖"
+                          },
+                          {
+                              "value":  "SSH与Harness两轮exit0；检查按环境区分；无安装改码部署"
+                          },
+                          {
+                              "value":  "main；reviewed_commit ab99a746082e8aecc49f37f3520c8d42ef85751e"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "T71:U71",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "artifacts/DESKTOP-1PEVDUF-选品程序/requirements/deployer-readme-cleanup-20261117/jinja-retest-20261118；原2/2+系统2/2哈希一致；已回读"
+                          },
+                          {
+                              "value":  "本次复测已结束；系统环境该两路径无Jinja2问题；不因旧测试venv要求重复安装；未验证真实服务/PG/供应商"
+                          }
+                      ]
+                  ]
+    }
+]

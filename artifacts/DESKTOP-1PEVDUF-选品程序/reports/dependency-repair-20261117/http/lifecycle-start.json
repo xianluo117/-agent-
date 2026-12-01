@@ -1,0 +1,11 @@
+{
+  "pid": 20956,
+  "address": [
+    "127.0.0.1",
+    57136
+  ],
+  "origin": "http://127.0.0.1:57136",
+  "fixture": "DemoRepository",
+  "guard": "tools/run_isolated_tests.py",
+  "postgresql": "denied by runner"
+}

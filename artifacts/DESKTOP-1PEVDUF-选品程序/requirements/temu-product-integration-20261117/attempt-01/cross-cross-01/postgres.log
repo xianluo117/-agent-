@@ -1,0 +1,15 @@
+2026-11-17 19:29:35.787 CST [20096] LOG:  starting PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-17 19:29:35.788 CST [20096] LOG:  listening on IPv4 address "127.0.0.1", port 64115
+2026-11-17 19:29:36.335 CST [3460] LOG:  database system was shut down at 2026-11-17 19:29:33 CST
+2026-11-17 19:29:36.357 CST [20096] LOG:  database system is ready to accept connections
+2026-11-17 19:34:36.172 CST [11904] LOG:  checkpoint starting: time
+2026-11-17 19:36:35.342 CST [11904] LOG:  checkpoint complete: wrote 1086 buffers (6.6%), wrote 3 SLRU buffers; 1 WAL file(s) added, 0 removed, 0 recycled; write=118.507 s, sync=0.593 s, total=119.170 s; sync files=396, longest=0.007 s, average=0.002 s; distance=5683 kB, estimate=5683 kB; lsn=0/1D8EFF8, redo lsn=0/1D87B58
+2026-11-17 19:45:46.267 CST [19948] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-17 19:45:46.913 CST [20096] LOG:  received fast shutdown request
+2026-11-17 19:45:46.918 CST [20096] LOG:  aborting any active transactions
+2026-11-17 19:45:46.925 CST [20096] LOG:  background worker "logical replication launcher" (PID 11144) exited with exit code 1
+2026-11-17 19:45:46.925 CST [11904] LOG:  shutting down
+2026-11-17 19:45:46.928 CST [11904] LOG:  checkpoint starting: shutdown immediate
+2026-11-17 19:45:46.976 CST [11904] LOG:  checkpoint complete: wrote 21 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.031 s, total=0.051 s; sync files=15, longest=0.003 s, average=0.003 s; distance=29 kB, estimate=5118 kB; lsn=0/1D8F0A8, redo lsn=0/1D8F0A8
+2026-11-17 19:45:47.005 CST [20096] LOG:  database system is shut down

@@ -1,0 +1,98 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt19-reviewed-candidate",
+  "decision": "STATIC_ACCEPT",
+  "scope": "Sealed creation-disabled static candidate only; no apply, rollback or C authorization",
+  "branchObserved": "req/pg-foundation-20261115",
+  "writerStop": "Requester supplied session5a6 turn7 exit0; not independently process-verified",
+  "blockers": [],
+  "requiredChanges": [],
+  "checks": {
+    "fullProvisionScriptRead": true,
+    "allKeyOverridesRemoved": true,
+    "noFOrAddSubidsForSystem": true,
+    "systemExplicitUID": 49371,
+    "fixedPrimaryGID": 49371,
+    "mainApplyDisabledLines": "230-234",
+    "runnerCreationDisabledLines": "53-59",
+    "diagnosticsLines": "37-83",
+    "diagnosticRetainedBytesMaximum": 4096,
+    "diagnosticReadChunkBytes": 256,
+    "diagnosticDrainTimeBounded": false,
+    "rollbackHardDisabled": false,
+    "receiptRevision": 3,
+    "receiptIsDeploymentAttestation": false
+  },
+  "integrity": {
+    "manifestSha256": "85a8e73fc62e4e33d59654de92fa593c70a67f92a4fc03d432dff37fde2a6e4f",
+    "manifestBytes": 5089,
+    "provisionSha256": "c6288dcfea31051f6620f5c8061595fdb77a90d83f8fe82b419557612dd3a2fc",
+    "provisionBytes": 14610,
+    "candidateEntriesVerified": 10,
+    "preservedFilesVerified": 28,
+    "revision3ManifestEntriesVerified": 7,
+    "attempt16ManifestEntriesVerified": 7,
+    "source50Verified": 50,
+    "hashBytesFailures": 0,
+    "sourceManifestSha256": "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+    "sourceManifestBytes": 11487,
+    "publicKeySha256": "16f23a656e32365893acb9d97f2bd5fc955fadaa8981c15225a905f4297fc94b",
+    "publicKeyBytes": 102,
+    "attempt18": "Preserved seven-file partial record; not retroactively sealed"
+  },
+  "independentTests": {
+    "launcher": "C:\\Windows\\py.exe",
+    "flags": "-3 -I -B",
+    "suite": "tests/static_unit.py",
+    "methodsRun": 14,
+    "result": "PASS",
+    "exitCode": 0,
+    "productionAST": "provision.py and restricted-wrapper.py PASS",
+    "productionImportedOrExecuted": false,
+    "realAccountUtilitySpawned": false,
+    "coverageLimit": "AST-extracted functions and fake Popen; fake main parser/root/import trap; no Linux account/mail/PAM behavior tested",
+    "writerTestEvidence": "Raw hash/bytes verified; read tool reported binary, so writer log contents not relied upon",
+    "initialPythonLookupFailure": "python absent from PATH; existing py.exe used successfully without installation"
+  },
+  "provenance": {
+    "installedA": "Sealed record attributes installed-C observations to approved A-root reads relayed in human handoff; not reviewer/B direct observation",
+    "independentAuthenticationOfOriginalRelay": false,
+    "historicalExit3StderrRecovered": false,
+    "historicalRollback": "A-root reported absent/stage retained; not newly verified",
+    "highUIDBinaryString": "Auxiliary warning evidence, not runtime proof"
+  },
+  "futureRequirements": [
+    "Actual installed Debian system-account behavior at UID/GID49371, especially mail-spool creation/absence, remains untested",
+    "Separately approve canonical mail directory/alias mapping and finite exact metadata-only monitor/rollback scope before enabled apply",
+    "No mailbox content read, recursive search or automatic spool deletion; unexpected/nonempty objects preserved",
+    "New reviewed sealed enablement artifact required; do not remove guards in place",
+    "Existing host trust, channel-only sshd/Match/PAM and locked-account gates remain"
+  ],
+  "limits": [
+    "Static acceptance is not runtime/business acceptance or authorization",
+    "Exact-state receipt can match equivalent revision3 retained state; not proof of attempt19 deployment",
+    "Rollback remains gated but callable; not authorized by this review",
+    "No guarantee against hostile concurrent root mutation, crash atomicity or unbounded child drain time"
+  ],
+  "operations": {
+    "candidateEdits": 0,
+    "priorBundleEdits": 0,
+    "sourceEdits": 0,
+    "CConnections": 0,
+    "webSearches": 0,
+    "accountUtilitiesExecuted": 0,
+    "keyAgentSSHOperations": 0,
+    "aclPresetGlobalMutations": 0,
+    "mirrorTransfers": 0,
+    "writesOnlyInReview": true
+  },
+  "states": {
+    "creation": "MAIN_AND_RUNNER_DISABLED_UNCHANGED",
+    "publicInput": "PRESENT_UNCHANGED_PUBLIC_ONLY",
+    "C": "NO_REVIEWER_ACCESS_CURRENT_STATE_UNVERIFIED",
+    "runtimeBusiness": "NOT_VALIDATED_NOT_ACCEPTED",
+    "executionAuthorized": false
+  },
+  "report": "REPORT.md",
+  "stopped": true
+}

@@ -1,0 +1,4 @@
+[
+ {"sheet_id":"hMk8M3","range":"G74:H75","cells":[[{"value":"执行中：normal真实单品接线；未验收"},{"value":"session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f"}],[{"value":"执行中：真实1688/LLM与独立PG；未验收"},{"value":"session-dfadcb4f-824a-45eb-bec4-634ca0de6efa"}]]},
+ {"sheet_id":"hMk8M3","range":"O74:Q75","cells":[[{"value":"turn4"},{"value":"attempt03适配器38项离线通过；attempt04真实worker/图床/Web实施"},{"value":"pwsh-284d278c65a74e81 running"}],[{"value":"turn1"},{"value":"catalog-attempt01：正式查询协议与专属PG运行入口定位"},{"value":"pwsh-462aa8bb355c4f4e running"}]]}
+]

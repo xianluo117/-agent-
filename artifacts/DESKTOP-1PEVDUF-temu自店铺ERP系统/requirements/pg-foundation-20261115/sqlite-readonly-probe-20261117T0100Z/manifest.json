@@ -1,0 +1,15 @@
+{
+  "attempt":"sqlite-readonly-probe-20261117T0100Z",
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "sqlite_access_attempted":false,
+  "runtimes":{"node":"v26.13.1","npm":"11.20.0","python_launcher":"3.12","node22":false,"node24":false},
+  "better_sqlite3":{"installed":true,"version":"12.11.1","native_node_files":[],"compatible_binding_available":false},
+  "commands":[
+    {"command":"where.exe node; where.exe npm; where.exe py; Get-Command ...; node --version; npm.cmd --version; py -0p","exit":0,"result":"only Node v26.13.1 and Python 3.12 launcher found"},
+    {"command":"where.exe node22/node24/node-v22/node-v24; Get-Command alternate runtimes/managers","exit":1,"result":"none found"},
+    {"command":"inspect node_modules\\better-sqlite3 directories and *.node files","exit":0,"result":"package 12.11.1 present; no native .node files"}
+  ],
+  "blocker":"No existing Node 22/24 runtime and no native better-sqlite3 binding for Node v26.13.1; installation/rebuild/download prohibited",
+  "report_sha256":"54C008243FC7A8E76FC8FCFD026C6E638E16063E7FE6186536B3E480209F3841",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

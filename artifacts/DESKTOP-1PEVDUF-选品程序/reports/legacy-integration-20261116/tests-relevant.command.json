@@ -1,0 +1,36 @@
+{
+  "name": "tests-relevant",
+  "cwd": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+  "argv": [
+    "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115\\.venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "tools/run_isolated_tests.py",
+    "test_pg_read",
+    "test_pg_product_number",
+    "test_pg_delivery_receipt",
+    "test_pg_backup_receipt",
+    "test_migration_audit",
+    "test_number_snapshot",
+    "test_web_read",
+    "test_read_form",
+    "test_read_http",
+    "test_read_bridge",
+    "test_frontend_redesign"
+  ],
+  "command": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115\\.venv\\Scripts\\python.exe -I -B tools/run_isolated_tests.py test_pg_read test_pg_product_number test_pg_delivery_receipt test_pg_backup_receipt test_migration_audit test_number_snapshot test_web_read test_read_form test_read_http test_read_bridge test_frontend_redesign",
+  "started_at": "2026-11-17T00:05:41.335419+08:00",
+  "ended_at": "2026-11-17T00:05:52.591409+08:00",
+  "seconds": 11.25,
+  "exit_code": 0,
+  "expected_exit_codes": [
+    0
+  ],
+  "stdout": "tests-relevant.stdout.txt",
+  "stderr": "tests-relevant.stderr.txt",
+  "unittest_summary": [
+    "Ran 96 tests in 7.954s",
+    "OK"
+  ],
+  "skip_lines": []
+}

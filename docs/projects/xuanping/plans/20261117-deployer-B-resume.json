@@ -1,0 +1,7 @@
+[
+ {"sheet_id":"hMk8M3","range":"E69","cells":[[{"value":"部署者README与测试整理；用户改用B档案GPT官方API继续"}]]},
+ {"sheet_id":"hMk8M3","range":"G69","cells":[[{"value":"执行中；B档案续接原会话turn3"}]]},
+ {"sheet_id":"hMk8M3","range":"O69:Q69","cells":[[{"value":"3"},{"value":"Claude429中断；逐例旧新0差异，B继续README收口"},{"value":"SSH连接成功；Harness turn3运行；未最终验收"}]]},
+ {"sheet_id":"hMk8M3","range":"G70","cells":[[{"value":"限定离线验收通过；报告4/4哈希一致"}]]},
+ {"sheet_id":"hMk8M3","range":"P70:Q70","cells":[[{"value":"README重写及文档检查通过；81发现/75运行含2旧skip"},{"value":"远程Harness exit0；未提交推送部署；PG及真实联调未执行"}]]}
+]

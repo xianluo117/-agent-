@@ -1,0 +1,38 @@
+﻿[
+    {
+        "sha256":  "7235313edc7e9f02553aabe37ab917341662222c0e749feed98151f15881e048",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_storage.py"
+    },
+    {
+        "sha256":  "9a022ba1ebd1dcb2a8be5c2d979069b0effafeaac6237db9426a515cb7c6e58b",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_storage_cli.py"
+    },
+    {
+        "sha256":  "b3b1ef1a70cf7b621cb13d99ef64d05865152672c4cad0058b1c956999f169c0",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_assets.py"
+    },
+    {
+        "sha256":  "2c31424670c69a2c95a70c1d8b506713f12c4e9bfbd9b1c5702b4c70379e032a",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_storage.py"
+    },
+    {
+        "sha256":  "34473d82ad9d5c055ebef3b83c2c291c5eb0278ee3e96a4ca7da1b6ee85f2ccc",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_storage_bridge.py"
+    },
+    {
+        "sha256":  "14c6ac06ee98a9ac6ecfabd3e90366191de9ad9da9721b2797e051818ba86c13",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_assets.py"
+    },
+    {
+        "sha256":  "55395d8822f7e5a154ba531377384e82f5de9b0460a69d288c92e751eb16d41f",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\requirements-catalog-storage.txt"
+    },
+    {
+        "sha256":  "e4a8b3fc0a03c99d009c5334c268dcd9fdd7b4fa2497717d35b7cfa4f0771053",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\catalog-storage.r2.example.json"
+    },
+    {
+        "sha256":  "7557411bb344cae57f434f727bc561d773aef742262b5e4b9cc562ada6a16373",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\catalog-storage.cos.example.json"
+    }
+]

@@ -1,0 +1,20 @@
+{
+  "attempt": "offline-code-review-20261117T0000Z",
+  "host": "DESKTOP-1PEVDUF",
+  "whoami": "desktop-1pevduf\\ed",
+  "worktree": "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "branch": "req/pg-foundation-20261115",
+  "reviewed_commit": "dd1ca17d55643718161143865fdda061a3645a30",
+  "source_changed_paths_during_review": [],
+  "report_sha256": "65DA5CB19FA25DF14998B679147E73E1CC017A496B292E57C6BC357327E97102",
+  "checks": [
+    {"command":"npm.cmd run typecheck","exit":0,"result":"shared/server/web typechecks passed"},
+    {"command":"git diff --check","exit":0,"result":"clean"},
+    {"command":"node --input-type=module -e <synthetic review contract/config assertions>","exit":0,"result":"cursor/query/config assertions passed; no DB connection"},
+    {"command":"npm.cmd exec vitest ... (prior evidence)","exit":1,"result":"host spawn EPERM; not repeated"},
+    {"command":"npm.cmd run build (prior evidence)","exit":1,"result":"Vite/esbuild host spawn EPERM after TypeScript phases"}
+  ],
+  "prohibited_access": {"temu_data":false,"production":false,"c_drive_data":false,"credentials":false,"external_services":false,"server_started":false},
+  "blockers": ["Node child-process spawn EPERM prevents Vitest/Vite runtime checks","No dedicated synthetic PostgreSQL service","Current server entrypoint binds 0.0.0.0 by default, loads .env, and starts background workers"],
+  "artifacts": {"report":"report.md","manifest":"manifest.json"}
+}

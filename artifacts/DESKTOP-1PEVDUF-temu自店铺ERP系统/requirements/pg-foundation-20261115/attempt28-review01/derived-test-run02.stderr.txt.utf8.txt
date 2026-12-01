@@ -1,0 +1,28 @@
+node : node:internal/modules/run_main:111
+所在位置 行:1 字符: 272
++ ... er-repair'; node "$r/tests/ts-parser.test.mjs" 1> "$r/evidence/test-r ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:111:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(['EXPORTED_CONFIG_OBJECT_UNPROVEN', 'NODE_PATH_IMPORT_UNPROVEN'].includes(rejected.reason))
+
+    at file:///D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt28-
+ts-parser-repair/tests/ts-parser.test.mjs:23:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.13.1

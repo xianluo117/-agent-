@@ -1,0 +1,25 @@
+{
+  "commands": 29,
+  "unexpected_exits": 0,
+  "tests_run": 43,
+  "tests_passed": 42,
+  "tests_skipped": 1,
+  "handoff_jobs": 6,
+  "phase_intents": {
+    "generation": 6,
+    "image_host": 6,
+    "storage": 6
+  },
+  "consumer_items": 6,
+  "task_id": "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194",
+  "duplicate_submit_reused": true,
+  "changed_request_conflict": true,
+  "invalid_versions_and_hash_rejected": true,
+  "unknown_recovered_without_duplicate": true,
+  "source_hashes_unchanged": true,
+  "previous_reviewed_source_entries_preserved": 20,
+  "previous_report_log_entries_preserved": 95,
+  "source_manifest_sha256": "56db9329c7def629e851f5d40872627a82fa7a0089e2fca6b0334c8201e3910d",
+  "acceptance": "offline tests passed; real integration not executed",
+  "completed_utc": "2026-11-17T06:22:06.222978+00:00"
+}

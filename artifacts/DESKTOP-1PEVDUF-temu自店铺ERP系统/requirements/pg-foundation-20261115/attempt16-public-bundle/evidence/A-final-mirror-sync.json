@@ -1,0 +1,63 @@
+﻿{
+    "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "agent":  "real session turn5 completed",
+    "manifestSha256":  "f2ed0a918961238eb25c4265b36e91cb9e111061f0f2b9c61ba7150b1f1657b4",
+    "ssh":  "A-B successful",
+    "syncUtc":  "2026-11-16T05:08:35.8498502Z",
+    "session_id":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "process":  "exit0 stopped",
+    "attempt_id":  "attempt16-public-bundle",
+    "files":  [
+                  {
+                      "source_sha256":  "adfb2c26b6fec15daefdb640667bee641f2d57d4e7886de27a12d0e3cc3b2040",
+                      "source_path":  "b-pc:D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/DELIVERY.md",
+                      "target_sha256":  "adfb2c26b6fec15daefdb640667bee641f2d57d4e7886de27a12d0e3cc3b2040",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt16-public-bundle\\DELIVERY.md",
+                      "bytes":  11148
+                  },
+                  {
+                      "source_sha256":  "d317944fdb15377f942ebbed23fb88b360aa27fe4d3bba04227c294a6aa11aa1",
+                      "source_path":  "b-pc:D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/scripts/provision.py",
+                      "target_sha256":  "d317944fdb15377f942ebbed23fb88b360aa27fe4d3bba04227c294a6aa11aa1",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt16-public-bundle\\scripts\\provision.py",
+                      "bytes":  12183
+                  },
+                  {
+                      "source_sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+                      "source_path":  "b-pc:D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/scripts/restricted-wrapper.py",
+                      "target_sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt16-public-bundle\\scripts\\restricted-wrapper.py",
+                      "bytes":  831
+                  },
+                  {
+                      "source_sha256":  "16f23a656e32365893acb9d97f2bd5fc955fadaa8981c15225a905f4297fc94b",
+                      "source_path":  "b-pc:D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/scripts/PUBLICkey.pub",
+                      "target_sha256":  "16f23a656e32365893acb9d97f2bd5fc955fadaa8981c15225a905f4297fc94b",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt16-public-bundle\\scripts\\PUBLICkey.pub",
+                      "bytes":  102
+                  },
+                  {
+                      "source_sha256":  "b3700368da0fcd4d3359f3d8d81d7744b16feeefddd40c6cf550c774d2624b91",
+                      "source_path":  "b-pc:D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/evidence/B-observations.json",
+                      "target_sha256":  "b3700368da0fcd4d3359f3d8d81d7744b16feeefddd40c6cf550c774d2624b91",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt16-public-bundle\\evidence\\B-observations.json",
+                      "bytes":  8300
+                  },
+                  {
+                      "source_sha256":  "19a9478dd9743cdae2619a2e617e9662d4e779434678c02cd0a0f0cf8f136995",
+                      "source_path":  "b-pc:D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/evidence/status.json",
+                      "target_sha256":  "19a9478dd9743cdae2619a2e617e9662d4e779434678c02cd0a0f0cf8f136995",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt16-public-bundle\\evidence\\status.json",
+                      "bytes":  1590
+                  },
+                  {
+                      "source_sha256":  "ce7ed70a11b92ba9dc8274c756533266d5b8141fc7382388f65e6af6f0f5abea",
+                      "source_path":  "b-pc:D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt16-public-bundle/evidence/revision3-preservation.json",
+                      "target_sha256":  "ce7ed70a11b92ba9dc8274c756533266d5b8141fc7382388f65e6af6f0f5abea",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\attempt16-public-bundle\\evidence\\revision3-preservation.json",
+                      "bytes":  3542
+                  }
+              ],
+    "task_id":  "pg-channel-20261116",
+    "business":  "C unconfigured; Harness agent query denied; no runtime acceptance"
+}

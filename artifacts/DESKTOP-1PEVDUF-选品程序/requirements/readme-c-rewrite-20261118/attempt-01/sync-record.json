@@ -1,0 +1,45 @@
+﻿{
+    "acceptance":  "Evidence preserved; stale draft NOT accepted or integrated",
+    "files":  [
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-c-rewrite-20261118\\attempt-01\\PLAN.md",
+                      "target_sha256":  "de67a6e74c2bb0aaf864d9ebb8f06581ddb36e08e7ea58de26e275224ff64433",
+                      "task_id":  "catalog-readme-c",
+                      "source_sha256":  "de67a6e74c2bb0aaf864d9ebb8f06581ddb36e08e7ea58de26e275224ff64433",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:/Code/xuanping-readme-worktrees/c-readme-20261118/artifacts/readme-c-rewrite-20261118/attempt-01/PLAN.md",
+                      "synced_at":  "2026-11-18T10:48:36.1485684+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-c-rewrite-20261118\\attempt-01\\REPORT.md",
+                      "target_sha256":  "513434a4ba5ee639e97790c4b0db510c493db01cb7ffd70992e018d417601f1b",
+                      "task_id":  "catalog-readme-c",
+                      "source_sha256":  "513434a4ba5ee639e97790c4b0db510c493db01cb7ffd70992e018d417601f1b",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:/Code/xuanping-readme-worktrees/c-readme-20261118/artifacts/readme-c-rewrite-20261118/attempt-01/REPORT.md",
+                      "synced_at":  "2026-11-18T10:48:36.6745140+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-c-rewrite-20261118\\attempt-01\\CHECKS.md",
+                      "target_sha256":  "061ff51a01579c4bd99e348c67ecd3bf548fefb57a087f16f661318008007f3f",
+                      "task_id":  "catalog-readme-c",
+                      "source_sha256":  "061ff51a01579c4bd99e348c67ecd3bf548fefb57a087f16f661318008007f3f",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:/Code/xuanping-readme-worktrees/c-readme-20261118/artifacts/readme-c-rewrite-20261118/attempt-01/CHECKS.md",
+                      "synced_at":  "2026-11-18T10:48:37.1848769+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-c-rewrite-20261118\\attempt-01\\commands.log",
+                      "target_sha256":  "b6f8ddd223916f2de65879da10ec008c6a98a80d493538cf4648ad3a6a8c4701",
+                      "task_id":  "catalog-readme-c",
+                      "source_sha256":  "b6f8ddd223916f2de65879da10ec008c6a98a80d493538cf4648ad3a6a8c4701",
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:/Code/xuanping-readme-worktrees/c-readme-20261118/artifacts/readme-c-rewrite-20261118/attempt-01/commands.log",
+                      "synced_at":  "2026-11-18T10:48:37.7423067+08:00"
+                  }
+              ]
+}

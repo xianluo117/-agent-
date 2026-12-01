@@ -1,0 +1,17 @@
+# C-linux SSH 连接模板（不保存密码）
+# 将 REPLACE_WITH_SERVER_HOST 和 REPLACE_WITH_SSH_USER 替换为实际值。
+# 按实际情况修改端口。不要删除或覆盖已有 SSH config。
+# 可将下面 Host 段追加到发起连接机器的 %USERPROFILE%\.ssh\config。
+# SSH 密码由连接时的交互提示输入，不写入本文件或项目。
+
+Host c-linux
+    HostName REPLACE_WITH_SERVER_HOST
+    Port 22
+    User REPLACE_WITH_SSH_USER
+    PreferredAuthentications keyboard-interactive,password
+    PasswordAuthentication yes
+    PubkeyAuthentication no
+    StrictHostKeyChecking ask
+    ConnectTimeout 15
+    ServerAliveInterval 30
+    ServerAliveCountMax 3

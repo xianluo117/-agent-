@@ -1,0 +1,203 @@
+﻿[
+    {
+        "range":  "A82:U84",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "2026-11-18 11:13"
+                          },
+                          {
+                              "value":  "B-PC"
+                          },
+                          {
+                              "value":  "选品程序"
+                          },
+                          {
+                              "value":  "D:\\Code\\xuanping"
+                          },
+                          {
+                              "value":  "README与关联已验收实现提交推送"
+                          },
+                          {
+                              "value":  "新建"
+                          },
+                          {
+                              "value":  "待启动B档案"
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  "用户明确立即提交普通push；无部署/付费/生产迁移"
+                          },
+                          {
+                              "value":  "catalog-publish"
+                          },
+                          {
+                              "value":  "attempt-01"
+                          },
+                          {
+                              "value":  "new：发布目标变化独立session"
+                          },
+                          {
+                              "value":  "turn1待启动"
+                          },
+                          {
+                              "value":  "逐路径核验/离线测试/远端OID回读"
+                          },
+                          {
+                              "value":  "未启动Harness"
+                          },
+                          {
+                              "value":  "main待B现场核实"
+                          },
+                          {
+                              "value":  "B-PC|DESKTOP-1PEVDUF|选品程序|D:\\Code\\xuanping|readme-runtime-publish-20261118|main"
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  ""
+                          }
+                      ],
+                      [
+                          {
+                              "value":  "2026-11-18 11:13"
+                          },
+                          {
+                              "value":  "B-PC"
+                          },
+                          {
+                              "value":  "独立生图"
+                          },
+                          {
+                              "value":  "D:\\Code\\imagegen-standalone"
+                          },
+                          {
+                              "value":  "README与关联已验收实现提交推送"
+                          },
+                          {
+                              "value":  "新建"
+                          },
+                          {
+                              "value":  "待启动B档案"
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  "用户明确立即提交普通push；无部署/付费/生产迁移"
+                          },
+                          {
+                              "value":  "imagegen-publish"
+                          },
+                          {
+                              "value":  "attempt-01"
+                          },
+                          {
+                              "value":  "new：发布目标变化独立session"
+                          },
+                          {
+                              "value":  "turn1待启动"
+                          },
+                          {
+                              "value":  "逐路径核验/离线测试/远端OID回读"
+                          },
+                          {
+                              "value":  "未启动Harness"
+                          },
+                          {
+                              "value":  "main待B现场核实"
+                          },
+                          {
+                              "value":  "B-PC|DESKTOP-1PEVDUF|独立生图|D:\\Code\\imagegen-standalone|readme-runtime-publish-20261118|main"
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  ""
+                          }
+                      ],
+                      [
+                          {
+                              "value":  "2026-11-18 11:13"
+                          },
+                          {
+                              "value":  "B-PC"
+                          },
+                          {
+                              "value":  "Temu模板分析和产品表格生成程序（Productxlex）"
+                          },
+                          {
+                              "value":  "D:\\Code\\temuproductexcel"
+                          },
+                          {
+                              "value":  "README与关联已验收实现提交推送"
+                          },
+                          {
+                              "value":  "新建"
+                          },
+                          {
+                              "value":  "待启动B档案"
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  "用户明确立即提交普通push；无部署/付费/生产迁移"
+                          },
+                          {
+                              "value":  "autoexcel-publish"
+                          },
+                          {
+                              "value":  "attempt-01"
+                          },
+                          {
+                              "value":  "new：发布目标变化独立session"
+                          },
+                          {
+                              "value":  "turn1待启动"
+                          },
+                          {
+                              "value":  "逐路径核验/离线测试/远端OID回读"
+                          },
+                          {
+                              "value":  "未启动Harness"
+                          },
+                          {
+                              "value":  "main待B现场核实"
+                          },
+                          {
+                              "value":  "B-PC|DESKTOP-1PEVDUF|Temu模板分析和产品表格生成程序（Productxlex）|D:\\Code\\temuproductexcel|readme-runtime-publish-20261118|main"
+                          },
+                          {
+                              "value":  ""
+                          },
+                          {
+                              "value":  ""
+                          }
+                      ]
+                  ]
+    }
+]

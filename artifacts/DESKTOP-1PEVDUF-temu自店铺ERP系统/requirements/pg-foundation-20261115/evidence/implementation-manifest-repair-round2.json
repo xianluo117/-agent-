@@ -1,0 +1,73 @@
+{
+  "artifact_host": "DESKTOP-1PEVDUF",
+  "artifact_project": "temu自店铺ERP系统",
+  "requirement_id": "pg-foundation-20261115",
+  "task_id": "pgexec-20261115",
+  "attempt_id": "attempt-04",
+  "round": "repair-round2",
+  "algorithm": "SHA256",
+  "diffAlgorithm": "raw git diff --binary HEAD stdout + sorted untracked source git diff --no-index --binary /dev/null stdout, Buffer.concat, no normalization; excludes artifacts",
+  "reviewed_commit": "dd1ca17d55643718161143865fdda061a3645a30",
+  "head": "dd1ca17d55643718161143865fdda061a3645a30",
+  "implementation_commit": null,
+  "previous_diff_sha256": "873c7e7511f14bc0d4567450666cc4a5aa35449489a97779aacbd9c3961dc81b",
+  "diffSha256": "b1faf3f0b4c58aa5a49d1dd22baa95e9f9778a9986f3accc2643ca2e552282c7",
+  "files": [
+    {
+      "path": "apps/server/package.json",
+      "sha256": "0cbb815ea7dc594578556dafc390b56190dfd1bef12d57e734e6472d84457966"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/boundary.test.ts",
+      "sha256": "25e52c2394f09f4deca8ebdd166400a4e87a775b8e4920542817cec0220ecc2f"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/client-lifecycle.ts",
+      "sha256": "80550cc016c14f099b2aefabdbf11e461f97df31b90a947779d71b5750b259c0"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/foundation.test.ts",
+      "sha256": "8d3304669f1ff7e6b2bf8a63c812d20d7f3edcfc5c4e61d354e2247f0c9afade"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/import.ts",
+      "sha256": "e37c616018e42188b9a45d44247ceac6ce878e4561ffd3998037c05089901b9c"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrate.ts",
+      "sha256": "b1f1e38ecb856b185c247b5aa5c0712d37f7d0517e8f68ba1826f01a08108ef6"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrations/0001_foundation.sql",
+      "sha256": "043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/migrations/0002_review_repair.sql",
+      "sha256": "3fc662a9da16137da6022aaa81d5308966d89e0225a3a8b72ad981b6b4514092"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/repair.test.ts",
+      "sha256": "e2e886628ab0ad136cccc58ae96785b84dd5f93e8bc2499943a22d440c1f0880"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/repository.ts",
+      "sha256": "df4cb448627069525cf3e799c8ea7d3178f21c2d4cf8159131a5a5972c04580a"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/schema.ts",
+      "sha256": "c3013e281b8108bcf19bbcd737e1f68c0c3e56a171a7558a59982b97d7afc7cb"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/upgrade.test.ts",
+      "sha256": "94e5bbcfe943ea1b6e4e8184089c3d318ee173d4a751015e035cd786680b0c37"
+    },
+    {
+      "path": "apps/server/src/pg-foundation/validation.ts",
+      "sha256": "b3f7cecae6b23f42c037615fc2fbfb26dbde23c2af6ab57074bcac05586f6227"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "333d9cc15728bd04ce710cf166f7764d5c0199033761415843803bc3f02706e3"
+    }
+  ]
+}

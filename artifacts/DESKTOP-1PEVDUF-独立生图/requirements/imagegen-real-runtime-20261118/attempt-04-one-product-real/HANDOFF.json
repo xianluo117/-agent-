@@ -1,0 +1,441 @@
+{
+  "requirement_id": "imagegen-real-runtime-20261118",
+  "attempt": "attempt-04-one-product-real",
+  "session_id": "session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f",
+  "readiness": "real_single_product_delivered_verified",
+  "overall_complete": true,
+  "baseline_commit": "503c8a83291e17f969bbea8b83df89f5440cbf23",
+  "catalog_handoff_observed": "same_catalog_pg_and_port_restored_result_ack201_get200",
+  "catalog_contract_proposal": {
+    "http_max_bytes": 100663296,
+    "decoded_max_bytes": 67108864,
+    "asset_png_max_bytes": 16777216,
+    "asset_max_pixels": 4000000
+  },
+  "model": {
+    "origin": "https://rolldek.com",
+    "model": "gpt-image-2.6",
+    "paid_posts_started": 3
+  },
+  "image_host": {
+    "origin": "https://qiyeimage.xiaoc-ai.com",
+    "openapi_http_status": 200,
+    "login_http_status": 200,
+    "identity_http_status": 200,
+    "employee_id": "excel",
+    "token_persistence": "same_private_directory_DPAPI_only",
+    "original_url_verified": true
+  },
+  "imagegen_api_base_url": "http://127.0.0.1:18787",
+  "product_id": "803185127170",
+  "task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce",
+  "result_id": "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5",
+  "status": "COMPLETE for authorized one-product technical flow: real3slots/6URLs/HTTP201push/delivered/GET200/ownPG and public catalogPG 1task1result verified. Selection remains exclude, no quality/production claim.",
+  "host_protocol_probe": {
+    "remote_id": "37338",
+    "revision": "abcd",
+    "calls": [
+      {
+        "method": "POST",
+        "http_status": 200
+      },
+      {
+        "method": "GET",
+        "http_status": 200
+      },
+      {
+        "method": "GET",
+        "http_status": 200
+      },
+      {
+        "method": "GET",
+        "http_status": 200
+      }
+    ],
+    "assets": {
+      "original": {
+        "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/one-product-20261118-protocol/2ca8b64ad3e28d270b7c4429a86f3ca88dbfa5c20d9d6f871e19320aa53bb3f9/original",
+        "http_status": 200,
+        "mime": "image/png",
+        "bytes": 229,
+        "sha256": "2d2fd0eeb8cbb777337e73c582668bc1bc7eaaee0d94850b99c6e8456e5443ce",
+        "width": 64,
+        "height": 96
+      },
+      "processed": {
+        "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/one-product-20261118-protocol/2ca8b64ad3e28d270b7c4429a86f3ca88dbfa5c20d9d6f871e19320aa53bb3f9/processed?rev=abcd",
+        "http_status": 200,
+        "mime": "image/jpeg",
+        "bytes": 360,
+        "sha256": "b9c838b7b967cfd94d4177b9719f63e9cb0af8fdc701fd1d2133fb038e5eb695",
+        "width": 64,
+        "height": 96
+      }
+    },
+    "source_sha256": "2d2fd0eeb8cbb777337e73c582668bc1bc7eaaee0d94850b99c6e8456e5443ce",
+    "probe_count": 1,
+    "model_posts": 0
+  },
+  "source_generation": 1,
+  "reference_http_status": 200,
+  "reference_sha256": "0587266eef2e80d5fa062035db593befd334c44c1d0e388ac573826ee113346c",
+  "input_digest": "e43d282fa0e2f1c68e4f3459be00ec2772bb0f50f6c2e1c90aba829562f1d4c2",
+  "delivery_status": "delivered",
+  "assets": [
+    {
+      "slot": 1,
+      "role": "generated_asset",
+      "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f/original",
+      "sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8",
+      "width": 1086,
+      "height": 1448,
+      "mime": "image/png",
+      "bytes": 1413271,
+      "http_status": 200
+    },
+    {
+      "slot": 1,
+      "role": "processed_asset",
+      "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f/processed?rev=abcd",
+      "sha256": "fa3dd26cfc3d2f75f9b32cbdff82d8f4d7c1519873f276209c069306b5ea8a55",
+      "width": 1086,
+      "height": 1448,
+      "mime": "image/jpeg",
+      "bytes": 443776,
+      "http_status": 200
+    },
+    {
+      "slot": 2,
+      "role": "generated_asset",
+      "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1/original",
+      "sha256": "c9db18ce06f42aeb56499b1a5394beb3a08ba7f21d66691edb0c114fb14f9e8a",
+      "width": 1086,
+      "height": 1448,
+      "mime": "image/png",
+      "bytes": 1261002,
+      "http_status": 200
+    },
+    {
+      "slot": 2,
+      "role": "processed_asset",
+      "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1/processed?rev=abcd",
+      "sha256": "690fc97b9ea2a8d6892184c74b7b667fe19ac6854e92e670333aa4aa2316cc68",
+      "width": 1086,
+      "height": 1448,
+      "mime": "image/jpeg",
+      "bytes": 310217,
+      "http_status": 200
+    },
+    {
+      "slot": 3,
+      "role": "generated_asset",
+      "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61/original",
+      "sha256": "85d82e59a4bd78f39d275f33e1a95c7f4a0c52c3426db29640471e1a89ef881d",
+      "width": 1086,
+      "height": 1448,
+      "mime": "image/png",
+      "bytes": 1378100,
+      "http_status": 200
+    },
+    {
+      "slot": 3,
+      "role": "processed_asset",
+      "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61/processed?rev=abcd",
+      "sha256": "4be3913cfe7623c33abd2d530a00658b4c52e5b9298146e0d84226d4bfb261cb",
+      "width": 1086,
+      "height": 1448,
+      "mime": "image/jpeg",
+      "bytes": 437477,
+      "http_status": 200
+    }
+  ],
+  "jobs": [
+    {
+      "slot": 1,
+      "model_http_status": 200,
+      "provider_request_id": "202611171822454041379328268d9d6h0zOzt4k",
+      "provider_result_id": null,
+      "execution_input_digest": "95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f",
+      "parent_result": null,
+      "ordered_inputs": [
+        {
+          "role": "current_color_spec",
+          "sha256": "2f81c31997cecb27132c11a752dfd7db0000a233e5648bdc8751259dbb6e9da0",
+          "asset_id": "spec-1"
+        }
+      ],
+      "host_receipt": {
+        "sku": "803185127170",
+        "filename": "95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f.png",
+        "revision": "abcd",
+        "remote_id": "37339",
+        "public_url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f/processed?rev=abcd",
+        "employee_id": "excel",
+        "http_events": [
+          {
+            "method": "POST",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          }
+        ],
+        "generated_url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f/original",
+        "processed_url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f/processed?rev=abcd",
+        "source_sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8",
+        "config_version": "self-hosted-v1",
+        "processed_mime": "image/jpeg",
+        "processed_width": 1086,
+        "processed_height": 1448,
+        "processed_sha256": "fa3dd26cfc3d2f75f9b32cbdff82d8f4d7c1519873f276209c069306b5ea8a55",
+        "original_http_status": 200,
+        "processed_http_status": 200
+      }
+    },
+    {
+      "slot": 2,
+      "model_http_status": 200,
+      "provider_request_id": "202611171824222819884598268d9d6KO19SSHQ",
+      "provider_result_id": null,
+      "execution_input_digest": "33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1",
+      "parent_result": {
+        "sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8",
+        "logical_job_id": "color-1-slot1"
+      },
+      "ordered_inputs": [
+        {
+          "role": "current_color_spec",
+          "sha256": "2f81c31997cecb27132c11a752dfd7db0000a233e5648bdc8751259dbb6e9da0",
+          "asset_id": "spec-1"
+        },
+        {
+          "role": "same_color_same_generation_slot1",
+          "sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8",
+          "asset_id": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8"
+        }
+      ],
+      "host_receipt": {
+        "sku": "803185127170",
+        "filename": "33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1.png",
+        "revision": "abcd",
+        "remote_id": "37340",
+        "public_url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1/processed?rev=abcd",
+        "employee_id": "excel",
+        "http_events": [
+          {
+            "method": "POST",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "POST",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          }
+        ],
+        "generated_url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1/original",
+        "processed_url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1/processed?rev=abcd",
+        "source_sha256": "c9db18ce06f42aeb56499b1a5394beb3a08ba7f21d66691edb0c114fb14f9e8a",
+        "config_version": "self-hosted-v1",
+        "processed_mime": "image/jpeg",
+        "processed_width": 1086,
+        "processed_height": 1448,
+        "processed_sha256": "690fc97b9ea2a8d6892184c74b7b667fe19ac6854e92e670333aa4aa2316cc68",
+        "original_http_status": 200,
+        "processed_http_status": 200
+      }
+    },
+    {
+      "slot": 3,
+      "model_http_status": 200,
+      "provider_request_id": "202611171825568568585598268d9d6yz6BDrUg",
+      "provider_result_id": null,
+      "execution_input_digest": "18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61",
+      "parent_result": {
+        "sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8",
+        "logical_job_id": "color-1-slot1"
+      },
+      "ordered_inputs": [
+        {
+          "role": "current_color_spec",
+          "sha256": "2f81c31997cecb27132c11a752dfd7db0000a233e5648bdc8751259dbb6e9da0",
+          "asset_id": "spec-1"
+        },
+        {
+          "role": "same_color_same_generation_slot1",
+          "sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8",
+          "asset_id": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8"
+        }
+      ],
+      "host_receipt": {
+        "sku": "803185127170",
+        "filename": "18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61.png",
+        "revision": "abcd",
+        "remote_id": "37341",
+        "public_url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61/processed?rev=abcd",
+        "employee_id": "excel",
+        "http_events": [
+          {
+            "method": "POST",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "POST",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "POST",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          },
+          {
+            "method": "GET",
+            "http_status": 200
+          }
+        ],
+        "generated_url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61/original",
+        "processed_url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61/processed?rev=abcd",
+        "source_sha256": "85d82e59a4bd78f39d275f33e1a95c7f4a0c52c3426db29640471e1a89ef881d",
+        "config_version": "self-hosted-v1",
+        "processed_mime": "image/jpeg",
+        "processed_width": 1086,
+        "processed_height": 1448,
+        "processed_sha256": "4be3913cfe7623c33abd2d530a00658b4c52e5b9298146e0d84226d4bfb261cb",
+        "original_http_status": 200,
+        "processed_http_status": 200
+      }
+    }
+  ],
+  "own_pg": {
+    "port": 25439,
+    "status": "succeeded",
+    "fence": 1,
+    "result_id": "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5",
+    "delivered": true,
+    "attempts": 1,
+    "delivery_attempts": 16
+  },
+  "catalog_restore_request": {
+    "action": "A/catalog sole writer restore formal catalog same PG and port63236; do not modify source_generation/task/result IDs",
+    "catalog_session": "session-dfadcb4f-824a-45eb-bec4-634ca0de6efa",
+    "model_calls_already_completed": 3,
+    "no_further_model_calls_needed": true,
+    "pending_result_id": "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5",
+    "pending_task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce",
+    "own_api_waiting": "http://127.0.0.1:18787",
+    "own_pg_port": 25439,
+    "catalog_get_error": "connection_unavailable_no_HTTP_response",
+    "catalog_listener_observed": false,
+    "resolved": true,
+    "resolution": "catalog sole writer recovery samePG/source/port; sameoutbox payload ACK201, no model retry"
+  },
+  "requested_vs_actual_model_dimensions": {
+    "requested": [
+      1536,
+      2048
+    ],
+    "actual_each": [
+      1086,
+      1448
+    ],
+    "client_resized": false
+  },
+  "assets_decoded_total_bytes": 5243843,
+  "catalog_get": {
+    "http_status": 200,
+    "task_linked": true,
+    "result_linked": true
+  },
+  "catalog_result_ack_http_status": 201,
+  "runtime_test_resources": {
+    "api_and_worker": "test_processes_stopped_after_verified_pass",
+    "own_pg_port": 25439,
+    "pg_data_retained": true,
+    "catalog_resources_not_operated_by_B": true
+  },
+  "catalog_pg_evidence_status": "sole_writer_public_verification_read_and_crosschecked_6_of_6",
+  "catalog_pg_evidence": {
+    "source_path": "D:\\Code\\xuanping\\artifacts\\imagegen-real-runtime-20261118\\catalog-attempt-02-recovery\\result-verification.json",
+    "sha256": "11ce98e83b9688ce4811d1df81e9ac0d5a3ba7d3d91ba013f06d303d2b067cf1",
+    "pg_port": 63211,
+    "database_logical_name": "catalog_one_product_20261118_a01",
+    "counts": {
+      "import_batches": 1,
+      "raw_rows": 1,
+      "product_bindings": 1,
+      "product_activations": 1,
+      "generation_tasks": 1,
+      "generation_results": 1
+    },
+    "task_binding_match": true,
+    "http_pg_assets_match": true,
+    "reconstructed_payload_hash_match": true,
+    "payload_sha256": "d9fee3d6a228a93bcbfbad5ef0f208d0edd63ea26c15268482fde8e470b9450c",
+    "observed_at_utc": "2026-11-17T18:41:52.946977+00:00",
+    "queried_by": "catalog_sole_writer_not_B"
+  },
+  "final_source_set_sha256": "01e3f3d1aad6e7a1117fdb2faffc35daa4c82405aa89ea86a845f32dcdc82009",
+  "real_run_source_set_sha256": "e64838c6ce9452a393857b7a62cf8749f8df61956a6e64113d7bca00f7871ba9"
+}

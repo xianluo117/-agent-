@@ -1,0 +1,583 @@
+{
+  "schema_version": "imagegen.report-sync/1.0.0",
+  "requirement_id": "imagegen-standalone-20261117",
+  "attempt_id": "attempt-04",
+  "scope": "reports-and-test-logs-only",
+  "contains_source_contents": false,
+  "contains_databases": false,
+  "contains_environment": false,
+  "contains_credentials": false,
+  "remote_sync_performed": false,
+  "files": [
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/PRESERVATION-FINAL.json",
+      "sha256": "019f2b5d9c7b219bdf3d8314b012b5c9c17f1b6737dce39f81f5515153c482ad",
+      "bytes": 25809,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/PRESERVATION.json",
+      "sha256": "019f2b5d9c7b219bdf3d8314b012b5c9c17f1b6737dce39f81f5515153c482ad",
+      "bytes": 25809,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/REPORT.md",
+      "sha256": "efca759f0a0d143c997a139739650f131f60070d45226c27769e9881ae336d83",
+      "bytes": 12639,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/REVIEW.md",
+      "sha256": "db9612e76543a7a22179eff28b3e5bd8635240d66bd19683dc244860ab8fe684",
+      "bytes": 18616,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/SHA256SUMS.txt",
+      "sha256": "30d8c1a50207894852c9d6cd5a65ef29204bf4fd8eb366a479f55c65338d26b6",
+      "bytes": 14442,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/SOURCE-HASHES-FINAL.json",
+      "sha256": "f31793857ff9e76b21c284cc768732318f2176edb46af671449df371b242eb7d",
+      "bytes": 2018,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/SOURCE-HASHES.json",
+      "sha256": "26c08d35bfe13513ad8389449d29393d8c81070bf1d8c139b701db2fe253d9d0",
+      "bytes": 2018,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/STATUS.md",
+      "sha256": "488c8b88ce5ee0d0cbbcb04bfde56bd176e5c6b6a78063864bf5007e8a4c1118",
+      "bytes": 1598,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/USAGE.md",
+      "sha256": "a62e4cccff1dbed8118134083799904d281e090d1a643874721a45078a0b580b",
+      "bytes": 6451,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/01.log",
+      "sha256": "b7137b90005b27d24c742916c5144b1dfa1175740bb84cfebf748cb06ae5365c",
+      "bytes": 3879,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/02.log",
+      "sha256": "9c0752ee0e5cdb9b65763ee39c1813843227fe352d3a62ae9900382c7dbcc680",
+      "bytes": 230,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/03.log",
+      "sha256": "f6029e0a6d7649223f9eaf01def141bb2ad0ce12035fb96d52f6fd7631d12404",
+      "bytes": 398,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/04.log",
+      "sha256": "af0cea4c442c0c1d686661c61afcb5a4dea8621c8a0dd067348d59700b93750e",
+      "bytes": 13329,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/05.log",
+      "sha256": "a26afdec6f428ff3e9737c06b7ce9a53bedd18040b4164574be2e61b209c1782",
+      "bytes": 13314,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/06.log",
+      "sha256": "d3b67a516c80e7e49d759ddd903f131a388d53a1b44691488287a6a34c508b4f",
+      "bytes": 690,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/07.log",
+      "sha256": "8201b98122cf98871f7cce82f255f9e5e67309d947ee6af7af22d10e5210a69d",
+      "bytes": 444,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/08.log",
+      "sha256": "4d57a79a3cb9ae151d0b239035de0042186939e3d8f517606a2a7056855bf275",
+      "bytes": 398,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/09.log",
+      "sha256": "ab2798224645011173f6117ef99b46e0fa4fe06a891a6caf4de9a9cc8ede9436",
+      "bytes": 13329,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/10.log",
+      "sha256": "60ef29cf4a8c47f4f6df221de1bd276c1279d56375a247aa2d881bd2b1b9b6a4",
+      "bytes": 430,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/11.log",
+      "sha256": "6a4b1b1d0b4099fc7b9057dbb729a00f336009c68b624f473451ad1bd4386172",
+      "bytes": 410,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/12.log",
+      "sha256": "898f06266e4a17ce9773fe5c10c16838473c3f952d69c183ca09308de911224e",
+      "bytes": 2965,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/13.log",
+      "sha256": "acdd18106ed08b8369f55961b0eb7778dcf43b79beb3a06c95afad386ac9e798",
+      "bytes": 2946,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/14.log",
+      "sha256": "16614818cc754e935da23b3205711edd0d68dc454d3b870e0c0b2312ddfdc5b1",
+      "bytes": 3363,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/15.log",
+      "sha256": "407f37e4d55a75c5c9f1501b47d0b8a4182deb9d37ebeb0472cead24c1195a15",
+      "bytes": 13419,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/16.log",
+      "sha256": "c50dafa7f758a9878e985876b93d884843244b4e1e867a1c7ca044634182db26",
+      "bytes": 730,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/17.log",
+      "sha256": "926530ec1d3a89262ec8e8ec04ebb06d0ca155b6e07dcf426336af53b72575ea",
+      "bytes": 458,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/18.log",
+      "sha256": "1a4809e99c1adbf1e152c1db5c0d3e7e4d8a234b0379fbf03d0bfb9f12eae1a9",
+      "bytes": 407,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/19.log",
+      "sha256": "c22427e792e332eac3730a378d93274926678dafa1966bf1780d0b65da79233c",
+      "bytes": 3399,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/20.log",
+      "sha256": "57d0ac8ed786b3bc7c389be1d3d6591236f72cfcef6565e5abdda5e4010a359a",
+      "bytes": 3383,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/21.log",
+      "sha256": "d6f7ceae331261d5bd3fe83fa34b397fa588a621e5343c5e4a39f9fc98758854",
+      "bytes": 3988,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/22.log",
+      "sha256": "0f42c04a2b65a86de7cb3946bcc7070ebfadc92ec7b496c538c79e1ee5fe3ecc",
+      "bytes": 13413,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/23.log",
+      "sha256": "828a442e5f545aae9885f4100892f87392a0703587d477dbd86dbc481c52b07a",
+      "bytes": 721,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/24.log",
+      "sha256": "aea93b898a60715b814c8637fa718b343197acd540467255e5549cd7a69d96c4",
+      "bytes": 455,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/25.log",
+      "sha256": "bd7b69d13582d13d16ab561045946029ad0447d08d936f5749bb71287a2df9e1",
+      "bytes": 410,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/26.log",
+      "sha256": "85dcea6fb8148a4c8e1499d0d2f892976825031b1398dd30cbddb5c20e40a4ef",
+      "bytes": 4042,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/27.log",
+      "sha256": "41c987647e1e1609ab0fefcb6e7f13c2088edc16629d0062f02cb7adfc372caa",
+      "bytes": 4023,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/28.log",
+      "sha256": "ccefa8ab4e4284130b63f8fdfd3a9e82d7279c10beb5fac379aed48258ad40b9",
+      "bytes": 4583,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/29.log",
+      "sha256": "c338fa44d33c6bde7dac6819a4ed8ed5ce095e4810333f5d8d5de72be0b05c42",
+      "bytes": 13419,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/30.log",
+      "sha256": "249d51c4bb4cbfc13457fabe3e09924dbbbc04b07598ce8561349cc2954327c4",
+      "bytes": 730,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/31.log",
+      "sha256": "b7bf6f5e5a3d934007a574a43a06aaaedba7b2a7964532b3d49ef5eccc732f5c",
+      "bytes": 458,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/32.log",
+      "sha256": "0c16278e18c201d8c3fe0c180880d85cf735295aa43844c30480c0dc693bf0e9",
+      "bytes": 405,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/33.log",
+      "sha256": "1a4d25131907521cfd6adee95bb6a52e746da7b1ea9535cded1fbdd5fb0d1228",
+      "bytes": 2772,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/34.log",
+      "sha256": "ce4b01596256faa94570390b683878eb8f8669225af02b1b464562d4da7e7be0",
+      "bytes": 2787,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/35.log",
+      "sha256": "5c7aba8916888b5a29eb1e9b4b13267ef04255bc4b1ed06b3664fa2176fa73f0",
+      "bytes": 549,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/36.log",
+      "sha256": "8b982bc083fd658049bf38690b50fb1f718fb19450f569e6362f6898083c8c0f",
+      "bytes": 406,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/37.log",
+      "sha256": "fc324d5a301d4422bc1f965a16b4222378a2fd1430f01f5b49cb90613ed0d8b5",
+      "bytes": 2961,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/38.log",
+      "sha256": "074b316ff13bd0e9578e792149346706da7aa78bca20aabc43aa3282dbc2aae9",
+      "bytes": 2928,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/39.log",
+      "sha256": "efe52ebda4fc4bd93d84aee0fb1d1a2d6d10e9f646a7e25a1f5d83c94f30c6b9",
+      "bytes": 2931,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/40.log",
+      "sha256": "de3b76529280d4776208ec4ee6935a863869510daee3d2fc68639947ac6cdcd4",
+      "bytes": 2943,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/41.log",
+      "sha256": "647406cb2265949c6dd5da171245d79c07ff59d943a71a5361cd25b492300672",
+      "bytes": 545,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/commands.json",
+      "sha256": "2d5a2270d563239175d35e28525f9051c2bf868c99c529830687307a1afbbbb9",
+      "bytes": 27351,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence-final/summary.json",
+      "sha256": "2263d82dc92c98548e0e7af7857d72a1851e25f2c5cb6a83a139ab51927b0565",
+      "bytes": 855,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/01.log",
+      "sha256": "c226143d0431848786eabecd02c554a74e3f99bb025704928ba0ab003704455c",
+      "bytes": 3741,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/02.log",
+      "sha256": "babdc9a5ffee555990096a6d1083216ee898eabe718b1978ccf19e17c164630e",
+      "bytes": 230,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/03.log",
+      "sha256": "74819c526b1038c78cb6adf106905ffd06f21e16884314aaf2b0ccdf95448de5",
+      "bytes": 392,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/04.log",
+      "sha256": "198353e974b46958a6321830e243fee9af1ba9cb36abb90d9405a6f706701263",
+      "bytes": 13323,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/05.log",
+      "sha256": "e1044f6406bf84cdec4448f2b83fc191624368dc09156fab71359d77f5734587",
+      "bytes": 13308,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/06.log",
+      "sha256": "cf217b6b0311ac569972dd34daa6eedde8157c7a23b5667fbfaa1df077f9c7ea",
+      "bytes": 672,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/07.log",
+      "sha256": "401c27cff9b26299490325b9db49aff4e73ec509c2cadd22491508e67b3add84",
+      "bytes": 438,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/08.log",
+      "sha256": "251b8fa05559abd839850b1c24d49f77b51454c36c13bcbdd7f77f58917cd8d6",
+      "bytes": 392,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/09.log",
+      "sha256": "8b47d208e83716901ffa6d995f37d9ab195494955d0adfae2b2f34752639eaee",
+      "bytes": 13323,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/10.log",
+      "sha256": "38491aab2f8a5c5f373ba1a4bdf0c101b4d429d99a3ec28bfc3873c270e25fa6",
+      "bytes": 424,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/11.log",
+      "sha256": "d2469807f26709e8a21410438e3cdc34afaa09566bf26a4ba10b1b0486f5785b",
+      "bytes": 404,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/12.log",
+      "sha256": "84a1f14dbfcbe5b9ed2db876dd40e0104eefde87694521865240535b7e1ebceb",
+      "bytes": 2959,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/13.log",
+      "sha256": "1d927639caefcc13108ca9fe7467cc19e0a755a5701b8608fc4bd72ea94563c5",
+      "bytes": 2940,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/14.log",
+      "sha256": "54bcac3fd302e03994e23bf07b270cf11f518ee71cad815ef71e664d6698cc53",
+      "bytes": 3357,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/15.log",
+      "sha256": "7fe3a23b218e89fdbd574b6a1578fd467c0bf0739488480cac40aa51036f1f18",
+      "bytes": 13413,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/16.log",
+      "sha256": "9dc6cd8acf0153c9c826b81ead3bd2e05ea2f61864a19e6debccd887953b6450",
+      "bytes": 712,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/17.log",
+      "sha256": "a287809bcf7f6332c83dd96c134cd9aa0e05dc12f5cf026c3dd6b98e82d613d0",
+      "bytes": 452,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/18.log",
+      "sha256": "d5ef374c67f39140a457d6a9b455cf9ffe32e05b03ca5ef500b7c1a3e4884160",
+      "bytes": 401,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/19.log",
+      "sha256": "6db043e8ddc74e9def2fb0846f15792f23bbf05341ab9a731c6ef63becbe03d2",
+      "bytes": 3393,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/20.log",
+      "sha256": "7b4e548df1c42f81576c29b4938766c366c87470d2ec5bcb885a76698892893b",
+      "bytes": 3377,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/21.log",
+      "sha256": "54d252a41681ae2adbf69d1a3e49f092c77edbd8fe5a91db93ec3ed78e84f140",
+      "bytes": 3982,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/22.log",
+      "sha256": "af5d130c906bb0d70f9eec6d761c2c20f7c7e3ae95d34227d02ab9dd76d6f147",
+      "bytes": 13407,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/23.log",
+      "sha256": "db037597ca36366ff887c2aee029172869af33e3d6416ac548afc8065988749d",
+      "bytes": 703,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/24.log",
+      "sha256": "b1929326b640ea28f69f53b517a1405e4fcbbd2511b2317f735636b841a3ee54",
+      "bytes": 449,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/25.log",
+      "sha256": "10c39ebd9e47948bd1b481f02fbc5ede7772df5ed8c2b09df6c0b9ed0c2bfc17",
+      "bytes": 404,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/26.log",
+      "sha256": "43548858c61becb4d10dd2826b6f4c7fa8fd746d33073d278ea09b59b9df8393",
+      "bytes": 4036,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/27.log",
+      "sha256": "4ffc2d8686414da2d486a1dad456c219cac7685b495248c7d310b8b179cccb6a",
+      "bytes": 4017,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/28.log",
+      "sha256": "e13a25c3e50d1d6f1f6a66c2f3c89093dcd0a0291c743432dfea34cf21e9a868",
+      "bytes": 4577,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/29.log",
+      "sha256": "57278848fd105e5e663813375d28a95945101f8193f8441a68ec5a3d32a05458",
+      "bytes": 13413,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/30.log",
+      "sha256": "03e35401548d1754fe696c4e815fd9966d045cccd724e7da3500a1f919753951",
+      "bytes": 712,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/31.log",
+      "sha256": "166c60407f5ef6794ee3fb6b0686594776aea32b8943e39d5bac297ccdb35040",
+      "bytes": 452,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/32.log",
+      "sha256": "9ffeb4574a2b2146c60d65f3bc1bd05ddda2cae69d4095a392c330efc4cf564b",
+      "bytes": 399,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/33.log",
+      "sha256": "b1d4b97177aa93468b877926fb04ad46665070b21ffbfadd61b70b8317d2d77a",
+      "bytes": 2766,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/34.log",
+      "sha256": "175548e7ec21a5ddc8905e173f8ae39718f361613e79b81a9ff7e4dff761629c",
+      "bytes": 2781,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/35.log",
+      "sha256": "18e6a1f80336cd32cf8f463f52cc227b8ba770c69cd9095d9b821b2a02fdb788",
+      "bytes": 537,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/36.log",
+      "sha256": "230c34705a974596f7c966b70d6464c638780d4bb768b047e94c6804b010ae3f",
+      "bytes": 400,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/37.log",
+      "sha256": "699a52b1b2b90c490095295bca882676f67518b0bd09c90efb5093f898f23144",
+      "bytes": 2955,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/38.log",
+      "sha256": "9573e80059b094f0a4ce68fc159ab71d188f4baa5d1a5e2840fac530d9448ec5",
+      "bytes": 2922,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/39.log",
+      "sha256": "30142d4b1f197764bd75d293b227bf25b15e53bc3fb0325d7de11ace119cc825",
+      "bytes": 2925,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/40.log",
+      "sha256": "12256466c8011aae77e72ec108cfbe2cb310cc50999d3711410acefb37abcf6e",
+      "bytes": 2937,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/41.log",
+      "sha256": "9fe2018bb1edb9305227da615513e03f1ee34b46c4561d8197e3cbaeac49f510",
+      "bytes": 533,
+      "kind": "test-log"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/commands.json",
+      "sha256": "55c67e767741b785813d4ee3e1df5a7fbd92d1f2ba2fda9d1adddbae22f45ebd",
+      "bytes": 27081,
+      "kind": "report"
+    },
+    {
+      "path": "reports/imagegen-standalone-20261117/attempt-04/evidence/summary.json",
+      "sha256": "86762b27861eb10fd69670dc26b9d119c0107fc8f734326540c0e4851861681b",
+      "bytes": 855,
+      "kind": "report"
+    }
+  ]
+}

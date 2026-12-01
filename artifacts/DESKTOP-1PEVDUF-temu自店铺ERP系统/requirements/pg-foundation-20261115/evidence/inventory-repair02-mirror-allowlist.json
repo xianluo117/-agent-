@@ -1,0 +1,225 @@
+{
+  "policy": "exact files only; no source, patches, raw, fixture SQLite or PGDATA export",
+  "files": [
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/reports/inventory-repair02-report.md",
+      "sha256": "1984dee1d17e4f3419523e7073eb9183e6115aea8159ff80ea99009fbfb6f855"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/evidence/inventory-repair02-manifest.json",
+      "sha256": "3ddf5dd6361fdf31989f1951bde433e83b679f8262419aee4de3e7ca1c3a95a2"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-after-1.json",
+      "sha256": "0d81316bbd5b964cf746fcd750e315d817c2a343668c0843d4cd473b96ff5259"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-after-2.json",
+      "sha256": "72ba2f6d2373992b812bd56a9f9ae92a8201c2c0c17ae8649d9141492cdb287d"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-after-3.json",
+      "sha256": "e39a62b3e91e3797afd4cdbfa56e4c6e472600523dd1f64e580ce2d18c5ba773"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-after-5.json",
+      "sha256": "079eca3e9322de09f6a142542406940e128027849bde5a44b67afb6f06e5318e"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-before-1.json",
+      "sha256": "0d81316bbd5b964cf746fcd750e315d817c2a343668c0843d4cd473b96ff5259"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-before-2.json",
+      "sha256": "72ba2f6d2373992b812bd56a9f9ae92a8201c2c0c17ae8649d9141492cdb287d"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-before-3.json",
+      "sha256": "e39a62b3e91e3797afd4cdbfa56e4c6e472600523dd1f64e580ce2d18c5ba773"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-before-4.json",
+      "sha256": "079eca3e9322de09f6a142542406940e128027849bde5a44b67afb6f06e5318e"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-before-5.json",
+      "sha256": "079eca3e9322de09f6a142542406940e128027849bde5a44b67afb6f06e5318e"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-owner-1.json",
+      "sha256": "aed73ece4c5f0fb73ed2534084c4bf138e9bbeb2c14362bbca2b0f71c8bafa4f"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-owner-2.json",
+      "sha256": "0b7c036c042cf1c8cf80ce3e7661024ac0af44c8c3db0fd9145c4105c270bfda"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-owner-3.json",
+      "sha256": "6b98b16439c7cd5c268794fcedab8ce52eee433be300210b685f286f9cc478dc"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-owner-4.json",
+      "sha256": "c19d41126c2d67209c0d9466b99cca43170082efd540134c3a5b7ea3d0b1509b"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-owner-5.json",
+      "sha256": "f5d6fea48bf9a2569f979780ad8a1c17d9072700295f9d07bbb003c9a57f6e45"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-pg-1.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-pg-1.txt",
+      "sha256": "4e10dff79eed25e793f57850fecf968a66dadd2603061dd0edd7423ca05540fd"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-pg-2.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-pg-2.txt",
+      "sha256": "064931109cb8ddb9b84407e855437b3808e5a31383e5bc15406afab6f98dfe20"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-pg-3.exit.txt",
+      "sha256": "cf205dbb8cea84897b488abcc281bf96698d5e94b1096b16657b4caba9082a22"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-pg-3.txt",
+      "sha256": "a8042b2286ed5b6075d32088ed97adaa43889a5ca09e26aacae907973052b391"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-pg-4.txt",
+      "sha256": "2f1647c09880059ce65659f85ebdda1e2ffa9d35fb44955268c6688953aecab8"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-pg-5.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-pg-5.txt",
+      "sha256": "624a2fd9e139a8091bd6d85e8fca707fd00cf36bbf16a3e81bc81495ec610c2e"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-1.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-1.txt",
+      "sha256": "1ffbe703e9b6054f7c8234e8bdf58a64e11820cf9e5cc17a3f9ec938022adf9b"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-2.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-2.txt",
+      "sha256": "5597ef1e772dfe53a4abbfcb9f099e4825d16b4e2830d7079afaddf636131cc5"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-3.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-3.txt",
+      "sha256": "683ff7d02a1b736eb819b1bc9493c1c2391d0fd1ad45a9bb474dc449a3f74557"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-4.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-4.txt",
+      "sha256": "e803099a608b38b49a09079428200cd6c078d561164fd091f610d2e04d0e6a90"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-5.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-python-5.txt",
+      "sha256": "1001bc00f6349e16c5fe1c37a82482e5d5162ee2764599614929e3aceb57b7c3"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-stop-1.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-stop-1.txt",
+      "sha256": "31e88c707552e707c03c229bd77bcc78ec48ba3565722ea68825194e12b38dbf"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-stop-2.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-stop-2.txt",
+      "sha256": "6ac5acb09a88c91a0d0aaf425a895bd89d0d726ac7b1ad98b9b9ff56db1c843e"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-stop-3.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-stop-3.txt",
+      "sha256": "6ac5acb09a88c91a0d0aaf425a895bd89d0d726ac7b1ad98b9b9ff56db1c843e"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-stop-5.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-stop-5.txt",
+      "sha256": "6ac5acb09a88c91a0d0aaf425a895bd89d0d726ac7b1ad98b9b9ff56db1c843e"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-1.exit.txt",
+      "sha256": "5f8bd21203fdbe78b3339b6c8102f5a67cea53316e7b8797aa7aea63e498d985"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-1.txt",
+      "sha256": "a62b982e6370e7025e358fae30963cf1ce34fb3c699cbbbae4c50604c59cb859"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-2.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-2.txt",
+      "sha256": "5ec2255cd0dae2dda691c85c44c07973ea3a859a5d6d1ef14ac70457daa4ad08"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-3.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-3.txt",
+      "sha256": "5ec2255cd0dae2dda691c85c44c07973ea3a859a5d6d1ef14ac70457daa4ad08"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-4.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-4.txt",
+      "sha256": "5ec2255cd0dae2dda691c85c44c07973ea3a859a5d6d1ef14ac70457daa4ad08"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-5.exit.txt",
+      "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/inventory-repair02-typecheck-5.txt",
+      "sha256": "5ec2255cd0dae2dda691c85c44c07973ea3a859a5d6d1ef14ac70457daa4ad08"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/reports/inventory-repair02-tests.md",
+      "sha256": "aa449b648f9e270cae948afe4c634d0d535be82cd500c5d875a112bf9e334d05"
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/reports/inventory-repair02-recovery-01.md",
+      "sha256": "53faa07696244dda4d1f417d82b97faa2a6eb50fbb4dacce9e367bb2d0a59547"
+    }
+  ]
+}

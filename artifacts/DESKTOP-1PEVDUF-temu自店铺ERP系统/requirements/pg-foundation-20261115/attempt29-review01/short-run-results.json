@@ -1,0 +1,8 @@
+﻿{
+    "testExit":  0,
+    "testOutput":  "{\"tests\":38,\"parser\":\"PASS\",\"ioMocks\":\"PASS\",\"status\":\"UNKNOWN\",\"paths\":[]}",
+    "cliExit":  0,
+    "cliJSONAssert":  "PASS_NONEMPTY_UNKNOWN_EMPTY_PATHS",
+    "cliOutput":  "{\"file\":\"apps/server/src/config.ts\",\"parseStatus\":\"PARSED\",\"status\":\"UNKNOWN\",\"dataDir\":\"UNKNOWN\",\"activeRuntimeReference\":\"UNKNOWN\",\"paths\":[],\"literalObservations\":[{\"exportName\":\"config\",\"field\":\"dataDirectory\",\"line\":30,\"literal\":\"data\",\"evidence\":\"SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE\"},{\"exportName\":\"paths\",\"field\":\"database\",\"line\":66,\"literal\":\"database\",\"evidence\":\"SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE\"},{\"exportName\":\"paths\",\"field\":\"images\",\"line\":71,\"literal\":\"images\",\"evidence\":\"SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE\"},{\"exportName\":\"paths\",\"field\":\"imports\",\"line\":72,\"literal\":\"imports\",\"evidence\":\"SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE\"},{\"exportName\":\"paths\",\"field\":\"backups\",\"line\":73,\"literal\":\"backups\",\"evidence\":\"SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE\"}],\"nodes\":545}",
+    "syntaxExit":  0
+}

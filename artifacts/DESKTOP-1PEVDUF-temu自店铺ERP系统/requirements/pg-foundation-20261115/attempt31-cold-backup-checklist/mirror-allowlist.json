@@ -1,0 +1,16 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt31-cold-backup-checklist",
+    "fileCount":  1,
+    "transferred":  false,
+    "policy":  "Public document only; no source/DB/env/credentials",
+    "preservation":  "source50 and attempt25 sealed entries verified unchanged before/after",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt31-cold-backup-checklist/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt31-cold-backup-checklist/REPORT.md",
+                      "sha256":  "d751018c5f02212564f806b13e19599f121e96a8195fde2a6d754ede28582443",
+                      "bytes":  7616
+                  }
+              ]
+}

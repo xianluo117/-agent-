@@ -1,0 +1,7 @@
+{
+  "method": "GET",
+  "path": "/api/v1/products/1",
+  "headers": {
+    "Authorization": "outsider"
+  }
+}

@@ -1,0 +1,21 @@
+node : file:///D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt29-
+literal-observation-repair/tests/literal-observation.test.mjs:13
+At line:1 char:282
++ ... on-repair'; node "$r/tests/literal-observation.test.mjs" 1> "$r/evide ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///D:/Code...ion.test.mjs:13:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+r=parseSourceObservations('import type path from "node:path"; export const paths={database:"database"};'); eq(r.parseSt
+atus,'PARSED'); eq(r.literalObservations[0].literal,'database');
+                                                                                                                       
+                                            ^
+
+TypeError: Cannot read properties of undefined (reading 'literal')
+    at file:///D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/attempt29-
+literal-observation-repair/tests/literal-observation.test.mjs:13:164
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5)
+
+Node.js v26.13.1

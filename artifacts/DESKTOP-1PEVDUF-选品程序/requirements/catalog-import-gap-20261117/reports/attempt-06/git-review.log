@@ -1,0 +1,17 @@
+﻿ M selection_pipeline/cli.py
+ M selection_pipeline/storage.py
+?? plan/B-PC-catalog-20261117-S0-fidelity-manifest.md
+?? plan/B-PC-catalog-20261117-baseline-execution-plan.md
+?? reports/
+?? selection_pipeline/catalog_import.py
+?? selection_pipeline/catalog_pg.py
+?? selection_pipeline/catalog_runtime.py
+?? selection_pipeline/source_normalization.py
+?? test_catalog_import.py
+?? test_catalog_pg.py
+?? test_catalog_pg_live_harness.py
+?? test_catalog_runtime.py
+?? tools/catalog_pg_live.py
+catalog/catalog-20261117
+4d1c6bcf6ffc1dd6b31b8ce30e4e634075c54aa4
+2026-11-17T12:40:09.2883873+08:00

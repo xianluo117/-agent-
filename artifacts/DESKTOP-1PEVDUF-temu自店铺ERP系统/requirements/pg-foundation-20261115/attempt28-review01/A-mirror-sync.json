@@ -1,0 +1,73 @@
+﻿{
+    "files":  [
+                  {
+                      "path":  "REPORT.md",
+                      "sha256":  "cfdd09ea1458dc822795468b9e373de1a1241962789fc3cb01515aa77d5c48f0",
+                      "bytes":  9051,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "findings.json",
+                      "sha256":  "8f24a2d54935b0d78ed37abb28f0952b887092322e2420caf071f2b2e8dde345",
+                      "bytes":  3803,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "command-results.json",
+                      "sha256":  "1dc0bd9230f130f3c3f780e1bd58759ea1b442ef31fbcdb17bffb5cab6bed1dd",
+                      "bytes":  3347,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "targeted-tests.mjs",
+                      "sha256":  "fba50246d207e1edc42116b24476477d397b544f5da1a142ad2f8ffe3041412d",
+                      "bytes":  2861,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "targeted-results.json",
+                      "sha256":  "542e9067e5dd964fa80f4ef731a37134eaaf1323b8378c5c6969bb0ea046b97b",
+                      "bytes":  6481,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "short-run-results.json",
+                      "sha256":  "d0d903a35de564679ee7253a1d330db5973d2b83d77f5b5206edd43692cf53b7",
+                      "bytes":  1096,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "derived-test-run02.stderr.txt.utf8.txt",
+                      "sha256":  "6d716ea81668312a83784830dfb2ac4e65bd7646c08491dd7f37e60a3bf6e6a7",
+                      "bytes":  1148,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "derived-exits-run02.json.utf8.txt",
+                      "sha256":  "626ae8d4a05acdf05a2829bcd16f299eb02e02641a42f292ce17148c46c8924b",
+                      "bytes":  72,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "derived-test-run03.stdout.txt.utf8.txt",
+                      "sha256":  "1107aedb735ba31f37e38a76741a214ed07019f4a14de963030c7e8d4746ca9f",
+                      "bytes":  130,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "derived-exits-run03.json.utf8.txt",
+                      "sha256":  "6c57b56b3c418f21b4f607e738a0a6b3909894b868e992bd7d1843fbf3a40798",
+                      "bytes":  72,
+                      "verified":  true
+                  },
+                  {
+                      "path":  "derived-cli-run03.json.utf8.txt",
+                      "sha256":  "56b155975d2a3e78fc71fb8ea6dd66dc0a6f0a2a35fef34fc64b74842d0a85a8",
+                      "bytes":  680,
+                      "verified":  true
+                  }
+              ],
+    "verifiedCount":  11,
+    "manifestSha256":  "38dad1a9513f6d01efeb6735cf5a1af5d6f077d98a5566e90bff9dc944d48973",
+    "review":  "REQUEST_CHANGES"
+}

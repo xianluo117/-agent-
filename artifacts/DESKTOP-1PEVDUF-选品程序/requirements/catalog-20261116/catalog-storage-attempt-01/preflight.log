@@ -1,0 +1,16 @@
+2026-11-17T16:47:16+08:00
+workspace=D:\Code\xuanping-worktrees\catalog-20261117
+branch=catalog/catalog-20261117
+HEAD=4d1c6bcf6ffc1dd6b31b8ce30e4e634075c54aa4
+Writer isolation: direct user confirms old node exited and no other same-directory writer; implementation delegation was file-scoped, reviewer read-only. No system-wide isolation assertion.
+Original interpreter one-time PIL import: PIL 13.0.0
+importlib.util.find_spec: boto3=False; qcloud_cos=False; pytest=False
+Existing requirements-read-web.txt: SQLAlchemy/psycopg/alembic/fastapi/Jinja2/pypinyin/Pillow; no existing boto3/COS dependency.
+A plan path: not found; local plan and user briefing used.
+Git baseline first attempt encountered quoted Chinese path; complete rerun with core.quotepath=false captured 84 files.
+Public metadata sources: https://pypi.org/project/boto3 (1.44.4); https://pypi.org/project/cos-python-sdk-v5 (1.9.45).
+Official documentation fetch URLs blocked by tool SSRF policy; no bucket or paid API called.
+No dependency installation, no shared imagegen environment modification, no Temp/ACL diagnosis.
+Code freeze: 2026-11-17T16:54:08+08:00 (SOURCE-HASHES.json)
+Specialized tests: 40 / 33.886s / OK / EXIT_CODE=0.
+Regression discovery: 552 / 126.800s / errors=35 / skipped=54 / EXIT_CODE=1; errors inspected as missing fastapi/sqlalchemy/pypinyin.

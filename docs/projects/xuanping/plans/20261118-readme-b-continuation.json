@@ -1,0 +1,8 @@
+[
+ {"sheet_id":"hMk8M3","range":"G78","cells":[[{"value":"C稿中断；用户授权B续接收尾，待工具回读"}]]},
+ {"sheet_id":"hMk8M3","range":"K78","cells":[[{"value":"10:49用户明确C无额度改B；保留C主体文稿，B修订检查，非纯C成品；不Git/部署/付费"}]]},
+ {"sheet_id":"hMk8M3","range":"O78:Q78","cells":[[{"value":"turn1 C写稿step41限流exit1；turn2 C重试零工具429；turn3 B已续接待核"},{"value":"README已有修改，最终检查/清理/四报告未完成，不标完成"},{"value":"C两轮已结束；B job pwsh-c7d71763f31c4967已启动；业务验收未完成"}]]},
+ {"sheet_id":"hMk8M3","range":"G81:H81","cells":[[{"value":"C额度耗尽；用户授权B续接原会话整合"},{"value":"session-8dbf344a-70eb-4198-9e97-1da4d6b02fb1"}]]},
+ {"sheet_id":"hMk8M3","range":"K81","cells":[[{"value":"10:49用户明确换B；只README及报告；评分源码保持18hash；不Git/部署/外部调用"}]]},
+ {"sheet_id":"hMk8M3","range":"O81:Q81","cells":[[{"value":"turn1/2 C均首请求429 usage0；turn3 B续接待工具回读"},{"value":"按当前dirty实现修产品页/评分/0007/配置，未验收"},{"value":"SSH与真实session已确认；B job pwsh-ee74438b6eb74db0已启动；不等于整合完成"}]]}
+]

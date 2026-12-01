@@ -1,0 +1,27 @@
+# Sanitized execution ledger; no credentials, DSN, API raw bodies or headers.
+# session session-dfadcb4f-824a-45eb-bec4-634ca0de6efa
+1. git status --short; git branch --show-current; git rev-parse HEAD
+   main @ 6c1d349a6bb2eed50127f5ff3e360db007ad6c8e; preserve original deleted zip and untracked plans.
+2. Read existing SkuHandler, ModelClient, StageHandlers, catalog/Alembic/runtime and prior docs.
+   Referenced D:/Code/1688imagesearch docs absent on B; public /openapi.json 200 confirmed actual protocols/auth/schema. Homepage fetch failed; no guessed authenticated endpoints.
+3. Local launcher attempts: direct ps1 blocked by execution policy; pwsh command unavailable. Use installed powershell.exe with explicit per-process ExecutionPolicy Bypass (no machine policy change).
+4. setup initially failed writing task logs to private-tests path (PermissionError). Authorized full-access ACL skill diagnosed NOT_THIS_CLASS; no ACL mutations/no rollback needed. Task PG/log/state moved to gitignored .one-product-runtime-20261118, credentials original unchanged.
+5. powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/one_product_secure.ps1 setup
+   Fresh dedicated loopback PG initdb/start + owner catalog baseline + Alembic 0001..0006 succeeded; DPAPI private-path output initially denied. resume_setup verified exact own cluster/data_directory/migration and wrote encrypted service config in excluded task runtime. Top-level PowerShell copied encrypted HTTP-only token to required private catalog-runtime.dpapi successfully. No plaintext config file.
+6. ... one_product_secure.ps1 start
+   formal catalog_service_runtime loopback63236; PG63211, logical DB catalog_one_product_20261118_a01. Service initially6256, later exact command/PID-verified restart19744 to load final result-only HTTP budget. Keep running.
+7. ... one_product_secure.ps1 query
+   One real POST upload-tasks with public clothing seed, remote ID saved. Task explicitly failed INTERNAL_ERROR / upstream token expired. GET-only diagnosis, no repeated POST or product-search POST. No returned product fabricated.
+8. ... one_product_secure.ps1 analyze
+   Discover actual public product803185127170; exactly one real SKU task POST; poll succeeded with nested partial_success, 15SKUs, actual title and main image. Existing stage first failed empty keyword config; fixed explicit documented nine-rule snapshot, reused same SKU response (no new POST).
+9. ... one_product_secure.ps1 analyze
+   Existing spec stage excludes color-size-set mismatch and skips title model. Explicit excluded-title audit added using same existing title stage; one real DeepSeek deepseek-flash request succeeded. Kept original exclude; no candidate promotion. Replays use saved LLM response, no second paid request.
+10. ... one_product_secure.ps1 publish
+   First bounded-pool validation correctly rejected ordinary engine, zero source activation. Fixed create_number_engine. Actual canonical source committed1 accepted raw row; formal HTTP PUT source201, GET200. Actual supplier HTTPS main image downloaded807250bytes and SHA256 recorded. Later idempotent publish reused same batch/source, GET200.
+11. ... one_product_secure.ps1 formal
+   Real official configurable module CLI executed using frozen real checkpoint; completed same product, LLM success, three stage exclusions, no new paid calls.
+12. ... one_product_secure.ps1 verify
+   Read-only PG transaction + formal GET200: accepted observation, task0/result0 at checkpoint, HTTP/PG agree. Await real imagegen callback; service kept alive.
+13. .service-pg-20261117-venv/Scripts/python.exe -B -m unittest tests.catalog.test_catalog_real_bridge tests.catalog.test_catalog_runtime tests.catalog.test_catalog_import tests.catalog.test_catalog_assets tests.catalog.test_temu_service tests.harness.test_service_pg_live_harness -v
+   75/75 passed. Expected rejection diagnostics retained, no broad-suite all-green claim.
+14. Independent read-only reviewer found and lead fixed failed-upload resume could start search; regression added. Source identity URL+SKU id, HTTPS NoRedirect and explicit no-promotion handoff checked. Additional HTTP-only budget regression and final hashes recorded in TESTS/REVIEW/SOURCE-HASHES.

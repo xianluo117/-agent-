@@ -1,0 +1,25 @@
+{
+  "name": "scope-ignored",
+  "cwd": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+  "argv": [
+    "git",
+    "--no-optional-locks",
+    "-c",
+    "core.quotepath=false",
+    "ls-files",
+    "--others",
+    "--ignored",
+    "--exclude-standard",
+    "-z"
+  ],
+  "command": "git --no-optional-locks -c core.quotepath=false ls-files --others --ignored --exclude-standard -z",
+  "started_at": "2026-11-17T00:00:37.772921+08:00",
+  "ended_at": "2026-11-17T00:00:38.069728+08:00",
+  "seconds": 0.29599999997299165,
+  "exit_code": 0,
+  "expected_exit_codes": [
+    0
+  ],
+  "stdout": "scope-ignored.stdout.txt",
+  "stderr": "scope-ignored.stderr.txt"
+}

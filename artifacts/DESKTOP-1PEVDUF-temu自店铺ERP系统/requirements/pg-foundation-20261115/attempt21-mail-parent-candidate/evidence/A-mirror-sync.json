@@ -1,0 +1,15 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt21",
+    "candidateManifestSHA":  "294bd6606e0693f77f4b78c59f7ed83e888738baf8ac6972eccd6684e09685b8",
+    "candidateEntries":  17,
+    "reviewEntries":  2,
+    "reviewManifestSHA":  "abdf764f91a5fd28344c9e14547305655d5919974c891775c2b68945d53e7401",
+    "verification":  "ALL_HASH_BYTES_MATCH",
+    "SSH":  "SUCCESS",
+    "writer":  "TURN11_COMPLETED",
+    "reviewer":  "TURN5_STATIC_ACCEPT",
+    "C":  "NO_APPLY",
+    "business":  "NOT_VALIDATED",
+    "time":  "2026-11-16T14:11:09.7614149+08:00"
+}

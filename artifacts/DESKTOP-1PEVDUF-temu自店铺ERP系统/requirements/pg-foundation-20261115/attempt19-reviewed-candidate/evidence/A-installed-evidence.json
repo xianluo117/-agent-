@@ -1,0 +1,18 @@
+{
+  "provenance": "A root approved read-only installed-C observations relayed verbatim in the direct human handoff; not independently accessed by B",
+  "package": "Debian passwd 1:4.13+dfsg1-1+deb12u2",
+  "observations": [
+    {"source":"installed man useradd.8 lines205-213", "finding":"-K overrides /etc/login.defs"},
+    {"source":"installed man useradd.8 lines534-536", "finding":"CREATE_MAIL_SPOOL belongs to /etc/default/useradd"},
+    {"source":"A exact login.defs key lookup", "finding":"CREATE_MAIL_SPOOL has zero matching keys; this is not a claim that SUB_UID_COUNT or SUB_GID_COUNT are unknown"},
+    {"source":"installed /etc/default/useradd line36", "finding":"#CREATE_MAIL_SPOOL=no is commented, not an active no setting"},
+    {"source":"installed man useradd.8 lines307-334", "finding":"--system does not automatically create home; no subordinate IDs unless -F"},
+    {"source":"installed binary string", "finding":"High UID diagnostic is worded as warning; auxiliary evidence only, not runtime proof"},
+    {"source":"prior installed man/login.defs evidence", "finding":"SUB_UID_COUNT and SUB_GID_COUNT are defined with default65536; --key supported"}
+  ],
+  "rollback": {"observer":"A root", "exit":0, "state":"absent", "userAndGroup49371":"absent", "exactChannelTree":"gone", "originalStage":"retained"},
+  "conclusion":"Remove all --key overrides, including wrong-domain CREATE_MAIL_SPOOL. Do not assert suppressed historical stderr is recovered or zero overrides caused exit3.",
+  "remainingExternalAcceptanceFact":"Actual installed --system behavior with explicit UID/GID49371, especially mail-spool creation/absence, is not runtime-tested here; root decides controlled future acceptance after independent review.",
+  "BConnections":0,
+  "webSearchesThisTurn":0
+}

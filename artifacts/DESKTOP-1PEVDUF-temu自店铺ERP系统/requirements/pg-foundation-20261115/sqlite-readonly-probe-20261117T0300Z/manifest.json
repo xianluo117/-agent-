@@ -1,0 +1,19 @@
+{
+  "attempt":"sqlite-readonly-probe-20261117T0300Z",
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "source":"D:\\TemuData\\manual-backup\\temu-analytics.sqlite",
+  "temporary_copy":"artifacts/temp-sqlite-probe-20261117/temu-analytics.sqlite",
+  "copy":{"source_before":{"bytes":2449166336,"sha256":"92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69"},"copy_before_queries":{"bytes":2449166336,"sha256":"92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69"},"copy_after_queries":{"bytes":2449166336,"sha256":"92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69"},"source_after_queries":{"bytes":2449166336,"sha256":"92CE132CCA713C83B6B60D1C2789E6FB888325EACF66B4DB6D034433F9B36E69"}},
+  "commands":[
+    {"command":"Copy-Item exact SQLite source to artifacts/temp-sqlite-probe-20261117/temu-analytics.sqlite","exit":0},
+    {"command":"py -3.12 - with sqlite3 URI mode=ro; query_only; integrity_check; foreign_key_check; sqlite_master names/counts; schema_migrations versions","exit":0},
+    {"command":"hash source/copy after queries; Remove-Item temporary database","exit":0},
+    {"command":"Remove-Item temporary -shm/-wal sidecars and empty directory","exit":0}
+  ],
+  "sqlite":{"query_only":1,"integrity_check":"ok","foreign_key_check_count":0,"foreign_key_check_first5":[],"public_table_count":91,"public_index_count":112,"schema_migrations_columns":["version","applied_at"],"schema_migrations_versions":[2026091601,2026110401]},
+  "sidecars_created_during_probe":[{"name":"temu-analytics.sqlite-shm","bytes":32768},{"name":"temu-analytics.sqlite-wal","bytes":0}],
+  "temporary_copy_deleted":true,
+  "temporary_directory_deleted":true,
+  "report_sha256":"EBAC401242CF943EBD5C69D2D9523BB595C18C4FFCA5983307A9E685D06B0534",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

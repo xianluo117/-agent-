@@ -1,0 +1,35 @@
+﻿[
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/attempt10-q1-review01.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\attempt10-q1-review01.md",
+        "source_sha256":  "7e1931bb95b403597780885dad771dc82246767d70e0fbbc7c4c4b62ad12c6ee",
+        "target_sha256":  "7e1931bb95b403597780885dad771dc82246767d70e0fbbc7c4c4b62ad12c6ee",
+        "sync_time":  "2026-11-15T22:17:04.3996225+08:00",
+        "task_id":  "pgexec-20261115-next",
+        "attempt_id":  "attempt10-q1-review01",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "reviewed_diff":  "8a2ee4faced7e1a4bc50f4eb78cec6746ef2b314a9920d4d45811d0663aac86f"
+    },
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/attempt10-q1-review01.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\attempt10-q1-review01.json",
+        "source_sha256":  "43ba05e4581e0230d9f2040901d77d2f9cfea65c23ba3d73fb182ec6b324aca5",
+        "target_sha256":  "43ba05e4581e0230d9f2040901d77d2f9cfea65c23ba3d73fb182ec6b324aca5",
+        "sync_time":  "2026-11-15T22:17:04.9082981+08:00",
+        "task_id":  "pgexec-20261115-next",
+        "attempt_id":  "attempt10-q1-review01",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "reviewed_diff":  "8a2ee4faced7e1a4bc50f4eb78cec6746ef2b314a9920d4d45811d0663aac86f"
+    },
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/attempt10-q1-review01-mirror-allowlist.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\attempt10-q1-review01-mirror-allowlist.json",
+        "source_sha256":  "280101655eebdcf59aee2c6fad0d6959b8c9900d6523f4e701b06a2b87896286",
+        "target_sha256":  "280101655eebdcf59aee2c6fad0d6959b8c9900d6523f4e701b06a2b87896286",
+        "sync_time":  "2026-11-15T22:17:05.4133442+08:00",
+        "task_id":  "pgexec-20261115-next",
+        "attempt_id":  "attempt10-q1-review01",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30",
+        "reviewed_diff":  "8a2ee4faced7e1a4bc50f4eb78cec6746ef2b314a9920d4d45811d0663aac86f"
+    }
+]

@@ -1,0 +1,15 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "artifact":  "attempt31-confirmed-scope-addendum",
+    "fileCount":  1,
+    "transferred":  false,
+    "policy":  "Public document only; root review proposal; no production action",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt31-cold-backup-checklist/ADDENDUM-confirmed-scope.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt31-cold-backup-checklist/ADDENDUM-confirmed-scope.md",
+                      "sha256":  "552cc06d0b3bd370ebb70493af99fe37f4603ac4640726bb8643b1faf2ea4f9b",
+                      "bytes":  4889
+                  }
+              ]
+}

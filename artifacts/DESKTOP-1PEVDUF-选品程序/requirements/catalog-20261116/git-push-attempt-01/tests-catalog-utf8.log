@@ -1,0 +1,101 @@
+﻿COMMAND: system Python -B tools/run_isolated_tests.py test_catalog_import test_catalog_pg test_catalog_runtime test_catalog_storage test_catalog_pg_live_harness
+python.exe : test_bounds (test_catalog_import.CatalogPreviewTests.test_bounds) ... ok
+At line:1 char:425
++ ... oding utf8; & 'C:/Users/ED/AppData/Local/Programs/Python/Python312/py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_bounds (te..._bounds) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_cli (test_catalog_import.CatalogPreviewTests.test_cli) ... ok
+test_csv_preserves_formula_as_inert_text (test_catalog_import.CatalogPreviewTests.test_csv_preserves_formula_as_inert_t
+ext) ... ok
+test_deterministic_scope_hash_and_raw_bytes (test_catalog_import.CatalogPreviewTests.test_deterministic_scope_hash_and_
+raw_bytes) ... ok
+test_identity_storage_bound_is_row_rejection_with_raw_evidence (test_catalog_import.CatalogPreviewTests.test_identity_s
+torage_bound_is_row_rejection_with_raw_evidence) ... ok
+test_malformed (test_catalog_import.CatalogPreviewTests.test_malformed) ... ok
+test_missing_bad_duplicate_partial (test_catalog_import.CatalogPreviewTests.test_missing_bad_duplicate_partial) ... ok
+test_no_effects (test_catalog_import.CatalogPreviewTests.test_no_effects) ... ok
+test_nonregular_and_file_byte_limit (test_catalog_import.CatalogPreviewTests.test_nonregular_and_file_byte_limit) ... o
+k
+test_repository_error_is_redacted (test_catalog_import.CatalogPreviewTests.test_repository_error_is_redacted) ... ok
+test_scope_mapping (test_catalog_import.CatalogPreviewTests.test_scope_mapping) ... ok
+test_valid_and_reuse (test_catalog_import.CatalogPreviewTests.test_valid_and_reuse) ... ok
+test_atomic_partial_insert (test_catalog_pg.CatalogPgTests.test_atomic_partial_insert) ... skipped 'SQLAlchemy unavaila
+ble; offline preview remains dependency-free'
+test_batch_and_product_queries_scoped_bounded (test_catalog_pg.CatalogPgTests.test_batch_and_product_queries_scoped_bou
+nded) ... skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_candidate_schema_scoped_constraints (test_catalog_pg.CatalogPgTests.test_candidate_schema_scoped_constraints) ... 
+skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_constructor_no_io_and_reject_sqlite (test_catalog_pg.CatalogPgTests.test_constructor_no_io_and_reject_sqlite) ... 
+skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_corrupt_existing_evidence_rejected (test_catalog_pg.CatalogPgTests.test_corrupt_existing_evidence_rejected) ... sk
+ipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_explicit_cli_injection (test_catalog_pg.CatalogPgTests.test_explicit_cli_injection) ... skipped 'SQLAlchemy unavai
+lable; offline preview remains dependency-free'
+test_file_preview_scope_mismatch_before_connection (test_catalog_pg.CatalogPgTests.test_file_preview_scope_mismatch_bef
+ore_connection) ... skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_oversized_query_identity_rejected_without_connection (test_catalog_pg.CatalogPgTests.test_oversized_query_identity
+_rejected_without_connection) ... skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_retry_returns_existing_without_row_insert (test_catalog_pg.CatalogPgTests.test_retry_returns_existing_without_row_
+insert) ... skipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_row_failure_rolls_back_transaction (test_catalog_pg.CatalogPgTests.test_row_failure_rolls_back_transaction) ... sk
+ipped 'SQLAlchemy unavailable; offline preview remains dependency-free'
+test_cli_opens_and_disposes_explicit_repository (test_catalog_runtime.CatalogRuntimeTests.test_cli_opens_and_disposes_e
+xplicit_repository) ... skipped 'SQLAlchemy unavailable'
+test_configuration_contract (test_catalog_runtime.CatalogRuntimeTests.test_configuration_contract) ... skipped 'SQLAlch
+emy unavailable'
+test_errors_redacted_and_owned_engine_disposed (test_catalog_runtime.CatalogRuntimeTests.test_errors_redacted_and_owned
+_engine_disposed) ... skipped 'SQLAlchemy unavailable'
+test_explicit_name_and_scope (test_catalog_runtime.CatalogRuntimeTests.test_explicit_name_and_scope) ... skipped 'SQLAl
+chemy unavailable'
+test_explicit_schema_command (test_catalog_runtime.CatalogRuntimeTests.test_explicit_schema_command) ... skipped 'SQLAl
+chemy unavailable'
+test_identity_mismatch_fails_before_schema (test_catalog_runtime.CatalogRuntimeTests.test_identity_mismatch_fails_befor
+e_schema) ... skipped 'SQLAlchemy unavailable'
+test_no_ambient_libpq_or_unbounded_targets (test_catalog_runtime.CatalogRuntimeTests.test_no_ambient_libpq_or_unbounded
+_targets) ... skipped 'SQLAlchemy unavailable'
+test_preview_never_reads_configuration (test_catalog_runtime.CatalogRuntimeTests.test_preview_never_reads_configuration
+) ... skipped 'SQLAlchemy unavailable'
+test_schema_is_explicit_and_refuses_nonempty_database (test_catalog_runtime.CatalogRuntimeTests.test_schema_is_explicit
+_and_refuses_nonempty_database) ... skipped 'SQLAlchemy unavailable'
+test_user_schema_pgcustom_is_not_a_system_schema (test_catalog_runtime.CatalogRuntimeTests.test_user_schema_pgcustom_is
+_not_a_system_schema) ... skipped 'SQLAlchemy unavailable'
+test_auth_parameter_hash_and_missing_reads_never_fallback (test_catalog_storage.StorageTests.test_auth_parameter_hash_a
+nd_missing_reads_never_fallback) ... ok
+test_bad_upload_hash_and_unsupported_condition_fail_closed (test_catalog_storage.StorageTests.test_bad_upload_hash_and_
+unsupported_condition_fail_closed) ... ok
+test_boto_factory_uses_env_credentials_and_disables_retries (test_catalog_storage.StorageTests.test_boto_factory_uses_e
+nv_credentials_and_disables_retries) ... ok
+test_conditional_race_reads_winner (test_catalog_storage.StorageTests.test_conditional_race_reads_winner) ... ok
+test_config_env_fields_and_fallback_validation (test_catalog_storage.StorageTests.test_config_env_fields_and_fallback_v
+alidation) ... ok
+test_cos_factory_and_session_token (test_catalog_storage.StorageTests.test_cos_factory_and_session_token) ... ok
+test_endpoint_validation (test_catalog_storage.StorageTests.test_endpoint_validation) ... ok
+test_existing_same_hash_is_idempotent_and_different_is_conflict (test_catalog_storage.StorageTests.test_existing_same_h
+ash_is_idempotent_and_different_is_conflict) ... ok
+test_explicit_transient_reads_use_same_bucket_key_fallback (test_catalog_storage.StorageTests.test_explicit_transient_r
+eads_use_same_bucket_key_fallback) ... ok
+test_key_and_hash_validation_happens_before_network (test_catalog_storage.StorageTests.test_key_and_hash_validation_hap
+pens_before_network) ... ok
+test_lost_write_response_is_verified_without_fallback (test_catalog_storage.StorageTests.test_lost_write_response_is_ve
+rified_without_fallback) ... ok
+test_missing_credentials_is_safe_and_injection_bypasses_lookup (test_catalog_storage.StorageTests.test_missing_credenti
+als_is_safe_and_injection_bypasses_lookup) ... ok
+test_only_object_not_found_authorizes_write (test_catalog_storage.StorageTests.test_only_object_not_found_authorizes_wr
+ite) ... ok
+test_primary_roundtrips_and_conditional_arguments (test_catalog_storage.StorageTests.test_primary_roundtrips_and_condit
+ional_arguments) ... ok
+test_successful_upload_still_requires_readback (test_catalog_storage.StorageTests.test_successful_upload_still_requires
+_readback) ... ok
+test_bootstrap_failure_records_blocker_without_server_start (test_catalog_pg_live_harness.CatalogLiveHarnessTests.test_
+bootstrap_failure_records_blocker_without_server_start) ... ok
+test_default_no_execution (test_catalog_pg_live_harness.CatalogLiveHarnessTests.test_default_no_execution) ... ok
+test_existing_cluster_refused (test_catalog_pg_live_harness.CatalogLiveHarnessTests.test_existing_cluster_refused) ... 
+ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.107s
+
+OK (skipped=20)
+exit=0

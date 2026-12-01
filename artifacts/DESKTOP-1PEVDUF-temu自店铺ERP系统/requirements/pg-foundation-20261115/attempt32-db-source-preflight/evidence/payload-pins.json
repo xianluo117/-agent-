@@ -1,0 +1,22 @@
+{
+  "old-wrapper.py": [
+    "50a379a28ae82501e3d8890c44f57131ab0ce431b21d28edbb6ebbe633db12a4",
+    7522
+  ],
+  "restricted-wrapper.py": [
+    "3ac7f1a85066613067a2411b78ec3c18347d4d040585d8853f9e0a2f9237c4b6",
+    13772
+  ],
+  "old-receipt.json": [
+    "894424a45d9e1736812017df1358c8ae31bc73311a46a575ed91e075717b7e5a",
+    569
+  ],
+  "new-receipt.json": [
+    "58a4cdc6e079ae851d953795d207c0070ebbc2ef06f784c7849f5b316dcb4d6c",
+    570
+  ],
+  "authorized_keys.expected": [
+    "714b1f186601250ea46e32b3623347320bf24ccb3412081de3e7d31c488e4730",
+    266
+  ]
+}

@@ -1,0 +1,132 @@
+﻿[
+    [
+        {
+            "value":  "2026-11-17 16:32"
+        },
+        {
+            "value":  "B-PC"
+        },
+        {
+            "value":  "选品程序"
+        },
+        {
+            "value":  "D:\\Code\\xuanping-worktrees\\catalog-20261117"
+        },
+        {
+            "value":  "COS/R2输入资产真实适配与冻结包接线"
+        },
+        {
+            "value":  "新建"
+        },
+        {
+            "value":  "待启动Harness"
+        },
+        {
+            "value":  ""
+        },
+        {
+            "value":  "紧急17点；中途不全量回归，最终统一测试"
+        },
+        {
+            "value":  "待执行"
+        },
+        {
+            "value":  "仅离线不提交部署真实外联"
+        },
+        {
+            "value":  "catalog-storage-20261117"
+        },
+        {
+            "value":  "attempt-01"
+        },
+        {
+            "value":  "new"
+        },
+        {
+            "value":  "turn-1"
+        },
+        {
+            "value":  "planning-then-implementation"
+        },
+        {
+            "value":  "待连接"
+        },
+        {
+            "value":  "catalog/catalog-20261117"
+        },
+        {
+            "value":  "B-PC|DESKTOP-1PEVDUF|选品程序|D:\\Code\\xuanping-worktrees\\catalog-20261117|catalog-20261116|catalog/catalog-20261117|real-input-storage"
+        },
+        {
+            "value":  ""
+        },
+        {
+            "value":  ""
+        }
+    ],
+    [
+        {
+            "value":  "2026-11-17 16:32"
+        },
+        {
+            "value":  "B-PC"
+        },
+        {
+            "value":  "独立生图"
+        },
+        {
+            "value":  "D:\\Code\\imagegen-standalone"
+        },
+        {
+            "value":  "自部署图床真实adapter到worker结果包接线"
+        },
+        {
+            "value":  "新建"
+        },
+        {
+            "value":  "待启动Harness"
+        },
+        {
+            "value":  ""
+        },
+        {
+            "value":  "紧急17点；中途不全量回归，最终统一测试"
+        },
+        {
+            "value":  "待执行"
+        },
+        {
+            "value":  "仅离线不提交部署真实外联"
+        },
+        {
+            "value":  "imagegen-host-wiring-20261117"
+        },
+        {
+            "value":  "attempt-01"
+        },
+        {
+            "value":  "new"
+        },
+        {
+            "value":  "turn-1"
+        },
+        {
+            "value":  "planning-then-implementation"
+        },
+        {
+            "value":  "待连接"
+        },
+        {
+            "value":  "standalone"
+        },
+        {
+            "value":  "B-PC|DESKTOP-1PEVDUF|独立生图|D:\\Code\\imagegen-standalone|imagegen-standalone-20261117|standalone|real-host-wiring"
+        },
+        {
+            "value":  ""
+        },
+        {
+            "value":  ""
+        }
+    ]
+]

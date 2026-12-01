@@ -1,0 +1,24 @@
+PASS text IDs preserved
+PASS int64 quantity and signed sort strict
+PASS multi relations single quantity complete parents NULL and signed sort
+PASS missing opening
+PASS duplicate opening
+PASS wrong snapshot
+PASS parent chain
+PASS missing projection
+PASS negative quantity
+PASS duplicate product
+PASS strict candidate query whitelist
+PASS cursor binds scope limit snapshot warehouse and signature
+PASS configuration no defaults no PG env fallback
+PASS single client RR read only commit release
+PASS rollback release retain primary error
+PASS product SQL keyset limit+1 complete subtree separate relations
+PASS batch pagination complete unique tuple
+PASS unknown batch
+PASS rejected batch
+PASS legacy batch
+PASS budget rejects rather than partial subtree
+PASS both real guard chains 401 403 before config or PG; admin disabled 503
+PASS admin route query validation and sanitized PG failures
+DIRECT_TESTS=23; no real PG, HTTP login or browser integration claimed

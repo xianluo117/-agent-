@@ -1,0 +1,15 @@
+{
+  "policy": "Exact sanitized plan and evidence only; no source contents, inherited snapshots, patches, database, raw, secrets; no transfer performed",
+  "files": [
+    {
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\attempt12-q2-approved-plan.md",
+      "sha256": "8ce4806015de2b49bfd425aaf08f9794d06133cfa36a0af23c874ecfd5cbb336",
+      "bytes": 12489
+    },
+    {
+      "source": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\attempt12-q2-approved-plan.json",
+      "sha256": "6492cd8d5051ffa73163d72065adae1a01f999532349bda458b1c2e42c56fccd",
+      "bytes": 9723
+    }
+  ]
+}

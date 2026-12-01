@@ -1,0 +1,60 @@
+﻿{
+  "history_blobs_scanned": 151,
+  "candidate_paths": [
+    "catalog-storage.cos.example.json",
+    "catalog-storage.r2.example.json",
+    "plan/B-PC-catalog-20261117-S0-fidelity-manifest.md",
+    "plan/B-PC-catalog-20261117-baseline-execution-plan.md",
+    "plan/B-PC-catalog-git-push-20261117-attempt-01.md",
+    "plan/B-PC-ѡƷ����-����ͼƬ�ʲ�����ͼ����.md",
+    "requirements-catalog-storage.txt",
+    "selection_pipeline/catalog_assets.py",
+    "selection_pipeline/catalog_import.py",
+    "selection_pipeline/catalog_pg.py",
+    "selection_pipeline/catalog_runtime.py",
+    "selection_pipeline/catalog_storage.py",
+    "selection_pipeline/catalog_storage_cli.py",
+    "selection_pipeline/cli.py",
+    "selection_pipeline/source_normalization.py",
+    "selection_pipeline/storage.py",
+    "test_catalog_assets.py",
+    "test_catalog_import.py",
+    "test_catalog_pg.py",
+    "test_catalog_pg_live_harness.py",
+    "test_catalog_runtime.py",
+    "test_catalog_storage.py",
+    "test_catalog_storage_bridge.py",
+    "tools/catalog_pg_live.py"
+  ],
+  "findings": [
+    {
+      "scope": "history",
+      "oid": "1ac4f32aa48dbfc3f88d954ac485bd2a90fb4cec",
+      "path": "test_image_executor.py",
+      "rule": "literal-secret"
+    },
+    {
+      "scope": "history",
+      "oid": "bc703c135a621fb0d20f22bd5ef44ed1ecd21179",
+      "path": "test_image_smoke.py",
+      "rule": "credential-url"
+    },
+    {
+      "scope": "history",
+      "oid": "99c925297fd7a364b82c6a8f3c3fc3067bbbaa34",
+      "path": "test_pg_live_gate.py",
+      "rule": "credential-url"
+    },
+    {
+      "scope": "history",
+      "oid": "99c925297fd7a364b82c6a8f3c3fc3067bbbaa34",
+      "path": "test_pg_live_gate.py",
+      "rule": "literal-secret"
+    },
+    {
+      "scope": "candidate",
+      "path": "test_catalog_storage.py",
+      "rule": "credential-url"
+    }
+  ]
+}

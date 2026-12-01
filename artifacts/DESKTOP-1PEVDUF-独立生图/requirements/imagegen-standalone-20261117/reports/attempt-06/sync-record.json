@@ -1,0 +1,222 @@
+﻿{
+    "synced_at":  "2026-11-17T14:29:11.7779556+08:00",
+    "task_id":  "imagegen-standalone-20261117",
+    "attempt_id":  "attempt-06",
+    "session_id":  "session-1bd84745-5727-4136-9ade-90f2d20235ed",
+    "reviewed_commit":  null,
+    "source_manifest_sha256":  "56db9329c7def629e851f5d40872627a82fa7a0089e2fca6b0334c8201e3910d",
+    "sync_manifest_sha256":  "0537f73248e114a45f786952e258dbf781f176c005520593159cbd6e702cd4a0",
+    "verified_count":  35,
+    "files":  [
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\REPORT.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\REPORT.md",
+                      "source_sha256":  "64dff586a9e90a73b4c0c65f1448b155001a5a1487c782c461990ff9954d6e50",
+                      "target_sha256":  "64dff586a9e90a73b4c0c65f1448b155001a5a1487c782c461990ff9954d6e50"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\HANDOFF-USAGE.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\HANDOFF-USAGE.md",
+                      "source_sha256":  "fc809cf3e25a9e5762c4f54067e41e4e1d4f25781f718a286755252327f80e1c",
+                      "target_sha256":  "fc809cf3e25a9e5762c4f54067e41e4e1d4f25781f718a286755252327f80e1c"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\REVIEW.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\REVIEW.md",
+                      "source_sha256":  "e7bef306d8c0e78d44d65c623c3de93aa7486707f02a0131edf454433fceb9fe",
+                      "target_sha256":  "e7bef306d8c0e78d44d65c623c3de93aa7486707f02a0131edf454433fceb9fe"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\SOURCE-HASHES.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\SOURCE-HASHES.json",
+                      "source_sha256":  "56db9329c7def629e851f5d40872627a82fa7a0089e2fca6b0334c8201e3910d",
+                      "target_sha256":  "56db9329c7def629e851f5d40872627a82fa7a0089e2fca6b0334c8201e3910d"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\commands.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\commands.json",
+                      "source_sha256":  "526f4a920e109460a8f5139bea73e3d92cb1b089c9bff4fcf4d889f6106529a0",
+                      "target_sha256":  "526f4a920e109460a8f5139bea73e3d92cb1b089c9bff4fcf4d889f6106529a0"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\summary.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\summary.json",
+                      "source_sha256":  "32690fa8176abb3f47e523264e3c050f43c906ea368c84cdf3c3f6ebc558a0fd",
+                      "target_sha256":  "32690fa8176abb3f47e523264e3c050f43c906ea368c84cdf3c3f6ebc558a0fd"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\01.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\01.log",
+                      "source_sha256":  "4e65bdf37266cd162939c283cc809ed85d5749af32862ac471a7b912e08779ff",
+                      "target_sha256":  "4e65bdf37266cd162939c283cc809ed85d5749af32862ac471a7b912e08779ff"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\02.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\02.log",
+                      "source_sha256":  "8c8710133cafeee8eb26fd2ff51863e47b1c95d12d50bd2bcedc640521c67247",
+                      "target_sha256":  "8c8710133cafeee8eb26fd2ff51863e47b1c95d12d50bd2bcedc640521c67247"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\03.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\03.log",
+                      "source_sha256":  "985a2c5823ee18af0ef54b3fa8f8f560ab618d8fb2d752c5b77009ad1b34f020",
+                      "target_sha256":  "985a2c5823ee18af0ef54b3fa8f8f560ab618d8fb2d752c5b77009ad1b34f020"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\04.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\04.log",
+                      "source_sha256":  "ddb0a9f4905ea92c5f3b62efede9f66742ae4fbc387f08317ec0886a9edf708e",
+                      "target_sha256":  "ddb0a9f4905ea92c5f3b62efede9f66742ae4fbc387f08317ec0886a9edf708e"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\05.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\05.log",
+                      "source_sha256":  "58f79de1ad3e542b06dd0979ebd06b37d050e777771ea0b24ebae9f60722f59c",
+                      "target_sha256":  "58f79de1ad3e542b06dd0979ebd06b37d050e777771ea0b24ebae9f60722f59c"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\06.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\06.log",
+                      "source_sha256":  "2a447b20a79c1f49292255885a61a5282bcff14d5b67ee075fd9ed7044be21e8",
+                      "target_sha256":  "2a447b20a79c1f49292255885a61a5282bcff14d5b67ee075fd9ed7044be21e8"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\07.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\07.log",
+                      "source_sha256":  "d2cbccaf658a6c8e8259cdba2151c9fe25edbfdeccb5176f588a8d3e637b068d",
+                      "target_sha256":  "d2cbccaf658a6c8e8259cdba2151c9fe25edbfdeccb5176f588a8d3e637b068d"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\08.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\08.log",
+                      "source_sha256":  "2492ff6e1cd6994704f2e0adc272c38299395ca91e0bb82f197742c276d03850",
+                      "target_sha256":  "2492ff6e1cd6994704f2e0adc272c38299395ca91e0bb82f197742c276d03850"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\09.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\09.log",
+                      "source_sha256":  "2ea20f54db6548f10fe18c91cbf39bbe2e159af09e4b2482162a33d329babe64",
+                      "target_sha256":  "2ea20f54db6548f10fe18c91cbf39bbe2e159af09e4b2482162a33d329babe64"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\10.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\10.log",
+                      "source_sha256":  "c70f320919265a39caa54b0308b01f6d582f5492d6d410835485dde2693c42a0",
+                      "target_sha256":  "c70f320919265a39caa54b0308b01f6d582f5492d6d410835485dde2693c42a0"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\11.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\11.log",
+                      "source_sha256":  "6d784d533bafb2cc1f0a6b002d4dc64c2dfed65b29ad3824522c39c0d79cea0f",
+                      "target_sha256":  "6d784d533bafb2cc1f0a6b002d4dc64c2dfed65b29ad3824522c39c0d79cea0f"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\12.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\12.log",
+                      "source_sha256":  "d826aeb87934f0dfd0c58a1d77d1f90e21bc7d36dece12e0c563c56c5cca08af",
+                      "target_sha256":  "d826aeb87934f0dfd0c58a1d77d1f90e21bc7d36dece12e0c563c56c5cca08af"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\13.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\13.log",
+                      "source_sha256":  "dc7976480e767e4877e7fcb8cb5f9e346002547393727fd6900476dcf38272e7",
+                      "target_sha256":  "dc7976480e767e4877e7fcb8cb5f9e346002547393727fd6900476dcf38272e7"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\14.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\14.log",
+                      "source_sha256":  "5aefb6ef6f7ad4d841b7053fc4c03a96930a3064e1ff00d6a59227c0831b2546",
+                      "target_sha256":  "5aefb6ef6f7ad4d841b7053fc4c03a96930a3064e1ff00d6a59227c0831b2546"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\15.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\15.log",
+                      "source_sha256":  "8ccf056c5654ea3a5acc1779b83abcac34e8088993b55a96fa935f0bf9794b00",
+                      "target_sha256":  "8ccf056c5654ea3a5acc1779b83abcac34e8088993b55a96fa935f0bf9794b00"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\16.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\16.log",
+                      "source_sha256":  "dd5e1510c368a8a23ed2736d4f99127305a50674d56531cf40c3105dc121dd61",
+                      "target_sha256":  "dd5e1510c368a8a23ed2736d4f99127305a50674d56531cf40c3105dc121dd61"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\17.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\17.log",
+                      "source_sha256":  "60b033c1fc019226d9c9b179ebb44a559fe36791b368f3470911c591b40e8560",
+                      "target_sha256":  "60b033c1fc019226d9c9b179ebb44a559fe36791b368f3470911c591b40e8560"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\18.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\18.log",
+                      "source_sha256":  "e3c9362d1656217365dc24bd8b5b72446b05ef772d9dc29ffd390b422ee92bb2",
+                      "target_sha256":  "e3c9362d1656217365dc24bd8b5b72446b05ef772d9dc29ffd390b422ee92bb2"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\19.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\19.log",
+                      "source_sha256":  "ac507eb3fe491ac4861d025c0cb21a054ead1592ab7910574e72cd25c1a4aa5f",
+                      "target_sha256":  "ac507eb3fe491ac4861d025c0cb21a054ead1592ab7910574e72cd25c1a4aa5f"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\20.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\20.log",
+                      "source_sha256":  "91901405c25b213f22f1d569d9d0d29d8435faea1deffaaeb0593e83dfceecf8",
+                      "target_sha256":  "91901405c25b213f22f1d569d9d0d29d8435faea1deffaaeb0593e83dfceecf8"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\21.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\21.log",
+                      "source_sha256":  "42878bea60bff606cb789c6fa8d454071fb7fca1d1361073750042fa2874401d",
+                      "target_sha256":  "42878bea60bff606cb789c6fa8d454071fb7fca1d1361073750042fa2874401d"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\22.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\22.log",
+                      "source_sha256":  "6c68dcf5e6e7cf4e6fdda4f370a5a1e976c0a19485b7ab6db6dc0a6d214559eb",
+                      "target_sha256":  "6c68dcf5e6e7cf4e6fdda4f370a5a1e976c0a19485b7ab6db6dc0a6d214559eb"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\23.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\23.log",
+                      "source_sha256":  "fb833d4ac4d0728aed4f7ef38ed884ac782316a09af6f4119cbb40fdaf8537fa",
+                      "target_sha256":  "fb833d4ac4d0728aed4f7ef38ed884ac782316a09af6f4119cbb40fdaf8537fa"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\24.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\24.log",
+                      "source_sha256":  "f1ed19c3dcb611afce6da36fba01ede76deffe4eee97df3ef89d87103b505070",
+                      "target_sha256":  "f1ed19c3dcb611afce6da36fba01ede76deffe4eee97df3ef89d87103b505070"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\25.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\25.log",
+                      "source_sha256":  "607a0c9ed39bdd3f9f0328eda92553ab01710bcea28f62992aef5b993be7dfce",
+                      "target_sha256":  "607a0c9ed39bdd3f9f0328eda92553ab01710bcea28f62992aef5b993be7dfce"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\26.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\26.log",
+                      "source_sha256":  "d2d4b34fb2540d39ae42862446ba7a0dba8904c2d0697667df07c15893328b3a",
+                      "target_sha256":  "d2d4b34fb2540d39ae42862446ba7a0dba8904c2d0697667df07c15893328b3a"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\27.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\27.log",
+                      "source_sha256":  "a2af199a06059b1b6a749d4b59604f9bd39ae5203af598694a66060c6d862ef4",
+                      "target_sha256":  "a2af199a06059b1b6a749d4b59604f9bd39ae5203af598694a66060c6d862ef4"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\28.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\28.log",
+                      "source_sha256":  "2ee904983c2ac3aa2b935b8242032f350af992016142e10ac4c68d13ee690b98",
+                      "target_sha256":  "2ee904983c2ac3aa2b935b8242032f350af992016142e10ac4c68d13ee690b98"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\29.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-standalone-20261117\\reports\\attempt-06\\evidence\\29.log",
+                      "source_sha256":  "11845563155302ddfdbe933a1990e10d0b0463116fa54fee1088cb48fd9b645b",
+                      "target_sha256":  "11845563155302ddfdbe933a1990e10d0b0463116fa54fee1088cb48fd9b645b"
+                  }
+              ]
+}

@@ -1,0 +1,78 @@
+{
+  "requirement_id": "pg-foundation-20261115",
+  "task_id": "pgexec-20261115",
+  "attempt_id": "attempt-review-02",
+  "reviewed_implementation_attempt": "attempt-03",
+  "verdict": "REQUEST_CHANGES",
+  "slice_code_verdict": "Original fixes substantively addressed; M2 upgrade acceptance remains partial; repair delivery not accepted pending upgrade and input-boundary evidence",
+  "project_acceptance_verdict": "NOT_ACCEPTED_G1_OPEN",
+  "reviewed_commit": "dd1ca17d55643718161143865fdda061a3645a30",
+  "reviewed_commit_is_implementation_commit": false,
+  "implementation_commit": null,
+  "reviewed_diff_sha256": "873c7e7511f14bc0d4567450666cc4a5aa35449489a97779aacbd9c3961dc81b",
+  "manifest_sha256": "ebab3b5e7d28a02b294440e57fb9d9367930e46bb5e9e960d5f01433018de7ee",
+  "verification": {
+    "algorithm": "SHA256",
+    "diff_algorithm": "Independently enumerate tracked files via git diff --name-only HEAD and untracked sources via git ls-files --others --exclude-standard apps/server/src/pg-foundation. SHA256(Buffer.concat(raw stdout of git diff --binary HEAD, then raw stdout of git diff --no-index --binary /dev/null path for each JS-sort ordered untracked source)); no normalization, excludes artifacts; no-index exit1 is expected difference.",
+    "head_matches": true,
+    "independent_file_set_matches_manifest": true,
+    "tracked_count": 2,
+    "untracked_source_count": 10,
+    "all_12_hashes_match": true,
+    "rebuilt_diff_matches_expected_and_saved_patch": true,
+    "end_head_unchanged": true,
+    "end_all_12_files_unchanged": true,
+    "end_diff_sha256": "873c7e7511f14bc0d4567450666cc4a5aa35449489a97779aacbd9c3961dc81b",
+    "migration_0001_unchanged": true,
+    "migration_0001_sha256": "043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700",
+    "migration_0002_sha256": "3fc662a9da16137da6022aaa81d5308966d89e0225a3a8b72ad981b6b4514092",
+    "lockfile": "Byte-identical to round1; entire JSON compared with HEAD, no existing version/integrity changes; no new round2 install-script changes"
+  },
+  "original_findings": [
+    {"id":"H1","status":"closed_code_fix","evidence":"validation.ts:6-25; import.ts:12; repository.ts:39; repair.test.ts:18-42","remaining":"R2-T1 boundary coverage gap; not a confirmed bypass"},
+    {"id":"H2","status":"closed_for_controlled_slice_commands","evidence":"repository.ts:70-78; 0002_review_repair.sql:23-53; repair.test.ts:44-68; foundation.test.ts:72-80"},
+    {"id":"M1","status":"closed","evidence":"client-lifecycle.ts:10-25; migrate.ts:38-53; repair.test.ts:87-112; task-instance PostgreSQL log disconnects"},
+    {"id":"M2","status":"partial_open_upgrade_acceptance","evidence":"0002_review_repair.sql:7-19; repair.test.ts:70-85","remaining":"R2-U1 nonempty upgrade and fail-closed rollback not exercised"},
+    {"id":"G1","status":"open","severity":"blocker","category":"whole_project_acceptance_gate","evidence":"Prior SQLite 15 failures retained; not rerun; PG16 cannot replace legacy regression"}
+  ],
+  "new_findings": [
+    {
+      "id":"R2-U1","severity":"high","category":"migration_validation_gap_not_proven_data_corruption",
+      "location":"apps/server/src/pg-foundation/migrations/0002_review_repair.sql:1-19; foundation.test.ts:14-25; repair.test.ts:13-16",
+      "finding":"Both suites apply 0001+0002 before inserting fixture data. No nonempty 0001-only upgrade test or old command-history rejection/rollback test.",
+      "required_fix":"On separately authorized new isolated databases, apply only unchanged 0001, seed legal nonempty foundation data without business command history, then upgrade and verify IDs/quantities/ledger unchanged, backfill, trigger restoration, checksum and no-op retry. Independently test old command fail-closed and bad provenance rollback, without inventing facts or modifying 0001."
+    },
+    {
+      "id":"R2-T1","severity":"medium","category":"input_boundary_test_gap_not_proven_acceptance_bypass",
+      "location":"apps/server/src/pg-foundation/repair.test.ts:22-39; validation.ts:2-4,16-25",
+      "finding":"No dedicated NaN/Infinity/-Infinity, quantity empty/whitespace, negative, zero semantics or signed bigint maximum/overflow acceptance/rejection matrix. Existing empty string case targets unbound only.",
+      "required_fix":"Add direct-JS malformed input and valid boundary tests across snapshot/operation/item/version, assert no client acquisition on invalid inputs, avoid JSON serialization converting NaN/Infinity to null."
+    }
+  ],
+  "assessment": {
+    "new_confirmed_stock_mutation_bug": false,
+    "old_history_fail_closed_honest": true,
+    "old_history_note": "0002 rejects six business event kinds before DDL; source reports explicitly disclose old attempt02 database was not upgraded. Nonempty foundation-only data is distinct and still requires upgrade proof.",
+    "command_facts": "Persist validated command, source, quantity, actor/evidence and approval fields with source/balance FKs; immutable facts and reconstruction view fix original missing semantics for new commands. Approval hash and entire JSON not individually asserted in existing test.",
+    "zero_ledger": "Full balance equality and ledger count unchanged asserted for legacy confirm; event/fact/outbox still recorded.",
+    "pid_attribution": "Test gets target pg_backend_pid on same configured task-instance connection, or self-terminates. Task log starts on 127.0.0.1:55440 PID22932 and records final backend terminations22396/15104; latter self-termination SQL logged. Timing matches tests and reconciliation confirms repair_round1_final at55440. No OS-global process forensic claim.",
+    "pg_final": {"passed":16,"failed":0,"duration_seconds":23.24,"exit":0,"rerun_by_reviewer":false},
+    "root_typecheck": {"exit":0,"shared_server_web_logged":true,"rerun_by_reviewer":false},
+    "exit_file_encoding": "Both final .exit.txt files UTF16LE BOM, decoded read-only after read tool classified as binary; contents exit=0 CRLF",
+    "legacy_regression": {"previous_failed":15,"rerun":false,"gate":"OPEN"},
+    "concurrency": "82 rejection reasons now asserted insufficient stock; organization lock remains; per-write connection disposal is disclosed performance tradeoff, not SLO acceptance",
+    "full_scope_non_goals": "Not relabeled as new bugs or silently accepted as complete"
+  },
+  "constraints": {
+    "agents_started":false,
+    "database_connections":false,
+    "tests_or_builds_executed":false,
+    "source_config_database_modified":false,
+    "applicable_skills":"none; no browser task or unexpected ACL denial",
+    "only_written_paths":["artifacts/requirements/pg-foundation-20261115/reports/review-round2.md","artifacts/requirements/pg-foundation-20261115/evidence/review-round2.json"]
+  },
+  "report": {
+    "path":"artifacts/requirements/pg-foundation-20261115/reports/review-round2.md",
+    "sha256":"804b08ff37a366ff1c77230ba92a7d860c7bf62d4d1bea1379b0c8c6bbca3b56"
+  }
+}

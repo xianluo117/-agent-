@@ -1,0 +1,38 @@
+﻿[
+    {
+        "range":  "G54:H55",
+        "cells":  [
+                      [
+                          {
+                              "value":  "session-634221e1-a5d0-46ba-9a33-76dcf90e6470"
+                          },
+                          {
+                              "value":  "turn1已启动，输入存储接口实施；SDK决定待传达"
+                          }
+                      ],
+                      [
+                          {
+                              "value":  "session-3b1f37db-367e-4f87-bfd2-06fe23e52b29"
+                          },
+                          {
+                              "value":  "turn1运行；真实host adapter/worker/CLI实现中"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "Q54:Q55",
+        "cells":  [
+                      [
+                          {
+                              "value":  "SSH成功；远程进程运行；Harness已启动；业务未验收"
+                          }
+                      ],
+                      [
+                          {
+                              "value":  "SSH成功；远程进程运行；Harness已启动；业务未验收"
+                          }
+                      ]
+                  ]
+    }
+]

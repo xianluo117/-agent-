@@ -1,0 +1,22 @@
+﻿[
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\private-bootstrap-attempt-01\\selection-pg-private-bootstrap-20261116-report.md",
+        "target_sha256":  "B7B87C9088FD9D9FFCFC31B456AFA56EB9C9BDFDFB3524AF8D1D07A1937D0E42",
+        "sync_time":  "2026-11-16T10:36:25.6571510+08:00",
+        "task_id":  "selection-pg-private-bootstrap-20261116",
+        "source_sha256":  "B7B87C9088FD9D9FFCFC31B456AFA56EB9C9BDFDFB3524AF8D1D07A1937D0E42",
+        "reviewed_commit":  "uncommitted snapshot 71F69310CD5E6BD87BA1C2A4960EE75A9A0CAAC608F56D9CDA7D05C7DB22B09D",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/selection-pg-private-bootstrap-20261116-report.md"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\selection-refactor-20261115\\reports\\private-bootstrap-attempt-01\\selection-pg-private-bootstrap-20261116-evidence-sha256.txt",
+        "target_sha256":  "9A4A2D96E75BAAC5C6FD5FAD913310F8338C47DC0EABD65EBAC93C7FDC032EAB",
+        "sync_time":  "2026-11-16T10:36:26.1816659+08:00",
+        "task_id":  "selection-pg-private-bootstrap-20261116",
+        "source_sha256":  "9A4A2D96E75BAAC5C6FD5FAD913310F8338C47DC0EABD65EBAC93C7FDC032EAB",
+        "reviewed_commit":  "uncommitted snapshot 71F69310CD5E6BD87BA1C2A4960EE75A9A0CAAC608F56D9CDA7D05C7DB22B09D",
+        "attempt_id":  "attempt-01",
+        "source_path":  "D:/Code/xuanping-worktrees/selection-refactor-20261115/reports/selection-pg-private-bootstrap-20261116-evidence-sha256.txt"
+    }
+]

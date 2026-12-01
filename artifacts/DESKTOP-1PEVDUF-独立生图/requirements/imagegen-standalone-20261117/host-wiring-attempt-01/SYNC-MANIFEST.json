@@ -1,0 +1,33 @@
+﻿{
+    "requirement_id":  "imagegen-standalone-20261117",
+    "task_id":  "imagegen-host-wiring-20261117",
+    "attempt_id":  "attempt-01",
+    "created_at":  "2026-11-17T16:50:05.0785271+08:00",
+    "policy":  "reports docs logs hashes only; excludes source env db preservation; manifest excludes itself",
+    "files":  [
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\REPORT.md",
+                      "sha256":  "4236852067dc9cc4a01243b3d0d68d785207637df272bf1a7402ddaa382588e8"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\USAGE.md",
+                      "sha256":  "e8575281c93c97deb611faade81f12bd8816b723aca6644729324fe35bd53d4e"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\REVIEW.md",
+                      "sha256":  "2a13aab485fcf83472146adc2ae57c89f5ac4032f07336a7bf114d2c673a280d"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\targeted-tests.log",
+                      "sha256":  "a6477cfe21336570a2dd6c001a38c65b57440ef77319f7e8b09d9ef654c9156e"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\full-tests.log",
+                      "sha256":  "776ba4f9da69daaa84e44b556881126785961658682268f74b0893d5ae02139a"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-host-wiring-20261117\\attempt-01\\SOURCE-HASHES.json",
+                      "sha256":  "005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344"
+                  }
+              ]
+}

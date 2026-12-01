@@ -1,0 +1,22 @@
+{
+  "host":"DESKTOP-1PEVDUF",
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "requirement":"pg-foundation-20261115",
+  "branch":"req/pg-foundation-20261115",
+  "reviewed_commit":"dd1ca17d55643718161143865fdda061a3645a30",
+  "harness_mode":"resumed full-access; no ACL repair",
+  "docker":{"client_server_access":true,"client_version":"29.9.3","server":"Docker Desktop 4.99.0 / Engine 29.9.3","context":"desktop-linux","containers":0,"images":0,"postgres_images":0,"image_inventory_exit":0,"container_inventory_exit":0,"postgres_filter_exit":0},
+  "fixture":{"created":false,"reason":"daemon available but no local PostgreSQL image; pull prohibited","container_id":null,"port":null,"temporary_data":null,"cleanup_verified":false,"cleanup_reason":"nothing created"},
+  "checks":[
+    {"command":"docker version","exit":0},
+    {"command":"docker info --format '{{json .}}'","exit":0,"result":"Images=0, Containers=0"},
+    {"command":"docker image ls --format '{{.Repository}}:{{.Tag}}|{{.ID}}|{{.Size}}'","exit":0,"result":"empty"},
+    {"command":"docker ps -a --format '{{.ID}}|{{.Image}}|{{.Status}}'","exit":0,"result":"empty"},
+    {"command":"docker image ls --filter reference='postgres:*' --format '{{.Repository}}:{{.Tag}}|{{.ID}}'","exit":0,"result":"empty"}
+  ],
+  "offline_evidence":"typecheck/diff/synthetic assertions passed in prior slice; Vitest/build spawn EPERM preserved in artifacts/pg-isolated-validation-20261117/report.md",
+  "server_started":false,
+  "source_changes_during_retry":[],
+  "report_sha256":"A967138CF71DAE9AACF8F415A6D10B700FAA846E419D474A0FA2063D7C77A316",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

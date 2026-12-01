@@ -1,0 +1,50 @@
+{
+  "stage": "final-local-real-two-service-functional-cycle-passed",
+  "created_at": "2026-11-17T11:38:36.668163+00:00",
+  "application_source_set_sha256": "0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+  "files": [
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-02-functional-cycle\\REPORT.md",
+      "sha256": "d06be3dffa32116249ad49ceb43f70d6693e8934fc5ec9e621bb58eaa6e6890b"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-02-functional-cycle\\TESTS.md",
+      "sha256": "4e849f31a3aa2c05bc74e70938ef46787ab3b03ca78b5f81d74c39f6a2a78e9e"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-02-functional-cycle\\STARTUP.md",
+      "sha256": "482aa40a672ab448ea0d0c4ad46f6f0bde20466e156a72cb2144ce3cb4e41a3d"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-02-functional-cycle\\commands.log",
+      "sha256": "1dfc2308b06bbab358647947cebc7d9fec8ab79ad046edb4391318d1cb31aa19"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-02-functional-cycle\\SOURCE-HASHES.json",
+      "sha256": "7c9fd5a9e3bf861221e4f63e7672b3e641aaabcb88621515affe38e6aebb78eb"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-02-functional-cycle\\REVIEW.md",
+      "sha256": "66b587a8792d160a05d7668bdb3b519e43d7a3d24c53bc0dfb6774c077f56173"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-02-functional-cycle\\core-evidence.log",
+      "sha256": "66494bee35b2ab78a4cb94780014df354cdb773413a50ee74c3950f447085740"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-02-functional-cycle\\failure-history.log",
+      "sha256": "1c0a3ae00eaae066852eaf5e2c02cbe1d04ff0cb3b0e0be83edfe21dab7a6c4e"
+    }
+  ],
+  "private_token_scan": "passed; no values disclosed",
+  "excluded": [
+    "source code",
+    "acceptance scripts",
+    "private-config.json",
+    "database files",
+    "environment",
+    "credentials",
+    "image bytes",
+    "browser profiles"
+  ]
+}

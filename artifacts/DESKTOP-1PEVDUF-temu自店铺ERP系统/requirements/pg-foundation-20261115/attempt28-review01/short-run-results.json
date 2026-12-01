@@ -1,0 +1,9 @@
+﻿{
+    "testExit":  0,
+    "testOutput":  "{\"valid\":\"PASS\",\"rejections\":\"PASS\",\"parseDiagnostics\":\"PASS\",\"actualConfig\":\"PASS\",\"runtime\":\"UNKNOWN\",\"secretOutput\":\"ABSENT\"}",
+    "cliExit":  0,
+    "cliJsonValid":  true,
+    "cliStatus":  "OK",
+    "cliPaths":  4,
+    "cliOutput":  "{\"file\":\"apps/server/src/config.ts\",\"parser\":\"typescript-compiler-api\",\"status\":\"OK\",\"nodes\":545,\"dataDir\":\"UNKNOWN\",\"activeRuntimeReference\":\"UNKNOWN\",\"paths\":[{\"exportName\":\"paths\",\"field\":\"database\",\"line\":66,\"sourceLiteralEvidence\":[\"database\"],\"evidenceKind\":\"DYNAMIC_BASE_SUFFIX_ONLY\"},{\"exportName\":\"paths\",\"field\":\"images\",\"line\":71,\"sourceLiteralEvidence\":[\"images\"],\"evidenceKind\":\"DYNAMIC_BASE_SUFFIX_ONLY\"},{\"exportName\":\"paths\",\"field\":\"imports\",\"line\":72,\"sourceLiteralEvidence\":[\"imports\"],\"evidenceKind\":\"DYNAMIC_BASE_SUFFIX_ONLY\"},{\"exportName\":\"paths\",\"field\":\"backups\",\"line\":73,\"sourceLiteralEvidence\":[\"backups\"],\"evidenceKind\":\"DYNAMIC_BASE_SUFFIX_ONLY\"}]}"
+}

@@ -1,0 +1,24 @@
+
+> @temu-analytics/web@1.0.0 build
+> tsc -b && vite build
+
+failed to load config from D:\Code\temuproductanlay-pg-foundation-20261115\apps\web\vite.config.ts
+error during build:
+Error: spawn EPERM
+    at ChildProcess.spawn (node:internal/child_process:486:11)
+    at Object.spawn (node:child_process:860:9)
+    at ensureServiceIsRunning (D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\esbuild\lib\main.js:2272:29)
+    at build (D:\Code\temuproductanlay-pg-foundation-20261115\node_modules\esbuild\lib\main.js:2170:26)
+    at bundleConfigFile (file:///D:/Code/temuproductanlay-pg-foundation-20261115/node_modules/vite/dist/node/chunks/config.js:35895:23)
+    at bundleAndLoadConfigFile (file:///D:/Code/temuproductanlay-pg-foundation-20261115/node_modules/vite/dist/node/chunks/config.js:35882:24)
+    at loadConfigFromFile (file:///D:/Code/temuproductanlay-pg-foundation-20261115/node_modules/vite/dist/node/chunks/config.js:35851:179)
+    at resolveConfig (file:///D:/Code/temuproductanlay-pg-foundation-20261115/node_modules/vite/dist/node/chunks/config.js:35500:28)
+    at resolveConfigToBuild (file:///D:/Code/temuproductanlay-pg-foundation-20261115/node_modules/vite/dist/node/chunks/config.js:33523:9)
+    at createBuilder (file:///D:/Code/temuproductanlay-pg-foundation-20261115/node_modules/vite/dist/node/chunks/config.js:33955:25)
+npm error Lifecycle script `build` failed with error:
+npm error code 1
+npm error path D:\Code\temuproductanlay-pg-foundation-20261115\apps\web
+npm error workspace @temu-analytics/web@1.0.0
+npm error location D:\Code\temuproductanlay-pg-foundation-20261115\apps\web
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c tsc -b && vite build

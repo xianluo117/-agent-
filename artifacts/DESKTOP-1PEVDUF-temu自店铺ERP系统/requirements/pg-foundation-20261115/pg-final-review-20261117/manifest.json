@@ -1,0 +1,20 @@
+{
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "branch":"req/pg-foundation-20261115",
+  "reviewed_commit":"dd1ca17d55643718161143865fdda061a3645a30",
+  "review_mode":"read-only static review",
+  "source_changes_during_review":[],
+  "checks":[
+    {"command":"git diff --stat","exit":0},
+    {"command":"git status --short --branch","exit":0},
+    {"command":"git diff --check (corrected)","exit":0},
+    {"command":"npm.cmd run typecheck (prior evidence)","exit":0},
+    {"command":"npm.cmd run build (prior evidence)","exit":0},
+    {"command":"direct synthetic contract/config assertions (prior evidence)","exit":0},
+    {"command":"npm.cmd run test (prior evidence; not repeated)","exit":1,"result":"missing better-sqlite3 native binding; PG suites gated/skipped"}
+  ],
+  "reviewed_controls":["types","routes","authentication/admin gates","configuration isolation","read-only transactions","error mapping","cursor HMAC","same-origin frontend calls"],
+  "unverified":["live PostgreSQL behavior","PG integration suites","full Vitest after native binding repair","server smoke"],
+  "report_sha256":"E0980D0970CBA6EE41FE6ECF29ACFB34D68231BC6AE65EA1CF45DDA8BB78005C",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

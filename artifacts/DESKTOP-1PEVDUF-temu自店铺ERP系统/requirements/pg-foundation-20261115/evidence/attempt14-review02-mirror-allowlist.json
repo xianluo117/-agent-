@@ -1,0 +1,15 @@
+{
+    "policy":  "Exact sanitized review report and JSON only; no source/patch/raw/database/env/credentials/Linux plan; no transfer executed.",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/reports/attempt14-review02.md",
+                      "sha256":  "9e325ff90f058d4e7f277ac6b2f2666cf0b2e6b7ae43cded1bb364a44814af45",
+                      "bytes":  9852
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/evidence/attempt14-review02.json",
+                      "sha256":  "b7d496dbfff4cba8f5c92b941f280e5f0f39be7ebc061e5b2e00d06d4b946a18",
+                      "bytes":  3887
+                  }
+              ]
+}

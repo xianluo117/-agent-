@@ -1,0 +1,14 @@
+﻿[
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-refresh-20261117\\attempt-01\\REPORT.md",
+        "sha256":  "abb70b9715ffe00108745570ce2c6939f878ef620741332256b771a11ba52745"
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-refresh-20261117\\attempt-01\\CHECKS.md",
+        "sha256":  "8a70d74e34366d78e56011f1ed392656efe26f5f9219480a6d96a629420cbc26"
+    },
+    {
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-refresh-20261117\\attempt-01\\commands.log",
+        "sha256":  "655b31511c85bec1bae43065e602e849528166c3eef3d510e79d55a4f1b73571"
+    }
+]

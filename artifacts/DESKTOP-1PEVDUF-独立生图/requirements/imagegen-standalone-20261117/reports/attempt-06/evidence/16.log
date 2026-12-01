@@ -1,0 +1,6 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B -X utf8 -m imagegen_service validate-input D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\unsupported-input-version
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T06:22:00.412065+00:00
+{"error": "ValueError", "detail": "$.schema_version: wrong constant"}
+
+EXIT: 2

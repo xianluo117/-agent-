@@ -1,0 +1,53 @@
+Task: dependency-repair-20261117; local date 2026-11-17.
+All shell cwd values below are D:\Code\xuanping-worktrees\dependency-repair-20261117 unless noted.
+
+Pre-capture commands (cwd D:\Code\xuanping):
+git rev-parse --show-toplevel
+git rev-parse HEAD
+git branch --show-current
+git status --porcelain=v1
+git worktree list --porcelain
+git branch --list dependency-repair-20261117
+Test-Path -LiteralPath 'D:\Code\xuanping-worktrees\dependency-repair-20261117'
+Get-Command python,py -ErrorAction SilentlyContinue | Select-Object Name,Source
+Note: final Get-Command returned exit 1 because python was not on PATH; py.exe was present. Subsequent py -0p identified CPython 3.12.0. No python executable guess was used.
+git worktree add -b dependency-repair-20261117 'D:\Code\xuanping-worktrees\dependency-repair-20261117' 6e6b05177d015e36fae94f190c48230ad7b04917
+py -0p
+git status --porcelain=v1
+
+Evidence initialization:
+New-Item -ItemType Directory -Path reports\dependency-repair-20261117
+Captured initial git rev-parse HEAD, git status --porcelain=v1 and git worktree list --porcelain.
+py -3.12 --version
+py -3.12 -m pip cache dir
+py -3.12 -m pip cache list
+Read-only Get-ChildItem/Test-Path inspected base Python site-packages, task-local prior integration environment, local pip cache, and protected-worktree .venv package names. No existing interpreter or package was executed/imported and no existing environment was installed into.
+
+Command capture:
+Every substantive venv/package/test/diff/snapshot/hash command after setup is in commands-executed.txt and its named .command.txt. Native stdout/stderr, exit code, timestamps are stored alongside. Commands execute via:
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File reports\dependency-repair-20261117\run-command.ps1 -Label LABEL -Executable EXECUTABLE ARGUMENTS
+ExecutionPolicy Bypass is process-local, not a system policy modification. No OS file sandbox escalation was needed by any operation.
+Run-command.ps1 sets PYTHONUTF8=1, PYTHONIOENCODING=utf-8, PYTHONNOUSERSITE=1 and drops inherited PYTHONPATH/PYTHONHOME. The unchanged isolation runner further sanitizes environment, restricts networking to loopback, denies PostgreSQL connects, subprocesses, nonfixture environment files, and non-temporary SQLite.
+The baseline input requirements were copied byte-for-byte before modification; this file is requirements-before.txt.
+
+Preserved diagnostic failures/recovery:
+1. Direct invocation of run-command.ps1 was rejected by the machine script execution policy before the helper ran. Used the above explicit process-local policy for later invocations. No file ACL or system policy was changed.
+2. First offline_cache.py only recognized modern .body files; zero artifacts found. Existing pip 23.2.1 uses legacy cache envelopes. Added offline legacy msgpack body extraction using pip's vendored parser; never contacted a package index.
+3. recover-local-wheels exited 1 before writing wheels: pypinyin has two WHEEL tags. Selected the Python-3-compatible observed tag; recover-local-wheels-02 exited 0. The original failure stderr is preserved.
+4. Initial tests-baseline-dependencies raw stderr is in the host native encoding and is not UTF-8; retained unchanged. Repeated as tests-baseline-dependencies-utf8 with explicit UTF-8. Both have expected exit 1 due missing imports, not a repair regression.
+5. Initial requirements diff helper invocation containing standalone -- hit PowerShell argument binding ambiguity. Repeated without the unnecessary separator; requirements-diff.* is authoritative.
+6. Initial PowerShell source-byte snapshot attempt hit Git's quoted non-ASCII filenames. Replaced with snapshot_checkouts.py using NUL-delimited raw UTF-8 git output. No source writes occurred. checkouts-before/after are authoritative; their embedded commands are exact.
+7. A read request past the end of the now-shorter green full stderr was corrected to its actual end; raw test file was not changed.
+
+Read-only file evidence operations:
+Read tools inspected requirements, relevant imports, test/HTTP harness, .gitignore, historical FINAL-REPORT.md and FINAL-REPORT-v2.md and raw v2 test logs.
+Historical input copies under historical-inputs/ are from D:\Code\xuanping\reports\legacy-local-integration-20261117. Existing historical files were never edited. historical-report-hashes-before.csv lists their SHA256 values.
+Source/protected early text state captures use git --no-optional-locks. Later authoritative snapshot_checkouts.py compares HEAD, branch, status names, worktree/index diff hashes, source tracked+nonignored-untracked bytes, protected tracked bytes. It deliberately does not traverse protected untracked backups. Recovered protected package files+RECORD were separately SHA256-verified unchanged at final evidence summary.
+
+Edits/new files:
+Existing requirements-read-web.txt edited via literal replace to append only pypinyin and Pillow; no application/test source file changed.
+All scripts, logs, wheel artifacts, copies, reports, manifests were created under reports\dependency-repair-20261117; new task .venv and .test-tmp are ignored under this new worktree.
+No delete, reset, clean, commit, merge, push, migration against a live DB, deployment, production access or external service call was performed. Git worktree add necessarily updates shared Git worktree/branch metadata, but neither existing worktree's files/index/HEAD was changed.
+
+Review:
+Independent reviewer agent f82dc112-bcb6-4709-9150-095f0dfae76e used read-only inspection, did not run tests/installations/import protected packages, and reported findings to the parent. Parent records its responses; reviewer does not write report files.

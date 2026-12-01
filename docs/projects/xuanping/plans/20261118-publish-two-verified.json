@@ -1,0 +1,6 @@
+[
+ {"sheet_id":"hMk8M3","range":"G82","cells":[[{"value":"已提交推送；A报告验收通过"}]]},
+ {"sheet_id":"hMk8M3","range":"O82:R82","cells":[[{"value":"turn1 completed / exit0"},{"value":"27路径；37Python+1JS通过；四报告4/4 bytes/hash核验；远端HEAD一致"},{"value":"SSH及Harness完成；离线测试通过；真实联调未执行；未部署"},{"value":"901f1a392d04e2ca5a2cefe20909f0971d1cf1ec"}]]},
+ {"sheet_id":"hMk8M3","range":"G84","cells":[[{"value":"已提交推送；A报告验收通过"}]]},
+ {"sheet_id":"hMk8M3","range":"O84:R84","cells":[[{"value":"turn1 completed / exit0"},{"value":"README only；7/7fast；四报告4/4 bytes/hash核验；远端HEAD一致"},{"value":"SSH及Harness完成；离线测试通过；真实联调未执行；未部署"},{"value":"340342a270dffb2f03393c090dcd5e82615d2455"}]]}
+]

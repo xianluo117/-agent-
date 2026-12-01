@@ -1,0 +1,95 @@
+python.exe : test_auth_parameter_hash_and_missing_reads_never_fallback (test_catalog_storage.StorageTests.test_auth_par
+ameter_hash_and_missing_reads_never_fallback) ... ok
+At line:1 char:907
++ ...  -Format o; & 'D:\Code\imagegen-standalone\.venv\Scripts\python.exe'  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_auth_param...allback) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_bad_upload_hash_and_unsupported_condition_fail_closed (test_catalog_storage.StorageTests.test_bad_upload_hash_and_
+unsupported_condition_fail_closed) ... ok
+test_boto_factory_uses_env_credentials_and_disables_retries (test_catalog_storage.StorageTests.test_boto_factory_uses_e
+nv_credentials_and_disables_retries) ... ok
+test_conditional_race_reads_winner (test_catalog_storage.StorageTests.test_conditional_race_reads_winner) ... ok
+test_config_env_fields_and_fallback_validation (test_catalog_storage.StorageTests.test_config_env_fields_and_fallback_v
+alidation) ... ok
+test_cos_factory_and_session_token (test_catalog_storage.StorageTests.test_cos_factory_and_session_token) ... ok
+test_endpoint_validation (test_catalog_storage.StorageTests.test_endpoint_validation) ... ok
+test_existing_same_hash_is_idempotent_and_different_is_conflict (test_catalog_storage.StorageTests.test_existing_same_h
+ash_is_idempotent_and_different_is_conflict) ... ok
+test_explicit_transient_reads_use_same_bucket_key_fallback (test_catalog_storage.StorageTests.test_explicit_transient_r
+eads_use_same_bucket_key_fallback) ... ok
+test_key_and_hash_validation_happens_before_network (test_catalog_storage.StorageTests.test_key_and_hash_validation_hap
+pens_before_network) ... ok
+test_lost_write_response_is_verified_without_fallback (test_catalog_storage.StorageTests.test_lost_write_response_is_ve
+rified_without_fallback) ... ok
+test_missing_credentials_is_safe_and_injection_bypasses_lookup (test_catalog_storage.StorageTests.test_missing_credenti
+als_is_safe_and_injection_bypasses_lookup) ... ok
+test_only_object_not_found_authorizes_write (test_catalog_storage.StorageTests.test_only_object_not_found_authorizes_wr
+ite) ... ok
+test_primary_roundtrips_and_conditional_arguments (test_catalog_storage.StorageTests.test_primary_roundtrips_and_condit
+ional_arguments) ... ok
+test_successful_upload_still_requires_readback (test_catalog_storage.StorageTests.test_successful_upload_still_requires
+_readback) ... ok
+test_cli_failure_writes_no_success_receipt (test_catalog_storage_bridge.BridgeTests.test_cli_failure_writes_no_success_
+receipt) ... catalog_storage_operation_failed; no success receipt published
+ok
+test_draft_path_traversal_rejected_before_download (test_catalog_storage_bridge.BridgeTests.test_draft_path_traversal_r
+ejected_before_download) ... ok
+test_duplicate_locator_rejected (test_catalog_storage_bridge.BridgeTests.test_duplicate_locator_rejected) ... ok
+test_existing_materialization_directory_not_overwritten (test_catalog_storage_bridge.BridgeTests.test_existing_material
+ization_directory_not_overwritten) ... ok
+test_invalid_png_real_sidecar_rejects_without_registry (test_catalog_storage_bridge.BridgeTests.test_invalid_png_real_s
+idecar_rejects_without_registry) ... {"error": "ValueError", "detail": "PNG_REQUIRED"}
+ok
+test_paths_reserved_and_windows_aliases (test_catalog_storage_bridge.BridgeTests.test_paths_reserved_and_windows_aliase
+s) ... ok
+test_sdk_download_real_hash_and_real_sidecar_freeze (test_catalog_storage_bridge.BridgeTests.test_sdk_download_real_has
+h_and_real_sidecar_freeze) ... ok
+test_wrong_bucket_rejected_before_download (test_catalog_storage_bridge.BridgeTests.test_wrong_bucket_rejected_before_d
+ownload) ... ok
+test_wrong_hash_never_publishes (test_catalog_storage_bridge.BridgeTests.test_wrong_hash_never_publishes) ... ok
+test_changed_draft_same_identity_conflicts (test_catalog_assets.CatalogAssetsTests.test_changed_draft_same_identity_con
+flicts) ... ok
+test_conflicting_existing_receipt_is_not_overwritten (test_catalog_assets.CatalogAssetsTests.test_conflicting_existing_
+receipt_is_not_overwritten) ... ok
+test_consumed_result_is_revalidated_on_replay (test_catalog_assets.CatalogAssetsTests.test_consumed_result_is_revalidat
+ed_on_replay) ... {"error": "ValueError", "detail": "ASSET_CHECKSUM_MISMATCH: invalid byte bound"}
+{"error": "ValueError", "detail": "CLI_VALIDATION_FAILED: verify-export"}
+ok
+test_corrupt_result_never_writes_success (test_catalog_assets.CatalogAssetsTests.test_corrupt_result_never_writes_succe
+ss) ... {"error": "ValueError", "detail": "RESULT_DIGEST_MISMATCH"}
+{"error": "ValueError", "detail": "CLI_VALIDATION_FAILED: verify-export"}
+ok
+test_external_process_failure_becomes_value_error (test_catalog_assets.CatalogAssetsTests.test_external_process_failure
+_becomes_value_error) ... ok
+test_freeze_identical_is_idempotent (test_catalog_assets.CatalogAssetsTests.test_freeze_identical_is_idempotent) ... ok
+test_incorrect_explicit_image_hash_rejected (test_catalog_assets.CatalogAssetsTests.test_incorrect_explicit_image_hash_
+rejected) ... {"error": "ValueError", "detail": "DERIVED_FIELD_MISMATCH: sha256"}
+ok
+test_malformed_source_json_is_rejected (test_catalog_assets.CatalogAssetsTests.test_malformed_source_json_is_rejected) 
+... ok
+test_missing_image_rejected_without_registry (test_catalog_assets.CatalogAssetsTests.test_missing_image_rejected_withou
+t_registry) ... {"error": "ValueError", "detail": "ASSET_NOT_PACKAGE_LOCAL_FILE"}
+ok
+test_real_freeze_registry_and_consume_roundtrip (test_catalog_assets.CatalogAssetsTests.test_real_freeze_registry_and_c
+onsume_roundtrip) ... ok
+test_registry_product_tamper_is_rejected_without_receipt (test_catalog_assets.CatalogAssetsTests.test_registry_product_
+tamper_is_rejected_without_receipt) ... ok
+test_registry_storage_failure_does_not_record_success (test_catalog_assets.CatalogAssetsTests.test_registry_storage_fai
+lure_does_not_record_success) ... {"error": "ValueError", "detail": "PACKAGE_DESTINATION_EXISTS"}
+ok
+test_source_change_conflicts_without_overwriting_registry (test_catalog_assets.CatalogAssetsTests.test_source_change_co
+nflicts_without_overwriting_registry) ... ok
+test_source_fields_required_and_hash_is_lowercase_sha256 (test_catalog_assets.CatalogAssetsTests.test_source_fields_req
+uired_and_hash_is_lowercase_sha256) ... ok
+test_source_symlink_is_rejected (test_catalog_assets.CatalogAssetsTests.test_source_symlink_is_rejected) ... ok
+test_wrong_expected_request_never_writes_success (test_catalog_assets.CatalogAssetsTests.test_wrong_expected_request_ne
+ver_writes_success) ... {"error": "ValueError", "detail": "UNEXPECTED_RESULT_BINDING: request_id"}
+ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 33.886s
+
+OK
+EXIT_CODE=0

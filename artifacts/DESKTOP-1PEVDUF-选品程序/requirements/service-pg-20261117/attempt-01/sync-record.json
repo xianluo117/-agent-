@@ -1,0 +1,247 @@
+﻿{
+    "verified_count":  22,
+    "files":  [
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:09.3168919+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "7763b4846fd88c8533d37f1638071147dc77cdce6aa0854bb527a13d88d53b77",
+                      "target_sha256":  "7763b4846fd88c8533d37f1638071147dc77cdce6aa0854bb527a13d88d53b77",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\REPORT.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\REPORT.md"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:09.8091863+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "d1d51fb8070c8a24368d4148b84941571c8be126b5897c807eb826c141e450c8",
+                      "target_sha256":  "d1d51fb8070c8a24368d4148b84941571c8be126b5897c807eb826c141e450c8",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\PLAN.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\PLAN.md"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:10.3603565+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "2438255ca9b0310b5c59573b1a80cb5805f5be1dfb096e07de893f0f87f0f215",
+                      "target_sha256":  "2438255ca9b0310b5c59573b1a80cb5805f5be1dfb096e07de893f0f87f0f215",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\CONTRACT.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\CONTRACT.md"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:10.8663224+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "049c311130433d6d8cede8c534a4db5498b5079fe66768463257ceeb42852619",
+                      "target_sha256":  "049c311130433d6d8cede8c534a4db5498b5079fe66768463257ceeb42852619",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\TESTS.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\TESTS.md"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:11.3988674+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "5797eb0b7dfca8f9bd0514d38a75631624bb7d299c73690941d43780925023d4",
+                      "target_sha256":  "5797eb0b7dfca8f9bd0514d38a75631624bb7d299c73690941d43780925023d4",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\REVIEW.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\REVIEW.md"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:11.9208681+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "e6aba87a6afd05d676a220baa3ec7d8251f1c76f4d91b0bc0443cd4267ae2afc",
+                      "target_sha256":  "e6aba87a6afd05d676a220baa3ec7d8251f1c76f4d91b0bc0443cd4267ae2afc",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\STARTUP.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\STARTUP.md"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:12.4190881+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "3e2de87d834a423765dc7c3f7e76431ff80cc26e1f1be14e42dc354a4be19791",
+                      "target_sha256":  "3e2de87d834a423765dc7c3f7e76431ff80cc26e1f1be14e42dc354a4be19791",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\commands.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\commands.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:12.9340575+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "080d9bc054799ffdc4c5f2372b2fd009ac88b111d05a583ca9360d127e84ad99",
+                      "target_sha256":  "080d9bc054799ffdc4c5f2372b2fd009ac88b111d05a583ca9360d127e84ad99",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\SOURCE-HASHES.json",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\SOURCE-HASHES.json"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:13.4464897+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "3cc2f099e94818d0f2ce96a5658006df622ded1fa36aa97e0016d3d53568dd62",
+                      "target_sha256":  "3cc2f099e94818d0f2ce96a5658006df622ded1fa36aa97e0016d3d53568dd62",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\live-result.json",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\live-result.json"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:13.9581233+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "0f0d403ce3468009ce701d1ec9c2b945ea52f54d468de2c46136fdfcb1f67e70",
+                      "target_sha256":  "0f0d403ce3468009ce701d1ec9c2b945ea52f54d468de2c46136fdfcb1f67e70",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-result.json",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-result.json"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:14.4753483+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "7a398f9f0e096575ee8748c5d29c7543623277d780fd2ba304a4ca2f607a1a30",
+                      "target_sha256":  "7a398f9f0e096575ee8748c5d29c7543623277d780fd2ba304a4ca2f607a1a30",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\dependency-install-tasktmp-utf8.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\dependency-install-tasktmp-utf8.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:14.9896199+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "756b1f60789550661fa4763b1cd2e50fdea6cf16bffcb37d6b23a76130bac8a9",
+                      "target_sha256":  "756b1f60789550661fa4763b1cd2e50fdea6cf16bffcb37d6b23a76130bac8a9",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-initdb.stdout.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-initdb.stdout.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:15.4956918+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "target_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-initdb.stderr.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-initdb.stderr.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:16.0041443+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "46038efb813fbca18a92272496901190638dea3f97b51f7af0daa1ca2eb13818",
+                      "target_sha256":  "46038efb813fbca18a92272496901190638dea3f97b51f7af0daa1ca2eb13818",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-start.stdout.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-start.stdout.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:16.5195721+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "target_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-start.stderr.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-start.stderr.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:17.0486139+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "target_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-migration.stdout.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-migration.stdout.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:17.5768644+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "target_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-migration.stderr.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-migration.stderr.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:18.0784929+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "target_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-worker-0.stdout.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-worker-0.stdout.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:18.5840518+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "target_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-worker-0.stderr.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-worker-0.stderr.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:19.0705066+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "3589d2bd01f8295cc7c9ec3f5e07625fcd347ccb6f33f2d80edafe5f5217c1fb",
+                      "target_sha256":  "3589d2bd01f8295cc7c9ec3f5e07625fcd347ccb6f33f2d80edafe5f5217c1fb",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-stop.stdout.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-stop.stdout.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:19.5151129+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "target_sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-stop.stderr.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-stop.stderr.log"
+                  },
+                  {
+                      "task":  "catalog-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:20.0183303+08:00",
+                      "reviewed_commit":  "uncommitted; baseline 4da9df4317fa77438fc0c8fe956da5fffc699830",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "d4d375d0c28ba905a0ded643e83f2bf4df0219a414c4765216a9c8c13931a7f0",
+                      "target_sha256":  "d4d375d0c28ba905a0ded643e83f2bf4df0219a414c4765216a9c8c13931a7f0",
+                      "source_path":  "D:\\Code\\xuanping\\artifacts\\service-pg-20261117\\attempt-01\\core-02\\live-service-server.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\service-pg-20261117\\attempt-01\\core-02\\live-service-server.log"
+                  }
+              ]
+}

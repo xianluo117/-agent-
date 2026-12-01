@@ -1,0 +1,60 @@
+# System Python targeted retest — 2026-11-18
+# cwd D:\Code\xuanping; B profile newapi/gpt-6.1-sol
+# Only the two requested verification commands executed, synchronously.
+# PowerShell here-string piped to py -3 -B -; wrapper invokes subprocess.run
+# with argv below, cwd=root, capture_output=True, text=True, encoding='utf-8',
+# errors='replace', timeout=30. Each actual_exit is the child process exit code.
+# No install, environment/source/test/old report changes, DB calls or server startup.
+# System interpreter identity and Jinja2 version/location are inherited from the
+# immediately preceding verified probe, not re-probed in this two-command check:
+# sys.executable=C:\Users\ED\AppData\Local\Programs\Python\Python312\python.exe
+# Jinja2.version=3.1.6
+# Jinja2.module=C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\__init__.py
+# reviewed_commit inherited from preceding read-only HEAD check:
+# ab99a746082e8aecc49f37f3520c8d42ef85751e
+
+timestamp=2026-11-18T00:32:48.877335+08:00
+
+cwd=D:\Code\xuanping
+argv=["py", "-3", "-B", "tools/read_web_demo.py", "--help"]
+stdout:
+usage: read_web_demo.py [-h] [--port PORT]
+
+Local synthetic HTTP acceptance harness; NOT a production ASGI server. Uses
+only stdlib networking, binds 127.0.0.1, never opens a database.
+
+options:
+  -h, --help   show this help message and exit
+  --port PORT
+
+stderr:
+
+actual_exit=0
+
+cwd=D:\Code\xuanping
+argv=["py", "-3", "-B", "-m", "unittest", "-v", "tests.web.test_web_read.WebReadTests.test_html_escapes_and_security_headers"]
+stdout:
+
+stderr:
+test_html_escapes_and_security_headers (tests.web.test_web_read.WebReadTests.test_html_escapes_and_security_headers) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.206s
+
+OK
+
+actual_exit=0
+
+# Results: system environment help PASSED; offline project template test PASSED.
+# Existing target uses in-memory fixture and ASGI messages; no socket/server or DB.
+# Original independent test venv failure remains unchanged; not rerun here.
+# Real integration NOT EXECUTED.
+# Evidence finalization only: hash SYSTEM-REPORT.md and system-commands.log with
+# SHA256; SYSTEM-MANIFEST.json includes exactly those two absolute source_path
+# entries plus reviewed_commit; no source/env/db/secrets or manifest self-entry.
+# Original REPORT.md, commands.log and SYNC-MANIFEST.json are not overwritten.
+# Full child outputs transcribed above; no broad/full/concurrent/capacity/boundary tests.
+# No background jobs.
+# Final evidence hashes are compared with the manifest values after creation.
+# No additional application verification commands are required or executed.
+# End.

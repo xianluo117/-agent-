@@ -1,0 +1,41 @@
+﻿[
+    {
+        "range":  "H54:K54",
+        "cells":  [
+                      {
+                          "value":  "turn2 completed；16:59产物，A10报告hash一致；SDK真实版本未验证"
+                      },
+                      {
+                          "value":  "40专项通过；全量552/errors35/skipped54/exit1缺fastapi/sqlalchemy/pypinyin；9源码hash匹配"
+                      },
+                      {
+                          "value":  "实现及限定专项交付；全量未通过，非上线就绪"
+                      },
+                      {
+                          "value":  "真实联调未执行；SDK待安装验证；不提交部署"
+                      }
+                  ]
+    },
+    {
+        "range":  "P54:Q54",
+        "cells":  [
+                      {
+                          "value":  "delivered-with-gaps"
+                      },
+                      {
+                          "value":  "SSH成功；remote exit0；Harness turn2 completed；业务专项通过；非全量或真实桶验收"
+                      }
+                  ]
+    },
+    {
+        "range":  "T54:U54",
+        "cells":  [
+                      {
+                          "value":  "artifacts/DESKTOP-1PEVDUF-选品程序/requirements/catalog-20261116/catalog-storage-attempt-01"
+                      },
+                      {
+                          "value":  "uncommitted; SOURCE-HASHES.json 881a700511466478b3f81a1a08f473f6a3435b4878fe2d77dc3970b27f71fa88"
+                      }
+                  ]
+    }
+]

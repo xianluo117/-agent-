@@ -1,0 +1,312 @@
+{
+  "status": "cleanup_failed",
+  "checks": [
+    {
+      "name": "existing catalog import accepted",
+      "passed": true
+    },
+    {
+      "name": "PUT /api/v1/products/123/source: 201",
+      "passed": true
+    },
+    {
+      "name": "POST /v1/temu/generation-records: 401",
+      "passed": true
+    },
+    {
+      "name": "POST /v1/temu/generation-records: 403",
+      "passed": true
+    },
+    {
+      "name": "authentication rejected before writes",
+      "passed": true
+    },
+    {
+      "name": "POST /v1/temu/generation-records: 201",
+      "passed": true
+    },
+    {
+      "name": "receipt identifies synthetic batch",
+      "passed": true
+    },
+    {
+      "name": "one batch and two snapshots committed",
+      "passed": true
+    },
+    {
+      "name": "POST /v1/temu/generation-records: 200",
+      "passed": true
+    },
+    {
+      "name": "canonical replay retains record without duplicates",
+      "passed": true
+    },
+    {
+      "name": "POST /v1/temu/generation-records: 409",
+      "passed": true
+    },
+    {
+      "name": "conflict preserves original record",
+      "passed": true
+    },
+    {
+      "name": "GET /v1/temu/generation-records/synthetic-acceptance-not-autoexcel/normal-batch-1: 200",
+      "passed": true
+    },
+    {
+      "name": "GET roundtrips metadata and draft state",
+      "passed": true
+    },
+    {
+      "name": "GET /v1/temu/generation-records/synthetic-acceptance-not-autoexcel/normal-batch-1: 404",
+      "passed": true
+    },
+    {
+      "name": "GET /v1/products/123/temu-records: 200",
+      "passed": true
+    },
+    {
+      "name": "only explicitly linked snapshot appears",
+      "passed": true
+    },
+    {
+      "name": "GET /v1/products/123/temu-records: 200",
+      "passed": true
+    },
+    {
+      "name": "product association is tenant scoped",
+      "passed": true
+    },
+    {
+      "name": "POST /v1/temu/generation-records: 201",
+      "passed": true
+    },
+    {
+      "name": "new generation receives distinct record",
+      "passed": true
+    },
+    {
+      "name": "GET /v1/temu/generation-records/synthetic-acceptance-not-autoexcel/normal-batch-2: 200",
+      "passed": true
+    },
+    {
+      "name": "GET /v1/temu/generation-records/synthetic-acceptance-not-autoexcel/normal-batch-1: 200",
+      "passed": true
+    },
+    {
+      "name": "both generation versions remain independently readable",
+      "passed": true
+    },
+    {
+      "name": "second generation appends one batch and two snapshots",
+      "passed": true
+    },
+    {
+      "name": "GET /v1/products/123/temu-records: 200",
+      "passed": true
+    },
+    {
+      "name": "original product lists both immutable linked versions",
+      "passed": true
+    },
+    {
+      "name": "POST /api/v1/generation-tasks: 201",
+      "passed": true
+    },
+    {
+      "name": "POST /api/v1/generation-results: 201",
+      "passed": true
+    },
+    {
+      "name": "POST /api/v1/generation-results: 200",
+      "passed": true
+    },
+    {
+      "name": "GET /api/v1/products/123?tenant_id=tenant-a: 200",
+      "passed": true
+    },
+    {
+      "name": "catalog.generation-result/1 unchanged and linked",
+      "passed": true
+    },
+    {
+      "name": "catalog replay creates exactly one result; Temu unchanged",
+      "passed": true
+    }
+  ],
+  "data_directory": "D:\\Code\\xuanping\\.temu-pg-20261117-normal-acceptance-01",
+  "mode": "normal-only",
+  "autoexcel": "never imported or started by this script",
+  "cleanup": [
+    "http still active"
+  ],
+  "pg_port": 63903,
+  "pg_pid": 17140,
+  "system_identifier": "7709100375598681100",
+  "http_pid": 18316,
+  "http_port": 63909,
+  "database_counts": {
+    "temu_generation_records": 2,
+    "temu_product_snapshots": 4,
+    "generation_results": 1
+  },
+  "temu_receipt": {
+    "schema_version": "catalog.temu-receipt/1",
+    "producer_id": "synthetic-acceptance-not-autoexcel",
+    "idempotency_key": "normal-batch-1",
+    "generation_batch_id": "synthetic-batch-1",
+    "record_id": "04d894b1-2274-4477-843d-56c7448ebcae",
+    "product_count": 2,
+    "reused": false
+  },
+  "second_version_receipt": {
+    "schema_version": "catalog.temu-receipt/1",
+    "producer_id": "synthetic-acceptance-not-autoexcel",
+    "idempotency_key": "normal-batch-2",
+    "generation_batch_id": "synthetic-batch-2",
+    "record_id": "32dd3587-89a5-498a-ba54-4e123d810443",
+    "product_count": 2,
+    "reused": false
+  },
+  "association": {
+    "tenant_id": "tenant-a",
+    "product_id": "123",
+    "limit": 100,
+    "truncated": false,
+    "records": [
+      {
+        "producer_id": "synthetic-acceptance-not-autoexcel",
+        "idempotency_key": "normal-batch-1",
+        "publication_status": "draft",
+        "temu_platform_id": null,
+        "data": {
+          "attributes": {
+            "fields": [
+              {
+                "column": "A",
+                "label": "\u6807\u9898"
+              },
+              {
+                "column": "B",
+                "label": "\u4ef7\u683c"
+              }
+            ],
+            "generated": {
+              "productId": "local-linked",
+              "rows": [
+                {
+                  "cells": {
+                    "A": "\u5408\u6210\u5546\u54c1",
+                    "B": "12.50"
+                  },
+                  "color": "\u84dd\u8272",
+                  "level": "sku",
+                  "size": "M",
+                  "skc": "synthetic-skc",
+                  "sku": "synthetic-sku"
+                }
+              ],
+              "spu": "synthetic-spu",
+              "title": "\u5408\u6210\u5546\u54c1"
+            },
+            "input": {
+              "price": 12.5,
+              "title": "synthetic acceptance product"
+            }
+          },
+          "excel": {
+            "batch_version": 1,
+            "byte_size": 123,
+            "export_id": "synthetic-export",
+            "file_name": "not-an-actual-export.xlsx",
+            "generated_at": "2026-11-17T00:00:00Z",
+            "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          },
+          "generation_status": "generated",
+          "producer_product_id": "local-linked",
+          "source_product": {
+            "product_id": "123",
+            "source_generation": 1
+          },
+          "template": {
+            "category": "synthetic-category",
+            "contractSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "id": "synthetic-template",
+            "mainSheet": "\u5546\u54c1",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "shopId": "synthetic-shop",
+            "version": 1
+          }
+        }
+      },
+      {
+        "producer_id": "synthetic-acceptance-not-autoexcel",
+        "idempotency_key": "normal-batch-2",
+        "publication_status": "draft",
+        "temu_platform_id": null,
+        "data": {
+          "attributes": {
+            "fields": [
+              {
+                "column": "A",
+                "label": "\u6807\u9898"
+              },
+              {
+                "column": "B",
+                "label": "\u4ef7\u683c"
+              }
+            ],
+            "generated": {
+              "productId": "local-linked",
+              "rows": [
+                {
+                  "cells": {
+                    "A": "\u5408\u6210\u5546\u54c1",
+                    "B": "12.50"
+                  },
+                  "color": "\u84dd\u8272",
+                  "level": "sku",
+                  "size": "M",
+                  "skc": "synthetic-skc",
+                  "sku": "synthetic-sku"
+                }
+              ],
+              "spu": "synthetic-spu",
+              "title": "\u5408\u6210\u5546\u54c1\u7b2c\u4e8c\u7248"
+            },
+            "input": {
+              "price": 12.5,
+              "title": "synthetic acceptance product"
+            }
+          },
+          "excel": {
+            "batch_version": 2,
+            "byte_size": 123,
+            "export_id": "synthetic-export",
+            "file_name": "not-an-actual-export.xlsx",
+            "generated_at": "2026-11-17T00:00:00Z",
+            "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          },
+          "generation_status": "generated",
+          "producer_product_id": "local-linked",
+          "source_product": {
+            "product_id": "123",
+            "source_generation": 1
+          },
+          "template": {
+            "category": "synthetic-category",
+            "contractSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "id": "synthetic-template",
+            "mainSheet": "\u5546\u54c1",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "shopId": "synthetic-shop",
+            "version": 1
+          }
+        }
+      }
+    ]
+  },
+  "external_integration": "NOT executed: synthetic fixture, not actual autoexcel or Temu output",
+  "http_stopped": false,
+  "pg_stopped": true
+}

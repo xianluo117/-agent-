@@ -1,0 +1,14 @@
+{
+  "task":"pg-channel-20261116",
+  "review":"attempt32-review01",
+  "candidate":"attempt32-db-source-preflight",
+  "decision":"STATIC_ACCEPT_SCOPED",
+  "integrity":{"manifestSha256":"0d5c962388b973d4c2d20be87fa5f9f4caf8931915240b9e86890a76171075ce","manifestBytes":8793,"candidateEntries":18,"candidateMatches":18,"priorMatches":312,"source50Matches":50,"failures":0,"beforeInventorySha256":"e05ac67ea6cf3227b8f54beff8c14db590ad41f865656e7f367ab8568eb6a4ae"},
+  "artifacts":{"wrapperSha256":"3ac7f1a85066613067a2411b78ec3c18347d4d040585d8853f9e0a2f9237c4b6","wrapperBytes":13772,"upgradeSha256":"cde305e4e4c9ad22f1a8e8c87d5c5706ccbe5dad720b294e3ca642a3c0e0290b","upgradeBytes":42429,"oldWrapperSha256":"50a379a28ae82501e3d8890c44f57131ab0ce431b21d28edbb6ebbe633db12a4","oldReceiptSha256":"894424a45d9e1736812017df1358c8ae31bc73311a46a575ed91e075717b7e5a"},
+  "checks":{"dispatchExactDbSourcePreflight":true,"uidGidAndGroupsGuards":true,"fixedMainWalShmNoContents":true,"anchoredNoFollowAncestors":true,"leafGlobalRecheck":true,"fFrsizeArithmetic":true,"boundedJSONTimeoutCleanup":true,"pendingJournalPreserved":true,"fixedA32Stage":true,"receiptExactCompatibility":true,"oldUpdaterAstDeltaExpected":true},
+  "validation":{"mockMethods":12,"mockResult":"PASS","compilePythonFiles":7,"compileResult":"PASS_NO_EXECUTION","guardNegativeCases":4,"targetC":"NOT_RUN","LinuxOPathFstatvfs":"NOT_RUN_NO_AUTHORITATIVE_LOCAL_EVIDENCE","SSHAuth":"NOT_RUN","DBContents":"NOT_READ","runtime":"NOT_VALIDATED"},
+  "limitations":["Fake OS/signal mocks are not Linux filesystem/fstatvfs/rename/lock/crash evidence","Stage absence and actual old installed receipt not observed on C","Remote DB stopped-writing is user evidence only","No backup/export/capacity/active DB acceptance","No C/env/production/settings operations"],
+  "operations":{"candidateEdits":0,"priorEdits":0,"sourceEdits":0,"CAuthAgentKeyACLDBEnv":0,"gitDependencyModelChanges":0,"jobs":0,"transfers":0},
+  "report":"REPORT.md",
+  "stopped":true
+}

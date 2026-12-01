@@ -1,0 +1,33 @@
+﻿[
+    {
+        "range":  "G76:H76",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "B现场规划执行中；未实现模块"
+                          },
+                          {
+                              "value":  "session-614c6d94-cdfe-47d3-af3e-5a91e973367c"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "O76:Q76",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "turn1运行；已实际工具调用"
+                          },
+                          {
+                              "value":  "核实初筛/图片/类目/批量/LLM视觉能力，给模型及评分规则推荐后待确认；不调用付费接口"
+                          },
+                          {
+                              "value":  "SSH已连接/Harness真实session/Agent运行；job pwsh-092b68a1a4a24516；业务未验收"
+                          }
+                      ]
+                  ]
+    }
+]

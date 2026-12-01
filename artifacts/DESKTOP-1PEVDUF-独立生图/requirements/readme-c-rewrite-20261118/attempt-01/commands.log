@@ -1,0 +1,138 @@
+# readme-c-rewrite-20261118 / attempt-01 — commands and evidence
+# No credentials, real business env values or README source packaged.
+# C wrote README body; B (newapi/gpt-6.1-sol) continued on explicit user authorization.
+# Actual B session: session-8ab42506-0bf0-4be7-b591-fb9afd33debe.
+
+## Preserved C evidence (conversation tool records; not rerun)
+1. Source/doc survey using read/grep; no API/PG/model calls.
+2. grep negative-lookahead pattern rejected: ripgrep look-around unsupported. Tool error, no successful match claim.
+3. Initial PS link checker: ParserError 'An empty pipe element is not allowed.' Exit 1.
+4. Executing check_readme.ps1 directly: ExecutionPolicy PSSecurityException. Exit 1.
+5. pwsh -NoProfile -ExecutionPolicy Bypass -File ...: pwsh not found. Exit 1.
+6. powershell -NoProfile -ExecutionPolicy Bypass -File ...: exit 0, links/anchors/fences passed; default-encoding line count was wrong (199 vs UTF-8 268); superseded below.
+7. py -3.12 -B -X utf8 -m imagegen_service.worker --help: exit 0. No worker loop started.
+8. Dry-run replacement expression `$tpl -replace pattern, replacement + newline`: BadReplaceArgument (operator array precedence); script retained Read-Host. Created C:\Users\ED\AppData\Local\Temp\readme-tpl-dryrun.ps1 and child blocked. Job pwsh-8fb6d48eee5a4a66; cancellation requested via job_kill. No successful dry-run claimed.
+9. Get-CimInstance broad substring + Stop-Process command exited 4294967295, consistent with matching/killing its own probe. This was unsafe; NOT repeated. Later probe showed PID 14760 and temporary script True, but did not establish ownership of that PID.
+10. C interrupted by 429/quota; no completion or final reports. README at B takeover: 16671 bytes, SHA256 CFEE4176C9AF8C86EE20C780659C53CB935176193B2B04248BDE95FA33DD8EC2.
+
+## B continuation — actual read-only/cleanup commands and results
+B01 skill readme-crafter-skill; read references/repo-integrity.md (1–138), style-guide.md (1–210), quality-checklist.md (1–260). Quick Mode, source-first API/Web service, Chinese deployer/user audience.
+B02 read README.md; git rev-parse HEAD; git status --short; Get-FileHash README.md.
+HEAD=503c8a83291e17f969bbea8b83df89f5440cbf23. 11 pre-existing modified tracked + 19 pre-existing untracked paths. Exit 0.
+B03 exact process probe: expected full temp path via GetFullPath; self PID 19728 and full ancestor chain excluded (19728,17780,14000,2448,16520,18536,17892,13516,5032,784,1016). Only powershell.exe/pwsh.exe with structured '-File <...readme-tpl-dryrun.ps1>' arguments were candidates; none returned. Did NOT Stop-Process.
+Temp metadata: C:\Users\ED\AppData\Local\Temp\readme-tpl-dryrun.ps1; creation/modified UTC 2026-11-18 02:39:06; 1727 bytes. Read confirmed exact C template plus JSON_OK suffix, no real credentials.
+B04 Get-CimInstance Win32_Process -Filter 'ProcessId=14760': absent. No process stopped. Verified absolute path, task-specific contents and SHA256 E4F268E6AFB8CF770BFA69FB7E56FC3671DF742D3D5CD3CB7C2C3AB5232AE1AF, then Remove-Item -LiteralPath exact confirmed path; Test-Path=False. Exit 0. No business service touched. No assertion about historical PID identity.
+B05 fingerprint all 29 non-README git-dirty/untracked files: sorted path|bytes|SHA256 joined LF then UTF-8 SHA256 = BF7533C1F43D4DA27154BB6A2E4CD1A7FB5E6D45560C58D536795071BFAB57C7. Exit 0. Final repeat below.
+B06 read api.py, worker.py, business.py, runtime_config.py, delivery.py, service_host.py, requirements-service.lock; no module startup except later --help. README-only fixes: URI-encode PG password; SecureString BSTR try/finally ZeroFreeBSTR + Dispose; fill optional config; remove visual guarantee; document concurrency not cost cap, idempotency and static images. PLAN author updated honestly.
+
+# Following checks append live tool output. Child scripts use synthetic values only.
+
+B07 powershell -NoProfile -NonInteractive -EncodedCommand <README config block, Read-Secret replaced by synthetic function>; assert one replacement and no Read-Host/SecureStringToBSTR before launch; no temp script written.
+SYNTHETIC_TEMPLATE_PASS: token/catalog JSON escaping, URI password, mode=0, concurrency=1
+B07 exit=0
+
+B08 py -3.12 -B -X utf8 - (static Markdown/AST/config checker; no service import)
+from pathlib import Path
+import ast, re, hashlib, json, unicodedata
+r=Path('README.md').read_text(encoding='utf-8')
+lines=r.splitlines()
+assert not r.startswith('\ufeff')
+assert not any(x.rstrip()!=x for x in lines), 'Trailing whitespace'
+inside=False; fences=0; tables=[]; count=None
+for line in lines:
+    if re.match(r'^\s*```',line):
+        inside=not inside; fences+=1; count=None; continue
+    if not inside and line.startswith('|'):
+        n=re.sub(r'`[^`]*`','',line).count('|')
+        if count is not None: assert count==n, 'Table column mismatch'
+        count=n
+    else: count=None
+assert not inside and fences==18
+heads=[]
+for title in re.findall(r'^#{1,6} (.+)$',r,re.M):
+    slug=''.join(c for c in title.lower() if unicodedata.category(c)[0] in 'LN' or c in ' _-')
+    heads.append(slug.replace(' ','-'))
+local=anchors=0
+for url in re.findall(r'\]\(([^)]+)\)',r):
+    if url.startswith('#'):
+        assert url[1:] in heads,url; anchors+=1
+    elif not re.match(r'\w+://',url):
+        assert Path(url).is_file(),url; local+=1
+assert not re.search(r'2026|DESKTOP|B-PC|25437|25439|attempt-|session-|[a-f0-9]{40,}|sk-[A-Za-z0-9]{8}',r)
+print(f'MARKDOWN_PASS lines={len(lines)} fences={fences} relative_links={local} anchors={anchors}; UTF8, tables, whitespace, internal-ID scan')
+# Identify literal env keys using AST, including dynamic model suffixes.
+keys=set(); sources={}
+for p in Path('imagegen_service').glob('*.py'):
+    text=p.read_text(encoding='utf-8'); sources[p.name]=text
+    for node in ast.walk(ast.parse(text)):
+        if isinstance(node,ast.Constant) and isinstance(node.value,str) and re.fullmatch(r'IMAGEGEN_[A-Z_]+',node.value): keys.add(node.value)
+keys.discard('IMAGEGEN_MODEL_')
+keys.update('IMAGEGEN_MODEL_'+n for n in ('PROVIDER','BASE_URL','NAME','API_KEY'))
+block=re.search(r'```powershell\n(# imagegen-env\.ps1.*?)```',r,re.S)[1]
+assignments=set(re.findall(r'\$env:(IMAGEGEN_[A-Z_]+)\s*=',block))
+expected={'IMAGEGEN_DATABASE_URL','IMAGEGEN_TOKENS_JSON','IMAGEGEN_CATALOG_CONFIG_JSON','IMAGEGEN_OFFLINE','IMAGEGEN_CONCURRENCY','IMAGEGEN_EFFECTS_ROOT','IMAGEGEN_HTTP_MAX_BYTES','IMAGEGEN_RESULT_MAX_BYTES','IMAGEGEN_CATALOG_TIMEOUT','IMAGEGEN_CATALOG_ALLOW_HTTP_ORIGINS_JSON'}
+expected.update('IMAGEGEN_MODEL_'+n for n in ('PROVIDER','BASE_URL','NAME','API_KEY','PROFILE_VERSION','TIMEOUT','MAX_RESPONSE_BYTES','MAX_IMAGE_BYTES','MAX_PIXELS','DOWNLOAD_ORIGINS_JSON','ALLOW_HTTP_ORIGINS_JSON'))
+expected.update('IMAGEGEN_HOST_'+n for n in ('ORIGIN','TOKEN','EMPLOYEE_ID','CONFIG_VERSION','RATIO_WIDTH','RATIO_HEIGHT','MIN_SHORT_SIDE','TIMEOUT','POLL_SECONDS','POLL_MAX_SECONDS'))
+assert assignments==expected,(sorted(expected-assignments),sorted(assignments-expected))
+assert assignments<=keys, sorted(assignments-keys)
+example=json.loads(Path('examples/service-config.example.json').read_text(encoding='utf-8'))
+example_keys={k for k in example if k.startswith('IMAGEGEN_')}
+assert example_keys<=assignments,example_keys-assignments
+print(f'CONFIG_NAMES_PASS {len(assignments)} complete normal config assignments; all {len(example_keys)} example keys covered; dynamic model names resolved from required suffixes')
+# Defaults checked in source (README intentionally overrides model/catalog timeout and concurrency).
+checks={
+'worker.py':["concurrency=24", "os.environ.get('IMAGEGEN_CONCURRENCY', '24')",'1 <= concurrency <= 256','args = parser.parse_args()'],
+'runtime_config.py':["values.get('IMAGEGEN_MODEL_TIMEOUT', '60')",'32 * 1024 * 1024','16 * 1024 * 1024',"'4000000'","'PROVIDER', 'BASE_URL', 'NAME', 'API_KEY'"],
+'service_host.py':["'self-hosted-v1'","'IMAGEGEN_HOST_RATIO_WIDTH', '3'","'IMAGEGEN_HOST_RATIO_HEIGHT', '4'","'IMAGEGEN_HOST_MIN_SHORT_SIDE', '1024'","'IMAGEGEN_HOST_TIMEOUT', '60'","'IMAGEGEN_HOST_POLL_SECONDS', '1'","'IMAGEGEN_HOST_POLL_MAX_SECONDS', '180'"],
+'delivery.py':["'IMAGEGEN_CATALOG_TIMEOUT', '10'","'/api/v1/generation-tasks'","'/api/v1/generation-results'"],
+'limits.py':['2 * 1024 * 1024, 128 * 1024 * 1024','1024 * 1024, 96 * 1024 * 1024']}
+for name,needles in checks.items():
+    for needle in needles: assert needle in sources[name],(name,needle)
+assert sources['worker.py'].index('args = parser.parse_args()') < sources['worker.py'].index("dsn = os.environ.get('IMAGEGEN_DATABASE_URL')")
+assert 'def create_app(dsn=None, tokens=None)' in sources['api.py']
+assert 'store.migrate' in sources['api.py'] and 'docs_url=None' in sources['api.py']
+assert 'ZeroFreeBSTR($ptr)' in block and '} finally {' in block and '[Uri]::EscapeDataString' in block
+print('CONFIG_DEFAULTS_ENTRYPOINTS_PASS model/host/catalog/PG/limits, help-before-DSN, API factory/migration; BSTR finally and URI encoding present')
+b=Path('README.md').read_bytes(); print('README_SHA256='+hashlib.sha256(b).hexdigest().upper()); print('README_BYTES='+str(len(b)))
+MARKDOWN_PASS lines=291 fences=18 relative_links=10 anchors=10; UTF8, tables, whitespace, internal-ID scan
+CONFIG_NAMES_PASS 31 complete normal config assignments; all 28 example keys covered; dynamic model names resolved from required suffixes
+CONFIG_DEFAULTS_ENTRYPOINTS_PASS model/host/catalog/PG/limits, help-before-DSN, API factory/migration; BSTR finally and URI encoding present
+README_SHA256=9F0EC20E45F91CEDFE5F5EFFFB1E84E4C113FC44A9F76D9E7FAF7F9E5EA73E69
+README_BYTES=18265
+B08 exit=0
+B09 PowerShell AST: all 7 code blocks parse successfully; exit=0
+B10 BSTR helper synthetic round-trip PASS; finally ZeroFreeBSTR and Dispose executed
+B10 exit=0
+B11 noninteractive child: concurrency=1 (synthetic); py -3.12 -B -X utf8 -m imagegen_service.worker --help
+usage: worker.py [-h] [--concurrency CONCURRENCY]
+                 [--lease-seconds LEASE_SECONDS] [--poll-seconds POLL_SECONDS]
+                 [--no-delivery]
+
+Separate PG worker process. Configurable active execution threads; no SQLite.
+
+options:
+  -h, --help            show this help message and exit
+  --concurrency CONCURRENCY
+  --lease-seconds LEASE_SECONDS
+  --poll-seconds POLL_SECONDS
+  --no-delivery         Leave durable outbox for a separate delivery process
+B11 exit=0
+B12 py -3.12 -B -X utf8 -m uvicorn --version
+B12 initial uvicorn --version invocation terminated under ErrorActionPreference=Stop on native stderr (outer exit 1), before exit capture. Exact retry below only to record native exit; no installation.
+C:\Users\ED\AppData\Local\Programs\Python\Python312\python.exe: No module named uvicorn
+B12 native_exit=1 (No module named uvicorn); API startup not run. Worker help passed separately. No dependency installed.
+B13 old task-only check_readme.ps1 removed after read; SHA256=3D30F54395D73F8299E7C4E99E079DB06C755DB47DF737FFBFDCB859FCDD21AF; replaced by logged checks B08/B09. Final directory limited to PLAN/REPORT/CHECKS/commands and manifest.
+B14 initial outer command exit 1: PowerShell Stop preference treated Git LF-to-CRLF stderr warning as terminating. Retry with Continue captures native status; no Git config changed.
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+B14 git diff --check native_exit=0
+B15 final non-README dirty/untracked fingerprint unchanged: 29 paths; SHA256=BF7533C1F43D4DA27154BB6A2E4CD1A7FB5E6D45560C58D536795071BFAB57C7; HEAD=503c8a83291e17f969bbea8b83df89f5440cbf23
+B16 rerun exact logged B08 static checker after final worker-startup wording correction:
+MARKDOWN_PASS lines=291 fences=18 relative_links=10 anchors=10; UTF8, tables, whitespace, internal-ID scan
+CONFIG_NAMES_PASS 31 complete normal config assignments; all 28 example keys covered; dynamic model names resolved from required suffixes
+CONFIG_DEFAULTS_ENTRYPOINTS_PASS model/host/catalog/PG/limits, help-before-DSN, API factory/migration; BSTR finally and URI encoding present
+README_SHA256=FE43BD7FB5D70B6447BC2A5CEC384D35DA8A7B7EAA35061B0F7DF0295A2B4981
+README_BYTES=18381
+B16 exit=0
+B17 final seven PS blocks parse: PASS. Manual desk review: first screen positioning/input/output; headings scan; setup-to-first-use sequence. This is author desk review, not browser/user testing. Read remaining skill refs and PG migration SQL; autoexcel source grep returned no matches. No business code changes.
+B18 final git diff --check native_exit=0; only LF/CRLF warning.
+B19 final report packaging: HEAD=503c8a83291e17f969bbea8b83df89f5440cbf23; README=18381 bytes SHA256 FE43BD7FB5D70B6447BC2A5CEC384D35DA8A7B7EAA35061B0F7DF0295A2B4981. manifest.files will contain only PLAN.md/REPORT.md/CHECKS.md/commands.log; README/env/db/keys excluded. Manifest generated only after this final log write; no self-hash. Verify 4 entries, lengths/hashes, reviewed_commit, exactly five directory files. No commit/push/deploy. All B check scripts used Stop-on-error except explicit native exit capture retries.

@@ -1,0 +1,30 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt28-ts-parser-repair",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "branch":  "req/pg-foundation-20261115",
+    "source50Verified":  50,
+    "priorFilesVerified":  192,
+    "attempt27":  "UNCHANGED_HASH_BYTES",
+    "source50":  "UNCHANGED_HASH_BYTES",
+    "alternateAttempt26PathAbsent":  true,
+    "parser":  "STRICT_TYPESCRIPT_COMPILER_API_EXPORTED_FIELDS_ONLY",
+    "finalRuns":  {
+                      "cli":  0,
+                      "syntax":  0,
+                      "test":  0
+                  },
+    "initialFailurePreserved":  true,
+    "runtimeDataDir":  "UNKNOWN",
+    "activeDB":  "UNKNOWN_USER_CANDIDATE_ONLY",
+    "CConnections":  0,
+    "DBOperations":  0,
+    "exports":  0,
+    "authRetries":  0,
+    "agentRetries":  0,
+    "ACLChanges":  0,
+    "sourceEdits":  0,
+    "privateAccess":  false,
+    "modelRoute":  "No runtime provider/model event exposed; no claim",
+    "selfApproved":  false
+}

@@ -1,0 +1,22 @@
+﻿[
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-c-rewrite-20261118\\bootstrap\\REPORT.md",
+        "target_sha256":  "902e4e776a478a6558dd9baeabe3ffd7a9772b7ecfc341c980a0cc0a2031dabb",
+        "task_id":  "catalog-readme-isolation",
+        "source_sha256":  "902e4e776a478a6558dd9baeabe3ffd7a9772b7ecfc341c980a0cc0a2031dabb",
+        "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+        "attempt_id":  "bootstrap",
+        "source_path":  "D:/Code/xuanping/artifacts/readme-c-rewrite-20261118/bootstrap/REPORT.md",
+        "synced_at":  "2026-11-18T10:21:02.1854038+08:00"
+    },
+    {
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-c-rewrite-20261118\\bootstrap\\commands.log",
+        "target_sha256":  "05c7b8073fab98bc5d5be1032d07fd838bd1eb869593d00a98ebbf18b1b33ce9",
+        "task_id":  "catalog-readme-isolation",
+        "source_sha256":  "05c7b8073fab98bc5d5be1032d07fd838bd1eb869593d00a98ebbf18b1b33ce9",
+        "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+        "attempt_id":  "bootstrap",
+        "source_path":  "D:/Code/xuanping/artifacts/readme-c-rewrite-20261118/bootstrap/commands.log",
+        "synced_at":  "2026-11-18T10:21:02.7740671+08:00"
+    }
+]

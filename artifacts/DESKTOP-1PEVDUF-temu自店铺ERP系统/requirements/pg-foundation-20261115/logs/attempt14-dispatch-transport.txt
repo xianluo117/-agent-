@@ -1,0 +1,5 @@
+﻿2026-11-16 attempt14 recovery transport:
+1. Recovery reviewer resumed and returned old completed review; Chinese brief damaged by Windows PowerShell pipeline encoding. No new Linux action executed.
+2. Repair dispatch pwsh-940a90390e694018 exit1: Windows command line too long; Harness not started.
+3. Compact dispatch pwsh-024460611cc443ec exit1: Windows command line too long; Harness not started.
+4. Short ASCII dispatch pwsh-76b17e6af0bd4ca8 returned actual session-774b14ce-e346-4058-b609-ee5ed7fe1504 and expected cwd; implementation turn2 started. OutputEncoding UTF8 set; no preset/execution-policy/global change.

@@ -1,0 +1,18 @@
+[
+  {
+    "source_path": "artifacts/deployer-readme-cleanup-20261117/attempt-01/PLAN.md",
+    "sha256": "096c17606d98f27a72dee34d3ef6c9bca950322def532ae6200738d289772c29"
+  },
+  {
+    "source_path": "artifacts/deployer-readme-cleanup-20261117/attempt-01/REPORT.md",
+    "sha256": "9848b1c989290ea9e7851658f4a8659d67473e7781a74f000fdeef1725447bac"
+  },
+  {
+    "source_path": "artifacts/deployer-readme-cleanup-20261117/attempt-01/CHECKS.md",
+    "sha256": "f39a45fdbe40967f60144ade36806bc2bea57f6811b802d718c42c268ed5d7fa"
+  },
+  {
+    "source_path": "artifacts/deployer-readme-cleanup-20261117/attempt-01/commands.log",
+    "sha256": "8f48935bad264011ad8b8b81b8a56f891a1d77736a1bfaa4771aa68d4ce807af"
+  }
+]

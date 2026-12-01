@@ -1,0 +1,4 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -X utf8 -m imagegen_service --state D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-03\evidence\unknown-state submit fixtures/two-colors
+{"task_id": "6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65"}
+
+EXIT: 0

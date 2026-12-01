@@ -1,0 +1,33 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt16-public-bundle",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "base":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "branch":  "req/pg-foundation-20261115",
+    "fullDiff":  "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "fullDiffMethod":  "Inherited, not regenerated",
+    "original50Verified":  50,
+    "original50":  "UNCHANGED_HASH_AND_BYTES",
+    "revision3FilesVerified":  12,
+    "revision3":  "UNCHANGED_HASH_AND_BYTES",
+    "revision3ManifestSha256":  "87f7d57f6548a7f9cf26a36873175851b936a9c7e9e0e0042de5c76496a1e621",
+    "deployScripts":  "BYTE_IDENTICAL_TO_REVIEWED_REVISION3",
+    "publicCopy":  "BYTE_IDENTICAL_PUBLIC_ONLY",
+    "publicSha256":  "16f23a656e32365893acb9d97f2bd5fc955fadaa8981c15225a905f4297fc94b",
+    "publicBytes":  102,
+    "publicFingerprint":  "SHA256:o6WOIZEOEZmDiV30GLvHbTTA0ESdX3U6x8nrSAqgFgo",
+    "fourStates":  {
+                       "C":  "NOT_CONNECTED_NOT_PROVISIONED_HOST_KEY_UNVERIFIED",
+                       "business":  "NOT_VALIDATED_NOT_ACCEPTED_IDENTITY_PROBE_ONLY",
+                       "B":  "PUBLIC_VERIFIED_ACL_OBSERVED_AGENT_QUERY_DENIED_USER_REPORTS_LOADED",
+                       "delivery":  "COMPLETE_PUBLIC_INPUT_BUNDLE"
+                   },
+    "privateContentRead":  false,
+    "privateHashComputed":  false,
+    "privateCopied":  false,
+    "aclMutations":  0,
+    "agentMutations":  0,
+    "CConnections":  0,
+    "scriptExecution":  0,
+    "mirrorTransfers":  0
+}

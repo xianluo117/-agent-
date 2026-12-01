@@ -1,0 +1,90 @@
+﻿python.exe : test_bounds (test_catalog_import.CatalogPreviewTests.test_bounds) ... ok
+At line:1 char:129
++ ... ew($false); & 'D:\Code\imagegen-standalone\.venv\Scripts\python.exe'  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_bounds (te..._bounds) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_cli (test_catalog_import.CatalogPreviewTests.test_cli) ... ok
+test_csv_preserves_formula_as_inert_text (test_catalog_import.CatalogPreviewTests.test_csv_preserves_formula_as_inert_t
+ext) ... ok
+test_deterministic_scope_hash_and_raw_bytes (test_catalog_import.CatalogPreviewTests.test_deterministic_scope_hash_and_
+raw_bytes) ... ok
+test_identity_storage_bound_is_row_rejection_with_raw_evidence (test_catalog_import.CatalogPreviewTests.test_identity_s
+torage_bound_is_row_rejection_with_raw_evidence) ... ok
+test_malformed (test_catalog_import.CatalogPreviewTests.test_malformed) ... ok
+test_missing_bad_duplicate_partial (test_catalog_import.CatalogPreviewTests.test_missing_bad_duplicate_partial) ... ok
+test_no_effects (test_catalog_import.CatalogPreviewTests.test_no_effects) ... ok
+test_nonregular_and_file_byte_limit (test_catalog_import.CatalogPreviewTests.test_nonregular_and_file_byte_limit) ... o
+k
+test_repository_error_is_redacted (test_catalog_import.CatalogPreviewTests.test_repository_error_is_redacted) ... ok
+test_scope_mapping (test_catalog_import.CatalogPreviewTests.test_scope_mapping) ... ok
+test_valid_and_reuse (test_catalog_import.CatalogPreviewTests.test_valid_and_reuse) ... ok
+test_cli_default_summary_and_explicit_verbose (test_image_delivery.ImageDeliveryTests.test_cli_default_summary_and_expl
+icit_verbose) ... ok
+test_configuration_can_unblock_without_new_paid_identity (test_image_delivery.ImageDeliveryTests.test_configuration_can
+_unblock_without_new_paid_identity) ... ok
+test_frozen_retained_colors_identity_read_only_and_batches (test_image_delivery.ImageDeliveryTests.test_frozen_retained
+_colors_identity_read_only_and_batches) ... ok
+test_missing_color_image_never_falls_back_to_main_image (test_image_delivery.ImageDeliveryTests.test_missing_color_imag
+e_never_falls_back_to_main_image) ... ok
+test_missing_configuration_and_no_false_success (test_image_delivery.ImageDeliveryTests.test_missing_configuration_and_
+no_false_success) ... ok
+test_prompt_version_changes_identity (test_image_delivery.ImageDeliveryTests.test_prompt_version_changes_identity) ... 
+ok
+test_require_rule_version_rejects_old_candidates (test_image_delivery.ImageDeliveryTests.test_require_rule_version_reje
+cts_old_candidates) ... ok
+test_retry_derivatives_do_not_pollute_original_manifest (test_image_delivery.ImageDeliveryTests.test_retry_derivatives_
+do_not_pollute_original_manifest) ... ok
+test_reuse_existing_noncanonical_slots_and_filter_fifty (test_image_delivery.ImageDeliveryTests.test_reuse_existing_non
+canonical_slots_and_filter_fifty) ... ok
+test_reuse_preserves_unknown_and_rejects_missing_slot_sku_or_dependency_changes (test_image_delivery.ImageDeliveryTests
+.test_reuse_preserves_unknown_and_rejects_missing_slot_sku_or_dependency_changes) ... ok
+test_reuse_rejects_changed_sizes_or_duplicate_source_slot (test_image_delivery.ImageDeliveryTests.test_reuse_rejects_ch
+anged_sizes_or_duplicate_source_slot) ... ok
+test_reuse_scans_existing_slots_once_before_writes_for_multiple_colors (test_image_delivery.ImageDeliveryTests.test_reu
+se_scans_existing_slots_once_before_writes_for_multiple_colors) ... ok
+test_source_cannot_be_state_database (test_image_delivery.ImageDeliveryTests.test_source_cannot_be_state_database) ... 
+ok
+test_unknown_generation_and_upload_are_independent (test_image_delivery.ImageDeliveryTests.test_unknown_generation_and_
+upload_are_independent) ... ok
+test_v4_filtered_skus_sizes_flow_to_freeze_and_manifest (test_image_delivery.ImageDeliveryTests.test_v4_filtered_skus_s
+izes_flow_to_freeze_and_manifest) ... ok
+test_image_executor (unittest.loader._FailedTest.test_image_executor) ... ERROR
+test_blocked_source_not_bypassed (test_image_smoke.SmokeTests.test_blocked_source_not_bypassed) ... ok
+test_cli_defaults_to_project_env_without_global_config (test_image_smoke.SmokeTests.test_cli_defaults_to_project_env_wi
+thout_global_config) ... ok
+test_env_duplicate_last_value_preserves_system_empty_and_comments (test_image_smoke.SmokeTests.test_env_duplicate_last_
+value_preserves_system_empty_and_comments) ... ok
+test_prepare_keeps_provenance_and_only_one_task (test_image_smoke.SmokeTests.test_prepare_keeps_provenance_and_only_one
+_task) ... ok
+test_project_env_does_not_overwrite_existing_environment (test_image_smoke.SmokeTests.test_project_env_does_not_overwri
+te_existing_environment) ... ok
+test_runtime_rejects_invalid_host_addresses (test_image_smoke.SmokeTests.test_runtime_rejects_invalid_host_addresses) .
+.. ok
+test_runtime_rejects_missing_host_configuration (test_image_smoke.SmokeTests.test_runtime_rejects_missing_host_configur
+ation) ... ok
+test_runtime_uses_project_configuration_without_reading_files (test_image_smoke.SmokeTests.test_runtime_uses_project_co
+nfiguration_without_reading_files) ... ok
+test_single_post_and_response_whitelist (test_image_smoke.SmokeTests.test_single_post_and_response_whitelist) ... ok
+
+======================================================================
+ERROR: test_image_executor (unittest.loader._FailedTest.test_image_executor)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_image_executor
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\catalog-20261117\test_image_executor.py", line 13, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+
+----------------------------------------------------------------------
+Ran 37 tests in 5.061s
+
+FAILED (errors=1)
+
+EXIT_CODE=1
+

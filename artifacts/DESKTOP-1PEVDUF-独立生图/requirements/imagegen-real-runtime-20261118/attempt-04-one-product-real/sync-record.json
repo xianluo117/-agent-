@@ -1,0 +1,85 @@
+﻿{
+    "files":  [
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\PLAN.md",
+                      "target_sha256":  "42cc3671efa00c164226b840a818d86f2a643e43bbff7d993fa01f715c00cbcb",
+                      "task_id":  "imagegen-one-product-real",
+                      "source_sha256":  "42cc3671efa00c164226b840a818d86f2a643e43bbff7d993fa01f715c00cbcb",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-04-one-product-real",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\PLAN.md",
+                      "synced_at":  "2026-11-18T02:50:02.4748552+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\CONTRACT.md",
+                      "target_sha256":  "e0c5dccd2418fa1ac42b10c8a2292556e18af56e4764146dcf6d47f6dab47f7a",
+                      "task_id":  "imagegen-one-product-real",
+                      "source_sha256":  "e0c5dccd2418fa1ac42b10c8a2292556e18af56e4764146dcf6d47f6dab47f7a",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-04-one-product-real",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\CONTRACT.md",
+                      "synced_at":  "2026-11-18T02:50:03.0722635+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\HANDOFF.json",
+                      "target_sha256":  "45064726d8d87a180e1853cf8a8278ff8c6a350ac099cfc1bbe6e70cb2031f23",
+                      "task_id":  "imagegen-one-product-real",
+                      "source_sha256":  "45064726d8d87a180e1853cf8a8278ff8c6a350ac099cfc1bbe6e70cb2031f23",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-04-one-product-real",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\HANDOFF.json",
+                      "synced_at":  "2026-11-18T02:50:03.6612956+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\REPORT.md",
+                      "target_sha256":  "7ae9c85b6878c70aa95c4240b2fd0e1c84bca2d4d27d3675671483d887529216",
+                      "task_id":  "imagegen-one-product-real",
+                      "source_sha256":  "7ae9c85b6878c70aa95c4240b2fd0e1c84bca2d4d27d3675671483d887529216",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-04-one-product-real",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\REPORT.md",
+                      "synced_at":  "2026-11-18T02:50:04.2367915+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\TESTS.md",
+                      "target_sha256":  "8b5c2a8c02608972ad6386992f55ef1a1c2cab45f5b927a74386b2c90130a938",
+                      "task_id":  "imagegen-one-product-real",
+                      "source_sha256":  "8b5c2a8c02608972ad6386992f55ef1a1c2cab45f5b927a74386b2c90130a938",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-04-one-product-real",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\TESTS.md",
+                      "synced_at":  "2026-11-18T02:50:04.7926788+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\REVIEW.md",
+                      "target_sha256":  "b2c56dc730344209910817f2c34ec2240455f808a6d476032ae8da0f8c8aad52",
+                      "task_id":  "imagegen-one-product-real",
+                      "source_sha256":  "b2c56dc730344209910817f2c34ec2240455f808a6d476032ae8da0f8c8aad52",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-04-one-product-real",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\REVIEW.md",
+                      "synced_at":  "2026-11-18T02:50:05.3545833+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\commands.log",
+                      "target_sha256":  "b316cd09747e6e614299cabf871924dfade4787a7737e01bae47e9916aac83f7",
+                      "task_id":  "imagegen-one-product-real",
+                      "source_sha256":  "b316cd09747e6e614299cabf871924dfade4787a7737e01bae47e9916aac83f7",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-04-one-product-real",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\commands.log",
+                      "synced_at":  "2026-11-18T02:50:05.9228596+08:00"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\SOURCE-HASHES.json",
+                      "target_sha256":  "04f0dd80b88a2836c56373812e9000bdb514432065ce00eb0db60316ffa6f1d4",
+                      "task_id":  "imagegen-one-product-real",
+                      "source_sha256":  "04f0dd80b88a2836c56373812e9000bdb514432065ce00eb0db60316ffa6f1d4",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-04-one-product-real",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\SOURCE-HASHES.json",
+                      "synced_at":  "2026-11-18T02:50:06.4657040+08:00"
+                  }
+              ],
+    "verified":  8
+}

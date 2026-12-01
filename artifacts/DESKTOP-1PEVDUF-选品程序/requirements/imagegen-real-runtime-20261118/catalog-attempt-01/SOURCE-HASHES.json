@@ -1,0 +1,67 @@
+{
+    "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e",
+    "uncommitted_worktree":  true,
+    "session_id":  "session-dfadcb4f-824a-45eb-bec4-634ca0de6efa",
+    "files":  [
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\.gitignore",
+                      "relative_path":  ".gitignore",
+                      "sha256":  "1bbeffac3c735e1899bad66080b1ea904fbf74bba0c16c5525ba3e90938c1088",
+                      "bytes":  395
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\selection_pipeline\\catalog_supplier.py",
+                      "relative_path":  "selection_pipeline/catalog_supplier.py",
+                      "sha256":  "bc5b79ceaf2934f075632137036b0a4ce765d39a88ec10dd7d7fcc47735d26ca",
+                      "bytes":  10438
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\selection_pipeline\\catalog_service.py",
+                      "relative_path":  "selection_pipeline/catalog_service.py",
+                      "sha256":  "1c506e4dd9994a804e37c8ccc2ac06ca07cda7025e0b7c147805a39e2cc531d0",
+                      "bytes":  17186
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\selection_pipeline\\catalog_service_runtime.py",
+                      "relative_path":  "selection_pipeline/catalog_service_runtime.py",
+                      "sha256":  "bcded6284bb749e6d520fb29cc48165fe63a85babe533f246bbee523c2124be5",
+                      "bytes":  3574
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\tools\\one_product_runtime.py",
+                      "relative_path":  "tools/one_product_runtime.py",
+                      "sha256":  "0ec80f9dffd1f07b1116532ff1dc6ab950a90b8124c175392e9a274d923bc3fe",
+                      "bytes":  19263
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\tools\\one_product_secure.ps1",
+                      "relative_path":  "tools/one_product_secure.ps1",
+                      "sha256":  "0c09f9561e2179433e502695d386baa1987248e73ac3d6dc310c78f809388316",
+                      "bytes":  2606
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\tests\\catalog\\test_catalog_real_bridge.py",
+                      "relative_path":  "tests/catalog/test_catalog_real_bridge.py",
+                      "sha256":  "02a764d3c519ecc6ffb03b4fb553f891f29a980c08795b738aa59455dee343e9",
+                      "bytes":  5672
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\catalog-title-rules.example.json",
+                      "relative_path":  "catalog-title-rules.example.json",
+                      "sha256":  "d59b1202815201a8b1be832e62df965cff15fb548e852b9b30a883102c36800e",
+                      "bytes":  1626
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\docs\\catalog-real-supplier.md",
+                      "relative_path":  "docs/catalog-real-supplier.md",
+                      "sha256":  "40269c83b8c6b25436bcadb8d8285822703c93f4b3334891edec850ccd83f9b2",
+                      "bytes":  2700
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping\\docs\\catalog-service.md",
+                      "relative_path":  "docs/catalog-service.md",
+                      "sha256":  "579ece5e871c54d8867850be2cfa9ccf1ef285c987bb1f9353cff0b0366f1d02",
+                      "bytes":  10473
+                  }
+              ]
+}

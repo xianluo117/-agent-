@@ -1,0 +1,23 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt24-journal-repair",
+  "kind": "INDEPENDENT_STATIC_REVIEW",
+  "decision": "STATIC_ACCEPT",
+  "destinationRoot": "UNASSIGNED_REQUIRES_ROOT_APPROVAL",
+  "transferred": false,
+  "policy": "Exact public review files only; no recursive copy/source/private/DB/env. No C execution or deployment approval. Allowlist seal reported externally.",
+  "files": [
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/review/REPORT.md",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/review/REPORT.md",
+      "sha256": "7f459e4f993cdaa0517e92e6302ed48c58fe71346b413767323f22e659838c75",
+      "bytes": 8051
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/review/findings.json",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/review/findings.json",
+      "sha256": "da74316395eda2ba70459ad4a2313ac3c9fca090c94026d971eecb64ed38823e",
+      "bytes": 3325
+    }
+  ]
+}

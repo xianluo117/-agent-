@@ -1,0 +1,6 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -X utf8 -m imagegen_service --state D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-04\evidence-final\unknown-image_host-state export 6ca3db14cd82dfff5694400e0e5ad6f573888f031b3f000893c121eb9f6a4b65 D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-04\evidence-final\recovered-image_host-export
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T04:35:58.107599+00:00
+{"export": "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-04\\evidence-final\\recovered-image_host-export", "jobs": 6, "result_sha256": "a0d12b914ea999fd2c6e80d62324c3c1fd5634777c7d2c02e808568f72156638"}
+
+EXIT: 0

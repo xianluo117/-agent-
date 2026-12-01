@@ -1,0 +1,52 @@
+{
+  "requirement": "imagegen-standalone-20261117",
+  "task": "imagegen-git-push-20261117",
+  "attempt": "attempt-01",
+  "scope": "Allowlisted reports and logs only; excludes code, source hash snapshots, env, databases, credentials and backups",
+  "files": [
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\REPORT.md",
+      "sha256": "6ad1d4e7e127e31f0cacb7f44150cb5d8b09cbaee41eabaec461fd784c8a84a1"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\BRANCHES.md",
+      "sha256": "2401cd1da93bdbb2542eef6dd9ad115c9e4ecc713859f916e046f85a3905f3b8"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\REVIEW.md",
+      "sha256": "2a038877034632f4764dc6af9060cb84e68b40d9c6fd67d485c8657e36de1141"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\commands.log",
+      "sha256": "9f0a403177df1fc3e31ada75d37117e0f13acbf005b5dd44ac232f0f87233ca6"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\tests.log",
+      "sha256": "30781f89c2e6bad63388931d9705aaf8191c5f44881cb68459ea18f910b5edc6"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\preflight.log",
+      "sha256": "c55d1569444c89786fa43a88c9e7f2cc4ab3010cef27a4f9b7ab51671dfc63ec"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\release-check.log",
+      "sha256": "0a2f0fc99aa6bef750cd9da4cd7c510b31f83b6f73f61352a6b3f2a03f99a65c"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\remote-precommit.log",
+      "sha256": "2110c4702814fad22162e67d4cd36ff455a99c722c462e247452bf2016e8ce85"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\push.log",
+      "sha256": "a0c99e0bff8b668cf15741fe7b20f976bdc049724d2e35d2e57db5f4905ded40"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\push-retry.log",
+      "sha256": "e16e2fb27894873d18330e29ede8f9d910735183858caee0bd63725410017c69"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\git-push-20261117\\attempt-01\\branches.log",
+      "sha256": "76225606546583c1b4fd1cdaa8758e251399cc1a4b9970be2668c8f21e6871d9"
+    }
+  ]
+}

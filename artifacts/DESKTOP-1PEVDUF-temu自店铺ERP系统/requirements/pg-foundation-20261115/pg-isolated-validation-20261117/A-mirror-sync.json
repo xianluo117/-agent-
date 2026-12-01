@@ -1,0 +1,25 @@
+{
+  "source_path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\pg-isolated-validation-20261117",
+  "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\pg-isolated-validation-20261117",
+  "files": [
+    {
+      "name": "report.md",
+      "source_sha256": "2C22B442CAECCA060E6501456F7E234D32DA60F90D9E21D205943753C7BB306B",
+      "target_sha256": "2C22B442CAECCA060E6501456F7E234D32DA60F90D9E21D205943753C7BB306B",
+      "bytes": 5903
+    },
+    {
+      "name": "manifest.json",
+      "source_sha256": "08306E5561FB353C27E918167B6B0F3FC30D3A6582665163FEB24E47072F5D60",
+      "target_sha256": "08306E5561FB353C27E918167B6B0F3FC30D3A6582665163FEB24E47072F5D60",
+      "bytes": 1590
+    }
+  ],
+  "sync_status": "verified",
+  "task_id": "pg-isolated-validation-20261117",
+  "attempt_id": "attempt-01",
+  "session_id": "session-b2f69c20-ee2f-4ec5-b1b3-df390a264182",
+  "reviewed_commit": "dd1ca17d55643718161143865fdda061a3645a30",
+  "excluded": ["database", "D:\\TemuData", "C:\\user-data", "env", "credentials", "source_code"],
+  "synced_at": "2026-11-17T03:13:00+08:00"
+}

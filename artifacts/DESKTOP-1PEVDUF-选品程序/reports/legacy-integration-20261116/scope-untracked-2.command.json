@@ -1,0 +1,24 @@
+{
+  "name": "scope-untracked-2",
+  "cwd": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+  "argv": [
+    "git",
+    "--no-optional-locks",
+    "-c",
+    "core.quotepath=false",
+    "ls-files",
+    "--others",
+    "--exclude-standard",
+    "-z"
+  ],
+  "command": "git --no-optional-locks -c core.quotepath=false ls-files --others --exclude-standard -z",
+  "started_at": "2026-11-17T00:05:38.323288+08:00",
+  "ended_at": "2026-11-17T00:05:38.524684+08:00",
+  "seconds": 0.20400000002700835,
+  "exit_code": 0,
+  "expected_exit_codes": [
+    0
+  ],
+  "stdout": "scope-untracked-2.stdout.txt",
+  "stderr": "scope-untracked-2.stderr.txt"
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\0\\6\\7\\d\\e\\067de891d4624fc09de1c690b01d8bf477f69f0ce81f8101b21b3549",
+    "wheel": "jinja2-3.1.6-py3-none-any.whl",
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\2\\4\\d\\0\\9\\24d09bbd0fc8f13db249c0959a700d8ab929c8dbddccd66e06a8ef40",
+    "wheel": "greenlet-3.5.6-cp312-cp312-win_amd64.whl",
+    "sha256": "7ac4abb3877c43af320392c664774eef6fa2cc063c79a55fc02d844a3cbe7395"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\2\\c\\6\\6\\7\\2c667a763e0bc93c709e83228dd85ed16ae24e13705712670c4e4e72",
+    "wheel": "annotated_types-0.8.0-py3-none-any.whl",
+    "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\5\\0\\8\\e\\8\\508e82b4d2e06b20bab1aded54a52a03f886213ac978ba748eb4bcbe",
+    "wheel": "sqlalchemy-2.0.57-cp312-cp312-win_amd64.whl",
+    "sha256": "4972e01af81b72b78e335735eddf9d4ef8980eca1e8364552715991a454eea97"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\5\\5\\7\\8\\f\\5578f04015bc72d34ccff0865612606d646694de3865112ddef4292f",
+    "wheel": "idna-3.20-py3-none-any.whl",
+    "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\5\\7\\d\\0\\d\\57d0d8617233bca4a09827edb3489d76d18331de139b5523a2c3ee84",
+    "wheel": "typing_inspection-0.4.5-py3-none-any.whl",
+    "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\5\\d\\e\\7\\4\\5de74aa606aaf8588141cbe765382839ecb0982f091a947770ca6fa8",
+    "wheel": "typing_extensions-4.16.0-py3-none-any.whl",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\6\\e\\9\\5\\e\\6e95e98189bddf937993f3feb9469906abbc5e11ade1df01509091e4",
+    "wheel": "tzdata-2026.6-py3-none-any.whl",
+    "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\7\\9\\d\\a\\0\\79da0ac878fb53aee23163cfad79d97ed7527418f15c4426a86fb578",
+    "wheel": "annotated_doc-0.0.6-py3-none-any.whl",
+    "sha256": "361ca0950cc7082f53fa69e9328409f40a62c61e57e0a47e1825a08078a58a53"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\7\\f\\0\\c\\8\\7f0c88b04d3b29bbdb3e23f737225ceaaa31d270984addcb4c26c795",
+    "wheel": "markupsafe-3.0.4-cp312-cp312-win_amd64.whl",
+    "sha256": "11935df9bf455ed0c04eb87bcd720f02b1fe5e02128a9430f23aed6f93336fc7"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\8\\0\\c\\d\\3\\80cd3362d6e4e1e18bc024435c2ac3b46e204aaa91a77fa74d13d374",
+    "wheel": "pydantic_core-2.50.4-cp312-cp312-win_amd64.whl",
+    "sha256": "ea2f61b0bc12f3592288503961b764579dea0658852d96a0b3d823614d808821"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\9\\6\\6\\e\\9\\966e9bd43151176cc481b88dc2db1b1481e4c30cac3ab145538a9e79",
+    "wheel": "alembic-1.20.1-py3-none-any.whl",
+    "sha256": "9970712cfb81ea26c8658d378aaa5b8f6ff9146e5bb111d70497c164016cf598"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\9\\a\\b\\e\\d\\9abeda35e1626e881487d460c38a29cada1a5a363912a41a1d1dd70b",
+    "wheel": "mako-1.4.3-py3-none-any.whl",
+    "sha256": "723296007c870bfd6b3f0c3230dba7198096e5269297ebf5e4eff9e7ffa39d4f"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\b\\6\\8\\0\\8\\b6808208f9dd20e89212dbb0e473e9d483ef6bdb2c95126d730a10fd",
+    "wheel": "psycopg-3.3.9-py3-none-any.whl",
+    "sha256": "d2d7d04a1ce6dab4f5b27316bea3b52585cafa2f2d631e5b09dd69823f5c26f6"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\c\\4\\c\\f\\c\\c4cfc1d6497d6f906c0a0d6c6ae321a9d160a1b01380b5f4d4877fbd",
+    "wheel": "opentelemetry_api-1.45.2-py3-none-any.whl",
+    "sha256": "2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\c\\d\\9\\6\\6\\cd966a275859ce4a8b25a90f555b5350fbb66b2980322a0693d42b54",
+    "wheel": "psycopg_binary-3.3.9-cp312-cp312-win_amd64.whl",
+    "sha256": "1ce1a6f04211626ca1a3deadee560235e8686e3888fb18f78d2be3e83bceabc4"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\c\\f\\0\\0\\6\\cf006e746e218c241ed2ccd8c862eed41f9ece31785a7e22f9e77c8e",
+    "wheel": "pydantic-2.14.3-py3-none-any.whl",
+    "sha256": "3f7b347782ab7e4cf4c798496ae3a82787d9f21ec12676a9c564355eeef8daa8"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\d\\9\\c\\8\\7\\d9c87d35ac228b1cee5daee1872c65ca3ab889ed26a3d80909f8d331",
+    "wheel": "starlette-1.10.0-py3-none-any.whl",
+    "sha256": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\e\\2\\d\\3\\8\\e2d38c5f2fefad69adcd6c60d42e5200d3e5c94bfa2585dabdf8f7a8",
+    "wheel": "anyio-4.16.0-py3-none-any.whl",
+    "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+  },
+  {
+    "source": "C:\\Users\\ED\\AppData\\Local\\pip\\cache\\http\\f\\1\\0\\6\\3\\f1063ea32770250c7a1cb7b61ec469a5cc9d27d5acaf04c6f54b226a",
+    "wheel": "fastapi-0.163.1-py3-none-any.whl",
+    "sha256": "68f2d8050f5c3583121c0d203046cc7def5c16a7d6c43a0e7707a8ea610fe2d3"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "kind": "PRESERVED_SESSION_OUTPUT_SUMMARY_NOT_RAW_FULL_LOG",
+  "rerunOnContinuation": false,
+  "runtime": "Node v26.13.1",
+  "observations": [
+    {"command": "Hash sealed manifest and eight files", "result": "PASS", "manifestBytes": 4096, "manifestSha256": "fdaf77621a5a0e09a56fd84a9194722ca22ee9f28678a8f48472059b2bf21178", "entries": 8, "failures": 0},
+    {"command": "node artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/tests/ts-parser.test.mjs", "exitCode": 0, "stdout": {"fixture":"PASS","actualConfig":"PASS","runtime":"UNKNOWN","secretOutput":"ABSENT"}},
+    {"command": "parseSource adversarial source strings using real TypeScript API", "results": [
+      {"source": "function f(path){ return path.join('database'); }", "status":"OK", "paths":[{"line":1,"operator":"join","components":["database"]}], "dataDir":"UNKNOWN"},
+      {"source": "if (false) { path.resolve('images'); }", "status":"OK", "paths":[{"line":1,"operator":"resolve","components":["images"]}], "dataDir":"UNKNOWN"},
+      {"source": "const path = {join: (x) => x}; (() => path.join('backups'))();", "status":"OK", "paths":[{"line":1,"operator":"join","components":["backups"]}], "dataDir":"UNKNOWN"}
+    ]},
+    {"command": "Read sealed fixture final bytes", "tailConfirmed": "EOF\n\ncat > /dev/null <<'EOF'\nEOF", "note":"Compiler parse and supplied test still PASS; no reproduced syntax diagnostic failure"},
+    {"command": "Compare provided preservation inventory against files and source50 against attempt14 manifest", "priorCount":99,"priorPassed":99,"sourceCount":50,"sourcePassed":50,"failures":0,"limit":"Full independent before/history provenance chain for all99 not completed"},
+    {"command": "node artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/scripts/parse-config.mjs", "exitCode":0,"stdoutCharacters":0},
+    {"command": "parseSource('x'.repeat(256*1024+1))", "result":"THREW SOURCE_LIMIT"},
+    {"command": "Initial node-limit input:21000 repeated path.join calls", "result":"THREW SOURCE_LIMIT", "note":"Not counted as node-limit coverage"},
+    {"command": "parseSource of12000 short let declarations", "result":"THREW NODE_LIMIT"}
+  ],
+  "continuation": {
+    "reviewDirectoryExistedBeforeWrites": false,
+    "backgroundJobList": "none",
+    "upstreamInterruption": "User reports previous review step9 upstream overloaded; local recorded test results remain as above",
+    "actualProviderModelEvents": "NOT_EXPOSED_NOT_INDEPENDENTLY_PROVEN",
+    "modelFallbackPatchConfigurationChangesPerformed": false
+  },
+  "notVerified": ["Historical failed-log overwrite contents", "Wrong-namespace cleanup process", "Complete before/manifest provenance chain for every prior inventory entry", "Actual C/runtime DATA_DIR or database", "Recursion overflow/output-limit failure"],
+  "noTargetConfigExecution": true,
+  "noEnvSecretReads": true,
+  "noCNetworkDBAuthOperations": true
+}

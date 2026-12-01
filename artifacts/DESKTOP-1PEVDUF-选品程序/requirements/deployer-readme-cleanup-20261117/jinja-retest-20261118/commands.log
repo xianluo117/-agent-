@@ -1,0 +1,124 @@
+# Jinja2 targeted read-only retest — 2026-11-18
+# B-PC DESKTOP-1PEVDUF; B profile newapi/gpt-6.1-sol
+# cwd: D:\Code\xuanping
+# Prior REPORT.md and commands.log read first; exact original argv from attempt-01/commands.log line 108.
+# Read-only source inspection: tools/read_web_demo.py, selection_pipeline/web_read.py,
+# tests/web/test_web_read.py; scoped grep tests/web only. No broad disk search.
+# New evidence directory initially absent (scoped glob reported path not found).
+# No installation, Git write, DB/external service call or listening server.
+# Preparation errors: first tool request rejected before execution for invalid optional justification;
+# first Python -c wrapper exited 1 with SyntaxError at `probe = import` due native argument quoting.
+# No verification case ran in that failed wrapper. Superseded by stdin wrapper below.
+# Executed wrapper: PowerShell single-quoted here-string piped to
+# & 'D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe' -B -
+# Wrapper used subprocess.run(argv, cwd=root, capture_output=True, text=True,
+# encoding='utf-8', errors='replace', timeout=30). Outputs below are complete per case.
+# Wrapper exit 0 is not a child success; actual_exit records each child separately.
+timestamp=2026-11-18T00:27:16.728437+08:00
+runner_sys.executable=D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe
+
+CASE=reviewed_commit
+cwd=D:\Code\xuanping
+argv=["git", "--no-optional-locks", "rev-parse", "HEAD"]
+stdout:
+ab99a746082e8aecc49f37f3520c8d42ef85751e
+stderr:
+
+actual_exit=0
+
+CASE=original_environment
+cwd=D:\Code\xuanping
+argv=["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-c", "import sys; print('sys.executable=' + sys.executable, flush=True); import jinja2; print('Jinja2.version=' + jinja2.__version__); print('Jinja2.module=' + jinja2.__file__)"]
+stdout:
+sys.executable=D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe
+stderr:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'jinja2'
+actual_exit=1
+
+CASE=help-web-demo-original-command
+cwd=D:\Code\xuanping
+argv=["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "D:\\Code\\xuanping\\tools\\read_web_demo.py", "--help"]
+stdout:
+
+stderr:
+Traceback (most recent call last):
+  File "D:\Code\xuanping\tools\read_web_demo.py", line 19, in <module>
+    from selection_pipeline.web_read import create_app
+  File "D:\Code\xuanping\selection_pipeline\web_read.py", line 21, in <module>
+    from jinja2 import Environment, FileSystemLoader, select_autoescape
+ModuleNotFoundError: No module named 'jinja2'
+actual_exit=1
+
+CASE=offline-project-template-render
+cwd=D:\Code\xuanping
+argv=["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "unittest", "-v", "tests.web.test_web_read.WebReadTests.test_html_escapes_and_security_headers"]
+stdout:
+
+stderr:
+test_web_read (unittest.loader._FailedTest.test_web_read) ... ERROR
+
+======================================================================
+ERROR: test_web_read (unittest.loader._FailedTest.test_web_read)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_web_read
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping\tests\web\test_web_read.py", line 10, in <module>
+    from selection_pipeline.web_read import create_app, ExportPolicy
+  File "D:\Code\xuanping\selection_pipeline\web_read.py", line 21, in <module>
+    from jinja2 import Environment, FileSystemLoader, select_autoescape
+ModuleNotFoundError: No module named 'jinja2'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+actual_exit=1
+
+CASE=system-py3-readonly-comparison
+cwd=D:\Code\xuanping
+argv=["py", "-3", "-B", "-c", "import sys; print('sys.executable=' + sys.executable, flush=True); import jinja2; print('Jinja2.version=' + jinja2.__version__); print('Jinja2.module=' + jinja2.__file__)"]
+stdout:
+sys.executable=C:\Users\ED\AppData\Local\Programs\Python\Python312\python.exe
+Jinja2.version=3.1.6
+Jinja2.module=C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\__init__.py
+stderr:
+
+actual_exit=0
+
+# Evidence finalization: write REPORT.md and commands.log only in this new directory;
+# Get-FileHash -Algorithm SHA256 on exactly these two files; write SYNC-MANIFEST.json
+# with reviewed_commit and these two absolute source_path+sha256 entries only;
+# reread manifest and verify exactly two paths and matching SHA256. No source/env/db included.
+# No full/concurrent/capacity/boundary suites executed.
+# This log transcribes complete child outputs above; it is not a full tool-call transcript.
+# Native PowerShell -c quoting failure avoided by stdin wrapper; no persistent helper created.
+# Original environment remains missing Jinja2. No dependency or environment changes made.
+# All verification subprocesses completed synchronously; no background jobs.
+# Hash finalization is performed after this log is finalized.
+# Finalization command reads HEAD again and asserts it equals reviewed_commit.
+# No later edits to this log are needed for hash self-consistency.
+# End.
+
+# Reproducible probe text (same for original interpreter and system py -3):
+# import sys; print('sys.executable=' + sys.executable, flush=True); import jinja2; print('Jinja2.version=' + jinja2.__version__); print('Jinja2.module=' + jinja2.__file__)
+# Reproducible original help command (PowerShell):
+# & 'D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe' -B 'D:\Code\xuanping\tools\read_web_demo.py' --help
+# Reproducible offline fixture command (PowerShell):
+# & 'D:\Code\xuanping\.service-pg-20261117-venv\Scripts\python.exe' -B -m unittest -v tests.web.test_web_read.WebReadTests.test_html_escapes_and_security_headers
+# Offline fixture failed during import; no actual template rendered and no passing test claimed.
+# System comparison imports Jinja2 only; no system-environment application/render success claimed.
+# No output truncation or pipeline-to-Select-Object used.
+# Existing business source/tests/old reports were not modified by this task.
+# Only allowed three evidence files were written.
+# All Python invocations used -B (no bytecode cache writes).
+# Expected final result: offline verification FAILED; real integration NOT EXECUTED.
+# Original ModuleNotFoundError NOT ELIMINATED.
+# System installation visibility differs from original venv; exact manual install command unknown.
+# No claim that a manual installation command was inspected or that its target was conclusively identified.
+# End of evidence.

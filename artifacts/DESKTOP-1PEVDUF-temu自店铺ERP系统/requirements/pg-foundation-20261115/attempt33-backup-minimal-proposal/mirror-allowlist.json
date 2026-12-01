@@ -1,0 +1,21 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt33-backup-minimal-proposal",
+    "fileCount":  2,
+    "transferred":  false,
+    "policy":  "Public report and approved local volume metadata only; no source/DB/env/credentials",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt33-backup-minimal-proposal/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt33-backup-minimal-proposal/REPORT.md",
+                      "sha256":  "44c98ac40b64a4f14b09ddd2cc948b7ce8a2873bce67eaf94a1e05b786c6541f",
+                      "bytes":  5061
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt33-backup-minimal-proposal/evidence/D-volume-metadata.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt33-backup-minimal-proposal/evidence/D-volume-metadata.json",
+                      "sha256":  "f207ad9deb914e8a7b253f1773ba20ad91ff5e8b9fa69b434b84cd0af665745d",
+                      "bytes":  440
+                  }
+              ]
+}

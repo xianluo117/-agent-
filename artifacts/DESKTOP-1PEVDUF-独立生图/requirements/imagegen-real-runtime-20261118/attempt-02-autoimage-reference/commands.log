@@ -1,0 +1,204 @@
+# requirement=imagegen-real-runtime-20261118 task=imagegen-real-runtime attempt=attempt-02-autoimage-reference
+# session_id=session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f
+# host=DESKTOP-1PEVDUF cwd=D:\Code\imagegen-standalone
+# reviewed_commit=503c8a83291e17f969bbea8b83df89f5440cbf23
+# REF=D:\Code\temuautoimage-main\temuautoimage-main
+# 人工整理的实际工具命令/关键输出日志，不是终端全量transcript；不包含任何真实秘密值。
+
+[C01 实际pwsh：现场与入口，只读，exit=0]
+Get-Location
+$env:COMPUTERNAME
+$env:DSH_SESSION_ID
+git rev-parse HEAD
+git branch --show-current
+git -c core.quotePath=false status --short --branch
+git diff --exit-code
+git diff --cached --exit-code
+Test-Path -LiteralPath 'D:\Code\temuautoimage-main\temuautoimage-main' -PathType Container
+Get-ChildItem -LiteralPath 'D:\Code\temuautoimage-main\temuautoimage-main' -Name -Directory
+Get-ChildItem -LiteralPath 'D:\Code\temuautoimage-main\temuautoimage-main' -File | Where-Object { $_.Extension -in '.py','.md' -and $_.Name -notmatch 'config|secret|token|cookie|credential|account' } | Select-Object -ExpandProperty Name
+输出：D:\Code\imagegen-standalone；DESKTOP-1PEVDUF；session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f；main；503c8a83291e17f969bbea8b83df89f5440cbf23；参考目录True。
+原4项untracked：B-PC-独立生图-PG服务与24并发.md；imagegen_service/web/design-plan.md；frontend-checks.md；preview-server.cjs。diff/cached无输出。
+参考根目录仅列名称，未读取任何运行时配置。
+
+[C02 工具glob窄定位]
+*.py path=REF\product_studio → 212个源码候选，工具只显示前100并给spill路径；未读取spill或递归其他根目录。
+*.md path=REF\docs → 4份文档路径（未读正文）。
+*.py path=REF\samples → 4份样例路径（未读正文/真实目标配置）。
+后续只glob REF\product_studio\model_gateway、publication、shot_planning 的*.py。
+未glob venv/node_modules/浏览器/缓存；不读取.env/token/cookie/账号DB。
+
+[C03 实际pwsh：源码字面量风险预检，exit=0]
+执行方式：PowerShell @' <Python正文> '@ | & .\.venv\Scripts\python.exe -B -X utf8 -
+正文使用ast/pathlib/re/hashlib，不import参考模块。
+第一组明确白名单：
+product_studio/app/gemini.py
+product_studio/app/generation.py
+product_studio/app/generation_result.py
+product_studio/app/generation_fallback.py
+product_studio/checks/test_model_transport.py
+对每个文件read_bytes→decode(utf-8-sig)→ast.parse；只输出路径/行数/hash/suspect_literal_lines。
+预检规则实际包括：
+- Assign/AnnAssign目标名匹配key|token|secret|password|authorization|cookie且值为非空字符串常量，报告行号不报值。
+- Constant字符串匹配(?:sk-|AIza|Bearer\s+)[A-Za-z0-9_./+\-=]{12,}，或URL query含key/token/api_key，报告行号不报值。
+输出五份suspect_literal_lines均空；PRECHECK_ONLY_NO_LITERAL_VALUES_PRINTED。
+随后使用read工具读取这些已预检的generation/gemini/generation_result/test_model_transport源码；generation_fallback稍后读取。
+
+[C04 实际pwsh：定向AST模型默认值/后续模块预检，exit=0]
+同C03方式运行Python，只解析以下源码：
+product_studio/app/config.py
+product_studio/app/generation_worker.py
+product_studio/app/generation_fallback.py
+product_studio/app/media.py
+product_studio/app/source_download.py
+product_studio/app/regeneration.py
+product_studio/publication/self_hosted.py
+product_studio/publication/worker.py
+product_studio/model_gateway/transport.py
+使用C03相同风险预检和hash；输出顶层函数名+起止行，不执行任何函数。
+config.py只定向输出ast.Dict中键属于以下allowlist的常量：
+{'image_provider','image_model','image_base_url','gemini_model','gemini_base_url','generation_enabled'}
+URL有@?#时抑制值；没有输出key/token/password等字段值；没有config.load/save调用。
+关键输出：
+NONSECRET_DEFAULT line=53 image_base_url=http://172.16.1.254:63714/v1
+NONSECRET_DEFAULT line=55 image_model=gpt-image-2.5
+NONSECRET_DEFAULT line=57 image_provider=legacy
+NONSECRET_DEFAULT line=58 gemini_base_url=https://rolldek.com/v1beta
+NONSECRET_DEFAULT line=59 gemini_model=gemini-3-pro-image-preview
+NONSECRET_DEFAULT line=61 generation_enabled=False
+全部suspect_literal_lines为空。
+NO_SECRET_VALUES_OR_REAL_CONFIG_FILES_READ
+注意上述地址只是静态默认，不代表实际配置或授权调用目标；未请求这些地址。
+
+[C05 实际pwsh：定向提示词/引用顺序提取，exit=0]
+同C03方式运行Python；读取inputs.py/protocol.py/silhouette.py/config.py源码到ast。
+对config.py仅提取prompt_for函数；对inputs.py/silhouette.py输出指定函数逻辑，行含敏感赋值或疑似key前缀时输出[SENSITIVE LINE SUPPRESSED]。
+关键实际输出：
+REF\product_studio\shot_planning\inputs.py
+_new_strategy_prepare:36-62
+43 specification = Path(references[-1])
+44 first = Path(references[0]) if asset['slot'] in (2, 3) else None
+50-54 images先specification，若有first则append first
+55 prompt = final_prompt(plan, asset['slot'])
+56 加粗版型silhouette
+57-61 加图片顺序与角色/spec唯一依据/first仅模特参考/槽差异
+_copy_images:17-33 冻结真实bytes/hash、prompt、snapshot并返回最终路径序列
+REF\product_studio\app\config.py prompt_for:223-232：按商品类型/slot读提示词；本轮未执行或读取提示词实际文件。
+SOURCE_ONLY_NO_IMPORT_EXECUTION
+
+[C06 实际pwsh：窄范围原图URL/参数检索，exit=0]
+同C03方式运行Python；只对REF/product_studio/publication/*.py（直接层，排除r2.py）及app/config.py、shot_planning/inputs.py逐行匹配：
+original_url|processed_url|/original|/processed|seed|1536|2048|aspectRatio|imageSize|MAX_BYTES|MAX_.*BYTES
+若行有api_key/password/secret/access_token/authorization/cookie则不输出原行。
+实际仅命中：
+product_studio/publication/self_hosted.py:80 def _processed_url(settings, image)
+product_studio/publication/self_hosted.py:97 return str(image['id']), _processed_url(settings, image)
+不能由窄范围无匹配推出全工程/服务器绝对无original路由；结论仅为当前未证实。
+
+[C07 实际pwsh：静态AST字段断言和final_prompt证据，exit=0]
+# 实际Python正文（由PowerShell here-string送入项目Python -B，不运行参考代码）：
+import ast,pathlib,hashlib,re
+root=pathlib.Path(r'D:\Code\temuautoimage-main\temuautoimage-main')
+g=ast.parse((root/'product_studio/app/generation.py').read_text(encoding='utf-8-sig'))
+m=ast.parse((root/'product_studio/app/gemini.py').read_text(encoding='utf-8-sig'))
+def fn(tree,name): return next(n for n in tree.body if isinstance(n,(ast.FunctionDef,ast.AsyncFunctionDef)) and n.name==name)
+fields=next(n for n in ast.walk(fn(g,'request_fields')) if isinstance(n,ast.Dict))
+keys=[ast.literal_eval(k) for k in fields.keys]
+assert keys==['model','prompt','n','output_format','size','quality']
+assert 'seed' not in keys
+print('legacy_request_fields='+','.join(keys)+'; seed_absent=True')
+body=fn(m,'request_body')
+literals=[n.value for n in ast.walk(body) if isinstance(n,ast.Constant) and isinstance(n.value,str)]
+assert all(s in literals for s in ['inlineData','mimeType','data','contents','generationConfig','responseModalities','responseFormat','aspectRatio','imageSize','3:4','1K'])
+assert 'seed' not in literals
+print('gemini_inlineData_and_3:4_1K_static_assertions=PASS; seed_absent=True')
+print('async_model_job_submit_poll=not_implemented_in_these_two_adapters; legacy_HTTP_202_is_unknown')
+p=root/'product_studio/shot_planning/view.py'; data=p.read_bytes(); tree=ast.parse(data.decode('utf-8-sig')); lines=data.decode('utf-8-sig').splitlines()
+print('FILE '+str(p)+' sha256='+hashlib.sha256(data).hexdigest())
+for n in tree.body:
+ if isinstance(n,ast.FunctionDef) and n.name=='final_prompt':
+  for no in range(n.lineno,n.end_lineno+1):
+   line=lines[no-1]
+   if re.search(r'api[_-]?key|password|secret|access_token|authorization|cookie',line,re.I): line='[SENSITIVE LINE SUPPRESSED]'
+   print(str(no)+': '+line)
+print('STATIC_AST_ONLY; no_import_of_reference; no_function_execution; no_network_no_DB_no_writes')
+---实际输出摘要---
+legacy_request_fields=model,prompt,n,output_format,size,quality; seed_absent=True
+gemini_inlineData_and_3:4_1K_static_assertions=PASS; seed_absent=True
+async_model_job_submit_poll=not_implemented_in_these_two_adapters; legacy_HTTP_202_is_unknown
+view.py:47-53 final_prompt = item['resolved'] + ('\n拍摄指令：' + result['instruction'] if result else '')
+STATIC_AST_ONLY; no_import_of_reference; no_function_execution; no_network_no_DB_no_writes
+# async行是人工核查结论的打印，不谎称机器证明所有供应商无async能力。
+
+[C08 实际pwsh：业务零diff，exit=0]
+git diff --exit-code
+git diff --cached --exit-code
+git rev-parse HEAD
+Get-Date -Format o
+输出HEAD=503c8a83291e17f969bbea8b83df89f5440cbf23；无diff；2026-11-18T01:34:35.0836010+08:00。
+
+[C09 实际pwsh：参考hash复核+主工作区状态，exit=0]
+Python明确expected映射为下面17项（首次预检/提取值），对每项执行：
+actual=hashlib.sha256((REF/relative_path).read_bytes()).hexdigest()
+assert actual==expected, relative_path+': SOURCE_CHANGED'
+print('UNCHANGED '+relative_path+' '+actual)
+---17项实际hash与复核输出均一致---
+product_studio/app/gemini.py 8b997899c2b79378049bb0f7aaca4d1e1fa2d21da6ae5fe1e9b98fb5cefd8280
+product_studio/app/generation.py cf1ca0b7ce77ece7d9460034313c19dbc0492a40049b53849b5b5dbdc51a5dfd
+product_studio/app/generation_result.py 61bba1c856bf9a1e4fc5b59ecc37aece826a666a829e6fc1f8fb8d8f5676df8f
+product_studio/app/generation_fallback.py d493786227c7215a8588cca5c88d6d4204f2a7e6371e2277ddae3a91800b6521
+product_studio/checks/test_model_transport.py ebd4f72ff032666d6bc549fb362e12b89e4bc2c3f6f9c74a7eef96d69c4af05a
+product_studio/app/config.py 7b08ab7bd83a6bc5ade8aac96a5acdd505123994b987224191bbf12e8d831c5e
+product_studio/app/generation_worker.py 24b77ee990633be200d5131168c836f420406a09ef21497a4019a7c370ae3cc6
+product_studio/app/media.py 9260ec93463f98104d81b20a262f4e8181416cc4e2a6fb2c9cf2af0b1f3396e1
+product_studio/app/source_download.py 490d00efed9c4155d9ef05e1818b18a0a7e608ce17920a7675e91252a18fcce9
+product_studio/app/regeneration.py bdb8c56763be978e62507c9049764b14de77c8f03f034d11ee7f9abefe8eddeb
+product_studio/publication/self_hosted.py 8bc7780552d473d2e1572b0b926c4f2291e9f325b8a7013aa5f0c4d47747eb1f
+product_studio/publication/worker.py 4750c8f904abbc7f9347b098c9d1ffa77bd6b982bf71958977e28b09f57945e4
+product_studio/model_gateway/transport.py 4483c2da169d41c1ab00f127f3c87a23c8b29417964bae248c89fb958536e1a0
+product_studio/shot_planning/inputs.py bce5cf7144c1702435ea51761e44b31802748b0bd02b67455ca79559c8ef0582
+product_studio/shot_planning/protocol.py 916f45f30f14ef61c09da028ff429df4bac91c5be837fb8a2d0013db39220170
+product_studio/shot_planning/silhouette.py aa4995f8159a57af5beff2b417718a4576035b5deaa977187d598f3d7e4e1757
+product_studio/shot_planning/view.py a5eda750f5a70ee76acc5b65bc066ffbdb4926385e272776f29fe2c173ed38fb
+REFERENCE_HASHES_UNCHANGED=17/17
+# 同次pwsh随后：
+git diff --exit-code
+"tracked_diff_exit=$LASTEXITCODE"
+git diff --cached --exit-code
+"cached_diff_exit=$LASTEXITCODE"
+git -c core.quotePath=false status --short --branch
+Get-Date -Format o
+输出tracked_diff_exit=0；cached_diff_exit=0；仍只有原4项untracked；2026-11-18T01:36:57.0975291+08:00。
+
+[read工具明确已读范围]
+REF/product_studio/app/gemini.py:1-113
+REF/product_studio/app/generation.py:1-114
+REF/product_studio/app/generation_result.py:1-38
+REF/product_studio/checks/test_model_transport.py:1-124（只读，不运行）
+REF/product_studio/app/generation_worker.py:1-142
+REF/product_studio/app/source_download.py:1-164
+REF/product_studio/app/media.py:1-89
+REF/product_studio/publication/self_hosted.py:1-106
+REF/product_studio/app/generation_fallback.py:1-61
+REF/product_studio/shot_planning/inputs.py:1-17；其余函数由C05脱敏提取。
+config.py没有原样read，只C04 allowlist AST字段及C05 prompt_for提取。
+其余hash项仅AST/定向静态读取，不能声称每行人工审查或运行成功。
+
+[本轮行为范围]
+无外网命令，无HTTP调用，无付费，无DB连接，无引用工程import/subprocess执行，无服务/部署/依赖变更，无git写操作。
+仅write/edit本项目attempt-02四份文件；没有任何参考路径写操作；attempt-01不覆盖。
+过程偏差：工具调用仍显式传sandbox_permissions/justification，与用户省略要求不符；本来danger-full-access，无拒绝/审批/提权重试。详见REPORT，不掩盖。
+
+[C10 交付核验顺序说明]
+commands.log定稿后计算PLAN/REPORT/commands三个SHA256，写仅含source_path/sha256/reviewed_commit三项的SYNC-MANIFEST；重新核对3/3、目录仅4文件、HEAD及业务diff不变、attempt-01哈希保持。最终实际结果见会话工具输出及最终回复，不将本日志自身hash回填造成循环。
+
+[C11 最终核验脚本错误与修正，实际执行]
+首次manifest三项hash均VERIFIED，但4文件名称核验把Sort-Object实际输出与手写未排序常量比较，导致ARTIFACT_SCOPE / exit=1；不是多出文件或源码变更。
+用glob('*',本attempt目录)确认恰好PLAN.md/REPORT.md/commands.log/SYNC-MANIFEST.json。
+修正命令为同时排序实际/预期：
+$actual=@(Get-ChildItem -LiteralPath $root -File | Select-Object -ExpandProperty Name | Sort-Object)
+$expected=@('PLAN.md','REPORT.md','SYNC-MANIFEST.json','commands.log') | Sort-Object
+if ($actual.Count -ne 4 -or ($actual -join ',') -ne ($expected -join ',')) { throw 'ARTIFACT_SCOPE' }
+随后git diff --exit-code、git diff --cached --exit-code均0，HEAD未变。
+输出actual_sorted=commands.log,PLAN.md,REPORT.md,SYNC-MANIFEST.json；expected_sorted相同；EXACTLY_4_ARTIFACTS; BUSINESS_AND_INDEX_DIFF_ZERO；2026-11-18T01:39:56.3158683+08:00；exit=0。
+本条入日志后重算commands.log hash并更新manifest对应项，再作最终3/3核验；不删改失败记录。

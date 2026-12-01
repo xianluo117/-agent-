@@ -1,0 +1,31 @@
+{
+  "task":"pg-channel-20261116",
+  "addendum":"attempt29-review01-addendum",
+  "originalReview":"attempt29-review01",
+  "originalReviewModified":false,
+  "decision":"REQUEST_CHANGES_REMAINING",
+  "delta":[
+    {
+      "id":"R29-2",
+      "priorStatus":"REQUEST_CHANGES",
+      "correctedStatus":"CLOSED_CURRENT_IMPLEMENTATION",
+      "reason":"Prior review wording was contradicted by its own targeted-results.json and direct sealed-parser reproduction. Both type-only and side-effect short TS inputs return PARSED, UNKNOWN, paths[], and one syntax literal observation.",
+      "parserSha256":"a3a18b0c2ece6648a5b968f2cbc09c33750a4fb3da240093d4e7200667cac69b",
+      "parserBytes":5090,
+      "testsSha256":"92b03ad46ae8d9ef999df09de24739bd41293ee24564ce1300fe7bdeb9bfc3f3",
+      "testsBytes":4400
+    },
+    {
+      "id":"R29-4",
+      "status":"REMAINS_REQUEST_CHANGES_CLARIFIED",
+      "clarification":"Close-error swallowing is a robustness/policy gap, not a claim of business-data/path leakage. Define and test fixed safe semantics; no leakage observed."
+    }
+  ],
+  "remainingOpenFindings":["R29-1","R29-3","R29-4","R29-5"],
+  "twoExactInputs":[
+    {"name":"typeOnly","source":"import type path from \"node:path\"; export const paths={images:\"images\"};","status":"UNKNOWN","parseStatus":"PARSED","paths":[],"literal":"images"},
+    {"name":"sideEffect","source":"import \"node:path\"; export const paths={images:\"images\"};","status":"UNKNOWN","parseStatus":"PARSED","paths":[],"literal":"images"}
+  ],
+  "operations":{"candidateEdits":0,"oldReviewEdits":0,"sourceEdits":0,"CEnvDBAuthDependencyGitModel":0,"jobs":0},
+  "stopped":true
+}

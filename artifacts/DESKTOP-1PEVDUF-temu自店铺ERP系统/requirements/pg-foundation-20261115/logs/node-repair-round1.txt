@@ -1,0 +1,6 @@
+﻿PATH node candidates
+C:\Program Files\nodejs\node.exe
+C:\Users\ED\AppData\Roaming\nvm exists=False
+C:\Users\ED\AppData\Local\fnm exists=False
+C:\Program Files\nodejs exists=True
+node_modules

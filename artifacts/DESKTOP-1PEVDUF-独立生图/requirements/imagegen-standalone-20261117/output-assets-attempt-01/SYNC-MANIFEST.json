@@ -1,0 +1,44 @@
+{
+  "requirement_id": "imagegen-standalone-20261117",
+  "task_id": "imagegen-output-assets-20261117",
+  "attempt": "attempt-01",
+  "scope": "reports/documentation/logs only; hash inventory contains no source bytes",
+  "files": [
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-output-assets-20261117\\attempt-01\\REPORT.md",
+      "sha256": "adca411c156ffd52689d2f6477de3679b2c81c907de29ff711c845b13f513890"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-output-assets-20261117\\attempt-01\\USAGE.md",
+      "sha256": "f9a19041ceca010dc2925d52db19f7c6a03f438ff8d5f0b7ff06d9d3f9212930"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-output-assets-20261117\\attempt-01\\REVIEW.md",
+      "sha256": "6efac274697b84b4218dd6ed12777053913ceb11f184e14f3704dbad6606a5d7"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-output-assets-20261117\\attempt-01\\tests-output-assets-clean.log",
+      "sha256": "038afcb62779b1de32c254f1b4cbbb9ec4c060ec7dbe63d95eed5e4b07fa72e3"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-output-assets-20261117\\attempt-01\\tests-self-hosted.log",
+      "sha256": "7faa08822cd4cb11560ee62f1d107589b01a8ef5f9f8d25e618c92081e0bba95"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-output-assets-20261117\\attempt-01\\tests-full.log",
+      "sha256": "a6db9b2d2fa8b3aa0c6c25bfca6b493405684db5662cdeaf7c655a5f13ed1192"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-output-assets-20261117\\attempt-01\\preservation-check.log",
+      "sha256": "63954b039b9f9349b844d3c9cd534c5c5d42b3e67202caadd52d5ba2a8438305"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-output-assets-20261117\\attempt-01\\SOURCE-HASHES.json",
+      "sha256": "c1036f4a764814d41c63721dc7bc9f0f65b67d7e0db2fb57f6ac9597b7b70f43"
+    },
+    {
+      "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-output-assets-20261117\\attempt-01\\TEST-RUNS.json",
+      "sha256": "b3e79230cfb35092b3374041e24842023741323ae431580a58a8cc7309e19b76"
+    }
+  ]
+}

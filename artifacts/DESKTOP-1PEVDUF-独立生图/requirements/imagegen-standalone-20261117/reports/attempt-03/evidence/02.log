@@ -1,0 +1,4 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -X utf8 -m imagegen_service validate-input fixtures/two-colors
+{"valid": true}
+
+EXIT: 0

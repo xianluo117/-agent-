@@ -1,0 +1,23 @@
+﻿test_alias_cycle (__main__.MailTests.test_alias_cycle) ... ok
+test_allowed_alias_deduplicates (__main__.MailTests.test_allowed_alias_deduplicates) ... ok
+test_any_preexisting_inode_refused (__main__.MailTests.test_any_preexisting_inode_refused) ... ok
+test_failure_absent_still_observed (__main__.MailTests.test_failure_absent_still_observed) ... ok
+test_failure_finally_primary_preserved (__main__.MailTests.test_failure_finally_primary_preserved) ... ok
+test_leaf_permission_denied (__main__.MailTests.test_leaf_permission_denied) ... ok
+test_main_precheck_and_postcheck_wiring (__main__.MailTests.test_main_precheck_and_postcheck_wiring) ... ok
+test_new_spool_postcheck_stops (__main__.MailTests.test_new_spool_postcheck_stops) ... ok
+test_no_content_or_delete_apis (__main__.MailTests.test_no_content_or_delete_apis) ... ok
+test_parent_drift (__main__.MailTests.test_parent_drift) ... ok
+test_parent_enoent_not_mail_absence (__main__.MailTests.test_parent_enoent_not_mail_absence) ... ok
+test_postcheck_mapping_drift (__main__.MailTests.test_postcheck_mapping_drift) ... ok
+test_postcheck_permission_failure (__main__.MailTests.test_postcheck_permission_failure) ... ok
+test_reverse_alias (__main__.MailTests.test_reverse_alias) ... ok
+test_success_absent (__main__.MailTests.test_success_absent) ... ok
+test_two_real_directories_absent (__main__.MailTests.test_two_real_directories_absent) ... ok
+test_unknown_alias_no_follow (__main__.MailTests.test_unknown_alias_no_follow) ... ok
+test_untrusted_parent (__main__.MailTests.test_untrusted_parent) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.030s
+
+OK

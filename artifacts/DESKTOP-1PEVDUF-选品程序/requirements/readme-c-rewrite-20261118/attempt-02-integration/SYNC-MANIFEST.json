@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\readme-c-rewrite-20261118\\attempt-02-integration\\PLAN.md",
+      "sha256": "c93356d0da6d1b7694f81bfd0cda90260a06a469c2c27f1dce997a228342d063",
+      "bytes": 2556,
+      "reviewed_commit": "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\readme-c-rewrite-20261118\\attempt-02-integration\\REPORT.md",
+      "sha256": "102e5b7fe333a23d530d246dbe550d34b3825aaba97ce64b621e765f7410a6a9",
+      "bytes": 10701,
+      "reviewed_commit": "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\readme-c-rewrite-20261118\\attempt-02-integration\\CHECKS.md",
+      "sha256": "be149c404dd596162a4e9adeaee371b166c64e9d816dd101145023037f5b300a",
+      "bytes": 6795,
+      "reviewed_commit": "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\readme-c-rewrite-20261118\\attempt-02-integration\\commands.log",
+      "sha256": "cdd54d5da2f1d0497fb27585b8696c21efbf8ba559d462cce577317c2a52ae29",
+      "bytes": 24720,
+      "reviewed_commit": "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+    }
+  ]
+}

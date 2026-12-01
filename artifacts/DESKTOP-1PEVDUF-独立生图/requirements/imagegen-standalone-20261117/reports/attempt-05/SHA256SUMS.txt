@@ -1,0 +1,2 @@
+714d3ec0e458fb9ad1122a7372a1b24d641077cc824baa4c96f94fdb3dd2588f  reports/imagegen-standalone-20261117/attempt-05/INTEGRATION-READINESS.md
+f31793857ff9e76b21c284cc768732318f2176edb46af671449df371b242eb7d  reports/imagegen-standalone-20261117/attempt-04/SOURCE-HASHES-FINAL.json

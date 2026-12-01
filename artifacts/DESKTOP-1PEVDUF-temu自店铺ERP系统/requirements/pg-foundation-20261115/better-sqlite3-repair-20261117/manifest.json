@@ -1,0 +1,21 @@
+{
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "scope":"offline prerequisite inspection; no rebuild",
+  "better_sqlite3":{"version":"12.11.1","package_json_sha256":"4665126292EFF5DFFE6C0FFABF98C4DE18E479AA0B53EDD775028EB567B3ECC1","native_binding_count":0},
+  "package_lock_sha256":"333D9CC15728BD04CE710CF166F7764D5C0199033761415843803BC3F02706E3",
+  "prerequisites":{"node_gyp":false,"msbuild":false,"cl":false,"vswhere":false,"npm_cache_metadata":true,"offline_config":false},
+  "commands":[
+    {"command":"Get-Command/where.exe node-gyp, msbuild, cl, vswhere","exit":1,"result":"none found"},
+    {"command":"npm.cmd config get cache","exit":0,"result":"cache location reported; no cache files opened directly"},
+    {"command":"npm.cmd config get offline","exit":0,"result":"false"},
+    {"command":"npm.cmd cache ls better-sqlite3 --offline","exit":0,"result":"registry/tarball metadata keys listed"},
+    {"command":"inspect installed better-sqlite3 deps/modules","exit":0,"result":"no native .node and no node-gyp module"}
+  ],
+  "rebuild_command":"npm.cmd rebuild better-sqlite3 --build-from-source --offline",
+  "rebuild_attempted":false,
+  "binding_load_check_attempted":false,
+  "blocker":"No local node-gyp or compiler toolchain; offline rebuild not safe/useful; native binding remains absent",
+  "source_or_lockfile_modified":false,
+  "report_sha256":"CD223D0B55396B217E2FF5DDC9E89DC783FEA7741CBA52C7CEADDB11C24AF5E3",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

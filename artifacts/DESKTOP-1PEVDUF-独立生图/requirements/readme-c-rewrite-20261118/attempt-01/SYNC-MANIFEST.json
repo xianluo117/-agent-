@@ -1,0 +1,33 @@
+{
+    "requirement":  "readme-c-rewrite-20261118",
+    "task":  "imagegen-readme-c",
+    "attempt":  "attempt-01",
+    "manifest":  {
+                     "files":  [
+                                   {
+                                       "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-c-rewrite-20261118\\attempt-01\\PLAN.md",
+                                       "sha256":  "407b7586bbda75e160b862a0697f91deeabfbe454b215e308bfb8f81e619c50e",
+                                       "bytes":  1996,
+                                       "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+                                   },
+                                   {
+                                       "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-c-rewrite-20261118\\attempt-01\\REPORT.md",
+                                       "sha256":  "4ed7cabdf9650a02d47c934961e292d19972020dfe74f7604e69e5fb4323f9a2",
+                                       "bytes":  6651,
+                                       "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+                                   },
+                                   {
+                                       "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-c-rewrite-20261118\\attempt-01\\CHECKS.md",
+                                       "sha256":  "79f595bf2a53dea8474433ae22f758a1177ef13e39726b6f5f8fa3c599c10ce6",
+                                       "bytes":  6610,
+                                       "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+                                   },
+                                   {
+                                       "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-c-rewrite-20261118\\attempt-01\\commands.log",
+                                       "sha256":  "5429efd5c4138c9c9baba007657a7018fc38a04af87ea16600264461b90d94cd",
+                                       "bytes":  13065,
+                                       "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+                                   }
+                               ]
+                 }
+}

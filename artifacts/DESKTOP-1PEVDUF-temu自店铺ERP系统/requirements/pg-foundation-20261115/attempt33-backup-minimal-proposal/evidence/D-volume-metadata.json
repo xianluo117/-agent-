@@ -1,0 +1,17 @@
+{
+  "machine": "B-PC",
+  "drive": "D:",
+  "filesystem": "NTFS",
+  "health": "Healthy",
+  "sizeBytes": "455213514752",
+  "sizeRemainingBytes": "390118199296",
+  "usedBytes": "65095315456",
+  "targetParent": "D:\\TemuData",
+  "targetParentExists": false,
+  "target": "D:\\TemuData\\pg-foundation-20261115",
+  "targetExists": false,
+  "created": false,
+  "readOtherPaths": false,
+  "sourceMetadataOnly": true,
+  "productionOperation": false
+}

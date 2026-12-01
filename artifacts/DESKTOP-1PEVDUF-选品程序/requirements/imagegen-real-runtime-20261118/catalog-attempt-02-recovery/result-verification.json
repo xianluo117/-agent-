@@ -1,0 +1,121 @@
+{
+  "database_logical_name": "catalog_one_product_20261118_a01",
+  "database_owner": "catalog_one_product_owner",
+  "pg_port": 63211,
+  "data_directory": "D:\\Code\\xuanping\\.one-product-runtime-20261118\\catalog-pg-attempt-01",
+  "system_identifier": "7709202337123627192",
+  "tenant_id": "one-product-20261118",
+  "product_id": "803185127170",
+  "source_generation": 1,
+  "batch_id": "e9e6c4dd58639ab32bc2b3b0d7b1cbd75e2dfb61521fe0be9f66bfa9dac4506b",
+  "row_number": 1,
+  "accepted_observation_status": "accepted",
+  "org_id": "real-runtime-20261118",
+  "shop_id": "one-product",
+  "http_status": 200,
+  "counts": {
+    "import_batches": 1,
+    "raw_rows": 1,
+    "product_bindings": 1,
+    "product_activations": 1,
+    "generation_tasks": 1,
+    "generation_results": 1
+  },
+  "expected_task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce",
+  "expected_result_id": "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5",
+  "expected_input_digest": "e43d282fa0e2f1c68e4f3459be00ec2772bb0f50f6c2e1c90aba829562f1d4c2",
+  "http_result_count": 1,
+  "imagegen_handoff_sha256": "68aec878c2428aba2358fd4d3126f7bc3678f349b8dfb2832568cef955d2b4a5",
+  "selection_promoted": false,
+  "eligible_for_selection": false,
+  "selection_decision": "exclude",
+  "results": [
+    {
+      "task_id": "8fa86cc8-fc5f-49dd-a76d-ec653209c5ce",
+      "result_id": "5bb05eb0c720f3c938d3278a0ea5d18b781ce05c3ff902cb1d1bba5afe586aa5",
+      "input_digest": "e43d282fa0e2f1c68e4f3459be00ec2772bb0f50f6c2e1c90aba829562f1d4c2",
+      "assets": [
+        {
+          "slot": 1,
+          "role": "j8693478960599e615b079580c5493c130876f078_original",
+          "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f/original",
+          "http_status": 200,
+          "sha256": "5c744f07f416e61341de85ab84f56fff4eb8d8ae0e084db1e23f993391f62ec8",
+          "byte_count": 1413271,
+          "mime": "image/png",
+          "width": 1086,
+          "height": 1448,
+          "matches_db_and_imagegen": true
+        },
+        {
+          "slot": 1,
+          "role": "j8693478960599e615b079580c5493c130876f078_processed",
+          "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/95b7256b1e13097c8763eb919a72c662cbfa12e09454e5956c79db595679599f/processed?rev=abcd",
+          "http_status": 200,
+          "sha256": "fa3dd26cfc3d2f75f9b32cbdff82d8f4d7c1519873f276209c069306b5ea8a55",
+          "byte_count": 443776,
+          "mime": "image/jpeg",
+          "width": 1086,
+          "height": 1448,
+          "matches_db_and_imagegen": true
+        },
+        {
+          "slot": 2,
+          "role": "j4e8998cc44a224d57014647fc11a4944bb6d2c39_original",
+          "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1/original",
+          "http_status": 200,
+          "sha256": "c9db18ce06f42aeb56499b1a5394beb3a08ba7f21d66691edb0c114fb14f9e8a",
+          "byte_count": 1261002,
+          "mime": "image/png",
+          "width": 1086,
+          "height": 1448,
+          "matches_db_and_imagegen": true
+        },
+        {
+          "slot": 2,
+          "role": "j4e8998cc44a224d57014647fc11a4944bb6d2c39_processed",
+          "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/33325b65dbd059521437faecf24c3a2c6e0cfb91bcfa2c58eff43cdd2554b5d1/processed?rev=abcd",
+          "http_status": 200,
+          "sha256": "690fc97b9ea2a8d6892184c74b7b667fe19ac6854e92e670333aa4aa2316cc68",
+          "byte_count": 310217,
+          "mime": "image/jpeg",
+          "width": 1086,
+          "height": 1448,
+          "matches_db_and_imagegen": true
+        },
+        {
+          "slot": 3,
+          "role": "j7583feb76b7702a12ff5602d454504acf7e64785_original",
+          "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61/original",
+          "http_status": 200,
+          "sha256": "85d82e59a4bd78f39d275f33e1a95c7f4a0c52c3426db29640471e1a89ef881d",
+          "byte_count": 1378100,
+          "mime": "image/png",
+          "width": 1086,
+          "height": 1448,
+          "matches_db_and_imagegen": true
+        },
+        {
+          "slot": 3,
+          "role": "j7583feb76b7702a12ff5602d454504acf7e64785_processed",
+          "url": "https://qiyeimage.xiaoc-ai.com/api/public/images/excel/803185127170/18cdca2b29acfbdf59ad590e59668c20940741e889e022f5bf49046e03f76d61/processed?rev=abcd",
+          "http_status": 200,
+          "sha256": "4be3913cfe7623c33abd2d530a00658b4c52e5b9298146e0d84226d4bfb261cb",
+          "byte_count": 437477,
+          "mime": "image/jpeg",
+          "width": 1086,
+          "height": 1448,
+          "matches_db_and_imagegen": true
+        }
+      ]
+    }
+  ],
+  "complete": true,
+  "status": "real_three_slot_callback_verified",
+  "task_binding_match": true,
+  "http_pg_assets_match": true,
+  "observed_at_utc": "2026-11-17T18:41:52.946977+00:00",
+  "payload_sha256": "d9fee3d6a228a93bcbfbad5ef0f208d0edd63ea26c15268482fde8e470b9450c",
+  "reconstructed_full_payload_hash_match": true,
+  "three_slots_six_assets": true
+}

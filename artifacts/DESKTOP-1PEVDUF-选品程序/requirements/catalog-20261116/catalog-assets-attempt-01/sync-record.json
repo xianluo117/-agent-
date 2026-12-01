@@ -1,0 +1,116 @@
+﻿{
+    "task_id":  "catalog-assets-20261117",
+    "verified_count":  10,
+    "files":  [
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\REPORT.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\REPORT.md",
+                      "source_sha256":  "289b7afcf0f9cdbe412ca60cf60396e00af0aef66403912df3437e9b0f034351",
+                      "target_sha256":  "289b7afcf0f9cdbe412ca60cf60396e00af0aef66403912df3437e9b0f034351",
+                      "synced_at":  "2026-11-17T16:04:42.6747441+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\USAGE.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\USAGE.md",
+                      "source_sha256":  "8c9684e2ff6b357fffd707f87f8a423d1065d6f05cad80e21ffcc29845c63d21",
+                      "target_sha256":  "8c9684e2ff6b357fffd707f87f8a423d1065d6f05cad80e21ffcc29845c63d21",
+                      "synced_at":  "2026-11-17T16:04:43.2614145+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\REVIEW.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\REVIEW.md",
+                      "source_sha256":  "339407426732a7c00bef652b0cc3bfd0611fecdea56163ff6a6aa69a93dfd49c",
+                      "target_sha256":  "339407426732a7c00bef652b0cc3bfd0611fecdea56163ff6a6aa69a93dfd49c",
+                      "synced_at":  "2026-11-17T16:04:43.8311464+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\affected-tests.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\affected-tests.log",
+                      "source_sha256":  "89c802fc679123ba9bcc710747486345c15852d255c1dfc9499d02b247a3e9d7",
+                      "target_sha256":  "89c802fc679123ba9bcc710747486345c15852d255c1dfc9499d02b247a3e9d7",
+                      "synced_at":  "2026-11-17T16:04:44.3958132+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\regression-tests.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\regression-tests.log",
+                      "source_sha256":  "e7b15b98dbd55ac548c51b5ed6b18ee025c73079d02e8e8bd997f9b5e73162e4",
+                      "target_sha256":  "e7b15b98dbd55ac548c51b5ed6b18ee025c73079d02e8e8bd997f9b5e73162e4",
+                      "synced_at":  "2026-11-17T16:04:44.9949985+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\regression-supported.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\regression-supported.log",
+                      "source_sha256":  "9d0026c6a9c6d503295b3ec018caf24acffa130801946755475b9f7716908dea",
+                      "target_sha256":  "9d0026c6a9c6d503295b3ec018caf24acffa130801946755475b9f7716908dea",
+                      "synced_at":  "2026-11-17T16:04:45.5485669+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\baseline-git.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\baseline-git.log",
+                      "source_sha256":  "f052f976646d255fda065c37e1c0b4a446c1edc2ce778190a91d073128b6b657",
+                      "target_sha256":  "f052f976646d255fda065c37e1c0b4a446c1edc2ce778190a91d073128b6b657",
+                      "synced_at":  "2026-11-17T16:04:46.0899872+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\SOURCE-HASHES.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\SOURCE-HASHES.json",
+                      "source_sha256":  "cfc9ebdad8635e26c89086ab3358f091d046f7712db1ccfc20bac4455725ae6c",
+                      "target_sha256":  "cfc9ebdad8635e26c89086ab3358f091d046f7712db1ccfc20bac4455725ae6c",
+                      "synced_at":  "2026-11-17T16:04:46.6336726+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\BASELINE-HASHES.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\BASELINE-HASHES.json",
+                      "source_sha256":  "eb9bf023a18f12863456323d9a48a52591a9c359e1321fc7777046664791a7a5",
+                      "target_sha256":  "eb9bf023a18f12863456323d9a48a52591a9c359e1321fc7777046664791a7a5",
+                      "synced_at":  "2026-11-17T16:04:47.1916249+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\PRESERVATION-CHECK.json",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-20261116\\catalog-assets-attempt-01\\PRESERVATION-CHECK.json",
+                      "source_sha256":  "f68fdb8b97d5bba5d7221e76ad4486ac03bc18bfe9d4bcba6baa9772ef7207cb",
+                      "target_sha256":  "f68fdb8b97d5bba5d7221e76ad4486ac03bc18bfe9d4bcba6baa9772ef7207cb",
+                      "synced_at":  "2026-11-17T16:04:47.7488225+08:00",
+                      "task_id":  "catalog-assets-20261117",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "uncommitted final SOURCE-HASHES.json; see review",
+                      "status":  "verified"
+                  }
+              ]
+}

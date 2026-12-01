@@ -1,0 +1,15 @@
+﻿test_backup_mismatch_still_preserved (__main__.PendingTests.test_backup_mismatch_still_preserved) ... ok
+test_committed_rollback_next (__main__.PendingTests.test_committed_rollback_next) ... ok
+test_committed_temp_free_complete_and_noop (__main__.PendingTests.test_committed_temp_free_complete_and_noop) ... ok
+test_foreign_truncated_next (__main__.PendingTests.test_foreign_truncated_next) ... ok
+test_journal_direct_refuses_existing_next (__main__.PendingTests.test_journal_direct_refuses_existing_next) ... ok
+test_prepared_next (__main__.PendingTests.test_prepared_next) ... ok
+test_restore_actual_stage_refuses_pending (__main__.PendingTests.test_restore_actual_stage_refuses_pending) ... ok
+test_rollback_next (__main__.PendingTests.test_rollback_next) ... ok
+test_rolled_back_next (__main__.PendingTests.test_rolled_back_next) ... ok
+test_rolled_back_temp_free_complete_and_noop (__main__.PendingTests.test_rolled_back_temp_free_complete_and_noop) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.019s
+
+OK

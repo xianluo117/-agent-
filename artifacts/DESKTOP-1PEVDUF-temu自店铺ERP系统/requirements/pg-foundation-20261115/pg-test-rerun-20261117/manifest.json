@@ -1,0 +1,18 @@
+{
+  "host":"DESKTOP-1PEVDUF",
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "branch":"req/pg-foundation-20261115",
+  "reviewed_commit":"dd1ca17d55643718161143865fdda061a3645a30",
+  "checks":[
+    {"command":"npm.cmd run typecheck","exit":0,"result":"shared/server/web typechecks passed"},
+    {"command":"git diff --check (corrected)","exit":0,"result":"passed"},
+    {"command":"npm.cmd run test","resolved":"npm run test -w @temu-analytics/server; vitest run --no-file-parallelism","exit":1,"result":"37 failed, 26 passed, 9 skipped files; 87 failed, 155 passed, 100 skipped tests; primary missing better-sqlite3 native binding"},
+    {"command":"npm.cmd run build","resolved":"shared build && server build && web build","exit":0,"result":"TypeScript and Vite build passed; warnings only"}
+  ],
+  "vitest":{"spawn_eperm":false,"binding_error":"Could not locate better_sqlite3.node for Node v26.13.1","test_files":{"failed":37,"passed":26,"skipped":9,"total":72},"tests":{"failed":87,"passed":155,"skipped":100,"total":342}},
+  "server_started":false,
+  "production_access":false,
+  "source_changes_during_rerun":[],
+  "report_sha256":"F6B2656C76154913076884A5571BA7CB65CDEDF39DC5776A3AF7412A87B52651",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

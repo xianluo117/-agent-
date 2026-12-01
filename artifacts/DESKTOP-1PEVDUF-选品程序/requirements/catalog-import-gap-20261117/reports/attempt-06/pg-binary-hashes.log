@@ -1,0 +1,16 @@
+﻿
+
+Algorithm : SHA256
+Hash      : 1BB6B320887E52E45D1CDF0E7DB57ADED35854992CABC31BDBA525F774708483
+Path      : D:\Program Files\PostgreSQL\18\bin\initdb.exe
+
+Algorithm : SHA256
+Hash      : 5083FB9353A569AB00CEFB8BEE79F2E9B98B96AE527FDAE2FB30A2737D11AFF4
+Path      : D:\Program Files\PostgreSQL\18\bin\pg_ctl.exe
+
+Algorithm : SHA256
+Hash      : 4E67C961AC182A36C44A18FEFCB5548D1AD5B40B252ABB9CFA1259112D7FAF75
+Path      : D:\Program Files\PostgreSQL\18\bin\postgres.exe
+
+
+

@@ -1,0 +1,177 @@
+test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_before_engine_creation) ... 
+  test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_before_engine_creation) (value=True) ... FAIL
+  test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_before_engine_creation) (value=1.5) ... FAIL
+  test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_before_engine_creation) (value='5000') ... ERROR
+  test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_before_engine_creation) (value=None) ... ERROR
+test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non_integer_without_io) ... 
+  test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non_integer_without_io) (value=True) ... FAIL
+  test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non_integer_without_io) (value=1.5) ... FAIL
+  test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non_integer_without_io) (value='5000') ... ERROR
+  test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non_integer_without_io) (value=None) ... ERROR
+test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) ... 
+  test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) (value=True) ... FAIL
+  test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) (value=1.5) ... FAIL
+  test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) (value='5000') ... ERROR
+  test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) (value=None) ... ERROR
+test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) ... 
+  test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) (value=True) ... FAIL
+  test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) (value=1.5) ... FAIL
+  test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) (value='5000') ... ERROR
+  test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) (value=None) ... ERROR
+
+======================================================================
+ERROR: test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_before_engine_creation) (value='5000')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_read.py", line 80, in test_timeout_rejects_non_integer_before_engine_creation
+    pg_read.create_read_engine(
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\selection_pipeline\pg_read.py", line 25, in create_read_engine
+    if not 1 <= statement_timeout_ms <= 30000:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'int' and 'str'
+
+======================================================================
+ERROR: test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_before_engine_creation) (value=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_read.py", line 80, in test_timeout_rejects_non_integer_before_engine_creation
+    pg_read.create_read_engine(
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\selection_pipeline\pg_read.py", line 25, in create_read_engine
+    if not 1 <= statement_timeout_ms <= 30000:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'int' and 'NoneType'
+
+======================================================================
+ERROR: test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non_integer_without_io) (value='5000')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_read.py", line 94, in test_repository_timeout_rejects_non_integer_without_io
+    pg_read.PgReadRepository(engine, statement_timeout_ms=value)
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\selection_pipeline\pg_read.py", line 85, in __init__
+    if not 1 <= statement_timeout_ms <= 30000:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'int' and 'str'
+
+======================================================================
+ERROR: test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non_integer_without_io) (value=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_read.py", line 94, in test_repository_timeout_rejects_non_integer_without_io
+    pg_read.PgReadRepository(engine, statement_timeout_ms=value)
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\selection_pipeline\pg_read.py", line 85, in __init__
+    if not 1 <= statement_timeout_ms <= 30000:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'int' and 'NoneType'
+
+======================================================================
+ERROR: test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) (value='5000')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_product_number.py", line 82, in test_timeout_rejects_non_integer_before_engine_creation
+    pg.create_number_engine(
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\selection_pipeline\pg_product_number.py", line 48, in create_number_engine
+    if not 1 <= statement_timeout_ms <= 30000:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'int' and 'str'
+
+======================================================================
+ERROR: test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) (value=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_product_number.py", line 82, in test_timeout_rejects_non_integer_before_engine_creation
+    pg.create_number_engine(
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\selection_pipeline\pg_product_number.py", line 48, in create_number_engine
+    if not 1 <= statement_timeout_ms <= 30000:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'int' and 'NoneType'
+
+======================================================================
+ERROR: test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) (value='5000')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_product_number.py", line 91, in test_store_timeout_rejects_non_integer_without_io
+    pg.ProductNumberStore(self.engine, scope='instance-a',
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\selection_pipeline\pg_product_number.py", line 75, in __init__
+    if not 1 <= statement_timeout_ms <= 30000:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'int' and 'str'
+
+======================================================================
+ERROR: test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) (value=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_product_number.py", line 91, in test_store_timeout_rejects_non_integer_without_io
+    pg.ProductNumberStore(self.engine, scope='instance-a',
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\selection_pipeline\pg_product_number.py", line 75, in __init__
+    if not 1 <= statement_timeout_ms <= 30000:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'int' and 'NoneType'
+
+======================================================================
+FAIL: test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_before_engine_creation) (value=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_read.py", line 79, in test_timeout_rejects_non_integer_before_engine_creation
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_timeout_rejects_non_integer_before_engine_creation (test_pg_read.PgCompileTests.test_timeout_rejects_non_integer_before_engine_creation) (value=1.5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_read.py", line 79, in test_timeout_rejects_non_integer_before_engine_creation
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non_integer_without_io) (value=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_read.py", line 93, in test_repository_timeout_rejects_non_integer_without_io
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_repository_timeout_rejects_non_integer_without_io (test_pg_read.PgCompileTests.test_repository_timeout_rejects_non_integer_without_io) (value=1.5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_read.py", line 93, in test_repository_timeout_rejects_non_integer_without_io
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) (value=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_product_number.py", line 81, in test_timeout_rejects_non_integer_before_engine_creation
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) (value=1.5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_product_number.py", line 81, in test_timeout_rejects_non_integer_before_engine_creation
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) (value=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_product_number.py", line 90, in test_store_timeout_rejects_non_integer_without_io
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) (value=1.5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\selection-refactor-20261115\test_pg_product_number.py", line 90, in test_store_timeout_rejects_non_integer_without_io
+    with self.assertRaises(ValueError):
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.025s
+
+FAILED (failures=8, errors=8)

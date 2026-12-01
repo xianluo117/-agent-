@@ -1,0 +1,19 @@
+{
+  "task":"pg-channel-20261116",
+  "review":"attempt27-review01",
+  "candidate":"attempt27-source-capacity-repair",
+  "decision":"REQUEST_CHANGES",
+  "findings":[
+    {"id":"R27-1","severity":"MEDIUM","files":["fixtures/config-traps.ts:18-21","tests/ts-parser.test.mjs:11-20","REPORT.md:18,36-41"],"issue":"Fixture contains EOF/cat shell tail; report claims as/logical-default/multiple-declaration coverage absent as explicit scenarios. Compiler/test still PASS, not a reproduced parse failure.","acceptance":"Remove pollution in new revision, add independent actual TS cases/assertions for each claimed syntax or narrow claims; retain sealed historical files/results."},
+    {"id":"R27-2","severity":"HIGH","files":["scripts/parse-config.mjs:12-15,29-46"],"issue":"Identifier spelling and whitelist filtering produce paths for shadowed/custom path, dead code and closures; dynamic calls still emit partial paths and infer DATA_DIR symbolism without declaration binding.","acceptance":"Either downgrade strictly to syntactic literalObservations with dataDir UNKNOWN/no path or binding claims, or implement bounded import/scope/declaration checks. Add exact assertions for shadow/dead/custom/closure/dynamic inputs. Never infer active runtime DB or execute config."},
+    {"id":"R27-3","severity":"MEDIUM","files":["scripts/parse-config.mjs:50-56","REPORT.md:16"],"issue":"Windows CLI exits0 with zero JSON output due URL.pathname entry detection. Export parseActualConfig accepts arbitrary root and reads entire file before source-size guard; fixed-entry/bounded-read claims need correction.","acceptance":"Use fileURLToPath and real CLI JSON assertions if CLI retained. Pin approved entry or clearly restrict root-parameter API to trusted tests. Bound file reading if claiming file-level256KiB cap. No target imports/eval."}
+  ],
+  "verifiedIntegrity":{"manifestSha256":"fdaf77621a5a0e09a56fd84a9194722ca22ee9f28678a8f48472059b2bf21178","manifestBytes":4096,"candidateEntries":8,"candidateMatches":8,"priorInventoryEntries":99,"priorInventoryMatches":99,"source50Matches":50,"failures":0,"limitation":"Given inventory matches established; full before/history provenance chain for all99 not independently completed"},
+  "validation":{"realTypeScriptCandidateTest":"PASS_EXIT0","adversarialShadowDeadCustomPaths":"REPRODUCED","windowsCLI":"EXIT0_ZERO_OUTPUT","sourceLimit":"SOURCE_LIMIT_REPRODUCED","nodeLimit":"NODE_LIMIT_REPRODUCED_SEPARATELY","targetConfigExecuted":false,"envSecretReads":false,"testRerunOnContinuation":false},
+  "scope":{"capacityAggregationPorted":false,"capacityImplementationAccepted":false,"attempt26AllDefectsClosed":false,"runtimeDataDir":"UNKNOWN","activeDatabase":"UNKNOWN"},
+  "history":{"upstreamOverloaded":"USER_REPORTED_RECORDED_SEPARATELY_FROM_LOCAL_PASS","failedLogOverwrite":"NOT_INDEPENDENTLY_RECOVERED_OR_VERIFIED","namespaceCleanup":"PROCESS_NOT_VERIFIED","modelEvents":"NOT_EXPOSED","modelConfigFallbackPatchChanges":false},
+  "operations":{"onlyNewReviewDirectoryWritten":true,"candidateSourceEdits":0,"CNetworkDBAuthAgentKeyACL":0,"delegation":0,"backgroundJobs":0,"commitDeploy":0},
+  "report":"REPORT.md",
+  "commandEvidence":"command-results.json",
+  "stopped":true
+}

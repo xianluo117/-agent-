@@ -1,0 +1,126 @@
+﻿{
+    "verified_count":  11,
+    "files":  [
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:03.4505057+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "7b4bdff84e06d7f76bb5a62253796b22f640a32af027915b2d5acb995d009939",
+                      "target_sha256":  "7b4bdff84e06d7f76bb5a62253796b22f640a32af027915b2d5acb995d009939",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\REPORT.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\REPORT.md"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:03.9877652+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "db0b97f9fdfbacc17813e69360772f4fe8a393beb9b6f64162bfbe881313bd93",
+                      "target_sha256":  "db0b97f9fdfbacc17813e69360772f4fe8a393beb9b6f64162bfbe881313bd93",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\PLAN.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\PLAN.md"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:04.4989632+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "0c2e2050c1b492647178c5be3ea96c97e67fbf358dcd2d80f7fab0ce54570dcc",
+                      "target_sha256":  "0c2e2050c1b492647178c5be3ea96c97e67fbf358dcd2d80f7fab0ce54570dcc",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\CONTRACT.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\CONTRACT.md"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:05.0263989+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "ce2fa965240aafee5aea6c66c9f4f2a3d94fbd1d3b114aa04ad909b2f822f745",
+                      "target_sha256":  "ce2fa965240aafee5aea6c66c9f4f2a3d94fbd1d3b114aa04ad909b2f822f745",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\TESTS.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\TESTS.md"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:05.5490675+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "b1b08b1a537646537eb3171e05ae8c4f5145a54a0e8362c1f1b232e2a1b8ec94",
+                      "target_sha256":  "b1b08b1a537646537eb3171e05ae8c4f5145a54a0e8362c1f1b232e2a1b8ec94",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\REVIEW.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\REVIEW.md"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:06.0653202+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "0872c58f6be828a6396c4fb8223bf8c557a4f60232063cc182c784b1c288aaed",
+                      "target_sha256":  "0872c58f6be828a6396c4fb8223bf8c557a4f60232063cc182c784b1c288aaed",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\commands.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\commands.log"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:06.5776492+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "6628d00a254aab888138b91380298eedd7cfa562a37205e5096e1d75bbe80a84",
+                      "target_sha256":  "6628d00a254aab888138b91380298eedd7cfa562a37205e5096e1d75bbe80a84",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\SOURCE-HASHES.json",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\SOURCE-HASHES.json"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:07.1545079+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "b149fe768adf0fcec35edd845e6f2619d27e88519f5650c41d65dfc59c76e60b",
+                      "target_sha256":  "b149fe768adf0fcec35edd845e6f2619d27e88519f5650c41d65dfc59c76e60b",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\review-independent.md",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\review-independent.md"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:07.6789552+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "4d838425f9dd0e0c5739f3307f84bbf10aae7da170e34bfcbf71e7fe72a413dc",
+                      "target_sha256":  "4d838425f9dd0e0c5739f3307f84bbf10aae7da170e34bfcbf71e7fe72a413dc",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\core-regression.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\core-regression.log"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:08.2199623+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "53212935276197cd952a8320069ee6f1118c206fdb6a7e1a9f00b961265dcb95",
+                      "target_sha256":  "53212935276197cd952a8320069ee6f1118c206fdb6a7e1a9f00b961265dcb95",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\core-http.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\core-http.log"
+                  },
+                  {
+                      "task":  "imagegen-service-pg-20261117",
+                      "time":  "2026-11-17T19:24:08.7483885+08:00",
+                      "reviewed_commit":  "uncommitted; source_set 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed",
+                      "attempt":  "attempt-01",
+                      "source_sha256":  "630f5b81b7b0462828cff9af3542438f485dae6626b2c1092dfd8db05a2b398a",
+                      "target_sha256":  "630f5b81b7b0462828cff9af3542438f485dae6626b2c1092dfd8db05a2b398a",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\service-pg-20261117\\attempt-01\\concurrency-api-core.log",
+                      "verified":  true,
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\service-pg-20261117\\attempt-01\\concurrency-api-core.log"
+                  }
+              ]
+}

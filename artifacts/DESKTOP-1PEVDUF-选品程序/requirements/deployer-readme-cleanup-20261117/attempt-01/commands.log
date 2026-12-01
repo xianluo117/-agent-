@@ -1,0 +1,129 @@
+# commands.log — attempt-01
+# cwd D:\Code\xuanping unless stated. No commit/push/deploy/production migration.
+# S = .\.service-pg-20261117-venv\Scripts\python.exe; U = py -3; Python runs use -B.
+# Earlier C-stage entries are reconstructed/normalized from persisted outputs + session checkpoint;
+# they are NOT claimed to be a byte-for-byte terminal transcript or a complete timestamped event log.
+# File read/edit/write/grep/glob were also used (not shell commands).
+
+[C stage / discovery and initial inspection]
+git status --short; git rev-parse HEAD; git log -1 --oneline; git stash list
+# HEAD ab99a746082e8aecc49f37f3520c8d42ef85751e, main, existing untracked plan items; no stash.
+# Inspected source/config/requirements, existing plan and unittest/CI references using read/grep/glob/AST.
+# Wrote PLAN.md before moves. readme-crafter + three refs loaded; fast-git-sync unavailable.
+S -B %TEMP%\xuanping-readme-20261117\list_tests.py D:\Code\xuanping D:\Code\xuanping
+U -B %TEMP%\xuanping-readme-20261117\list_tests.py D:\Code\xuanping D:\Code\xuanping
+# baseline-svc=564+6 loader errors; baseline-py3=556+9. Enumerates only, exit 0 despite loader errors.
+# Initial helper direct writes PermissionError; changed helper to stdout and redirected with PowerShell.
+S -B tools/run_isolated_tests.py
+U -B tools/run_isolated_tests.py
+# baseline exit 1 each: 570/errors31; 565/errors50/skipped54. No FAIL assertion result.
+# pip list attempt hung; avoided it and used importlib.metadata. No pip install.
+# AST/root paths/cross-import/skip/cwd inspection and move map validation: mapped41 unique41 root41.
+# Created tests and six group dirs, seven empty __init__.py. For EACH move in PLAN/REPORT:
+git mv test_<name>.py tests/<group>/test_<name>.py
+# All 41 moved. 11 cross-import rewrites; 6 root path rewrites; one docstring module-name rewrite.
+# tools/run_isolated_tests.py discover -> tests with top_level_dir=ROOT; guards unchanged.
+# docs/catalog-service.md x3 and migrations/README.md x1 replacements asserted unique -> ok.
+S -B %TEMP%\xuanping-readme-20261117\list_tests.py D:\Code\xuanping\tests D:\Code\xuanping
+U -B %TEMP%\xuanping-readme-20261117\list_tests.py D:\Code\xuanping\tests D:\Code\xuanping
+# after counts unchanged, normalized IDs diff=0. Root discovery also service564/load6.
+S -B tools/run_isolated_tests.py
+U -B tools/run_isolated_tests.py
+# background pwsh-61ac6d6c592c48b3 and pwsh-5310004ec50f4c77 collected: actual Python exit1 each.
+# Outer PowerShell jobs printed exit=1 but ended exit0; do not mistake that for Python success.
+# First text comparisons failed due PowerShell formatting, case-insensitive regex and UTF16.
+U -B %TEMP%\xuanping-readme-20261117\compare_runs.py <before> <after>
+# Failed drafts (IndexError; then wrapped-line parsing undercount) superseded, not acceptance evidence.
+git archive --format=tar HEAD -o %USERPROFILE%\xuanping-readme-20261117-work\head.tar
+tar -xf <head.tar> -C <work>\head-export
+# No checkout/reset/stash, just snapshot export.
+S -B %TEMP%\xuanping-readme-20261117\outcome_wrapper.py <head-export> <outcome-before-svc.json>
+S -B %TEMP%\xuanping-readme-20261117\outcome_wrapper.py D:\Code\xuanping <outcome-after-svc.json>
+# Direct service JSON writes failed PermissionError; logs retained, not accepted.
+U -B %TEMP%\xuanping-readme-20261117\outcome_wrapper.py <head-export> <outcome-before-py3.json>
+U -B %TEMP%\xuanping-readme-20261117\outcome_wrapper.py D:\Code\xuanping <outcome-after-py3.json>
+# Outer wrappers exit0 after recording actual runner exit1 in JSON, records437ok+50ERROR+54SKIP.
+S -B %TEMP%\xuanping-readme-20261117\outcome_wrapper.py <head-export> -
+S -B %TEMP%\xuanping-readme-20261117\outcome_wrapper.py D:\Code\xuanping -
+# stdout OUTCOME_JSON redirected by PowerShell; actual runner exit1 in payload; 506ok+31ERROR.
+U -B %TEMP%\xuanping-readme-20261117\compare_json.py <outcome-before-svc.json> <outcome-after-svc.json>
+U -B %TEMP%\xuanping-readme-20261117\compare_json.py <outcome-before-py3.json> <outcome-after-py3.json>
+# Initial BOM decode issue fixed utf-8-sig. Final both changed0 and actual runner exits1/1.
+S -B -m unittest tests.harness.test_service_pg_live_harness tests.catalog.test_temu_service
+# exit0, 31 OK
+S -B -m unittest tests.catalog.test_catalog_import
+# exit0, 12 OK
+S -B tools/run_isolated_tests.py tests.delivery.test_image_smoke tests.pg.test_pg_read tests.pg.test_pg_delivery_receipt tests.pg.test_pg_backup_receipt tests.harness.test_task_tmp_acl_plan
+# exit1, 40 run, 1 old error
+S -B tools/run_isolated_tests.py tests.selection.test_candidate tests.selection.test_reassess tests.delivery.test_delivery_manifest tests.delivery.test_continuous_delivery tests.delivery.test_image_delivery
+# exit1, 173 run, 1 old error
+S -B -m unittest tests.pg.test_pg_read.OfflineMigrationTests
+# current cwd, exit1, 2 run, 1 old MockConnection error
+S -B -m unittest test_pg_read.OfflineMigrationTests
+# cwd head-export, exit1, 2 run, same MockConnection error
+S -B -m unittest discover -s tests -t . -p test_none_xyz*
+# Empty-pattern smoke: NO TESTS RAN, exit1. Not a passing discovery result.
+# Earlier six help modules exit0. Inspecting continuous_delivery help piped to Select-Object -First
+# interrupted output (exit -1), superseded by complete help check below.
+
+[B stage / user-authorized newapi/gpt-6.1-sol]
+# Runtime identity confirmed from explicit user model switch notification/context, not misreported as Claude.
+# Loaded readme-crafter-skill and read repo-integrity/style-guide/quality-checklist.
+git status --short; git rev-parse HEAD; git diff --stat HEAD; git stash list
+# exit0; preserved all existing staged/unstaged/untracked items.
+# Tool calls initially carrying an empty justification were rejected before execution; retried read-only inspection.
+# Read existing PLAN, README, runtime/config/CLI/Web sources and existing requirements.
+# Updated PLAN before README write. Wrote README.md and docs/development.md via file tools.
+# Refined separate-terminal batchId comment after self-review.
+git diff HEAD -- tools/run_isolated_tests.py tests
+# Broad path-limited diff produced verbose additions due path scope; not used as rename review alone.
+git diff -M HEAD -- . :(exclude)plan/** :(exclude)README.md :(exclude)docs/** :(exclude)migrations/README.md
+# Rename-aware diff reviewed; only import/path/docstring and discovery changes.
+git diff --numstat -M HEAD
+git diff --check HEAD
+# exit0; only Git CRLF conversion warnings, no whitespace errors.
+git ls-files .github/*
+# no CI config to update.
+U -B %TEMP%\xuanping-readme-20261117\finish_checks.py
+# Exit0 checker. See expanded actual child commands below. No service connection.
+U -B %TEMP%\xuanping-readme-20261117\summarize_evidence.py
+# exit0; original33 duplicate RunnerTests IDs both interpreters. Analysis from saved files only.
+# Additional stdin Python analyses compared normalized discovered IDs to saved records; no regression rerun.
+# One first analysis omitted normalization and printed excessive mismatches; corrected normalization showed
+# svc loader6 + one subtest replacing parent; py3 loader9 + nine subtest records, no lost tests.
+
+[B stage expanded bounded checker commands]
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.catalog_service_runtime", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.catalog_import", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.catalog_storage_cli", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.autoexcel", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.image_smoke", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.continuous_delivery", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.delivery_runner", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline", "flow-sync", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline", "flow-run", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline", "flow-recover", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline", "flow-retry", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "D:\\Code\\xuanping\\tools\\read_web_demo.py", "--help"], "cwd": "D:\\Code\\xuanping", "actual_exit": 1, "interpretation": "KNOWN MISSING JINJA2; NOT PASSED"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.catalog_service_runtime", "--config-env", "CATALOG_DOC_ABSENT"], "cwd": "D:\\Code\\xuanping", "actual_exit": 2, "interpretation": "expected rejection"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.catalog_service_runtime", "--config-env", "CATALOG_DOC_ABSENT", "--port", "80"], "cwd": "D:\\Code\\xuanping", "actual_exit": 2, "interpretation": "expected rejection"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.catalog_import", "import", "--file", "C:\\Users\\ED\\AppData\\Local\\Temp\\selection-doc-check-hs50d4gh\\sample.json", "--org", "demo-org", "--shop", "demo-shop", "--mode", "dry-run"], "cwd": "C:\\Users\\ED\\AppData\\Local\\Temp\\selection-doc-check-hs50d4gh", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline", "check-config"], "cwd": "C:\\Users\\ED\\AppData\\Local\\Temp\\selection-doc-check-hs50d4gh", "actual_exit": 0, "interpretation": "passed"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-m", "selection_pipeline.catalog_storage_cli", "--config", "C:\\Users\\ED\\AppData\\Local\\Temp\\selection-doc-check-hs50d4gh\\missing.json", "get", "unused-key", "0000000000000000000000000000000000000000000000000000000000000000", "C:\\Users\\ED\\AppData\\Local\\Temp\\selection-doc-check-hs50d4gh\\output"], "cwd": "C:\\Users\\ED\\AppData\\Local\\Temp\\selection-doc-check-hs50d4gh", "actual_exit": 2, "interpretation": "expected rejection"}
+{"command": ["D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe", "-B", "-c", "import json,os\nfrom selection_pipeline.catalog_service_runtime import configuration\nname='CATALOG_DOC_TEST'\ncfg={'database_url':'postgresql+psycopg://doc:fake@127.0.0.1:65432/docdb?sslmode=disable','principals':{}}\nos.environ[name]=json.dumps(cfg)\nu,p=configuration(name)\nassert u.drivername=='postgresql+psycopg' and u.query['passfile']==os.devnull and p=={}\nfor bad in ['PGDOC','lowercase']:\n try: configuration(bad)\n except ValueError: pass\n else: raise AssertionError('bad config name accepted')\nos.environ['PGDOC']='fixture'\ntry: configuration(name)\nexcept ValueError: pass\nelse: raise AssertionError('PG environment accepted')\nprint('configuration contract OK; no engine or connection created')"], "cwd": "D:\\Code\\xuanping", "actual_exit": 0, "interpretation": "passed"}
+
+# finish_checks: 23 local links/anchors, exact7 headings,9 env-example keys,41 moved files,
+# identical test definitions and skip text; 28 files with equal newline-normalized text; no business/migration revision diff.
+# The helper's label 'byte-identical' was imprecise: Git LF/CRLF blob-vs-worktree hashes differ.
+# REPORT distinguishes raw SHA256 from text equality.
+# All successful help commands fully captured; no truncated pipeline exit accepted.
+U -B %TEMP%\xuanping-readme-20261117\build_deliverables.py
+# Generate PLAN append, CHECKS per-case comparison, REPORT source/evidence hashes, this reconstructed log.
+# Then final integrity command verifies four-file manifest, source hashes, no whitespace regressions,
+# only allowed changed paths and seven package files. No tests or business services started.
+# Final checksum generation/verification recorded here before manifest creation to avoid hash churn.
+U -B %TEMP%\xuanping-readme-20261117\finalize_integrity.py
+# Verify report source hashes, 41 test moves, 7 empty package files,23 links,allowed diff scope;
+# recompute manifest for exactly4 files and verify each SHA256; git diff --check HEAD must exit0.
+# No large regression rerun. Current Git HEAD must remain ab99a746082e8aecc49f37f3520c8d42ef85751e.

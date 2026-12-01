@@ -1,0 +1,21 @@
+{
+  "host":"DESKTOP-1PEVDUF",
+  "worktree":"D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "requirement":"pg-foundation-20261115",
+  "branch":"req/pg-foundation-20261115",
+  "reviewed_commit":"dd1ca17d55643718161143865fdda061a3645a30",
+  "source_changes_during_validation":[],
+  "server_started":false,
+  "postgres":{"client_available":false,"service_found":false,"ports_listening":false,"docker_present":true,"docker_started":false,"real_pg_validation":"blocked"},
+  "checks":[
+    {"command":"Get-Command/where.exe PostgreSQL clients; Get-Service; Get-NetTCPConnection","exit":0,"result":"no PG client/service/listener"},
+    {"command":"npm.cmd run typecheck","exit":0,"result":"shared/server/web typechecks passed"},
+    {"command":"git diff --check","exit":0,"result":"clean"},
+    {"command":"node --input-type=module -e synthetic contract/config assertions","exit":0,"result":"passed; no database connection"},
+    {"command":"prior Vitest evidence in artifacts/offline-code-review-20261116T161000Z/report.md","exit":1,"result":"host spawn EPERM; not repeated"}
+  ],
+  "reviewed_controls":["configuration isolation","read-only transaction","authentication/admin gates","parameter validation","error mapping","cursor HMAC","route and same-origin web call"],
+  "unverified":["live PostgreSQL migrations/constraints/query plans","end-to-end route responses","full Vitest due spawn EPERM","server smoke due unsafe entrypoint"],
+  "report_sha256":"2C22B442CAECCA060E6501456F7E234D32DA60F90D9E21D205943753C7BB306B",
+  "artifacts":{"report":"report.md","manifest":"manifest.json"}
+}

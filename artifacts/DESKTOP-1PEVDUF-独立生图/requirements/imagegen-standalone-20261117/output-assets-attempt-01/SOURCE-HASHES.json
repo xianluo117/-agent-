@@ -1,0 +1,74 @@
+[
+  {
+    "path": "contracts\\cancel.schema.json",
+    "sha256": "059ead3fbed76718be0c96cc950de41851269540a85039735e253f780308ce7f"
+  },
+  {
+    "path": "contracts\\input.schema.json",
+    "sha256": "41171d7c0979bb6b26ed1ac32cba89f39f52f09b03d6bf0a19a642e48a9431d1"
+  },
+  {
+    "path": "contracts\\result.schema.json",
+    "sha256": "62aa2acad76ec1702c58d59c36dccc7c426733bf97f8bd12af6e371c41cfab5c"
+  },
+  {
+    "path": "handoff_tool.py",
+    "sha256": "9790f2ceb4998fc2f7ec94e50a48eaf7bed345c6ba0efb5eded7f7e40aa5f36f"
+  },
+  {
+    "path": "imagegen_service\\__init__.py",
+    "sha256": "e68d5e4bcf924e68a6b194a4f1e9e897bcbadcdf2fba8982243ce8ba00b13c21"
+  },
+  {
+    "path": "imagegen_service\\__main__.py",
+    "sha256": "019029b80389710a2cfe20deae021f1eda8a78e0f4066fe20e02ea6a40b96613"
+  },
+  {
+    "path": "imagegen_service\\adapters.py",
+    "sha256": "28976d07a6ca07551b5a5acd4ea0ba3c008d6b61bc09675160cf17b18ad2f8da"
+  },
+  {
+    "path": "imagegen_service\\consumer.py",
+    "sha256": "15ca7f7b27e6f396e9f3a641b048fae5f507594e97e7f555391122a8ba1a852f"
+  },
+  {
+    "path": "imagegen_service\\contracts.py",
+    "sha256": "a3d59baf6fcffff884cca7cf6ed9d7abd2e2b12f5955ae7aeef5ddd90279c6bb"
+  },
+  {
+    "path": "imagegen_service\\self_hosted.py",
+    "sha256": "429b5c7ac78574f5ea08520cc93945617c2ca606e69b0b241a7c12743e876f36"
+  },
+  {
+    "path": "imagegen_service\\service.py",
+    "sha256": "dee03863df8a265a7debc6c6ce000f75a88c1d93c75d11ad1379aed1a4d11a84"
+  },
+  {
+    "path": "make_fixture.py",
+    "sha256": "dffed0d3f39641761dc39c5945a35529d9d7a901a866ead2f84934451c2426b6"
+  },
+  {
+    "path": "tests\\test_contracts.py",
+    "sha256": "b867827d3063e4a09b94c6321db55c7aa78ff373ba7f45a77db1bd3a8c1b9944"
+  },
+  {
+    "path": "tests\\test_handoff.py",
+    "sha256": "ee413b67a5c43ea44ab95a6cfa6953635e9b36e7cf3339c898d99bcc430918a7"
+  },
+  {
+    "path": "tests\\test_output_assets.py",
+    "sha256": "8bc06d2bde94afdaf43614c1e7aa2068df3be6262a600b3a0dc8e4b19bad9707"
+  },
+  {
+    "path": "tests\\test_review_regressions.py",
+    "sha256": "accb5d1e24945c34ea8cf1796e7b55ca0ae83dfe7a69ad73d9bee2111af3906a"
+  },
+  {
+    "path": "tests\\test_self_hosted.py",
+    "sha256": "2a1a7104f2911422706043efb3173a057ec0fbc4e3df4bf7955f4e2be95a3b4d"
+  },
+  {
+    "path": "tests\\test_service.py",
+    "sha256": "b2ed27fe8f43f011354acb4fbba8682fd90a34998d57232a2445d0537617668c"
+  }
+]

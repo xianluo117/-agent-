@@ -1,0 +1,124 @@
+# us-market-image-scoring-20261118 / catalog-us-market-scoring-plan / attempt-01
+# 2026-11-18，cwd始终D:\Code\xuanping；新目标，只读现场核实+新增本需求文档。
+# 此为脱敏命令/工具审计摘要，不是测试日志。无完整API响应、源码包、环境值或DB内容。
+
+[01] tool glob pattern=**/AGENTS.md path=D:\Code\xuanping
+RESULT No files found。
+
+[02] shell description=核实项目路径与 Git 工作区基线
+Get-Location; git status --short; git rev-parse HEAD; git branch --show-current; Get-Date -Format o; Get-Item -LiteralPath '.\AGENTS.md' -ErrorAction SilentlyContinue | Select-Object FullName
+RESULT cwd=D:\Code\xuanping
+HEAD=6c1d349a6bb2eed50127f5ff3e360db007ad6c8e
+branch=main
+time=2026-11-18T04:39:27.8298256+08:00
+exit=1。末项Get-Item查询不存在AGENTS；后续[04]使用Test-Path确认。Git自身返回了有效状态/HEAD/分支，不把exit1吞作全成功。
+初始git status --short（以下按后续core.quotepath=false展示中文）：
+ M .gitignore
+ M docs/catalog-service.md
+ M selection_pipeline/catalog_service.py
+ M selection_pipeline/catalog_service_runtime.py
+ D temuautoimage-main.zip
+?? catalog-title-rules.example.json
+?? docs/catalog-real-supplier.md
+?? plan/B-PC-选品-PG服务与生图结果入库.md
+?? plan/B-PC-选品程序-产品库导入与并发改造.md
+?? plan/billion-context-task/
+?? plan/catalog-20261116-review.md
+?? plan/catalog-20261116-source-inventory.json
+?? selection_pipeline/catalog_supplier.py
+?? tests/catalog/test_catalog_real_bridge.py
+?? tests/catalog/test_one_product_recovery.py
+?? tools/one_product_recovery.py
+?? tools/one_product_recovery_host.ps1
+?? tools/one_product_recovery_task.ps1
+?? tools/one_product_runtime.py
+?? tools/one_product_secure.ps1
+
+[03] tool glob（只发现路径，不读取私有配置/缓存内容）
+- pattern=* root=D:\Code\xuanping：工具按basename递归，返回上限100/13511路径；未读取工具指示的仓外临时spill文件，未跟随缓存/私有文件。
+- pattern=**/*规划*；**/*目标*：发现两份早期规划，目标文件未发现。
+- pattern=*.md root=plan：有既有B-PC规划，采用plan/正式目录约定。
+- pattern=*.md root=docs：现有development/catalog-service/catalog-real-supplier文档路径。
+- pattern=*.py root=selection_pipeline：确定实际源码入口。
+RESULT 无项目内AGENTS，未访问父目录/其他工程。
+
+[04] shell description=确认治理文件缺失并重取 Git 基线
+Test-Path -LiteralPath '.\AGENTS.md'; git status --short; git rev-parse HEAD; git branch --show-current
+RESULT False；status同[02]；HEAD同[02]；main；exit=0。
+
+[05] read 既有规划（仅项目内文本，历史工程路径不跟随）
+plan/B-PC-选品程序-选品流程改造.md lines1-170
+plan/B-PC-选品程序-产品库导入与并发改造.md lines1-170
+plan/B-PC-选品-PG服务与生图结果入库.md lines1-44
+plan/主图智能筛选规划-V0.2.md lines1-150
+RESULT 区分历史规划与现状，不继承旧会话授权/测试数字；不改既有规划。
+
+[06] read 现场主Agent源码/文档
+README.md:1-110
+ docs/catalog-service.md:1-136
+selection_pipeline/source_normalization.py:1-104
+selection_pipeline/catalog_import.py:1-250
+selection_pipeline/query_contracts.py:1-74
+selection_pipeline/catalog_supplier.py:1-214
+selection_pipeline/catalog_assets.py:1-155
+selection_pipeline/pg_schema.py:1-56
+selection_pipeline/stages.py:1-232
+selection_pipeline/catalog_pg.py:1-162
+selection_pipeline/web_read.py:120-259
+selection_pipeline/llm.py:1-162
+selection_pipeline/catalog_service_schema.py:1-64
+selection_pipeline/catalog_service.py:1-245,270-344
+selection_pipeline/image_executor.py:548-585
+RESULT 正文证据行号见PLAN；未import/执行源码。未调用任何factory、CLI、服务、模型或DB。
+
+[07] grep（仅指定源码/模板，不搜.env或运行配置）
+- catalog_supplier.py: eligible|initial|prefilter|pre_filter|score|category|main_image
+- web_read.py: @app\.|@router\.|checkbox|selected|bulk|batch|POST|post\(
+- templates/*.html: checkbox|selected|bulk|method=|button|score
+- catalog_service.py: eligible|exclude|analysis|supplier|@app|category|main_image
+- selection_pipeline/*.py: eligible|score|初筛|评分|category
+RESULT Web现有列表/详情/进度/导出，无多选评分；eligible命中主要为autoexcel模板候选，不直接等同商品总表初筛。
+
+[08] parallel read-only teammates
+llm-audit：业务llm/config/handlers/stages/cli与autoexcel调用、image_executor颜色识别先例；只读审计完成。
+catalog-audit：catalog_import/source_normalization/catalog_pg/catalog_service_schema/catalog_service/runtime；只读审计完成。
+RESULT 两人均未写文件、运行代码/测试/Git/服务/API/外网、读真实配置/key/DB或其他工程。主Agent复核关键文件；补充精确证据汇入PLAN。不把同事返回当运行结果。
+
+[09] shell description=记录只读 Git 差异摘要及现场时间
+ git diff --stat; git diff --cached --stat; Get-Date -Format o; git -c core.quotepath=false status --short
+RESULT unstaged：5 files changed, 41 insertions(+), 18 deletions(-)
+ .gitignore                                    | 1 +
+ docs/catalog-service.md                       | 10 ++++----
+ selection_pipeline/catalog_service.py         | 33 +++++++++++++++++++-------
+ selection_pipeline/catalog_service_runtime.py | 15 +++++++-----
+ temuautoimage-main.zip                        | Bin 1425322 -> 0 bytes
+cached stat：无输出；status同[02]；exit=0。
+time=2026-11-18T04:40:56.1466576+08:00
+stderr=3条LF/CRLF警告（docs/catalog-service.md、catalog_service.py、catalog_service_runtime.py）；只读警告，未转换/修复换行。
+
+[10] glob 新需求目标检查
+**/*美国市场* root=D:\Code\xuanping：No files found。
+B-PC-选品程序-美国市场图片批量潜力评分.md root=plan：No files found。
+**/* root=artifacts/us-market-image-scoring-20261118：os error2/根目录不存在，glob exit2。
+RESULT 本需求交付尚未创建；非ACL/策略拒绝，不尝试提权或换路径绕过。
+
+[11] 文档写入（唯一新增写范围）
+write plan/B-PC-选品程序-美国市场图片批量潜力评分.md
+edit 同文件补充旧runtime绑定与factory写入风险证据。
+write artifacts/us-market-image-scoring-20261118/attempt-01/REPORT.md
+edit 本需求REPORT执行说明。
+write 本commands.log。
+RESULT 只新增本需求文档；未改业务源码、既有配置/依赖/数据库/服务/Git或现有报告。
+
+[12] 交付核验流程（文档操作，不是业务测试）
+使用read审阅新增PLAN/REPORT/commands；只读Git status/diff摘要重核原dirty未变化。
+在本需求artifact目录确认PLAN.md不存在后，Copy-Item正式规划到PLAN.md；不覆盖既有文件。
+仅对三份交付文件计算Get-FileHash SHA256和(Get-Item).Length，生成SYNC-MANIFEST.json。
+manifest.files仅PLAN.md/REPORT.md/commands.log；各项仅source_path/sha256/bytes/reviewed_commit，reviewed_commit固定上述HEAD基线。
+正式规划与PLAN哈希/字节应一致；哈希/JSON结构检查结果由最终shell输出记录在本会话，不在生成manifest后反写本日志以免哈希循环。
+
+[13] 明确未执行
+规划阶段，未运行测试；真实联调未执行。
+未执行pytest/unittest/import/compile/迁移/PG连接/HTTP请求/外部API/付费调用/服务探测或启停/安装/分支worktree创建/Git写操作。
+未读取.env、私有凭据、DB、前序单品checkpoint、开发Agent模型档案；未读取A端工程；不恢复/修改temuautoimage-main.zip删除，不触碰历史未提交成果。
+本次HEAD只作基线，不冒充实现提交。完成规划后暂停模型/评分规则/输入接入决策，不转实施。

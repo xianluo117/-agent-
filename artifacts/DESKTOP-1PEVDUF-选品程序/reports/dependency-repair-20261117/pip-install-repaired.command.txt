@@ -1,0 +1,1 @@
+﻿& ".venv\\Scripts\\python.exe" "-m" "pip" "--isolated" "--disable-pip-version-check" "install" "--no-index" "--no-cache-dir" "--find-links" "reports/dependency-repair-20261117/wheelhouse" "-r" "requirements-read-web.txt"

@@ -1,0 +1,191 @@
+C02 new runtime/model tests; Python -B; synthetic inputs; no DB/network
+python.exe : test_configuration_errors_do_not_echo_supplied_credentials (test_runtime_config.RuntimeConfigTests.test_co
+nfiguration_errors_do_not_echo_supplied_credentials) ... ok
+At line:1 char:350
++ ... og -Append; & .\.venv\Scripts\python.exe -B -X utf8 -m unittest disco ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_configurat...entials) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_http_requires_server_origin_allowlist_even_for_loopback (test_runtime_config.RuntimeConfigTests.test_http_requires
+_server_origin_allowlist_even_for_loopback) ... ok
+test_invalid_limits_are_local_config_errors (test_runtime_config.RuntimeConfigTests.test_invalid_limits_are_local_confi
+g_errors) ... ok
+test_missing_configuration_is_readable_and_never_fake (test_runtime_config.RuntimeConfigTests.test_missing_configuratio
+n_is_readable_and_never_fake) ... ok
+test_nonloopback_https_and_configurable_limits (test_runtime_config.RuntimeConfigTests.test_nonloopback_https_and_confi
+gurable_limits) ... ok
+test_normal_is_explicit_real_config_with_no_fake_default (test_runtime_config.RuntimeConfigTests.test_normal_is_explici
+t_real_config_with_no_fake_default) ... ok
+test_offline_is_only_a_mode_and_cannot_create_real_adapter (test_runtime_config.RuntimeConfigTests.test_offline_is_only
+_a_mode_and_cannot_create_real_adapter) ... ok
+test_provider_selector_does_not_guess_a_generic_contract (test_runtime_config.RuntimeConfigTests.test_provider_selector
+_does_not_guess_a_generic_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK
+runtime_exit=0
+python.exe : test_base64_precedes_url_without_downloading (test_model_adapter.ModelAdapterTests.test_base64_precedes_ur
+l_without_downloading) ... ok
+At line:1 char:584
++ ... og -Append; & .\.venv\Scripts\python.exe -B -X utf8 -m unittest disco ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_base64_pre...loading) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_default_transport_disables_redirects_and_environment_proxies (test_model_adapter.ModelAdapterTests.test_default_tr
+ansport_disables_redirects_and_environment_proxies) ... ok
+test_download_failure_does_not_generate_again_or_leak_exception (test_model_adapter.ModelAdapterTests.test_download_fai
+lure_does_not_generate_again_or_leak_exception) ... ok
+test_explicit_legacy_rejection_is_sanitized_and_not_retried (test_model_adapter.ModelAdapterTests.test_explicit_legacy_
+rejection_is_sanitized_and_not_retried) ... ok
+test_gemini_exact_response_format_image_and_inline_bytes_order (test_model_adapter.ModelAdapterTests.test_gemini_exact_
+response_format_image_and_inline_bytes_order) ... ok
+test_legacy_wire_order_prompt_model_auth_and_original_result (test_model_adapter.ModelAdapterTests.test_legacy_wire_ord
+er_prompt_model_auth_and_original_result) ... ok
+test_local_inputs_and_unverified_seed_never_reach_transport (test_model_adapter.ModelAdapterTests.test_local_inputs_and
+_unverified_seed_never_reach_transport) ... ok
+test_non_png_keeps_original_mime_bytes_and_hash_without_conversion (test_model_adapter.ModelAdapterTests.test_non_png_k
+eeps_original_mime_bytes_and_hash_without_conversion) ... ok
+test_redirect_response_or_unapproved_download_never_succeeds (test_model_adapter.ModelAdapterTests.test_redirect_respon
+se_or_unapproved_download_never_succeeds) ... ok
+test_response_byte_limit_and_declared_mime_are_actually_checked (test_model_adapter.ModelAdapterTests.test_response_byt
+e_limit_and_declared_mime_are_actually_checked) ... ok
+test_uncertain_submit_and_parse_failures_do_not_repeat_post (test_model_adapter.ModelAdapterTests.test_uncertain_submit
+_and_parse_failures_do_not_repeat_post) ... ok
+test_url_download_is_bounded_and_does_not_receive_model_key (test_model_adapter.ModelAdapterTests.test_url_download_is_
+bounded_and_does_not_receive_model_key) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.077s
+
+OK
+model_exit=0
+C03 existing targeted offline regression; no DB/service/network; Python -B
+test_ui_parameters_three_slots_and_exact_catalog_envelope (test_pg_business.CoreBusinessTests.test_ui_parameters_three_slots_and_exact_catalog_envelope) ... ok
+test_pending_resume_never_reposts (test_host_transport.PublicationTests.test_pending_resume_never_reposts) ... ok
+test_processed_output_and_offline_replay (test_host_transport.PublicationTests.test_processed_output_and_offline_replay) ... ok
+test_unknown_upload_is_not_retried (test_host_transport.PublicationTests.test_unknown_upload_is_not_retried) ... ok
+test_wrong_employee_cannot_save_remote_id (test_host_transport.PublicationTests.test_wrong_employee_cannot_save_remote_id) ... ok
+test_cross_origin_http_and_redirect_response (test_host_transport.TransportTests.test_cross_origin_http_and_redirect_response) ... ok
+test_no_environment_proxy_or_redirect (test_host_transport.TransportTests.test_no_environment_proxy_or_redirect) ... ok
+test_response_bound_and_sanitization (test_host_transport.TransportTests.test_response_bound_and_sanitization) ... ok
+test_timeout_no_retry (test_host_transport.TransportTests.test_timeout_no_retry) ... ok
+test_cancel_schema (test_contracts.ContractTests.test_cancel_schema) ... ok
+test_canonical_vectors (test_contracts.ContractTests.test_canonical_vectors) ... ok
+test_dependencies_roles_and_generation (test_contracts.ContractTests.test_dependencies_roles_and_generation) ... ok
+test_fixture_and_png (test_contracts.ContractTests.test_fixture_and_png) ... ok
+test_hash_and_pixels (test_contracts.ContractTests.test_hash_and_pixels) ... ok
+test_load_strict_json (test_contracts.ContractTests.test_load_strict_json) ... ok
+test_paths (test_contracts.ContractTests.test_paths) ... ok
+test_strict_fields_and_versions (test_contracts.ContractTests.test_strict_fields_and_versions) ... ok
+test_symlink_rejected_when_available (test_contracts.ContractTests.test_symlink_rejected_when_available) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.442s
+
+OK
+core_regression_exit=0
+C04 FINAL targeted suite: runtime/model/PG-business(no DB)/host-transport/contracts
+test_configuration_errors_do_not_echo_supplied_credentials (test_runtime_config.RuntimeConfigTests.test_configuration_errors_do_not_echo_supplied_credentials) ... ok
+test_http_requires_server_origin_allowlist_even_for_loopback (test_runtime_config.RuntimeConfigTests.test_http_requires_server_origin_allowlist_even_for_loopback) ... ok
+test_invalid_limits_are_local_config_errors (test_runtime_config.RuntimeConfigTests.test_invalid_limits_are_local_config_errors) ... ok
+test_missing_configuration_is_readable_and_never_fake (test_runtime_config.RuntimeConfigTests.test_missing_configuration_is_readable_and_never_fake) ... ok
+test_nonloopback_https_and_configurable_limits (test_runtime_config.RuntimeConfigTests.test_nonloopback_https_and_configurable_limits) ... ok
+test_normal_is_explicit_real_config_with_no_fake_default (test_runtime_config.RuntimeConfigTests.test_normal_is_explicit_real_config_with_no_fake_default) ... ok
+test_offline_is_only_a_mode_and_cannot_create_real_adapter (test_runtime_config.RuntimeConfigTests.test_offline_is_only_a_mode_and_cannot_create_real_adapter) ... ok
+test_provider_selector_does_not_guess_a_generic_contract (test_runtime_config.RuntimeConfigTests.test_provider_selector_does_not_guess_a_generic_contract) ... ok
+test_base64_precedes_url_without_downloading (test_model_adapter.ModelAdapterTests.test_base64_precedes_url_without_downloading) ... ok
+test_default_transport_disables_redirects_and_environment_proxies (test_model_adapter.ModelAdapterTests.test_default_transport_disables_redirects_and_environment_proxies) ... ok
+test_download_failure_does_not_generate_again_or_leak_exception (test_model_adapter.ModelAdapterTests.test_download_failure_does_not_generate_again_or_leak_exception) ... ok
+test_explicit_legacy_rejection_is_sanitized_and_not_retried (test_model_adapter.ModelAdapterTests.test_explicit_legacy_rejection_is_sanitized_and_not_retried) ... ok
+test_gemini_exact_response_format_image_and_inline_bytes_order (test_model_adapter.ModelAdapterTests.test_gemini_exact_response_format_image_and_inline_bytes_order) ... ok
+test_legacy_wire_order_prompt_model_auth_and_original_result (test_model_adapter.ModelAdapterTests.test_legacy_wire_order_prompt_model_auth_and_original_result) ... ok
+test_local_inputs_and_unverified_seed_never_reach_transport (test_model_adapter.ModelAdapterTests.test_local_inputs_and_unverified_seed_never_reach_transport) ... ok
+test_non_png_keeps_original_mime_bytes_and_hash_without_conversion (test_model_adapter.ModelAdapterTests.test_non_png_keeps_original_mime_bytes_and_hash_without_conversion) ... ok
+test_redirect_response_or_unapproved_download_never_succeeds (test_model_adapter.ModelAdapterTests.test_redirect_response_or_unapproved_download_never_succeeds) ... ok
+test_response_byte_limit_and_declared_mime_are_actually_checked (test_model_adapter.ModelAdapterTests.test_response_byte_limit_and_declared_mime_are_actually_checked) ... ok
+test_uncertain_submit_and_parse_failures_do_not_repeat_post (test_model_adapter.ModelAdapterTests.test_uncertain_submit_and_parse_failures_do_not_repeat_post) ... ok
+test_url_download_is_bounded_and_does_not_receive_model_key (test_model_adapter.ModelAdapterTests.test_url_download_is_bounded_and_does_not_receive_model_key) ... ok
+test_ui_parameters_three_slots_and_exact_catalog_envelope (test_pg_business.CoreBusinessTests.test_ui_parameters_three_slots_and_exact_catalog_envelope) ... ok
+test_pending_resume_never_reposts (test_host_transport.PublicationTests.test_pending_resume_never_reposts) ... ok
+test_processed_output_and_offline_replay (test_host_transport.PublicationTests.test_processed_output_and_offline_replay) ... ok
+test_unknown_upload_is_not_retried (test_host_transport.PublicationTests.test_unknown_upload_is_not_retried) ... ok
+test_wrong_employee_cannot_save_remote_id (test_host_transport.PublicationTests.test_wrong_employee_cannot_save_remote_id) ... ok
+test_cross_origin_http_and_redirect_response (test_host_transport.TransportTests.test_cross_origin_http_and_redirect_response) ... ok
+test_no_environment_proxy_or_redirect (test_host_transport.TransportTests.test_no_environment_proxy_or_redirect) ... ok
+test_response_bound_and_sanitization (test_host_transport.TransportTests.test_response_bound_and_sanitization) ... ok
+test_timeout_no_retry (test_host_transport.TransportTests.test_timeout_no_retry) ... ok
+test_cancel_schema (test_contracts.ContractTests.test_cancel_schema) ... ok
+test_canonical_vectors (test_contracts.ContractTests.test_canonical_vectors) ... ok
+test_dependencies_roles_and_generation (test_contracts.ContractTests.test_dependencies_roles_and_generation) ... ok
+test_fixture_and_png (test_contracts.ContractTests.test_fixture_and_png) ... ok
+test_hash_and_pixels (test_contracts.ContractTests.test_hash_and_pixels) ... ok
+test_load_strict_json (test_contracts.ContractTests.test_load_strict_json) ... ok
+test_paths (test_contracts.ContractTests.test_paths) ... ok
+test_strict_fields_and_versions (test_contracts.ContractTests.test_strict_fields_and_versions) ... ok
+test_symlink_rejected_when_available (test_contracts.ContractTests.test_symlink_rejected_when_available) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.754s
+
+OK
+FINAL_COUNTS tests=38 failures=0 errors=0 skipped=0
+final_suite_exit=0
+
+=== Session / commands / source freeze annotations (lead, after captured test output) ===
+requirement=imagegen-real-runtime-20261118 task=imagegen-real-runtime attempt=attempt-03-adapters
+session_id=session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f
+host=DESKTOP-1PEVDUF workdir=D:\Code\imagegen-standalone
+reviewed_commit=503c8a83291e17f969bbea8b83df89f5440cbf23 (BASELINE ONLY; no implementation commit)
+source_set_sha256=d823703fe3b9eb601db3e8b3ff83880411c1fa8f2423bc43b849bb0afde53e7d
+
+C01 actual read-only preflight (exit0):
+Get-Location; $env:COMPUTERNAME; $env:DSH_SESSION_ID; git rev-parse HEAD; git branch --show-current;
+git -c core.quotePath=false status --short --branch; git diff --stat; git diff --cached --stat;
+'imagegen_service/model_adapter.py','imagegen_service/runtime_config.py','tests/test_model_adapter.py','tests/test_runtime_config.py' | ForEach-Object { "$_ exists=$(Test-Path -LiteralPath $_)" }; Get-Date -Format o
+Output: main/HEAD baseline above; all four authorized paths exists=False; original four untracked only; 2026-11-18T01:44:33.9392030+08:00.
+list_agents returned only lead at preflight; glob AGENTS.md none. Later adapter-review created ONLY for read-only review, not a writer.
+
+C02 actual new test commands (both exit0):
+.\.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s tests -p test_runtime_config.py -v
+.\.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s tests -p test_model_adapter.py -v
+PowerShell piped 2>&1 to Tee-Object authorized commands.log. unittest writes stderr, causing NativeCommandError formatting in PowerShell despite OK and exit0 (retained above; NOT a hidden test failure).
+
+C03/C04 actual runner (Python here-string piped to project python -B -X utf8 -; output piped to Tee-Object authorized commands.log):
+import os, sys, unittest
+from unittest.mock import patch
+patterns=('test_runtime_config.py','test_model_adapter.py','test_pg_business.py','test_host_transport.py','test_contracts.py')
+with patch.dict(os.environ, {}, clear=True), patch('socket.create_connection', side_effect=AssertionError('NETWORK_FORBIDDEN')):
+    suite=unittest.TestSuite()
+    for pattern in patterns:
+        suite.addTests(unittest.TestLoader().discover('tests',pattern=pattern))
+    result=unittest.TextTestRunner(stream=sys.stdout,verbosity=2).run(suite)
+print('FINAL_COUNTS tests=%d failures=%d errors=%d skipped=%d' % (result.testsRun,len(result.failures),len(result.errors),len(result.skipped)))
+sys.exit(0 if result.wasSuccessful() else 1)
+C03 used only last three patterns (18 tests). C04 final used all five (38 tests), after runtime_config._error hardened to `raise RuntimeConfigError(code) from None`.
+No DB/process/service startup or actual HTTP; synthetic 32x48 PNG/JPEG only in new tests. Existing tests use disposable temp files; PG-business prepare may create/clean its validation temp directory, not a DB.
+
+C05 actual source-set hash command (Python -B -X utf8 -, exit0):
+import hashlib,json,pathlib
+root=pathlib.Path(r'D:\Code\imagegen-standalone')
+paths=sorted(['imagegen_service/model_adapter.py','imagegen_service/runtime_config.py','tests/test_model_adapter.py','tests/test_runtime_config.py'])
+entries=[{'path':p,'sha256':hashlib.sha256((root/p).read_bytes()).hexdigest()} for p in paths]
+encoded=json.dumps(entries,sort_keys=True,separators=(',',':'),ensure_ascii=True).encode('ascii')
+print(json.dumps({'source_set_sha256':hashlib.sha256(encoded).hexdigest(),'files':entries},indent=2))
+Result source_set as above; per-file hashes in SOURCE-HASHES.json, matched independent reviewer hashes.
+Then git diff --exit-code -> tracked_diff_exit=0; git diff --cached --exit-code -> cached_diff_exit=0; HEAD unchanged; status original4+authorized4 new files only; 2026-11-18T01:50:54.8295726+08:00.
+Ordinary git diff excludes untracked content; four new files were read and hashed, not mistaken for zero implementation diff.
+
+C06 log encoding correction (exit0):
+read tool initially reported commands.log as binary because Windows PowerShell Tee-Object emitted UTF16LE. Exact authorized path only:
+raw=p.read_bytes(); assert raw.startswith(b'\xff\xfe'); text=raw.decode('utf-16'); assert text.encode('utf-16')==raw; p.write_bytes(text.encode('utf-8'))
+Output CONVERTED_ONLY_AUTHORIZED_COMMANDS_LOG_UTF16_TO_UTF8; content_roundtrip_verified. Then read tool successfully read all136 captured lines. No output/error records removed.
+
+Review: adapter-review read all four new files and hashed them; no blocker. Re-reviewed final runtime from-None increment and final hash. Did not run tests/write files. REVIEW.md lead-transcribed message, not claimed reviewer-authored file.
+No existing source/config/dependency/DB/service/Git writes, no reference directory imports/subprocess/reads this implementation turn, no real credentials, no internet, no paid calls, no pressure/boundary-special suite.
+Process deviation: some tool calls explicitly carried sandbox_permissions/justification metadata contrary to prior request to omit. Existing full-access policy required no approval/escalation; no denial/retry or scope expansion occurred. Disclosed rather than hidden.
+
+C07 final artifact protocol: finalize six md/log/hash files, hash them, write six-entry SYNC-MANIFEST with absolute source_path/sha256/reviewed_commit/source_set_sha256 (no source/env/db). Verify manifest and SOURCE-HASHES against four new source files, baseline and allowed untracked scope, original attempt01/02 manifest hashes. Actual final verification output stays in tool transcript/final reply; do not embed commands.log self-hash here and create a hash cycle.

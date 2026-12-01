@@ -1,0 +1,105 @@
+
+ RUN  v3.2.7 D:/Code/temuproductanlay-pg-foundation-20261115
+
+ ✓ apps/server/src/pg-foundation/boundary.test.ts (20 tests) 22ms
+ ✓ apps/server/src/pg-foundation/inventory-transport.test.ts (2 tests) 64ms
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > valid
+UPGRADE_EVIDENCE {"mode":"valid","database":"inventory_upgrade_valid","oldDataUnchanged":true,"trigger":"O","outcome":"applied-idempotent"}
+
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > history
+UPGRADE_EVIDENCE {"mode":"history","database":"inventory_upgrade_history","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-org
+UPGRADE_EVIDENCE {"mode":"wrong-org","database":"inventory_upgrade_wrong_org","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+ ✓ apps/server/src/pg-foundation/inventory-repair02.test.ts (15 tests) 4049ms
+   ✓ R2 A01 L01 R01 acceptance > initializes  544ms
+   ✓ R2 A01 L01 R01 acceptance > independent durable audit packet  508ms
+   ✓ R2 A01 L01 R01 acceptance > independent durable audit database  499ms
+   ✓ R2 A01 L01 R01 acceptance > committed wrong lifecycle same-spu-wrong-skc  453ms
+   ✓ R2 A01 L01 R01 acceptance > committed wrong lifecycle cross-spu  462ms
+   ✓ R2 A01 L01 R01 acceptance > committed wrong lifecycle cross-shop  448ms
+   ✓ R2 A01 L01 R01 acceptance > committed wrong lifecycle raw-mismatch  452ms
+   ✓ R2 A01 L01 R01 acceptance > legitimate two SPUs share one stable cell and one opening  452ms
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-snapshot
+UPGRADE_EVIDENCE {"mode":"wrong-snapshot","database":"inventory_upgrade_wrong_snapshot","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+ ✓ apps/server/src/pg-foundation/upgrade.test.ts (4 tests) 7058ms
+   ✓ 0001 nonempty upgrade > valid  1923ms
+   ✓ 0001 nonempty upgrade > history  1643ms
+   ✓ 0001 nonempty upgrade > wrong-org  1775ms
+   ✓ 0001 nonempty upgrade > wrong-snapshot  1715ms
+ ✓ apps/server/src/pg-foundation/inventory-upgrade.test.ts (2 tests) 7434ms
+   ✓ nonempty ledger 0003 and 0004 upgrade > preserves IDs ledger command history and full old columns  3064ms
+   ✓ nonempty ledger 0003 and 0004 upgrade > specified 22012 rolls back all DDL and preserves all old columns  4368ms
+stdout | apps/server/src/pg-foundation/repair.test.ts > review repair real PG > M1 destroys failed transaction connection, preserves primary and rollback error
+FAULT_TARGET_VERIFIED {"target":{"address":"127.0.0.1","port":55469,"database":"inventory_repair","pid":7140},"controller":{"address":"127.0.0.1","port":55469,"database":"inventory_repair","pid":23720},"ownership":"target PID obtained on own transaction connection"}
+
+stdout | apps/server/src/pg-foundation/repair.test.ts > review repair real PG > M1 migration disconnect preserves SQL error, releases pool and does not leak session settings
+MIGRATION_FAULT_TARGET_VERIFIED {"address":"127.0.0.1","port":55469,"database":"inventory_repair","pid":20048}
+
+ ✓ apps/server/src/pg-foundation/repair.test.ts (6 tests) 8340ms
+   ✓ review repair real PG > initializes repair fixture  983ms
+   ✓ review repair real PG > H2 preserves multiple same-balance sources, partial confirms, retries and reconstructs controls  4041ms
+   ✓ review repair real PG > M2 rejects cross-org run, same-org wrong snapshot and mismatched legacy opening  1801ms
+   ✓ review repair real PG > M1 destroys failed transaction connection, preserves primary and rollback error  868ms
+   ✓ review repair real PG > M1 migration disconnect preserves SQL error, releases pool and does not leak session settings  633ms
+ ✓ apps/server/src/pg-foundation/inventory-repair02-upgrade.test.ts (1 test) 10900ms
+   ✓ R2 U01 genuine nonempty manual upgrades > 0003 manual/raw to nonempty 0004 then 0005, rollback and idempotence  10899ms
+ ✓ apps/server/src/pg-foundation/inventory-slice.test.ts (18 tests) 14399ms
+   ✓ manual inventory slice > nonempty 0002 upgrade preserves foundation-only item and rollback has no DDL  1561ms
+   ✓ manual inventory slice > zero difference raw and exact quantities nullable  1438ms
+   ✓ manual inventory slice > zero difference raw and exact quantities strict  1877ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: unknown  749ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: missing-review  365ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: external-master  332ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: negative  321ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: real  355ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: text  355ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: orphan  320ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: lifecycle  1342ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: bad-json  1203ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: missing-image  1122ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: color-level  1222ms
+   ✓ manual inventory slice > auditable rejection without partial inventory: identity-mismatch  1137ms
+ ✓ apps/server/src/pg-foundation/inventory-repair.test.ts (25 tests) 15593ms
+   ✓ inventory review acceptance > migrates isolated acceptance database  658ms
+   ✓ inventory review acceptance > audited objects-empty  903ms
+   ✓ inventory review acceptance > audited schema-hash  515ms
+   ✓ inventory review acceptance > audited metadata-rehashed  459ms
+   ✓ inventory review acceptance > audited fk-metadata  404ms
+   ✓ inventory review acceptance > audited normalized-conflict  450ms
+   ✓ inventory review acceptance > audited index-metadata  470ms
+   ✓ inventory review acceptance > audited normalized-forged  458ms
+   ✓ inventory review acceptance > audited blob-alias  378ms
+   ✓ inventory review acceptance > audited mixed-storage  372ms
+   ✓ inventory review acceptance > audited duplicate-pk  390ms
+   ✓ inventory review acceptance > audited identity-id  416ms
+   ✓ inventory review acceptance > audited cross-product  431ms
+   ✓ inventory review acceptance > audited lifecycle-secret  334ms
+   ✓ inventory review acceptance > real SQLite resource to NDJSON to encrypted vault to PG has zero raw difference  478ms
+   ✓ inventory review acceptance > source change is refused and concurrent same-source retries are no-op  2397ms
+   ✓ inventory review acceptance > ordinary role cannot read restricted raw or export secrets  1161ms
+   ✓ inventory review acceptance > explicit NULL clearing remains unbound with separately approved identity  1274ms
+   ✓ inventory review acceptance > lifecycle whitelist restores stable identity after row-id recrawl 100  1128ms
+   ✓ inventory review acceptance > all layers preserve 2*MAX without Number or BIGINT sum overflow  1258ms
+stdout | apps/server/src/pg-foundation/foundation.test.ts > real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version
+RECONCILIATION [{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"3","on_hand":"20","reserved":"3","version":"0","h":"20","r":"3","active":"3"},{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"1","on_hand":"30","reserved":"17","version":"24","h":"30","r":"17","active":"17"}]
+
+ ✓ apps/server/src/pg-foundation/foundation.test.ts (10 tests) 21587ms
+   ✓ real isolated PostgreSQL foundation > applies, repeats, rejects checksum and concurrent runner; rolls back failed DDL  2433ms
+   ✓ real isolated PostgreSQL foundation > imports fixed snapshot, retries across run IDs without another opening, gates changes  1614ms
+   ✓ real isolated PostgreSQL foundation > rolls back an interrupted import and resumes without duplicate logical IDs  868ms
+   ✓ real isolated PostgreSQL foundation > enforces cross-organization FK and immutable opening and direct-only mode  1540ms
+   ✓ real isolated PostgreSQL foundation > rolls back insufficient balance, event, reservation and outbox atomically  654ms
+   ✓ real isolated PostgreSQL foundation > handles idempotent retries, conflicts and partial ship/release  1344ms
+   ✓ real isolated PostgreSQL foundation > 100 concurrent requests cannot oversell; 100 retries commit once  11656ms
+   ✓ real isolated PostgreSQL foundation > legacy confirmation writes zero ledger; reversal requires approval and respects net limit  490ms
+   ✓ real isolated PostgreSQL foundation > retains manual note, shared identity and explicit unbound after recrawl  546ms
+   ✓ real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version  439ms
+
+ Test Files  10 passed (10)
+      Tests  103 passed (103)
+   Start at  19:15:02
+   Duration  26.13s (transform 2.87s, setup 0ms, collect 15.82s, tests 89.45s, environment 2ms, prepare 8.32s)
+

@@ -1,0 +1,32 @@
+{
+  "artifact_host": "DESKTOP-1PEVDUF",
+  "artifact_project": "temu自店铺ERP系统",
+  "artifact_requirement_id": "pg-foundation-20261115",
+  "task_id": "pg-backup-audit-20261116",
+  "attempt_id": "attempt-01",
+  "session_id": "session-b2f69c20-ee2f-4ec5-b1b3-df390a264182",
+  "synced_at": "2026-11-16T23:58:00+08:00",
+  "reviewed_commit": "dd1ca17",
+  "files": [
+    {
+      "source_path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\readonly-audit-20261116T151500Z\\manifest.json",
+      "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\readonly-audit-20261116T151500Z\\manifest.json",
+      "source_sha256": "c76f2e8cc8a092266da318a0d99e80c279e7ede47921db424f5e9e0ae70d96f5",
+      "target_sha256": "C76F2E8CC8A092266DA318A0D99E80C279E7EDE47921DB424F5E9E0AE70D96F5",
+      "source_bytes": 1804,
+      "target_bytes": 1804,
+      "status": "MATCH"
+    },
+    {
+      "source_path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\readonly-audit-20261116T151500Z\\report.md",
+      "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\readonly-audit-20261116T151500Z\\report.md",
+      "source_sha256": "7c67ccbedb152e020ed8bc17ffe172a066e33602cb931bd33ccc62cdb553bc78",
+      "target_sha256": "7C67CCBEDB152E020ED8BC17FFE172A066E33602CB931BD33CCC62CDB553BC78",
+      "source_bytes": 3507,
+      "target_bytes": 3507,
+      "status": "MATCH"
+    }
+  ],
+  "excluded": ["temu-analytics.sqlite", "SHA256SUMS.txt", ".env", "secrets", "source code"],
+  "notes": "A mirror is read-only; B worktree remains the fact source. Case differences in hex are equivalent."
+}

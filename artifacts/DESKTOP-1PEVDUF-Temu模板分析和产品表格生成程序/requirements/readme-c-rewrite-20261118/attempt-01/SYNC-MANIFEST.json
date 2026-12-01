@@ -1,0 +1,35 @@
+﻿{
+    "requirement":  "readme-c-rewrite-20261118",
+    "task":  "autoexcel-readme-c",
+    "attempt":  "attempt-01",
+    "host":  "DESKTOP-1PEVDUF",
+    "note":  "reports only; README source, env, database and keys are not included",
+    "manifest":  {
+                     "files":  [
+                                   {
+                                       "source_path":  "artifacts/readme-c-rewrite-20261118/attempt-01/PLAN.md",
+                                       "sha256":  "f5eb0dab0c650249122f4588189e3f20d564f4d854c01bbf226041b7b5a4fd89",
+                                       "bytes":  2419,
+                                       "reviewed_commit":  "5078eccaf42c87fa71f1034e5001b108e99b119a"
+                                   },
+                                   {
+                                       "source_path":  "artifacts/readme-c-rewrite-20261118/attempt-01/REPORT.md",
+                                       "sha256":  "99c277939b8b0ce2d433cb9bc50aec6f8b2d87294e10ca176a7aed223c6c1804",
+                                       "bytes":  3239,
+                                       "reviewed_commit":  "5078eccaf42c87fa71f1034e5001b108e99b119a"
+                                   },
+                                   {
+                                       "source_path":  "artifacts/readme-c-rewrite-20261118/attempt-01/CHECKS.md",
+                                       "sha256":  "bf3aa2dd24a2917190a2107ae434a1a9a571393ea53889e1f14a6078cf774897",
+                                       "bytes":  3522,
+                                       "reviewed_commit":  "5078eccaf42c87fa71f1034e5001b108e99b119a"
+                                   },
+                                   {
+                                       "source_path":  "artifacts/readme-c-rewrite-20261118/attempt-01/commands.log",
+                                       "sha256":  "664bf5f8eb17dd154e0a708110116ec50a02139a2af7f0d5005a7d3f8c36b265",
+                                       "bytes":  3603,
+                                       "reviewed_commit":  "5078eccaf42c87fa71f1034e5001b108e99b119a"
+                                   }
+                               ]
+                 }
+}

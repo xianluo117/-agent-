@@ -1,0 +1,22 @@
+{
+  "task_id": "pgexec-20261116-recovery",
+  "attempt_id": "attempt14-review02",
+  "implementation_session": "session-774b14ce-e346-4058-b609-ee5ed7fe1504",
+  "review_session": "session-547f99ed-59d8-4763-bdc1-ba4feb847564",
+  "source_worktree": "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "branch": "req/pg-foundation-20261115",
+  "head_baseline_only": "dd1ca17d55643718161143865fdda061a3645a30",
+  "full_diff_sha256": "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+  "implementation_manifest_sha256": "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+  "repair_mirror": {"files":12,"plus_allowlist":true,"allowlist_sha256":"1f5c1ce639e9f273a4c7f31f8f54e4cb3c5ff14f05ddf6f97fffeb276559a072","all_bytes_sha256_matched":true},
+  "review_mirror": {"files":2,"plus_allowlist":true,"allowlist_sha256":"f992232ea991b34a129b3af8a1caf37518e2f8982e22425dd8e968148f3dc8bc","all_bytes_sha256_matched":true,"report_sha256":"9e325ff90f058d4e7f277ac6b2f2666cf0b2e6b7ae43cded1bb364a44814af45","json_sha256":"b7d496dbfff4cba8f5c92b941f280e5f0f39be7ebc061e5b2e00d06d4b946a18"},
+  "local_reports_read_back":true,
+  "tests_this_attempt":{"controlled_promise_groups":15,"direct_exit":0,"typecheck_exit":0,"review_rerun":false,"previous_30_backend_groups_rerun":false},
+  "verdict":"R01_R02_CLOSED_STATIC_ONLY",
+  "runtime_acceptance":"NOT_ACCEPTED",
+  "states":{"ssh":"success","remote_processes":"implementation_and_review_exit0","agents":"both_stopped","business_acceptance":"logic_and_static_only_no_real_PG_HTTP_browser"},
+  "linux":{"a_ssh_identity":"kvm17711/root success","c_session_id":null,"business_read":false,"export_or_mutation":false,"a_intermediary_business_read":"NOT_APPROVED_EXCLUDED","approved_route_addendum":"artifacts/C-linux-temu自店铺ERP系统/connection/attempt14-approved-route-addendum.md","pending":"B independent identity or confirmed C local Harness"},
+  "feishu":{"sheet_id":"hMk8M3","range":"G11:S11","revision":164,"write_ok":true,"readback_ok":true},
+  "no_source_patch_database_env_credentials_transferred":true,
+  "all_started_jobs_collected":true
+}

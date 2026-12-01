@@ -1,0 +1,10 @@
+# Actual loopback HTTP smoke, from lead tool output; credentials omitted.
+GET http://127.0.0.1:8787/ => 200 text/html; charset=utf-8
+GET http://127.0.0.1:8787/static/styles.css => 200 text/css; charset=utf-8
+GET http://127.0.0.1:8787/static/app.js => 200 text/javascript; charset=utf-8
+Authenticated POST /v1/prepare => 200; prepared tenant equals token mapping; seed42 present in frozen input.plan.model_parameters.
+Authenticated POST /v1/tasks with fixed idempotency key => 202; task0b835483-a24a-43e6-9756-a5a335ac7671, statusheld, product10001.
+Authenticated GET /v1/tasks/0b835483-a24a-43e6-9756-a5a335ac7671 => 200 statusheld.
+No catalog product was fabricated. Task not activated because no counterpart configuration supplied yet.
+This log proves actual API/PG preparation and submission, not worker output or product-library linkage.
+API restarted after static whitelist/product-id integration; final source hash in SOURCE-HASHES.json. Current runtime PID9220, worker PID18880 concurrency1, PG PID14460 port25437. See commands.log for lifecycle.

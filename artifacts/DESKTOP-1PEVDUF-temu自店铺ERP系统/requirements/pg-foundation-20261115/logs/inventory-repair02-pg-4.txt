@@ -1,0 +1,22 @@
+
+ RUN  v3.2.7 D:/Code/temuproductanlay-pg-foundation-20261115
+
+ ✓ apps/server/src/pg-foundation/boundary.test.ts (20 tests) 170ms
+ ✓ apps/server/src/pg-foundation/inventory-transport.test.ts (2 tests) 61ms
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > valid
+UPGRADE_EVIDENCE {"mode":"valid","database":"inventory_upgrade_valid","oldDataUnchanged":true,"trigger":"O","outcome":"applied-idempotent"}
+
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > history
+UPGRADE_EVIDENCE {"mode":"history","database":"inventory_upgrade_history","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-org
+UPGRADE_EVIDENCE {"mode":"wrong-org","database":"inventory_upgrade_wrong_org","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+stdout | apps/server/src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-snapshot
+UPGRADE_EVIDENCE {"mode":"wrong-snapshot","database":"inventory_upgrade_wrong_snapshot","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+ ✓ apps/server/src/pg-foundation/upgrade.test.ts (4 tests) 10140ms
+   ✓ 0001 nonempty upgrade > valid  4712ms
+   ✓ 0001 nonempty upgrade > history  1909ms
+   ✓ 0001 nonempty upgrade > wrong-org  1809ms
+   ✓ 0001 nonempty upgrade > wrong-snapshot  1708ms

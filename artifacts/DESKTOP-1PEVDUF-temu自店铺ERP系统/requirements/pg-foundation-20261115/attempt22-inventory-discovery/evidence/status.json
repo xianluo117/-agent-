@@ -1,0 +1,43 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt22-inventory-discovery",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "base":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "fullDiff":  "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "source50Verified":  50,
+    "priorFilesVerified":  108,
+    "preservation":  "UNCHANGED_HASH_BYTES",
+    "sourceEvidence":  {
+                           "runtimeDATA_DIR":  "UNRESOLVED",
+                           "path":  "apps/server/src/config.ts",
+                           "sha256":  "20f269fe8f498d7a8615b17150b2c165bd81884464521195a0191be181b625b5",
+                           "bytes":  3707,
+                           "lines":  "6-9,14,30-34,65-74,78-79"
+                       },
+    "userEvidence":  {
+                         "CCheck":  "ROOT_REPORT_COMPLETE",
+                         "attribution":  "USER_NOT_HARNESS_AUTH",
+                         "probe":  "protocol1 identity,probe only exit0",
+                         "negative":  "not-allowed exit126",
+                         "identity":  "channel=pg-channel-20261116-attempt15 uid/gid49371 hostname=kvm17711; exit unrecorded CtrlC"
+                     },
+    "validation":  {
+                       "mockTests":  10,
+                       "mockResult":  "PASS",
+                       "AST":  "PASS",
+                       "liveC":  "NOT_RUN"
+                   },
+    "fourStates":  {
+                       "channel":  "USER_VERIFIED_NOT_HARNESS_AUTH",
+                       "proposal":  "PENDING_ROOT_REVIEW_INSTALL_LIFECYCLE_BLOCKER",
+                       "business":  "NOT_VALIDATED",
+                       "discovery":  "NOT_RUN"
+                   },
+    "CConnections":  0,
+    "privateAccess":  false,
+    "agentAttempts":  0,
+    "aclMutations":  0,
+    "installation":  0,
+    "delegations":  0,
+    "selfApproved":  false
+}

@@ -1,0 +1,22 @@
+﻿[
+    {
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-07\\RUNTIME-DIAGNOSIS.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-import-gap-20261117\\reports\\attempt-07\\RUNTIME-DIAGNOSIS.md",
+        "source_sha256":  "02580B9041AAE534AF15E6795425F5188A8C64BCEDA2D2F489F01971CFBD6FFD",
+        "target_sha256":  "02580B9041AAE534AF15E6795425F5188A8C64BCEDA2D2F489F01971CFBD6FFD",
+        "synced_at":  "2026-11-17T13:11:42.2926971+08:00",
+        "task_id":  "catalog-import-gap-20261117",
+        "attempt_id":  "attempt-07",
+        "reviewed_commit":  "4d1c6bcf6ffc1dd6b31b8ce30e4e634075c54aa4"
+    },
+    {
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-07\\SHA256SUMS.txt",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\catalog-import-gap-20261117\\reports\\attempt-07\\SHA256SUMS.txt",
+        "source_sha256":  "2E8A025D1AEB8FDB152D0995226B691851BF1881E552B81C532ABD857A8F376A",
+        "target_sha256":  "2E8A025D1AEB8FDB152D0995226B691851BF1881E552B81C532ABD857A8F376A",
+        "synced_at":  "2026-11-17T13:11:42.8034647+08:00",
+        "task_id":  "catalog-import-gap-20261117",
+        "attempt_id":  "attempt-07",
+        "reviewed_commit":  "4d1c6bcf6ffc1dd6b31b8ce30e4e634075c54aa4"
+    }
+]

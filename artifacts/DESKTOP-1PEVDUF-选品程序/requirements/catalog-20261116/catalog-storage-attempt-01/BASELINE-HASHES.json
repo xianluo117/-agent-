@@ -1,0 +1,338 @@
+﻿[
+    {
+        "sha256":  "c078a1313afe40d65899eb79039154529228391e56fd778878a4c5736651f664",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\cli.py"
+    },
+    {
+        "sha256":  "934ddc6d6cda96748ddd187ed2da352a20cf3c58f3674090bbcd2fad33e8f63e",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\storage.py"
+    },
+    {
+        "sha256":  "eb9bf023a18f12863456323d9a48a52591a9c359e1321fc7777046664791a7a5",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\BASELINE-HASHES.json"
+    },
+    {
+        "sha256":  "f68fdb8b97d5bba5d7221e76ad4486ac03bc18bfe9d4bcba6baa9772ef7207cb",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\PRESERVATION-CHECK.json"
+    },
+    {
+        "sha256":  "289b7afcf0f9cdbe412ca60cf60396e00af0aef66403912df3437e9b0f034351",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\REPORT.md"
+    },
+    {
+        "sha256":  "339407426732a7c00bef652b0cc3bfd0611fecdea56163ff6a6aa69a93dfd49c",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\REVIEW.md"
+    },
+    {
+        "sha256":  "cfc9ebdad8635e26c89086ab3358f091d046f7712db1ccfc20bac4455725ae6c",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\SOURCE-HASHES.json"
+    },
+    {
+        "sha256":  "6bdd75c715448e3b7072b7c91ca9051a144b6b9031646efc71f119a88b4760ff",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\SYNC-MANIFEST.json"
+    },
+    {
+        "sha256":  "8c9684e2ff6b357fffd707f87f8a423d1065d6f05cad80e21ffcc29845c63d21",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\USAGE.md"
+    },
+    {
+        "sha256":  "89c802fc679123ba9bcc710747486345c15852d255c1dfc9499d02b247a3e9d7",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\affected-tests.log"
+    },
+    {
+        "sha256":  "f052f976646d255fda065c37e1c0b4a446c1edc2ce778190a91d073128b6b657",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\baseline-git.log"
+    },
+    {
+        "sha256":  "9d0026c6a9c6d503295b3ec018caf24acffa130801946755475b9f7716908dea",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\regression-supported.log"
+    },
+    {
+        "sha256":  "e7b15b98dbd55ac548c51b5ed6b18ee025c73079d02e8e8bd997f9b5e73162e4",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\artifacts\\catalog-assets-20261117\\attempt-01\\regression-tests.log"
+    },
+    {
+        "sha256":  "95036d18d2bb8ccd129c035a2caa68b79a048bb2732a11cfe18864924da3e930",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\plan\\B-PC-catalog-20261117-S0-fidelity-manifest.md"
+    },
+    {
+        "sha256":  "a64e62872b7e4469d95f5c4616d4fca49ce5e2ebc74f1ef803b8b21bcd0b3c19",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\plan\\B-PC-catalog-20261117-baseline-execution-plan.md"
+    },
+    {
+        "sha256":  "a3c99d4ae194f2bdc04649b1c1806b45d968f3b8c43289515257749ebb486f9f",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\plan\\B-PC-选品程序-输入图片资产与生图交接.md"
+    },
+    {
+        "sha256":  "b6885fc1322dbc06c48558ad9ac6091083e550425de0eaf5b3be2c95c7f4fc8c",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-20261117-s0\\generate_manifest.ps1"
+    },
+    {
+        "sha256":  "704382f5b1d70ac6107ba7f4ff8c8d7b90c143620c2696c649f0579780846cb3",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-20261117-s0\\independent-review.md"
+    },
+    {
+        "sha256":  "97b779436fc59cd43d9ab9e018d288a252de67716d8fc9378b9c63804448e42a",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-20261117-s0\\manifest-summary.md"
+    },
+    {
+        "sha256":  "fd04df2cc3121d29139dabd78259b9819fde9ad16b07f54cb3459f976ef98b66",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-20261117-s0\\manifest.json"
+    },
+    {
+        "sha256":  "8c0345bc36b1b72f3816b683a2c755ac2d4f6d58948a43fefeed37e5ef31e384",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-04\\write-probe.txt"
+    },
+    {
+        "sha256":  "39d7698e7dff8de8582884914f41b28daf2ca39bd26e9b0251fed089cd25232b",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\REPORT.md"
+    },
+    {
+        "sha256":  "b358126677099a9d35f7775daf1610fcec855c826a54b84ad3d7822f5353694d",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\SHA256SUMS.txt"
+    },
+    {
+        "sha256":  "f6b60aa5b9f3fb193082ca4b11cffbd0d915b397f082c3da1469ae4c16868b6d",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\STATUS.md"
+    },
+    {
+        "sha256":  "c021b3db478906b54dd668ed9ee856339f91a69e73bcdfc2221aea118255f0fd",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\USAGE.md"
+    },
+    {
+        "sha256":  "e3d70b107befb104545ecb49c8ebf87e98df938f70cc110ac384e13bb996a326",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\affected-tests-pg-env.log"
+    },
+    {
+        "sha256":  "2d2910b7f6d967a135045e75cb77f8bfdbce6ab715fa35eb7d412bd9a2c55dcc",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\affected-tests.log"
+    },
+    {
+        "sha256":  "0b950fd8c6ccfbd991dc5e39c5ddb2034a9246a6fb839ae10bb8af16e48c3ea1",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\candidate-schema.sql"
+    },
+    {
+        "sha256":  "425c37e0805f086f1d6ae75321b62400b18512a2970f4b417b7856b763b9bb8b",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\cli-baseline.txt"
+    },
+    {
+        "sha256":  "b42ef880f31f04ac4fe05120cb9731763ae65724f906665484676dc7888f680f",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\cli-preview.json"
+    },
+    {
+        "sha256":  "11738572776cda124f737e51d535dbe1222a58c25ac4da79fecd809e981812ea",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\final-focused-tests.log"
+    },
+    {
+        "sha256":  "bd7dc48ff99dfcb466a10d70fa0f573a2d4c387ff46b08c68ea5c5f437cc6bcb",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\final-full-regression.log"
+    },
+    {
+        "sha256":  "11790b5f5e6dd78f4f1163e6753d9d37eac2cc10dcc31549f9938817bbe20f46",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\full-regression.log"
+    },
+    {
+        "sha256":  "8e914314c26ec79a471b3145145f97ad84264153293dbf8f53a9479799c9306c",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\git-status.txt"
+    },
+    {
+        "sha256":  "905f6ca1584f71c2a4ad75144ac8166de16ee7c6eae4f06875bdec34e9d9681f",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\isolation.log"
+    },
+    {
+        "sha256":  "934fc910e0b52e9b02af98360a055bc35c048327c648410a28e61e5685389f90",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\minimal-env-tests.log"
+    },
+    {
+        "sha256":  "1ba0681a16fe3efdad7eaa92356b6c385fa4b1bcc1075d8493e9fd1ad95739db",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\normalization-parity.log"
+    },
+    {
+        "sha256":  "de091a9173147daba42786701136f6c1fac1e0d22d40d830a83155ab1bec3eb6",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\preview-tests.log"
+    },
+    {
+        "sha256":  "52401a70cfe73ead19991ce6a78948f776eb3e72460719b8a92741c45456edc8",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\progress.txt"
+    },
+    {
+        "sha256":  "45e6133ec7d6a8621554b3667544b3187e5891b1319b4f162b7f3993015af188",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\reviewed-head.txt"
+    },
+    {
+        "sha256":  "3940c81ca0216bad007cd6811d8872202e1bce607d9d4829f406a1d6308f729d",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\runtime.json"
+    },
+    {
+        "sha256":  "af0dd4f9656bb0c690ca6f7c052a4f4401d6c1d29e44f3e320fe470f7cd6dfa8",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\storage-baseline.txt"
+    },
+    {
+        "sha256":  "ffadfa0bf110650273697d03b2c0cc49618e0c33de811b0ddbb40b3828df5471",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\synthetic-preview.json"
+    },
+    {
+        "sha256":  "97ad168ca85203e61596555673f7d952e9ac9f3d4064fa0d0fa4ce722fca1804",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-05\\synthetic.json"
+    },
+    {
+        "sha256":  "01b7bea069bc4bb1cf9483339846c93377d83d485d8c753df609a29ad490b686",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\REPORT.md"
+    },
+    {
+        "sha256":  "ba221e3296aa6adc6d7f271edca6b2e29d36e0a2a72c7b1f3032866936cfd9e4",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\REVIEW.md"
+    },
+    {
+        "sha256":  "b235df5b53c11afd79a23a14d1ce15bf728927bb008d7283668852af9e4d69d7",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\SHA256SUMS.txt"
+    },
+    {
+        "sha256":  "f2072a3170f4f6bf47f4138475d10eec26bd3c286cab29441018d87866057431",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\SOURCE_SHA256.initial.txt"
+    },
+    {
+        "sha256":  "1490f92bf2cb0c4416cf01c5cf952880918014ae0e3ebba45f2ec48f75579b19",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\SOURCE_SHA256.txt"
+    },
+    {
+        "sha256":  "5492e48b33e749e647c2611f3a7a952ad8446e1ac3e9838f3456f48215c8a80f",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\STATUS.md"
+    },
+    {
+        "sha256":  "f661fb72b48a7cdbe0fa87889d27c9b5d3bce1341a70dfba5f2ee4b954a0b34e",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\SYNC_WHITELIST.txt"
+    },
+    {
+        "sha256":  "46f63c3dd61133c31b3e825f700c7ebcaefc819cbf7ce95f0358d68460a9750f",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\USAGE.md"
+    },
+    {
+        "sha256":  "fe7978e43f438245356fb160e48094c55ea9ced5bb13df625ddf7d3cbe3d859b",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\attempt05-preservation.log"
+    },
+    {
+        "sha256":  "5debc11079c4e5ad8b0453e7523ef10ea4de4bec0335cbdc19488ef6dff191e9",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\cli-config-refusal-result.log"
+    },
+    {
+        "sha256":  "2333798e97552b35c345603f98bf6bda979374d9780a311da0cd4e9602ba72f4",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\cli-config-refusal.stderr.log"
+    },
+    {
+        "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\cli-config-refusal.stdout.log"
+    },
+    {
+        "sha256":  "b42ef880f31f04ac4fe05120cb9731763ae65724f906665484676dc7888f680f",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\cli-preview.log"
+    },
+    {
+        "sha256":  "2861a9754cc2796c4684acf97ee6264f17d7d2ff3ec246220a48dae715df4e0a",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\final-cli-preview.log"
+    },
+    {
+        "sha256":  "e78a949dbe5a5db33a2659d3be292e70c4bbb32952d19b0bcb3b44683d9f2726",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\final-focused-tests.log"
+    },
+    {
+        "sha256":  "a9e2cec1b4d13efe5a4fd061ec641750133db3c738830f0ca2cb1c4192ef6780",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\final-verification.log"
+    },
+    {
+        "sha256":  "8b7080083c06582c3f1c238c0d723950e57f05e7c7eff6175df2b8553d8e9686",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\focused-tests.log"
+    },
+    {
+        "sha256":  "7e7c52937f3ef2a3ff3164bbce2febc1c9dd7bac856c430d85626c35da73fb0c",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\full-regression.log"
+    },
+    {
+        "sha256":  "f6b53b450f020c50717006df58a5071e1ed4126274a46157bd07019647259c42",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\git-review.log"
+    },
+    {
+        "sha256":  "7192e156b69865b17c8d494b47e3d5e64b325bbe673bbed8e13e51472f20cc14",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\initdb.log"
+    },
+    {
+        "sha256":  "99bf8fa232aa65ca764a831468902109f0d90181e51c2086c940ceec77c80ffc",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\live-harness-default.log"
+    },
+    {
+        "sha256":  "6ca50fa425ccbc3b36d3ecbb4d160b0786df26d3f1765595d6983182b9be1c8a",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\pg-binary-hashes.log"
+    },
+    {
+        "sha256":  "9074f430daa4e54848ba9d06991e958819e8b4cf757649d85c3d9b8a08d6e854",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\pg-binary-version.log"
+    },
+    {
+        "sha256":  "1ce9d6717b1763750c443ecdd68f23486a74f815eed5929c5c8615f8dd14019f",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\pg-runtime-blocker.json"
+    },
+    {
+        "sha256":  "953bdac2aa51f8ba0761ed3e18639b8e9039bd3242d1f45ddff5a211c099eb59",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\preview-isolation.log"
+    },
+    {
+        "sha256":  "0a2642c6de41d6050ecf4e1b2ff271db6077391367ea5f1c4ff33bb884c5495b",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\review-fix-focused-tests.log"
+    },
+    {
+        "sha256":  "4b00d5d8e46bdb8f54594ba42f6b1a61342cc73f85c79ec6f4c33e6475304f14",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-06\\review-fix-full-regression.log"
+    },
+    {
+        "sha256":  "02580b9041aae534af15e6795425f5188a8c64bceda2d2f489f01971cfbd6ffd",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-07\\RUNTIME-DIAGNOSIS.md"
+    },
+    {
+        "sha256":  "2e8a025d1aeb8fdb152d0995226b691851bf1881e552b81c532abd857a8f376a",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\reports\\catalog-import-gap-20261117\\attempt-07\\SHA256SUMS.txt"
+    },
+    {
+        "sha256":  "b3b1ef1a70cf7b621cb13d99ef64d05865152672c4cad0058b1c956999f169c0",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_assets.py"
+    },
+    {
+        "sha256":  "b546c5cebbf1d778e740a046c84c894b2b5588ce657ece4c068cdb55db1f5302",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_import.py"
+    },
+    {
+        "sha256":  "d186341328d62f2b04d3eae6e242b93cb8ebcb8a51b5a0bd031a5b01ffff0211",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_pg.py"
+    },
+    {
+        "sha256":  "3a539318c47071b28d0927712cd50f80028230db34965f071e3b30a82b454297",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_runtime.py"
+    },
+    {
+        "sha256":  "c76adf8b043718b95370f80f4c9bb2272863933419c93ee26e1a0437a4be8110",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\source_normalization.py"
+    },
+    {
+        "sha256":  "14c6ac06ee98a9ac6ecfabd3e90366191de9ad9da9721b2797e051818ba86c13",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_assets.py"
+    },
+    {
+        "sha256":  "ac53489d07b18446346e12872d6349c0641aa8a10659bebbceacdc1f17bfd2ba",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_import.py"
+    },
+    {
+        "sha256":  "c9e9300a24b69d04d11f9a323efeb1ea9256ff958df5d60086838711b0cf8495",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_pg.py"
+    },
+    {
+        "sha256":  "284b2d3c2470a9bce1bb26b0aebaecf0f6016c0badabbe7f298afa4803a6504d",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_pg_live_harness.py"
+    },
+    {
+        "sha256":  "befbe1810884d522c947a0070952626b48d7e6cad0b0ab3fa9d43659128afedb",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_runtime.py"
+    },
+    {
+        "sha256":  "2240cd6d2055843a28f9b75b8b9d7bf1cd57c231d85bd57f89c00c3626a35c40",
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\tools\\catalog_pg_live.py"
+    }
+]

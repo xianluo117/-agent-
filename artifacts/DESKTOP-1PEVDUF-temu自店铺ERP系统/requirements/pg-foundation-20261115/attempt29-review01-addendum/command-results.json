@@ -1,0 +1,21 @@
+{
+  "kind":"ADDENDUM_COMMAND_RESULTS",
+  "parserPath":"artifacts/requirements/pg-foundation-20261115/attempt29-literal-observation-repair/scripts/literal-observation.mjs",
+  "parserSha256":"a3a18b0c2ece6648a5b968f2cbc09c33750a4fb3da240093d4e7200667cac69b",
+  "parserBytes":5090,
+  "testPath":"artifacts/requirements/pg-foundation-20261115/attempt29-literal-observation-repair/tests/literal-observation.test.mjs",
+  "testSha256":"92b03ad46ae8d9ef999df09de24739bd41293ee24564ce1300fe7bdeb9bfc3f3",
+  "testBytes":4400,
+  "runtime":"Node v26.13.1",
+  "command":"node --input-type=module with two literal source strings",
+  "targetConfigExecuted":false,
+  "envRead":false,
+  "results":[
+    {"name":"typeOnly","source":"import type path from \"node:path\"; export const paths={images:\"images\"};","status":"UNKNOWN","parseStatus":"PARSED","paths":[],"literalObservations":[{"exportName":"paths","field":"images","line":1,"literal":"images","evidence":"SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"}],"dataDir":"UNKNOWN","activeRuntimeReference":"UNKNOWN"},
+    {"name":"sideEffect","source":"import \"node:path\"; export const paths={images:\"images\"};","status":"UNKNOWN","parseStatus":"PARSED","paths":[],"literalObservations":[{"exportName":"paths","field":"images","line":1,"literal":"images","evidence":"SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"}],"dataDir":"UNKNOWN","activeRuntimeReference":"UNKNOWN"}
+  ],
+  "historicalRun02":"Earlier parser/test state failure; not current sealed attempt29 result. Original log remains unchanged.",
+  "originalReview":"Not edited",
+  "upstreamTimeoutOverload":"none this addendum",
+  "CEnvDBAuthDependencyGitModel":"none"
+}

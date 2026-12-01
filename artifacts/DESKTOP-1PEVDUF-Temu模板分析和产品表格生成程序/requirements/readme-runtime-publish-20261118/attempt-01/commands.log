@@ -1,0 +1,75 @@
+Productxlex publish attempt-01 — sanitized executed-command record (UTF-8)
+session_id=session-d0e3b035-6d21-4974-aedd-905a188853e2
+workspace=D:\Code\temuproductexcel
+machine=DESKTOP-1PEVDUF
+
+[initial observation]
+git rev-parse --show-toplevel -> D:/Code/temuproductexcel
+git branch --show-current -> main
+git rev-parse HEAD -> 5078eccaf42c87fa71f1034e5001b108e99b119a
+git remote -v -> origin git@github.com:xianluo117/temuproductexcel.git (fetch and push)
+git status --short / --porcelain=v2 -> only unstaged README.md
+git diff --cached --stat -> empty
+git ls-files --others --exclude-standard -> empty
+git ls-files --others --ignored --exclude-standard --directory -> artifacts/, node_modules/, server/__pycache__/
+Get-FileHash README.md -Algorithm SHA256 -> 6466586a4af6f2ef666401e23a608955b90837f2e76d29bdc10862c86ef6fd8a (9078 bytes)
+list_agents -> only lead; no teammates created
+Test-Path .git/index.lock -> False
+Process metadata / scoped repository-reference check -> no git.exe writer; one node.exe referenced this repository, not identified as a writer. No service changed. No absolute guarantee against arbitrary external editors; repeated status/hash/index guards detected no concurrent change.
+Read current README and previous REPORT.md / CHECKS.md / check-readme.ps1; reviewed full git diff -- README.md.
+Read package.json / requirements.txt / scripts/start-client.js / server/config/environment.js and selected offline test sources.
+git config --get user.name / user.email / core.hooksPath -> no values (individual exit 1: missing config; expected and handled).
+git log -1 --format=fuller -> existing project identity DeepSeek Harness <deepseek-harness@users.noreply.github.com>.
+Get-ChildItem .git/hooks excluding *.sample -> no active hook files.
+
+git fetch origin main -> exit 0; FETCH_HEAD=5078eccaf42c87fa71f1034e5001b108e99b119a
+git ls-remote --exit-code origin refs/heads/main -> exit 0; 5078eccaf42c87fa71f1034e5001b108e99b119a refs/heads/main
+git rev-list --left-right --count HEAD...refs/remotes/origin/main -> 0 0
+node --version -> v26.13.1; npm.cmd --version -> 11.20.0
+git ls-files scoped dependencies -> environment loader, implementation, SQLite migration/schema, tests, root/MCP package metadata and lockfiles tracked.
+Fetch/inspection job pwsh-45afe5da0cf44113 completed exit 0 and collected.
+
+[offline validation; command exit 0]
+Native PowerShell static validation -> 12/12 local links exist and are Git-tracked; 1/1 anchor; 4 npm run occurrences representing 3 unique scripts present; 16/16 concrete environment keys found in .env.example/environment loader/startup sources; fences paired; accepted README hash unchanged.
+VITE_ is a warning prefix, not a configuration key; excluded from key-name validation without modifying old evidence.
+git diff --check -> exit 0.
+npm.cmd run test:fast -> exit 0; node --test test/business.test.js scripts/verification/pricing.test.js.
+Tests=7; pass=7; fail=0; cancelled=0; skipped=0; duration_ms=317.898.
+Covered real internal pricing, billing-weight rules, SKU Cartesian combinations, uniqueness, rounding and conditional attributes. No external calls or mocks used.
+Previous C build evidence reused: npm.cmd run build exit 0, 108 modules. No implementation/package/lockfile diff since that evidence; build not rerun.
+
+[whitelist staging / review; exit 0]
+Preconditions: main; base HEAD unchanged; initial index empty; README SHA256 unchanged.
+git add -- README.md -> exit 0; whitelist exactly README.md.
+git diff --cached --check -> exit 0.
+git rev-parse :README.md == git hash-object --path=README.md README.md (canonical Git blob match).
+Full git diff --cached -- README.md reviewed; 1 file, 117 insertions, 111 deletions.
+Staged added lines secret scan: 7 pattern classes (private keys, GitHub tokens, AWS access ID, provider token, URL userinfo credentials, credential assignments); 0 matches. Findings values never printed. This is scoped staged scanning, not a proof of the whole repository's secret safety.
+No .env, real config, template payloads, binaries, database or ignored runtime data staged.
+Git LF-to-CRLF advisory retained; working SHA256 unchanged and canonical index blob matched.
+
+git -c user.name="DeepSeek Harness" -c user.email="deepseek-harness@users.noreply.github.com" commit -m "docs: publish accepted Productxlex user README"
+-> exit 0; commit=340342a270dffb2f03393c090dcd5e82615d2455; parent=5078eccaf42c87fa71f1034e5001b108e99b119a.
+No global or local identity configuration changed.
+
+[normal push and exact remote verification]
+First git push origin main wrapper exited 1 because PowerShell ErrorActionPreference=Stop promoted Git progress stderr into NativeCommandError (message: To github.com:xianluo117/temuproductexcel.git). Native push exit was not captured and was not assumed successful.
+Minimal fix: ErrorActionPreference=Continue for native stderr capture; inspect remote then repeat normal push, no force.
+git ls-remote --exit-code origin refs/heads/main -> exit 0; 340342a270dffb2f03393c090dcd5e82615d2455 refs/heads/main.
+git push origin main -> native exit 0; Everything up-to-date. This confirms ordinary push success after initial remote update.
+git ls-remote --exit-code origin refs/heads/main -> exit 0; 340342a270dffb2f03393c090dcd5e82615d2455 refs/heads/main.
+local HEAD=340342a270dffb2f03393c090dcd5e82615d2455; remote refs/heads/main exact match.
+git diff-tree --no-commit-id --name-only -r HEAD -> README.md only.
+git rev-parse HEAD:README.md == git hash-object --path=README.md README.md.
+git diff --exit-code HEAD -- README.md -> exit 0.
+git diff --cached --name-only -> empty.
+git status --porcelain=v1 --untracked-files=all -> empty.
+git ls-files --others --ignored --exclude-standard --directory -> artifacts/, node_modules/, server/__pycache__/ retained.
+Get-FileHash README.md -> accepted SHA256 unchanged.
+Push/verification job pwsh-10d78d6e37254dba completed exit 0 and collected.
+
+[evidence handling / limitations]
+Initial log appends via legacy PowerShell Tee-Object created mixed text encoding; read tool flagged it as binary. Replaced only this session-created commands.log with this UTF-8 sanitized command/result reconstruction from tool outputs, preserving shell errors and outcomes; no user file deleted or restored.
+Historical external_exports three failures and lenient missing template / 0 tests / exit 5 are retained in REPORT/CHECKS; not rerun or fixed. Previous C VITE_ false-positive, PowerShell npm policy issue and Python-PATH limitation remain historical facts.
+No deploy, PG migration, service start/stop, browser/export, paid/model/image-host or real external API task performed. No old temporary secrets or real configuration values read. Other repositories not read or modified.
+Final procedure: review four reports for sensitive content; calculate SHA256/bytes; generate SYNC-MANIFEST.json listing ONLY PLAN.md, REPORT.md, CHECKS.md, commands.log; independently verify all four hashes plus reviewed_commit, and recheck remote/commit/index. Do not edit those four reports after hashing. A may scp only those four reports, not source/env/db.

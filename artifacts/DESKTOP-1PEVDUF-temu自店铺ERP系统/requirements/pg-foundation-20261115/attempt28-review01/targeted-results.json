@@ -1,0 +1,265 @@
+{
+  "method": "real compiler API; source strings never executed; oversize read uses fake IO",
+  "results": [
+    {
+      "name": "dynamic",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "OK",
+        "nodes": 20,
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "sourceLiteralEvidence": [
+              "images"
+            ],
+            "evidenceKind": "DYNAMIC_BASE_SUFFIX_ONLY"
+          }
+        ]
+      }
+    },
+    {
+      "name": "noInitializer",
+      "thrown": {
+        "name": "TypeError",
+        "message": "Cannot read properties of undefined (reading 'kind')"
+      }
+    },
+    {
+      "name": "sideEffectImport",
+      "thrown": {
+        "name": "TypeError",
+        "message": "Cannot read properties of undefined (reading 'name')"
+      }
+    },
+    {
+      "name": "typeOnly",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "UNKNOWN",
+        "reason": "NODE_PATH_IMPORT_UNPROVEN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": []
+      }
+    },
+    {
+      "name": "reassigned",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "OK",
+        "nodes": 28,
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "sourceLiteralEvidence": [
+              "images"
+            ],
+            "evidenceKind": "STATIC_LITERAL"
+          }
+        ]
+      }
+    },
+    {
+      "name": "functionCollision",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "OK",
+        "nodes": 22,
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "sourceLiteralEvidence": [
+              "images"
+            ],
+            "evidenceKind": "STATIC_LITERAL"
+          }
+        ]
+      }
+    },
+    {
+      "name": "classCollision",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "OK",
+        "nodes": 21,
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "sourceLiteralEvidence": [
+              "images"
+            ],
+            "evidenceKind": "STATIC_LITERAL"
+          }
+        ]
+      }
+    },
+    {
+      "name": "exportLet",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "OK",
+        "nodes": 27,
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "sourceLiteralEvidence": [
+              "images"
+            ],
+            "evidenceKind": "STATIC_LITERAL"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fieldOverwrite",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "OK",
+        "nodes": 26,
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "sourceLiteralEvidence": [
+              "images"
+            ],
+            "evidenceKind": "STATIC_LITERAL"
+          }
+        ]
+      }
+    },
+    {
+      "name": "spreadOverwrite",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "OK",
+        "nodes": 21,
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "sourceLiteralEvidence": [
+              "images"
+            ],
+            "evidenceKind": "STATIC_LITERAL"
+          }
+        ]
+      }
+    },
+    {
+      "name": "dead",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "UNKNOWN",
+        "reason": "EXPORTED_CONFIG_OBJECT_UNPROVEN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": []
+      }
+    },
+    {
+      "name": "functionShadow",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "UNKNOWN",
+        "reason": "EXPORTED_CONFIG_OBJECT_UNPROVEN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": []
+      }
+    },
+    {
+      "name": "customVariable",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "UNKNOWN",
+        "reason": "NODE_PATH_IMPORT_UNPROVEN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": []
+      }
+    },
+    {
+      "name": "parseError",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "UNKNOWN",
+        "reason": "PARSE_ERROR",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "diagnostics": [
+          1137
+        ]
+      }
+    },
+    {
+      "name": "sourceLimit",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "UNKNOWN",
+        "reason": "SOURCE_LIMIT",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": []
+      }
+    },
+    {
+      "name": "nodeLimit",
+      "result": {
+        "file": "review.ts",
+        "parser": "typescript-compiler-api",
+        "status": "UNKNOWN",
+        "reason": "NODE_LIMIT",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": []
+      }
+    },
+    {
+      "name": "oversizeFileBeforeRead",
+      "reads": 1,
+      "thrown": "MOCK_FULL_READ_REACHED"
+    }
+  ]
+}

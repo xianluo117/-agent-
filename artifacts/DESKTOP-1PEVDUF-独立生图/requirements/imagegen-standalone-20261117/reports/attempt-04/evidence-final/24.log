@@ -1,0 +1,6 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -X utf8 -m imagegen_service verify-export D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-04\evidence-final\recovered-storage-export
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T04:35:55.968252+00:00
+{"authentication": "not-provided", "jobs": 6, "result_sha256": "0c84998390ad7bb72e4d9744953750cab324be11fa918e9285f695e2b21db4a1", "valid": true}
+
+EXIT: 0

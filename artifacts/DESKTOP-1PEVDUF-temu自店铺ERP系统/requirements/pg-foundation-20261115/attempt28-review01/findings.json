@@ -1,0 +1,24 @@
+{
+  "task":"pg-channel-20261116",
+  "review":"attempt28-review01",
+  "candidate":"attempt28-ts-parser-repair",
+  "decision":"REQUEST_CHANGES",
+  "findings":[
+    {"id":"R28-1","severity":"HIGH","files":["scripts/parse-config.mjs:36-41,53-61","tests/ts-parser.test.mjs:13,16-17,34-37","REPORT.md:17,27,33"],"issue":"Dynamic inputs still return status OK/nonempty paths; DYNAMIC_BASE_SUFFIX_ONLY does not waive root contract.","acceptance":"Dynamic paths must be UNKNOWN/empty paths, or replace path contract with clearly separate pure literalObservations/parse-only status, never confirmed paths/config bindings. Keep dataDir/activeRuntimeReference UNKNOWN; add exact adversarial output assertions."},
+    {"id":"R28-2","severity":"MEDIUM","files":["scripts/parse-config.mjs:19-20,32,50-51"],"issue":"Syntactically valid declaration without initializer and side-effect node:path import throw unhandled TypeError.","acceptance":"Guard absent initializer/importClause; unsupported/type-only/no-value cases return fixed UNKNOWN, not throw or mislabeled read failure. Add both actual TS regressions."},
+    {"id":"R28-3","severity":"HIGH","files":["scripts/parse-config.mjs:16-26,28-33,53-61","REPORT.md:14-16"],"issue":"Method reassignment, function/class binding collisions, export let, member reassignment and trailing spread still emit STATIC_LITERAL paths; strict binding/const claims unsupported.","acceptance":"Either pure syntactic observations with no binding/path claims, or bounded binding/immutability/overwrite validation rejecting unproven cases. Do not implement arbitrary TS execution. Add reproduced inputs as exact regressions."},
+    {"id":"R28-4","severity":"MEDIUM","files":["scripts/parse-config.mjs:64","scripts/parse-config.mjs:44-45"],"issue":"readFileSync reads whole source before 256KiB guard; mocked1GiB stat still reaches full read.","acceptance":"Bound file IO before allocation, ideally fd MAX+1 read with same regular/no-follow identity and growth handling. Preserve fixed entry; return explicit oversized state and test growth/oversize."}
+  ],
+  "priorStatus":{
+    "R27-1":"EOF/cat fixed; logical-default/multiple-declaration claims still lack explicit fixture/assertions; as accepted syntactically but object skipped",
+    "R27-2":"NOT_CLOSED: dynamic contract and binding semantics remain",
+    "R27-3":"Windows CLI and root argument fixed; pre-read resource bound remains"
+  },
+  "integrity":{"manifestSha256":"95deb7d4c816058b23053f7bbaa7c41d709f2b76163d204aa4e8ed6b3b61a755","manifestBytes":11020,"candidateMatches":23,"priorInventoryMatches":192,"source50Matches":50,"failures":0,"priorProvenanceLimit":"Given before inventory matches; full historical creation timing not independently certified"},
+  "validation":{"node":"v26.13.1","candidateShortTest":"PASS_EXIT0_BUT_TEST_ASSERTS_CONTRACT_VIOLATION","syntaxExit":0,"windowsCLI":"NONEMPTY_VALID_JSON_EXIT0_PATHS4","mockCLIError":"UNKNOWN_CONFIG_READ_FAILED_EXIT2","realTypeScriptAdversarialTests":"targeted-results.json","targetSourceExecuted":false,"oversizeFileRead":"MOCK_ONLY_NO_LARGE_REAL_FILE"},
+  "history":{"run02":"UTF16LE decoded: ERR_ASSERTION rejected.reason expectation mismatch; testExit1, not encoding failure","run03":"test/cli/syntax all0","testFinalEmpty":"No detailed first-failure evidence recoverable from empty files","originalLogsModified":false,"modelProviderEvents":"NOT_EXPOSED","modelConfigFallbackPatchChanges":false},
+  "scope":{"capacityCollector":"NOT_IMPLEMENTED_NOT_VALIDATED","activeDB":"UNKNOWN","CDataDir":"UNKNOWN","runtimeBusiness":"NOT_VALIDATED"},
+  "operations":{"onlyReviewWrites":true,"candidatePriorSourceEdits":0,"CAuthDBEnvNetwork":0,"gitDependenciesModelOperations":0,"delegations":0,"backgroundJobs":0,"mirrorTransfers":0},
+  "report":"REPORT.md",
+  "stopped":true
+}

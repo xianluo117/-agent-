@@ -1,0 +1,13 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "revision":  3,
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "method":  "Read-only WindowsIdentity/GetFolderPath/ProfileList metadata; no ACL/key access",
+    "name":  "DESKTOP-1PEVDUF\\ED",
+    "sid":  "S-1-5-21-533151087-2283670699-2648333728-1001",
+    "computer":  "DESKTOP-1PEVDUF",
+    "userProfile":  "C:\\Users\\ED",
+    "profileFolder":  "C:\\Users\\ED",
+    "registryProfile":  "C:\\Users\\ED",
+    "observedUtc":  "2026-11-16T03:17:45.8243134Z"
+}

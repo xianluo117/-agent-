@@ -1,0 +1,121 @@
+﻿[
+    {
+        "range":  "G52:K52",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "阶段完成：最小离线增量证据验收通过"
+                          },
+                          {
+                              "value":  "session-1396ecc1-6878-413e-9e10-3b01296aede0"
+                          },
+                          {
+                              "value":  "显式资产freeze/consume与来源关联；自动catalog/R2COS未实现；A镜像10项hash一致"
+                          },
+                          {
+                              "value":  "新增16通过；可运行回归36通过；扩展37中1缺PIL加载失败；未全量"
+                          },
+                          {
+                              "value":  "离线测试通过；真实联调未执行；B15:59产物，A验收超16点；无提交推送部署"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "P52:Q52",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "offline-increment-evidence-accepted"
+                          },
+                          {
+                              "value":  "SSH成功；远程exit0；Harness turn1完成；限定离线验收通过"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "T52:U52",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "源码b3b1ef1a70cf7b621cb13d99ef64d05865152672c4cad0058b1c956999f169c0"
+                          },
+                          {
+                              "value":  "pwsh-9a200ecfac054e0b exit0；镜像catalog-assets-attempt-01"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "G53:K53",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "阶段完成：最小离线增量证据验收通过"
+                          },
+                          {
+                              "value":  "session-5a57e480-0431-4e26-ab21-7fbe329dfb9e"
+                          },
+                          {
+                              "value":  "成功前receipt验证与图床协议核心；真实worker接线未完成；A镜像9项hash一致"
+                          },
+                          {
+                              "value":  "本轮全量57通过0失败0跳过（含14新增）；独立审查18/18hash匹配"
+                          },
+                          {
+                              "value":  "离线测试通过；真实联调未执行；B15:59产物，A验收超16点；无提交推送部署"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "P53:Q53",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "offline-increment-evidence-accepted"
+                          },
+                          {
+                              "value":  "SSH成功；远程exit0；Harness turn1完成；限定离线验收通过"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "T53:U53",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "SOURCE-HASHES c1036f4a764814d41c63721dc7bc9f0f65b67d7e0db2fb57f6ac9597b7b70f43"
+                          },
+                          {
+                              "value":  "pwsh-2bde4938e2324358 exit0；镜像output-assets-attempt-01"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "D6:F6",
+        "sheet_id":  "AkGlXx",
+        "cells":  [
+                      [
+                          {
+                              "value":  "离线增量阶段验收通过；真实图床接线待完成"
+                          },
+                          {
+                              "value":  "headless"
+                          },
+                          {
+                              "value":  "选品负责R2/COS输入桶；生图消费参考图输出图床；57项离线通过，真实联调未执行"
+                          }
+                      ]
+                  ]
+    }
+]

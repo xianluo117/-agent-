@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}{{ error_title }} · 选品工作台{% endblock %}
+{% block content %}
+<section class="export-card" aria-labelledby="error-title"><p class="eyebrow">请求状态 {{ error_status }}</p><h1 id="error-title">{{ error_title }}</h1><p role="alert">{{ error_message }}</p><a class="button button--quiet" href="/products">返回商品目录</a></section>
+{% endblock %}

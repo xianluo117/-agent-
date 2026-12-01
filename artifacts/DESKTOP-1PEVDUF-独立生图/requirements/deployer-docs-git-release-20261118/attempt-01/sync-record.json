@@ -1,0 +1,25 @@
+﻿{
+    "verified":  true,
+    "files":  [
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\deployer-docs-git-release-20261118\\attempt-01\\REPORT.md",
+                      "target_sha256":  "a557d649c1a13c68f10d565ebffa9eadd34233d860c35d919257749476b85b98",
+                      "sync_time":  "2026-11-18T00:57:32.5724362+08:00",
+                      "task_id":  "imagegen-docs-push",
+                      "source_sha256":  "a557d649c1a13c68f10d565ebffa9eadd34233d860c35d919257749476b85b98",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-docs-git-release-20261118\\attempt-01\\REPORT.md"
+                  },
+                  {
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\deployer-docs-git-release-20261118\\attempt-01\\commands.log",
+                      "target_sha256":  "e4948c83e14219c87eb6fdafd374e59874737dff7d1a1f74b85d609dba8ea466",
+                      "sync_time":  "2026-11-18T00:57:32.5794352+08:00",
+                      "task_id":  "imagegen-docs-push",
+                      "source_sha256":  "e4948c83e14219c87eb6fdafd374e59874737dff7d1a1f74b85d609dba8ea466",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+                      "attempt_id":  "attempt-01",
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-docs-git-release-20261118\\attempt-01\\commands.log"
+                  }
+              ]
+}

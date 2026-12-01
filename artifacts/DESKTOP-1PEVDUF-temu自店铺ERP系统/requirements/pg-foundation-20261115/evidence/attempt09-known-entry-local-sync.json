@@ -1,0 +1,22 @@
+﻿[
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/reports/attempt09-dsh-known-entry-addendum.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\reports\\attempt09-dsh-known-entry-addendum.md",
+        "source_sha256":  "a5b2cde983beab372aa35a61b53ce080ea1088cd28d97cbd7764eb5ce4fcd763",
+        "target_sha256":  "a5b2cde983beab372aa35a61b53ce080ea1088cd28d97cbd7764eb5ce4fcd763",
+        "sync_time":  "2026-11-15T22:00:24.7604444+08:00",
+        "task_id":  "pgexec-20261115-next",
+        "attempt_id":  "attempt09-known-entry",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30"
+    },
+    {
+        "source_path":  "D:/Code/temuproductanlay-pg-foundation-20261115/artifacts/requirements/pg-foundation-20261115/evidence/attempt09-dsh-known-entry-addendum.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\evidence\\attempt09-dsh-known-entry-addendum.json",
+        "source_sha256":  "4859214b7e99bc3662ddb21140d86735c38587aa99956edcd499a90ababbd90c",
+        "target_sha256":  "4859214b7e99bc3662ddb21140d86735c38587aa99956edcd499a90ababbd90c",
+        "sync_time":  "2026-11-15T22:00:25.2788562+08:00",
+        "task_id":  "pgexec-20261115-next",
+        "attempt_id":  "attempt09-known-entry",
+        "reviewed_commit":  "dd1ca17d55643718161143865fdda061a3645a30"
+    }
+]

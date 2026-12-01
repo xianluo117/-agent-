@@ -1,0 +1,15 @@
+{
+  "source_path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\pg-fixture-validation-20261117",
+  "target_path": "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-temu自店铺ERP系统\\requirements\\pg-foundation-20261115\\pg-fixture-validation-20261117",
+  "files": [
+    {"name":"report.md","source_sha256":"A967138CF71DAE9AACF8F415A6D10B700FAA846E419D474A0FA2063D7C77A316","target_sha256":"A967138CF71DAE9AACF8F415A6D10B700FAA846E419D474A0FA2063D7C77A316","bytes":2554},
+    {"name":"manifest.json","source_sha256":"10FFCE53B6495029733230530C0B090B9977FAEA944E199D780E3DCACC701211","target_sha256":"10FFCE53B6495029733230530C0B090B9977FAEA944E199D780E3DCACC701211","bytes":1681}
+  ],
+  "sync_status":"verified",
+  "task_id":"pg-fixture-validation-20261117",
+  "attempt_id":"attempt-02-full-access-retry",
+  "session_id":"session-b2f69c20-ee2f-4ec5-b1b3-df390a264182",
+  "reviewed_commit":"dd1ca17d55643718161143865fdda061a3645a30",
+  "excluded":["database","D:\\TemuData","C:\\user-data","env","credentials","source_code"],
+  "synced_at":"2026-11-17T03:26:00+08:00"
+}

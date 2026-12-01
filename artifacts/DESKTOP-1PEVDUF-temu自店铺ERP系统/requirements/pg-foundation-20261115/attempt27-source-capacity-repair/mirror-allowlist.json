@@ -1,0 +1,58 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt27-source-capacity-repair",
+    "fileCount":  8,
+    "destinationRoot":  "UNASSIGNED",
+    "transferred":  false,
+    "policy":  "Public report/parser/fixtures/tests/evidence only; no source/db/env/private material",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/REPORT.md",
+                      "sha256":  "732e96d1e24bf2ad6abed0a0173abe99a7657394677a048ad4199fea37758a03",
+                      "bytes":  6652
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/scripts/parse-config.mjs",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/scripts/parse-config.mjs",
+                      "sha256":  "faa731ddca744a0279946cc4939c5f0bdf43433123d8d0ba44fd19e9a9a62629",
+                      "bytes":  3051
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/tests/ts-parser.test.mjs",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/tests/ts-parser.test.mjs",
+                      "sha256":  "593939ba832ea1127dc1802fd0450b9f029c79ad289a97eaab7fb809cef4b80e",
+                      "bytes":  1618
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/fixtures/config-traps.ts",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/fixtures/config-traps.ts",
+                      "sha256":  "725db6103ba0398bdf2f26e373b0003446ea5f8dc0f3cf71837e3a34d4f88626",
+                      "bytes":  1008
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/evidence/preservation.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/evidence/preservation.json",
+                      "sha256":  "9d99fef59cfb6f777586ed464dda1d7d3f74e3cc512a1ee3c4f8e62f4f0afc36",
+                      "bytes":  30030
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/evidence/status.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/evidence/status.json",
+                      "sha256":  "66aaebe573e8bfe0d9eeab53d19cb22e8ba5c55283a655d71d14bb6686a5aca6",
+                      "bytes":  1000
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/evidence/ts-parser-tests.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/evidence/ts-parser-tests.txt",
+                      "sha256":  "7f6bbc8f355e50b847cf4db8ac0b3cb483db2d626eb66ed1f01861666096b243",
+                      "bytes":  174
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/evidence/node-syntax.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt27-source-capacity-repair/evidence/node-syntax.txt",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "bytes":  0
+                  }
+              ]
+}

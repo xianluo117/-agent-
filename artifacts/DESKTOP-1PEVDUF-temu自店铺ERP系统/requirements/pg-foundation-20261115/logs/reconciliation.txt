@@ -1,0 +1,23 @@
+﻿                                 version                                 | current_database | inet_server_addr | inet_server_port 
+-------------------------------------------------------------------------+------------------+------------------+------------------
+ PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit | foundation_final | 127.0.0.1        |            55439
+(1 row)
+
+ organization_id | warehouse_id | item_id | on_hand | reserved | ledger_on_hand | active_reserved 
+-----------------+--------------+---------+---------+----------+----------------+-----------------
+ synthetic-org   | legacy       |       1 |      30 |       17 |             30 |              17
+ synthetic-org   | legacy       |       3 |      20 |        3 |             20 |               3
+(2 rows)
+
+       id        |                             checksum                             |          applied_at           
+-----------------+------------------------------------------------------------------+-------------------------------
+ 0001_foundation | 043e48e071c9d39fc87b2c6702b905923e7c8ad050658bb3bc68989f2cb1a700 | 2026-11-15 16:46:28.767838+08
+(1 row)
+
+ status  | count 
+---------+-------
+ started |     2
+ applied |     1
+ failed  |     1
+(3 rows)
+

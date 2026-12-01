@@ -1,0 +1,32 @@
+﻿
+> @temu-analytics/server@1.0.0 test
+> vitest run --no-file-parallelism src/pg-foundation
+
+
+ RUN  v3.2.7 D:/Code/temuproductanlay-pg-foundation-20261115/apps/server
+
+stdout | src/pg-foundation/foundation.test.ts > real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version
+RECONCILIATION [{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"3","on_hand":"20","reserved":"3","version":"0","h":"20","r":"3","active":"3"},{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"1","on_hand":"30","reserved":"17","version":"24","h":"30","r":"17","active":"17"}]
+
+ ✓ src/pg-foundation/foundation.test.ts (10 tests) 15951ms
+   ✓ real isolated PostgreSQL foundation > applies, repeats, rejects checksum and concurrent runner; rolls back failed DDL  1119ms
+   ✓ real isolated PostgreSQL foundation > imports fixed snapshot, retries across run IDs without another opening, gates changes  541ms
+   ✓ real isolated PostgreSQL foundation > enforces cross-organization FK and immutable opening and direct-only mode  455ms
+   ✓ real isolated PostgreSQL foundation > rolls back insufficient balance, event, reservation and outbox atomically  311ms
+   ✓ real isolated PostgreSQL foundation > handles idempotent retries, conflicts and partial ship/release  547ms
+   ✓ real isolated PostgreSQL foundation > 100 concurrent requests cannot oversell; 100 retries commit once  11632ms
+   ✓ real isolated PostgreSQL foundation > legacy confirmation writes zero ledger; reversal requires approval and respects net limit  391ms
+   ✓ real isolated PostgreSQL foundation > retains manual note, shared identity and explicit unbound after recrawl  356ms
+   ✓ real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version  380ms
+ ✓ src/pg-foundation/repair.test.ts (6 tests) 4209ms
+   ✓ review repair real PG > initializes repair fixture  934ms
+   ✓ review repair real PG > H2 preserves multiple same-balance sources, partial confirms, retries and reconstructs controls  1552ms
+   ✓ review repair real PG > M2 rejects cross-org run, same-org wrong snapshot and mismatched legacy opening  685ms
+   ✓ review repair real PG > M1 destroys failed transaction connection, preserves primary and rollback error  598ms
+   ✓ review repair real PG > M1 migration disconnect preserves SQL error, releases pool and does not leak session settings  411ms
+
+ Test Files  2 passed (2)
+      Tests  16 passed (16)
+   Start at  17:08:42
+   Duration  23.24s (transform 323ms, setup 0ms, collect 2.01s, tests 20.16s, environment 0ms, prepare 314ms)
+

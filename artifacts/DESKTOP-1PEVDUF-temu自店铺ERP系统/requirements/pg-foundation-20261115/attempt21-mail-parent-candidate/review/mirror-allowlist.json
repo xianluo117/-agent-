@@ -1,0 +1,23 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt21-mail-parent-candidate",
+  "kind": "INDEPENDENT_STATIC_REVIEW",
+  "decision": "STATIC_ACCEPT",
+  "destinationRoot": "UNASSIGNED_REQUIRES_ROOT_APPROVAL",
+  "transferred": false,
+  "policy": "Exact public-safe review files only; no recursive copy/source/private/DB/env. No C execution authorization. Allowlist seal reported externally.",
+  "files": [
+    {
+      "source": "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/review/REPORT.md",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/review/REPORT.md",
+      "sha256": "96f0bec7519e49ca7360e391728f7f90752d693e2c5b52e710e84b1b7ac144b4",
+      "bytes": 8243
+    },
+    {
+      "source": "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/review/findings.json",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/review/findings.json",
+      "sha256": "1fbf53db4283d675826649847abaab029d0c3d49294846b0bec04af09255aab0",
+      "bytes": 3594
+    }
+  ]
+}

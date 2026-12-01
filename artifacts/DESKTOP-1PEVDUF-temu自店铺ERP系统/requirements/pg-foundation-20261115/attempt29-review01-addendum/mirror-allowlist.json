@@ -1,0 +1,30 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "review":  "attempt29-review01-addendum",
+    "decision":  "REQUEST_CHANGES_REMAINING",
+    "fileCount":  3,
+    "destinationRoot":  "UNASSIGNED_REQUIRES_APPROVAL",
+    "transferred":  false,
+    "policy":  "Exact addendum reports and two-input parser evidence only; original review/candidate immutable; no C/env/DB/private material",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01-addendum/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01-addendum/REPORT.md",
+                      "sha256":  "12a308fa1bebe3e4ae19b69ea6d07d773759f6b7800ac02ccd40fd4a091bb065",
+                      "bytes":  3613
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01-addendum/findings-delta.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01-addendum/findings-delta.json",
+                      "sha256":  "80dda93f0ce31d10f5b5975e604e85c3683281b400b1c2d12e0a9eecd817f993",
+                      "bytes":  1649
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01-addendum/command-results.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt29-review01-addendum/command-results.json",
+                      "sha256":  "f750fcc3f5b9a97457e791810e42b279419ba610df52015381869ff456287efe",
+                      "bytes":  1681
+                  }
+              ]
+}
+

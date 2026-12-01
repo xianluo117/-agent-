@@ -1,0 +1,79 @@
+﻿[
+    {
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\temu-product-integration-20261117\\attempt-01\\PLAN.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\temu-product-integration-20261117\\attempt-01\\PLAN.md",
+        "source_sha256":  "9bffd2a8f9f3a24249755e5ffbfed26d2d62f0329b65b5ad3325ba643781ea7a",
+        "target_sha256":  "9bffd2a8f9f3a24249755e5ffbfed26d2d62f0329b65b5ad3325ba643781ea7a",
+        "synchronized_at":  "2026-11-17T20:04:45.2614359+08:00",
+        "task_id":  "autoexcel-temu-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "uncommitted;base=4d4b98751181a67fc98a2590f42f97387f867aec;source_set=6f7f43280c64facf0264108a37cffefa87bfacde06d9d9470fc8f32392f0f240",
+        "verified":  true
+    },
+    {
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\temu-product-integration-20261117\\attempt-01\\CONTRACT.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\temu-product-integration-20261117\\attempt-01\\CONTRACT.md",
+        "source_sha256":  "776672d9836a69eb9eb900470e7712ab22a3d4a1daf394153d7f4bcaadfec573",
+        "target_sha256":  "776672d9836a69eb9eb900470e7712ab22a3d4a1daf394153d7f4bcaadfec573",
+        "synchronized_at":  "2026-11-17T20:04:45.7787416+08:00",
+        "task_id":  "autoexcel-temu-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "uncommitted;base=4d4b98751181a67fc98a2590f42f97387f867aec;source_set=6f7f43280c64facf0264108a37cffefa87bfacde06d9d9470fc8f32392f0f240",
+        "verified":  true
+    },
+    {
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\temu-product-integration-20261117\\attempt-01\\REPORT.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\temu-product-integration-20261117\\attempt-01\\REPORT.md",
+        "source_sha256":  "462decb53fc2ad48303540a2de07029d35f5c685e05bf88a08c680a6fcf7d5b3",
+        "target_sha256":  "462decb53fc2ad48303540a2de07029d35f5c685e05bf88a08c680a6fcf7d5b3",
+        "synchronized_at":  "2026-11-17T20:04:46.2990047+08:00",
+        "task_id":  "autoexcel-temu-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "uncommitted;base=4d4b98751181a67fc98a2590f42f97387f867aec;source_set=6f7f43280c64facf0264108a37cffefa87bfacde06d9d9470fc8f32392f0f240",
+        "verified":  true
+    },
+    {
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\temu-product-integration-20261117\\attempt-01\\TESTS.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\temu-product-integration-20261117\\attempt-01\\TESTS.md",
+        "source_sha256":  "b0c87020c866409d5f8bdbc444cf7fa68e71718d3b233df02212115f38b6869c",
+        "target_sha256":  "b0c87020c866409d5f8bdbc444cf7fa68e71718d3b233df02212115f38b6869c",
+        "synchronized_at":  "2026-11-17T20:04:46.8267076+08:00",
+        "task_id":  "autoexcel-temu-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "uncommitted;base=4d4b98751181a67fc98a2590f42f97387f867aec;source_set=6f7f43280c64facf0264108a37cffefa87bfacde06d9d9470fc8f32392f0f240",
+        "verified":  true
+    },
+    {
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\temu-product-integration-20261117\\attempt-01\\STARTUP.md",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\temu-product-integration-20261117\\attempt-01\\STARTUP.md",
+        "source_sha256":  "a12c6ad7718c7c95b9b6e3187b51494fcb0625d03ded79929d0807b3467693c8",
+        "target_sha256":  "a12c6ad7718c7c95b9b6e3187b51494fcb0625d03ded79929d0807b3467693c8",
+        "synchronized_at":  "2026-11-17T20:04:47.3345323+08:00",
+        "task_id":  "autoexcel-temu-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "uncommitted;base=4d4b98751181a67fc98a2590f42f97387f867aec;source_set=6f7f43280c64facf0264108a37cffefa87bfacde06d9d9470fc8f32392f0f240",
+        "verified":  true
+    },
+    {
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\temu-product-integration-20261117\\attempt-01\\commands.log",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\temu-product-integration-20261117\\attempt-01\\commands.log",
+        "source_sha256":  "f024fc225fa1e04d1c95524537933dc1e2f3db8b46ced1a07114925fd9cb47e9",
+        "target_sha256":  "f024fc225fa1e04d1c95524537933dc1e2f3db8b46ced1a07114925fd9cb47e9",
+        "synchronized_at":  "2026-11-17T20:04:47.8415513+08:00",
+        "task_id":  "autoexcel-temu-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "uncommitted;base=4d4b98751181a67fc98a2590f42f97387f867aec;source_set=6f7f43280c64facf0264108a37cffefa87bfacde06d9d9470fc8f32392f0f240",
+        "verified":  true
+    },
+    {
+        "source_path":  "D:\\Code\\temuproductexcel\\artifacts\\temu-product-integration-20261117\\attempt-01\\SOURCE-HASHES.json",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-Temu模板分析和产品表格生成程序\\requirements\\temu-product-integration-20261117\\attempt-01\\SOURCE-HASHES.json",
+        "source_sha256":  "844e5efedc4f254930c9770433c9d39303bf0031a11a094feea174c4e51815f8",
+        "target_sha256":  "844e5efedc4f254930c9770433c9d39303bf0031a11a094feea174c4e51815f8",
+        "synchronized_at":  "2026-11-17T20:04:48.3470020+08:00",
+        "task_id":  "autoexcel-temu-20261117",
+        "attempt_id":  "attempt-01",
+        "reviewed_commit":  "uncommitted;base=4d4b98751181a67fc98a2590f42f97387f867aec;source_set=6f7f43280c64facf0264108a37cffefa87bfacde06d9d9470fc8f32392f0f240",
+        "verified":  true
+    }
+]

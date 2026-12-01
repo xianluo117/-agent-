@@ -1,0 +1,45 @@
+﻿Secret scanner (3 exact offline dummy exceptions independently reviewed):
+{"files": 34, "secret_pattern_hits": []}
+git diff --cached --check
+git diff --cached --stat
+ .gitignore                                         |  27 ++
+ ...233\276\345\272\212\344\272\244\344\273\230.md" |  51 +++
+ HANDOFF.md                                         | 121 ++++++
+ README.md                                          |  66 +++
+ STATUS.md                                          |  23 ++
+ contracts/cancel.schema.json                       |  34 ++
+ contracts/input.schema.json                        | 441 +++++++++++++++++++++
+ contracts/result.schema.json                       | 339 ++++++++++++++++
+ examples/handoff/assets/spec-blue.png              | Bin 0 -> 74 bytes
+ examples/handoff/assets/spec-red.png               | Bin 0 -> 74 bytes
+ examples/handoff/draft.json                        | 171 ++++++++
+ examples/host-config.example.json                  |   8 +
+ fixtures/two-colors/assets/spec-blue.png           | Bin 0 -> 74 bytes
+ fixtures/two-colors/assets/spec-red.png            | Bin 0 -> 74 bytes
+ fixtures/two-colors/input.json                     | 191 +++++++++
+ handoff_tool.py                                    | 227 +++++++++++
+ imagegen_service/__init__.py                       |   2 +
+ imagegen_service/__main__.py                       |  80 ++++
+ imagegen_service/adapters.py                       | 128 ++++++
+ imagegen_service/consumer.py                       |  74 ++++
+ imagegen_service/contracts.py                      | 297 ++++++++++++++
+ imagegen_service/host_adapter.py                   | 294 ++++++++++++++
+ imagegen_service/self_hosted.py                    | 187 +++++++++
+ imagegen_service/service.py                        | 321 +++++++++++++++
+ make_fixture.py                                    |  65 +++
+ requirements.lock                                  |   4 +
+ tests/test_contracts.py                            | 104 +++++
+ tests/test_handoff.py                              | 154 +++++++
+ tests/test_host_transport.py                       | 164 ++++++++
+ tests/test_host_wiring.py                          | 316 +++++++++++++++
+ tests/test_output_assets.py                        | 111 ++++++
+ tests/test_review_regressions.py                   | 189 +++++++++
+ tests/test_self_hosted.py                          | 123 ++++++
+ tests/test_service.py                              | 134 +++++++
+ 34 files changed, 4446 insertions(+)
+Index / working file blob equality
+All 34 files match index after Git normalization
+Reviewed release tree:
+4eee3dbc748ed21db98f977091c80549f6b1b7f1
+CLI smoke commands: python -X utf8 -m imagegen_service --help; validate-input fixtures/two-colors
+Both exit 0; valid=true. No real calls.

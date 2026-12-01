@@ -1,0 +1,37 @@
+﻿[
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-channel\\mirror-allowlist.json",
+        "sha256":  "ca8570cf6e66f85e1ea5b90905866ba393dbb600e96a83a3190f5992fbca2938",
+        "bytes":  2622
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-channel\\mirror-allowlist.seal.txt",
+        "sha256":  "8db204c4a900d6cd7da32b750e7956cc089e1c958e279be6219971877c5d68ea",
+        "bytes":  157
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-channel\\PLAN.md",
+        "sha256":  "64812fa6f6596f75a8e9701c2afa0f81327d22923d26f4f4096e13d9676cc0c2",
+        "bytes":  10999
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-channel\\evidence\\status.json",
+        "sha256":  "a35e81c368cc2084f72be826eb88680ffcb0950eef2af6fb75a5817f8c9edbb4",
+        "bytes":  2229
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-channel\\scripts\\generate-B-key.ps1",
+        "sha256":  "2859eb274b616e93801a1ee99d5c9bc03601617ea6574566923226f07dcbd1f7",
+        "bytes":  2481
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-channel\\scripts\\provision.py",
+        "sha256":  "2abd2206a8bf81ff42175e17ae23355766bcc8fff5dcfe28f0b7e4e8be3708d8",
+        "bytes":  9115
+    },
+    {
+        "path":  "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\attempt15-channel\\scripts\\restricted-wrapper.py",
+        "sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+        "bytes":  831
+    }
+]

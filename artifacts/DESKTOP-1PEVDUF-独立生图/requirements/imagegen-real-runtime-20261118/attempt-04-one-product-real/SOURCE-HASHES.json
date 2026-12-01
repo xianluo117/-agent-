@@ -1,0 +1,115 @@
+{
+  "reviewed_commit": "503c8a83291e17f969bbea8b83df89f5440cbf23",
+  "implementation_commit": null,
+  "session_id": "session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f",
+  "source_set_sha256": "01e3f3d1aad6e7a1117fdb2faffc35daa4c82405aa89ea86a845f32dcdc82009",
+  "source_set_algorithm": "SHA256 ASCII json.dumps(files,sort_keys=True,separators=(comma,colon),ensure_ascii=True); sorted relative paths with path/sha256 only",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "a7bf6804bd4a2aac3895fbe76241ea703bbdda7c587ce9e77edb879ec67f4c71"
+    },
+    {
+      "path": "SERVICE.md",
+      "sha256": "cfc957e365cf8df1a7cc40207c0432175621ae5e5756cc9e74ffb30321874077"
+    },
+    {
+      "path": "contracts/input.normal.schema.json",
+      "sha256": "f897062da000710224e4e66a724a1fa1c5a24ec0d54028a3264ead71eb96f4c1"
+    },
+    {
+      "path": "docs/NORMAL-RUNTIME.md",
+      "sha256": "a38b9ae30d235e5ad9fcefbc3209adfd2986bf30e308d8fe3402cea0b0eb3b14"
+    },
+    {
+      "path": "docs/TESTING.md",
+      "sha256": "07b875152dd0ba6af64d6975763ac708934505c81bc753baa5294e3bffc7f9f2"
+    },
+    {
+      "path": "examples/service-config.example.json",
+      "sha256": "b163a0ab8cf79be43cef8fed4ac13b731ccfb822fded9575fea509cf24badd4c"
+    },
+    {
+      "path": "imagegen_service/api.py",
+      "sha256": "d6dc74c23b1df1d9845e03c01b68d070f609f2020d161fb81206942bb1c8672d"
+    },
+    {
+      "path": "imagegen_service/business.py",
+      "sha256": "35d50c04a13d1cdbd33fd918da1e462f0ed62ddb085720177648125713213c49"
+    },
+    {
+      "path": "imagegen_service/contracts.py",
+      "sha256": "fa026f6c707d138603f52100c7ad4ca4d18482bde0de7a3beb940264f9c156d7"
+    },
+    {
+      "path": "imagegen_service/delivery.py",
+      "sha256": "c0d643678b719aa43908e2f13e0d2489deccd08ed52de6bae19f90b8928b3ea0"
+    },
+    {
+      "path": "imagegen_service/limits.py",
+      "sha256": "b1279a3093ab7285a6df621476ae45f8c20ec8f01bda3e6d40976231de2a0e5e"
+    },
+    {
+      "path": "imagegen_service/model_adapter.py",
+      "sha256": "9ab3a223a2b3eac5454e45273a2e2d2f597e31694ace504bd729eaf5cfa336c5"
+    },
+    {
+      "path": "imagegen_service/png_validation.py",
+      "sha256": "f9ddbead610ef6f948ce4ce015b653fb132db41a55da1dba6cc0e2de09a13e94"
+    },
+    {
+      "path": "imagegen_service/runtime_config.py",
+      "sha256": "97220a41a317c1f48212832fb2211e9a6e5acd1c6d7bc0bfed995cd08d18c9aa"
+    },
+    {
+      "path": "imagegen_service/service_host.py",
+      "sha256": "878a825b18f214f5566e4c4b03be7869b0700564caf10c2bf35db4e8b810dc73"
+    },
+    {
+      "path": "imagegen_service/web/app.js",
+      "sha256": "e62167af14488fae7615a9085b39787afe09fcc1df571318400722cf4233c849"
+    },
+    {
+      "path": "imagegen_service/web/index.html",
+      "sha256": "f9aabf4c12e8d60c241ee0943b3ec66accd360ea0a923fab37620f6f76033598"
+    },
+    {
+      "path": "imagegen_service/worker.py",
+      "sha256": "d7facafc57facf7fea7fd92070d52ccfef3a6641a04e5f6f59d70d965c7e5801"
+    },
+    {
+      "path": "tests/probe_host_one_product.py",
+      "sha256": "c326d13f2ad48ffa458e19cadb4eeb912d1755a9a055ed094a554d48e5fa9390"
+    },
+    {
+      "path": "tests/run_one_product_real.py",
+      "sha256": "07c4024b4c5796b826118f50d660632a1778b25f559e9e67a8d744bf520816e9"
+    },
+    {
+      "path": "tests/test_model_adapter.py",
+      "sha256": "d4428a784e2e17fc10e3ebad1d93f517c44aca470e02960a970213bcdf602e1b"
+    },
+    {
+      "path": "tests/test_normal_api_delivery.py",
+      "sha256": "ecd781c0116dfa575cc9a5760eb67fdd26382b23fa5c5dbdfbab9e84dfb0a47f"
+    },
+    {
+      "path": "tests/test_normal_business.py",
+      "sha256": "f08337c07656dfb8f0d7a6b91de3b66a147f9bf38ea54a780eb1a91dd79a0aa9"
+    },
+    {
+      "path": "tests/test_normal_web.py",
+      "sha256": "7c79dab92b73684942451d743032a0eb9c4bb92574b62be0942077906de4f486"
+    },
+    {
+      "path": "tests/test_runtime_config.py",
+      "sha256": "55a317f2fb32e7ff26768924cf18cce321036a53e7b01f04992d4809c1701f82"
+    },
+    {
+      "path": "tests/test_service_host.py",
+      "sha256": "beb3ad3cd15701be28311f5a4a8209a56ae591dc1da48f3cc5cf4d03c35d99fa"
+    }
+  ],
+  "real_run_source_set_sha256_before_docstring_cleanup": "e64838c6ce9452a393857b7a62cf8749f8df61956a6e64113d7bca00f7871ba9",
+  "post_real_run_changes": "Only runtime/model module/factory docstrings and README optional-offline heading; no executable behavior changed."
+}

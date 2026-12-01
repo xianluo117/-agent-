@@ -1,0 +1,177 @@
+test_category_and_price (test_product_number.ProductNumberTests.test_category_and_price) ... ERROR
+test_collision_retries (test_product_number.ProductNumberTests.test_collision_retries) ... ERROR
+test_persistent_retry_and_beijing_date (test_product_number.ProductNumberTests.test_persistent_retry_and_beijing_date) ... ERROR
+test_actual_migration_upgrade_downgrade_offline (test_pg_product_number.PgProductNumberTests.test_actual_migration_upgrade_downgrade_offline) ... ok
+test_allocate_beijing_legacy_output_and_no_update (test_pg_product_number.PgProductNumberTests.test_allocate_beijing_legacy_output_and_no_update) ... ERROR
+test_changed_evidence_rolls_back (test_pg_product_number.PgProductNumberTests.test_changed_evidence_rolls_back) ... ERROR
+test_collision_retry_and_exhaustion (test_pg_product_number.PgProductNumberTests.test_collision_retry_and_exhaustion) ... ERROR
+test_constructor_no_io_scope_required_and_bounded_pool (test_pg_product_number.PgProductNumberTests.test_constructor_no_io_scope_required_and_bounded_pool) ... ok
+test_distinct_scope_used_for_same_source_and_number (test_pg_product_number.PgProductNumberTests.test_distinct_scope_used_for_same_source_and_number) ... ok
+test_import_conflict_rolls_back_all_prior_inserts (test_pg_product_number.PgProductNumberTests.test_import_conflict_rolls_back_all_prior_inserts) ... ok
+test_import_preserves_raw_text_and_export_omits_scope (test_pg_product_number.PgProductNumberTests.test_import_preserves_raw_text_and_export_omits_scope) ... ok
+test_invalid_snapshot_and_duplicate_preflight_no_io (test_pg_product_number.PgProductNumberTests.test_invalid_snapshot_and_duplicate_preflight_no_io) ... ok
+test_invalid_suffix_rolls_back (test_pg_product_number.PgProductNumberTests.test_invalid_suffix_rolls_back) ... ERROR
+test_lock_hash_stable_and_scope_separated (test_pg_product_number.PgProductNumberTests.test_lock_hash_stable_and_scope_separated) ... ok
+test_same_evidence_returns_frozen_row_without_suffix (test_pg_product_number.PgProductNumberTests.test_same_evidence_returns_frozen_row_without_suffix) ... ERROR
+test_scoped_text_schema (test_pg_product_number.PgProductNumberTests.test_scoped_text_schema) ... ok
+test_snapshot_bounds_fail_closed (test_pg_product_number.PgProductNumberTests.test_snapshot_bounds_fail_closed) ... ok
+test_store_timeout_rejects_non_integer_without_io (test_pg_product_number.PgProductNumberTests.test_store_timeout_rejects_non_integer_without_io) ... ok
+test_timeout_rejects_non_integer_before_engine_creation (test_pg_product_number.PgProductNumberTests.test_timeout_rejects_non_integer_before_engine_creation) ... ok
+test_write_budgets_and_identity_validation (test_pg_product_number.PgProductNumberTests.test_write_budgets_and_identity_validation) ... ERROR
+test_writer_engine_lazy_explicit_configuration (test_pg_product_number.PgProductNumberTests.test_writer_engine_lazy_explicit_configuration) ... ok
+test_image_executor (unittest.loader._FailedTest.test_image_executor) ... ERROR
+
+======================================================================
+ERROR: test_category_and_price (test_product_number.ProductNumberTests.test_category_and_price)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_product_number.py", line 11, in test_category_and_price
+    self.assertEqual(category_initials('女装>女式牛仔长裤'), ('女式牛仔长裤', 'nsnzck'))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 16, in category_initials
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_collision_retries (test_product_number.ProductNumberTests.test_collision_retries)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_product_number.py", line 35, in test_collision_retries
+    store.allocate('a', 'a', '女式牛仔长裤', '28', now=instant, suffix_factory=lambda: 'AAAAA')
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 47, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 16, in category_initials
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_persistent_retry_and_beijing_date (test_product_number.ProductNumberTests.test_persistent_retry_and_beijing_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_product_number.py", line 24, in test_persistent_retry_and_beijing_date
+    first = store.allocate('1688:a', 'old-a', '女式牛仔长裤', '28', now=instant, suffix_factory=lambda: 'AB123')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 47, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 16, in category_initials
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_allocate_beijing_legacy_output_and_no_update (test_pg_product_number.PgProductNumberTests.test_allocate_beijing_legacy_output_and_no_update)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 106, in test_allocate_beijing_legacy_output_and_no_update
+    self.assertEqual(self.allocate(suffix_factory=lambda: 'AB123'), self.row)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 47, in allocate
+    return self.store.allocate('1688:a', 'old-a', '女式牛仔长裤', '28.0',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\pg_product_number.py", line 110, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 16, in category_initials
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_changed_evidence_rolls_back (test_pg_product_number.PgProductNumberTests.test_changed_evidence_rolls_back)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 131, in test_changed_evidence_rolls_back
+    self.allocate()
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 47, in allocate
+    return self.store.allocate('1688:a', 'old-a', '女式牛仔长裤', '28.0',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\pg_product_number.py", line 110, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 16, in category_initials
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_collision_retry_and_exhaustion (test_pg_product_number.PgProductNumberTests.test_collision_retry_and_exhaustion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 137, in test_collision_retry_and_exhaustion
+    self.assertEqual(self.allocate(suffix_factory=lambda: next(suffixes)), self.row)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 47, in allocate
+    return self.store.allocate('1688:a', 'old-a', '女式牛仔长裤', '28.0',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\pg_product_number.py", line 110, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 16, in category_initials
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_invalid_suffix_rolls_back (test_pg_product_number.PgProductNumberTests.test_invalid_suffix_rolls_back)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 163, in test_invalid_suffix_rolls_back
+    self.allocate(suffix_factory=lambda: 'bad')
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 47, in allocate
+    return self.store.allocate('1688:a', 'old-a', '女式牛仔长裤', '28.0',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\pg_product_number.py", line 110, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 16, in category_initials
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_same_evidence_returns_frozen_row_without_suffix (test_pg_product_number.PgProductNumberTests.test_same_evidence_returns_frozen_row_without_suffix)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 122, in test_same_evidence_returns_frozen_row_without_suffix
+    self.assertEqual(self.allocate(suffix_factory=lambda: self.fail('must not allocate')), self.row)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 47, in allocate
+    return self.store.allocate('1688:a', 'old-a', '女式牛仔长裤', '28.0',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\pg_product_number.py", line 110, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 16, in category_initials
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_write_budgets_and_identity_validation (test_pg_product_number.PgProductNumberTests.test_write_budgets_and_identity_validation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 153, in test_write_budgets_and_identity_validation
+    self.allocate()
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_pg_product_number.py", line 47, in allocate
+    return self.store.allocate('1688:a', 'old-a', '女式牛仔长裤', '28.0',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\pg_product_number.py", line 110, in allocate
+    leaf, prefix = category_initials(category)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\selection_pipeline\product_number.py", line 16, in category_initials
+    from pypinyin import Style, lazy_pinyin
+ModuleNotFoundError: No module named 'pypinyin'
+
+======================================================================
+ERROR: test_image_executor (unittest.loader._FailedTest.test_image_executor)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_image_executor
+Traceback (most recent call last):
+  File "C:\Users\ED\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Code\xuanping-worktrees\dependency-repair-20261117\test_image_executor.py", line 13, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.490s
+
+FAILED (errors=10)

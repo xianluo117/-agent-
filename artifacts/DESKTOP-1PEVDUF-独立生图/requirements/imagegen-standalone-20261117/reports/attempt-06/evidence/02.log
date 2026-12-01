@@ -1,0 +1,6 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B -X utf8 handoff_tool.py freeze examples/handoff/draft.json D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\external-request
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T06:21:53.049871+00:00
+{"input_digest": "ea525753d96b6f69b69654239ce24b22120fb4fd07634eadf3f9dd54a4f4d165", "jobs": 6, "package": "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\external-request"}
+
+EXIT: 0

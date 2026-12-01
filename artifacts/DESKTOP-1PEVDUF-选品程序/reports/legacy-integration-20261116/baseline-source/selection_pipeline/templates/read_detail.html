@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}商品详情 · 选品工作台{% endblock %}
+{% block content %}
+<div class="breadcrumb"><a href="/products">商品目录</a><span aria-hidden="true"> / </span><span>商品详情</span></div>
+<section class="hero" data-enter><div><p class="eyebrow">商品查询</p><h1>商品详情</h1><p class="lede">本页仅展示当前身份已授权的字段。</p></div>{% if 'status' in item %}<div class="hero__meta"><strong>{{ state_labels.get(item.status,item.status) }}</strong><span>当前状态 · {{ item.status }}</span></div>{% endif %}</section>
+<section class="detail-grid" aria-labelledby="detail-title"><article class="panel"><h2 id="detail-title">商品信息</h2><dl class="facts">{% for key,value in item.items() %}<div><dt>{{ field_labels.get(key,key) }}</dt><dd>{{ value }}</dd></div>{% else %}<p>当前身份未获准查看商品字段。</p>{% endfor %}</dl></article><aside class="panel"><p class="eyebrow">查询边界</p><h2>字段与代次</h2><p class="lede lede--small">当前页面不提供编辑、重试或上架操作。查看其他商品，请返回目录继续筛选。</p><a class="button button--quiet" href="/products">返回商品目录</a></aside></section>
+{% endblock %}

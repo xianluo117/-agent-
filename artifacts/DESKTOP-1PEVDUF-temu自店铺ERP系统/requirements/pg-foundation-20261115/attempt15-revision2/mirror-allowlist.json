@@ -1,0 +1,47 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt15-plan",
+    "revision":  2,
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "destinationRoot":  "UNASSIGNED_REQUIRES_EXACT_LEAD_APPROVAL",
+    "transferred":  false,
+    "policy":  "Only exact listed public-safe files; no recursive copy/source/db/env/private credentials; PUBLICkey absent; independent review required after writer stops",
+    "files":  [
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/PLAN.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/PLAN.md",
+                      "sha256":  "98475e56a6bc8ca1effad99e18ed3e4c993b694bb891ab913a0513e6ba617023",
+                      "bytes":  14245
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/scripts/generate-B-key.ps1",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/scripts/generate-B-key.ps1",
+                      "sha256":  "68b86b50914404a69d6e3febc7306ca64a7e3c659924ea331b50d503898e901a",
+                      "bytes":  5586
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/scripts/provision.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/scripts/provision.py",
+                      "sha256":  "167a91d600e1c7a83dc1720f9433ab1467905baf10d504fa842d212e0cb2e40c",
+                      "bytes":  10093
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/scripts/restricted-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/scripts/restricted-wrapper.py",
+                      "sha256":  "4d54d026498da63d64796874ad3165b696fd9d928ee90fbc0e5ffdd09ffe1a5b",
+                      "bytes":  831
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/evidence/status.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/evidence/status.json",
+                      "sha256":  "875650e6c6551a4b7f54c11dc0296d986df21e17b4e50f3beefc623b0e6a7243",
+                      "bytes":  1339
+                  },
+                  {
+                      "source":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/evidence/prior-bundle-preservation.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt15-revision2/evidence/prior-bundle-preservation.json",
+                      "sha256":  "4afbb6ede0403e2e7094501ff54466eebb7555f209c3bf54533fb29ef36e1c73",
+                      "bytes":  2035
+                  }
+              ]
+}

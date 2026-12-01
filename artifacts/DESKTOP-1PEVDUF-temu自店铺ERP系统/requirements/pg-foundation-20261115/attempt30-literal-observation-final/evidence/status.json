@@ -1,0 +1,18 @@
+﻿{
+    "sourceEdits":  0,
+    "cliContract":  "PLATFORM_UNSUPPORTED_JSON_VERIFIED",
+    "task":  "pg-channel-20261116",
+    "modelConfigChanges":  0,
+    "selfApproved":  false,
+    "namedCases":  42,
+    "COperations":  0,
+    "source50Verified":  50,
+    "testExit":  0,
+    "attempt":  "attempt30-literal-observation-final",
+    "cliExit":  2,
+    "syntaxExit":  0,
+    "priorFilesVerified":  256,
+    "status":  "PENDING_C41_REVIEW",
+    "preservation":  "BEFORE_AFTER_HASH_BYTES_EQUAL",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f"
+}

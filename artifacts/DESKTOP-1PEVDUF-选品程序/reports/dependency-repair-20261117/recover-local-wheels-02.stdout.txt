@@ -1,0 +1,2 @@
+pypinyin-0.55.0 verified_files= 85 wheel_sha256= b36af9a175f527c3fe1c3d2491de9d71cd57a2c3c464aaafa9ba6f217767813f
+pillow-13.0.0 verified_files= 119 wheel_sha256= 9a5bda3cb8e73bf303be49613782425f40109cf190ed55c2a9fe90e94e0aea9f

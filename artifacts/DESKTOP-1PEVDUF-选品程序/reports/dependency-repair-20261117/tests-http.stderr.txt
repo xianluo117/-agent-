@@ -1,0 +1,6 @@
+test_synthetic_http_flow (reports.dependency-repair-20261117.http_acceptance.SyntheticHTTPAcceptance.test_synthetic_http_flow) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 2.397s
+
+OK

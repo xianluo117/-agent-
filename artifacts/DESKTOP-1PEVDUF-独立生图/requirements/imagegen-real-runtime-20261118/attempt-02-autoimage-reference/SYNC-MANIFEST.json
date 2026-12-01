@@ -1,0 +1,17 @@
+[
+  {
+    "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-02-autoimage-reference\\PLAN.md",
+    "sha256": "2d7032257703681bcbf50128ef11b825a0feaf4a66dad7b945f038034a57f018",
+    "reviewed_commit": "503c8a83291e17f969bbea8b83df89f5440cbf23"
+  },
+  {
+    "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-02-autoimage-reference\\REPORT.md",
+    "sha256": "156915d4893311b67e9bade0a207d3fb41ef42a901301a0debd537f66a236892",
+    "reviewed_commit": "503c8a83291e17f969bbea8b83df89f5440cbf23"
+  },
+  {
+    "source_path": "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-02-autoimage-reference\\commands.log",
+    "sha256": "1477f2c86318930c88fcf52de4894e88b48edad84cdab787b7240d3213451e93",
+    "reviewed_commit": "503c8a83291e17f969bbea8b83df89f5440cbf23"
+  }
+]

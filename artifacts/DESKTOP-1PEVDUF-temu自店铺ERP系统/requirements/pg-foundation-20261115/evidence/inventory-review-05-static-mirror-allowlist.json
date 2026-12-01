@@ -1,0 +1,21 @@
+{
+  "review": "inventory-review-05-static",
+  "policy": "Only these exact sanitized reports and review summary JSON; no recursive mirroring, source/patch/db/fixtures/vault/audit/secret contents excluded; this allowlist does not authorize files referenced inside a manifest",
+  "files": [
+    {
+      "path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\inventory-review-05-static.md",
+      "sha256": "7a125af8bb43622636cc4fc12fccd8da54883c577ca3403a5607f1fdd2ee037b",
+      "bytes": 12516
+    },
+    {
+      "path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\evidence\\inventory-review-05-static.json",
+      "sha256": "f5d91a4be6e99f1d9eec0faf9dbb941928ef4a0ab78ec2774df8aaf604903f2c",
+      "bytes": 95230
+    },
+    {
+      "path": "D:\\Code\\temuproductanlay-pg-foundation-20261115\\artifacts\\requirements\\pg-foundation-20261115\\reports\\inventory-review-04-static.md",
+      "sha256": "d98b803f3380e437c40bfd40e717c5057cd32667ebbb939ab2a650e574c3c83d",
+      "bytes": 13431
+    }
+  ]
+}

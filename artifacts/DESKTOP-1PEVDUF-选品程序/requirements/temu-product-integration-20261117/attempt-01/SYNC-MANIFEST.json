@@ -1,0 +1,174 @@
+{
+  "requirement_id": "temu-product-integration-20261117",
+  "task_id": "catalog-temu-20261117",
+  "attempt": "attempt-01",
+  "status": "completed_receiver_and_real_two_program_isolated_http_verified",
+  "base_commit": "4da9df4317fa77438fc0c8fe956da5fffc699830",
+  "policy": "Explicit reports/logs/hash-only allowlist. No source contents, env, database, fixture, Excel, STOP marker, or self-recursive manifest hash.",
+  "files": [
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\PLAN.md",
+      "sha256": "622f700af9cde0f4e5b0b7859db0e7aa537ffb71926c2ec1007e3897f58303be"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\CONTRACT.md",
+      "sha256": "8aeed680d115371e7fc0fed591d5670d78fa6db7acb5388cd9b550542215bd68"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\REPORT.md",
+      "sha256": "6d38aabe6673c3b6c34e9c1098f66e3a9fdcaea3c7b50376e4416dc4f2fd5c9a"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\TESTS.md",
+      "sha256": "fb3a03ee3e21b1d6d5e538a9f46b5b117992e8924f263c142276431c5bbbcf86"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\STARTUP.md",
+      "sha256": "d4df5b805a650c319f09de799cfb8993da9107f1a45e7167215ba3a0d233631c"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\commands.log",
+      "sha256": "df1eca4b1f68982cdc951bd7455cfa2337994241485c1b7513bcc8390ae91e21"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\SOURCE-HASHES.json",
+      "sha256": "1064d72b45dcfb8b4a966c7d4f998e1877ff04e6af1fa658ad0a4d17b65314f0"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\legacy-unit.log",
+      "sha256": "15e9c5b7630fff2d57d40bf542ebed64b6003a064341d37ba5954cd7727aa4df"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\legacy-unit-confirmed.log",
+      "sha256": "809aa4c5775c1fe6d9d03778894c388a6e561c289011acb4d1672302ddca06c3"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\unit-tests.log",
+      "sha256": "d9cd7dc1db3fc18e77aae45c5b583508e366590cfa9a6d374ae13913d7fbf033"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-query-verification.json",
+      "sha256": "e78b9294d924630a80edd51e854bf7daf8b1ca72326f6d06a3b11e1608d82fcc"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\live-result.json",
+      "sha256": "e496d1dc4e6ef729bf8ff5ae853302db1509f0dc5c7368356ec688c724afe50f"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\initdb.stdout.log",
+      "sha256": "01f5515b1adc3ef1c5ed663c2db35bf9e730041ee12bc07f9fa378657290ab04"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\initdb.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\pg-start.stdout.log",
+      "sha256": "46038efb813fbca18a92272496901190638dea3f97b51f7af0daa1ca2eb13818"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\pg-start.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\pg-stop.stdout.log",
+      "sha256": "3589d2bd01f8295cc7c9ec3f5e07625fcd347ccb6f33f2d80edafe5f5217c1fb"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\pg-stop.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\postgres.log",
+      "sha256": "e20d9f6317f83ea045ff577a10894a750c8657865d09633e8c90fd9552f05b8a"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\http.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-01\\http.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\live-result.json",
+      "sha256": "da4b530a9e9122ab5d9c7736330ab2fb9635920cef86d393e36796a9b45577de"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\initdb.stdout.log",
+      "sha256": "cad9310e653cd4db5a775e3429f89751aa1b9a1695d6ab0a4ced792ed2ceca46"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\initdb.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\pg-start.stdout.log",
+      "sha256": "46038efb813fbca18a92272496901190638dea3f97b51f7af0daa1ca2eb13818"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\pg-start.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\pg-stop.stdout.log",
+      "sha256": "3589d2bd01f8295cc7c9ec3f5e07625fcd347ccb6f33f2d80edafe5f5217c1fb"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\pg-stop.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\postgres.log",
+      "sha256": "16af477ced53787d73c92bd959347ce95105eea94e2a33ab163cf19d26cf7c49"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\http.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\normal-acceptance-02\\http.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\live-result.json",
+      "sha256": "e15149024a8aa3e766d385f551dc79fa27da18560c0b648587d300835515539d"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\initdb.stdout.log",
+      "sha256": "c69f5dcd8de2af796616e9271b063f3d966b0b5f0496f3f8cd4f9ade43891f0a"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\initdb.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\pg-start.stdout.log",
+      "sha256": "46038efb813fbca18a92272496901190638dea3f97b51f7af0daa1ca2eb13818"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\pg-start.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\pg-stop.stdout.log",
+      "sha256": "3589d2bd01f8295cc7c9ec3f5e07625fcd347ccb6f33f2d80edafe5f5217c1fb"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\pg-stop.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\postgres.log",
+      "sha256": "02b4fb5dc27779ecf069d4a05ae9eb7b1fd567443086aac226ea0fccfe3c56e5"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\http.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_path": "D:\\Code\\xuanping\\artifacts\\temu-product-integration-20261117\\attempt-01\\cross-cross-01\\http.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

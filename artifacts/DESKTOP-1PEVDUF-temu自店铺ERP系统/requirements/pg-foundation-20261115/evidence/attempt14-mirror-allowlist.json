@@ -1,0 +1,65 @@
+{
+  "policy": "Exact sanitized reports/logs/hash evidence only; no source patch raw database env credentials; no transfer",
+  "files": [
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/reports/attempt14-repair.md",
+      "sha256": "92fe0f93ef9231fc488bc0c30d5e3fa758ebfa63e580dd9a76ecd4d4bcc99c9c",
+      "bytes": 4714
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/reports/attempt14-linux-readonly-plan.md",
+      "sha256": "9f4ab7cb55b042b8301ad58ac2dc62c06965d977bc6cedf495b7108f94789ca0",
+      "bytes": 3234
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt14-manifest.json",
+      "sha256": "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+      "bytes": 11487
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt14-process-check.json",
+      "sha256": "9918754104b625bf701257c26216b8708398da8e8748dced03d4a1be4a423a53",
+      "bytes": 257
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/attempt14-direct.txt",
+      "sha256": "b99b37dd8ddd90911e7492d42c251039d2635d00dc7616ad8c018522196e08b7",
+      "bytes": 949
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/attempt14-direct.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt14-direct-before.json",
+      "sha256": "22354c0b6b678ef5cdff0113bfa4c97ac34365bc58f1f0accec99474e3510f0b",
+      "bytes": 8332
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt14-direct-after.json",
+      "sha256": "22354c0b6b678ef5cdff0113bfa4c97ac34365bc58f1f0accec99474e3510f0b",
+      "bytes": 8332
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/attempt14-typecheck.txt",
+      "sha256": "5ec2255cd0dae2dda691c85c44c07973ea3a859a5d6d1ef14ac70457daa4ad08",
+      "bytes": 377
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/logs/attempt14-typecheck.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt14-typecheck-before.json",
+      "sha256": "22354c0b6b678ef5cdff0113bfa4c97ac34365bc58f1f0accec99474e3510f0b",
+      "bytes": 8332
+    },
+    {
+      "path": "artifacts/requirements/pg-foundation-20261115/evidence/attempt14-typecheck-after.json",
+      "sha256": "22354c0b6b678ef5cdff0113bfa4c97ac34365bc58f1f0accec99474e3510f0b",
+      "bytes": 8332
+    }
+  ]
+}

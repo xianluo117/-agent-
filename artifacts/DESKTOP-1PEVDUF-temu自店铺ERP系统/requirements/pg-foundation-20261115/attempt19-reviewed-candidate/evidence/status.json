@@ -1,0 +1,33 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt19-reviewed-candidate",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "base":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "fullDiff":  "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "fullDiffMethod":  "Inherited not regenerated",
+    "original50Verified":  50,
+    "original50":  "UNCHANGED_HASH_BYTES",
+    "priorFilesVerified":  28,
+    "revision3Attempt16Attempt18":  "UNCHANGED_HASH_BYTES",
+    "attempt18":  "SEVEN_FILE_PARTIAL_RECORD_NOT_RETROACTIVELY_SEALED",
+    "installedEvidence":  "A_ROOT_OBSERVED_RELAYED_DIRECT_HANDOFF",
+    "candidate":  "SYSTEM_PINNED49371_NO_KEY_OVERRIDES_NO_F",
+    "syntax":  "AST_PASS",
+    "mockTests":  14,
+    "mockResult":  "PASS_NO_REAL_USERADD",
+    "apply":  "MAIN_AND_CREATION_RUNNER_DISABLED",
+    "remainingExternalAcceptanceFact":  "Actual installed system-account behavior with pinned49371, especially mail-spool creation/absence",
+    "fourStates":  {
+                       "C":  "A_OBSERVED_ROLLBACK_ABSENT_STAGE_RETAINED_NO_NEW_ACTION",
+                       "business":  "NOT_VALIDATED_NOT_ACCEPTED",
+                       "candidate":  "PENDING_INDEPENDENT_REVIEW_THEN_ROOT_DECISION",
+                       "B":  "USER_REPORTED_LOADED_AGENT_BLOCKED_NO_RETRY"
+                   },
+    "privateAccess":  false,
+    "webSearches":  0,
+    "CConnections":  0,
+    "agentRetries":  0,
+    "aclMutations":  0,
+    "mirrorTransfers":  0,
+    "selfApproved":  false
+}

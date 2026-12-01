@@ -1,0 +1,123 @@
+Collecting SQLAlchemy<2.1,>=2.0 (from -r requirements-catalog-service.txt (line 2))
+  Obtaining dependency information for SQLAlchemy<2.1,>=2.0 from https://files.pythonhosted.org/packages/b5/cf/95becaaa2690a8c5a92238337590948323da9af5644d903422266b473db4/sqlalchemy-2.0.58-cp312-cp312-win_amd64.whl.metadata
+  Downloading sqlalchemy-2.0.58-cp312-cp312-win_amd64.whl.metadata (9.9 kB)
+Collecting psycopg[binary]<4,>=3.2 (from -r requirements-catalog-service.txt (line 3))
+  Obtaining dependency information for psycopg[binary]<4,>=3.2 from https://files.pythonhosted.org/packages/52/5d/a7957d1b5484f8e5094a15b1a400929324f978b670bd4a95179e1a012ec2/psycopg-3.3.9-py3-none-any.whl.metadata
+  Downloading psycopg-3.3.9-py3-none-any.whl.metadata (4.4 kB)
+Collecting alembic<2,>=1.13 (from -r requirements-catalog-service.txt (line 4))
+  Obtaining dependency information for alembic<2,>=1.13 from https://files.pythonhosted.org/packages/11/3c/8740f5b4e1bd57333e4f84265b9b6363da4f7cf70f5622dd1e2fde7a0bd5/alembic-1.20.1-py3-none-any.whl.metadata
+  Downloading alembic-1.20.1-py3-none-any.whl.metadata (7.3 kB)
+Collecting fastapi<1,>=0.115 (from -r requirements-catalog-service.txt (line 5))
+  Obtaining dependency information for fastapi<1,>=0.115 from https://files.pythonhosted.org/packages/20/b6/2424da1e40825d3fc54539621811f34e21472499677c9490e4967270e38e/fastapi-0.163.1-py3-none-any.whl.metadata
+  Downloading fastapi-0.163.1-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn<1,>=0.30 (from -r requirements-catalog-service.txt (line 7))
+  Obtaining dependency information for uvicorn<1,>=0.30 from https://files.pythonhosted.org/packages/38/0c/b54a4fdd7f90a3af8b02ebc9ce6712c2c208b7926a2f7bad95c33ebbe943/uvicorn-0.54.0-py3-none-any.whl.metadata
+  Downloading uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting httpx<1,>=0.27 (from -r requirements-catalog-service.txt (line 9))
+  Obtaining dependency information for httpx<1,>=0.27 from https://files.pythonhosted.org/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl.metadata
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting greenlet>=1 (from SQLAlchemy<2.1,>=2.0->-r requirements-catalog-service.txt (line 2))
+  Obtaining dependency information for greenlet>=1 from https://files.pythonhosted.org/packages/c3/71/d79f1791f824f8ff15c2978746640467ae932a2365e0201069f7f272395f/greenlet-3.5.6-cp312-cp312-win_amd64.whl.metadata
+  Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl.metadata (3.9 kB)
+Collecting typing-extensions>=4.6.0 (from SQLAlchemy<2.1,>=2.0->-r requirements-catalog-service.txt (line 2))
+  Obtaining dependency information for typing-extensions>=4.6.0 from https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting tzdata (from psycopg[binary]<4,>=3.2->-r requirements-catalog-service.txt (line 3))
+  Obtaining dependency information for tzdata from https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl.metadata
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting psycopg-binary==3.3.9 (from psycopg[binary]<4,>=3.2->-r requirements-catalog-service.txt (line 3))
+  Obtaining dependency information for psycopg-binary==3.3.9 from https://files.pythonhosted.org/packages/81/a7/afe5fe01b4100454ea6543ac84c8b38a3713d6f27790253798ba50f2ef2a/psycopg_binary-3.3.9-cp312-cp312-win_amd64.whl.metadata
+  Downloading psycopg_binary-3.3.9-cp312-cp312-win_amd64.whl.metadata (2.8 kB)
+Collecting Mako (from alembic<2,>=1.13->-r requirements-catalog-service.txt (line 4))
+  Obtaining dependency information for Mako from https://files.pythonhosted.org/packages/6d/a0/053d6af3e8f871e0073b4a36732d9e65be77a72e5434c31b94f6af78a6bb/mako-1.4.3-py3-none-any.whl.metadata
+  Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+Collecting starlette>=0.46.0 (from fastapi<1,>=0.115->-r requirements-catalog-service.txt (line 5))
+  Obtaining dependency information for starlette>=0.46.0 from https://files.pythonhosted.org/packages/88/2e/947cfe02def9371c07cd5bf5b6b61c829e9aecb9904db02a66cfafbc1eec/starlette-1.10.0-py3-none-any.whl.metadata
+  Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting anyio>=4.1.0 (from fastapi<1,>=0.115->-r requirements-catalog-service.txt (line 5))
+  Obtaining dependency information for anyio>=4.1.0 from https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl.metadata
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting pydantic>=2.9.0 (from fastapi<1,>=0.115->-r requirements-catalog-service.txt (line 5))
+  Obtaining dependency information for pydantic>=2.9.0 from https://files.pythonhosted.org/packages/72/b8/b864503789ef5c58597d2a7b4adbee62c26440ab1e682581fc6838df8947/pydantic-2.14.3-py3-none-any.whl.metadata
+  Downloading pydantic-2.14.3-py3-none-any.whl.metadata (141 kB)
+     ------------------------------------ 141.5/141.5 kB 233.6 kB/s eta 0:00:00
+Collecting typing-inspection>=0.4.2 (from fastapi<1,>=0.115->-r requirements-catalog-service.txt (line 5))
+  Obtaining dependency information for typing-inspection>=0.4.2 from https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl.metadata
+  Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi<1,>=0.115->-r requirements-catalog-service.txt (line 5))
+  Obtaining dependency information for annotated-doc>=0.0.2 from https://files.pythonhosted.org/packages/cd/f5/3dd85d583e55be76cd02b1fc9bbec771b12d63124b01661d9535ccf8721f/annotated_doc-0.0.6-py3-none-any.whl.metadata
+  Downloading annotated_doc-0.0.6-py3-none-any.whl.metadata (6.5 kB)
+Collecting opentelemetry-api>=1.44.0 (from fastapi<1,>=0.115->-r requirements-catalog-service.txt (line 5))
+  Obtaining dependency information for opentelemetry-api>=1.44.0 from https://files.pythonhosted.org/packages/a9/2d/610db864d7513158cebb8f36cc88e67e73bd6c7aa1905ef18d89e1281c81/opentelemetry_api-1.45.2-py3-none-any.whl.metadata
+  Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+Collecting click>=7.0 (from uvicorn<1,>=0.30->-r requirements-catalog-service.txt (line 7))
+  Obtaining dependency information for click>=7.0 from https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl.metadata
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting h11>=0.8 (from uvicorn<1,>=0.30->-r requirements-catalog-service.txt (line 7))
+  Obtaining dependency information for h11>=0.8 from https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl.metadata
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting certifi (from httpx<1,>=0.27->-r requirements-catalog-service.txt (line 9))
+  Obtaining dependency information for certifi from https://files.pythonhosted.org/packages/32/d1/a3652fe2c19134d0d15922177821d863cbd7e842d53a21bbe7e8e3a1b5ac/certifi-2026.10.23-py3-none-any.whl.metadata
+  Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx<1,>=0.27->-r requirements-catalog-service.txt (line 9))
+  Obtaining dependency information for httpcore==1.* from https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl.metadata
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting idna (from httpx<1,>=0.27->-r requirements-catalog-service.txt (line 9))
+  Obtaining dependency information for idna from https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl.metadata
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi<1,>=0.115->-r requirements-catalog-service.txt (line 5))
+  Obtaining dependency information for annotated-types>=0.6.0 from https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl.metadata
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.4 (from pydantic>=2.9.0->fastapi<1,>=0.115->-r requirements-catalog-service.txt (line 5))
+  Obtaining dependency information for pydantic-core==2.50.4 from https://files.pythonhosted.org/packages/82/88/d438a8fcf3738e9ff2670f724047ca3893ec899bcd5cdfc077a2aab133c6/pydantic_core-2.50.4-cp312-cp312-win_amd64.whl.metadata
+  Downloading pydantic_core-2.50.4-cp312-cp312-win_amd64.whl.metadata (6.7 kB)
+Collecting MarkupSafe>=2.0 (from Mako->alembic<2,>=1.13->-r requirements-catalog-service.txt (line 4))
+  Obtaining dependency information for MarkupSafe>=2.0 from https://files.pythonhosted.org/packages/3f/bf/62495e180b7000aaf30000fff849e933f74264638057176cf46852500adc/markupsafe-3.0.4-cp312-cp312-win_amd64.whl.metadata
+  Downloading markupsafe-3.0.4-cp312-cp312-win_amd64.whl.metadata (2.8 kB)
+Downloading sqlalchemy-2.0.58-cp312-cp312-win_amd64.whl (2.2 MB)
+   ---------------------------------------- 2.2/2.2 MB 205.3 kB/s eta 0:00:00
+Downloading psycopg_binary-3.3.9-cp312-cp312-win_amd64.whl (2.9 MB)
+   ---------------------------------------- 2.9/2.9 MB 452.3 kB/s eta 0:00:00
+Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+   -------------------------------------- 270.4/270.4 kB 354.4 kB/s eta 0:00:00
+Downloading fastapi-0.163.1-py3-none-any.whl (154 kB)
+   -------------------------------------- 154.5/154.5 kB 307.7 kB/s eta 0:00:00
+Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+   ---------------------------------------- 87.4/87.4 kB 821.1 kB/s eta 0:00:00
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+   ---------------------------------------- 73.5/73.5 kB 213.1 kB/s eta 0:00:00
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+   ---------------------------------------- 78.8/78.8 kB 486.1 kB/s eta 0:00:00
+Downloading annotated_doc-0.0.6-py3-none-any.whl (5.3 kB)
+Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+   -------------------------------------- 134.5/134.5 kB 362.3 kB/s eta 0:00:00
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+   -------------------------------------- 126.2/126.2 kB 106.0 kB/s eta 0:00:00
+Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl (324 kB)
+   -------------------------------------- 324.2/324.2 kB 146.7 kB/s eta 0:00:00
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+   ---------------------------------------- 69.6/69.6 kB 253.6 kB/s eta 0:00:00
+Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+   ---------------------------------------- 60.3/60.3 kB 59.4 kB/s eta 0:00:00
+Downloading pydantic-2.14.3-py3-none-any.whl (494 kB)
+   --------------------------------------- 494.1/494.1 kB 33.8 kB/s eta 0:00:00
+Downloading pydantic_core-2.50.4-cp312-cp312-win_amd64.whl (2.3 MB)
+   ---------------------------------------- 2.3/2.3 MB 90.3 kB/s eta 0:00:00
+Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+   ---------------------------------------- 80.6/80.6 kB 54.3 kB/s eta 0:00:00
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+   ---------------------------------------- 45.6/45.6 kB 34.8 kB/s eta 0:00:00
+Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+   --------------------------------------- 135.1/135.1 kB 90.8 kB/s eta 0:00:00
+Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+   ---------------------------------------- 80.2/80.2 kB 171.8 kB/s eta 0:00:00
+Downloading psycopg-3.3.9-py3-none-any.whl (219 kB)
+   -------------------------------------- 219.0/219.0 kB 106.0 kB/s eta 0:00:00
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+   -------------------------------------- 348.2/348.2 kB 191.4 kB/s eta 0:00:00
+Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading markupsafe-3.0.4-cp312-cp312-win_amd64.whl (14 kB)
+Installing collected packages: tzdata, typing-extensions, psycopg-binary, MarkupSafe, idna, h11, greenlet, click, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, SQLAlchemy, pydantic-core, psycopg, opentelemetry-api, Mako, httpcore, anyio, starlette, pydantic, httpx, alembic, fastapi
+Successfully installed Mako-1.4.3 MarkupSafe-3.0.4 SQLAlchemy-2.0.58 alembic-1.20.1 annotated-doc-0.0.6 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.10.23 click-8.5.1 fastapi-0.163.1 greenlet-3.5.6 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.20 opentelemetry-api-1.45.2 psycopg-3.3.9 psycopg-binary-3.3.9 pydantic-2.14.3 pydantic-core-2.50.4 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.54.0

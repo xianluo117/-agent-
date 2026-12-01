@@ -1,0 +1,16 @@
+UTC=2026-11-17T07:55:52.170779+00:00
+COMMAND=["D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe", "-B", "-X", "utf8", "-m", "unittest", "discover", "-s", "tests", "-p", "test_self_hosted.py", "-v"]
+test_explicit_origin_and_token_only (test_self_hosted.SelfHostedTests.test_explicit_origin_and_token_only) ... ok
+test_failure_responses_do_not_retry (test_self_hosted.SelfHostedTests.test_failure_responses_do_not_retry) ... ok
+test_get_checks_id_filename_status_and_full_metadata (test_self_hosted.SelfHostedTests.test_get_checks_id_filename_status_and_full_metadata) ... ok
+test_get_success_and_escaped_id (test_self_hosted.SelfHostedTests.test_get_success_and_escaped_id) ... ok
+test_header_injection_fails_before_transport (test_self_hosted.SelfHostedTests.test_header_injection_fails_before_transport) ... ok
+test_multipart_exact_fields_bytes_and_bearer (test_self_hosted.SelfHostedTests.test_multipart_exact_fields_bytes_and_bearer) ... ok
+test_processing_and_invalid_metadata_are_not_success (test_self_hosted.SelfHostedTests.test_processing_and_invalid_metadata_are_not_success) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.018s
+
+OK
+
+EXIT_CODE=0

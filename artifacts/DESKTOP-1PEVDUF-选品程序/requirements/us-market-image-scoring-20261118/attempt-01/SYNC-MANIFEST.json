@@ -1,0 +1,22 @@
+﻿{
+    "files":  [
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-01/PLAN.md",
+                      "sha256":  "d97156f72a7c0d334a2f3830d7aac8ac884e93f43060d825db7dac566c673a13",
+                      "bytes":  32595,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  },
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-01/REPORT.md",
+                      "sha256":  "75233ffbb84a1a092d58a2cfaa697369376cceecb196e8a4a62b0c5982295c45",
+                      "bytes":  6736,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  },
+                  {
+                      "source_path":  "artifacts/us-market-image-scoring-20261118/attempt-01/commands.log",
+                      "sha256":  "b03e05ec6df5be9356580f28bf9e653afffc22e7d887bd169e04c6f6462a7b0b",
+                      "bytes":  7768,
+                      "reviewed_commit":  "6c1d349a6bb2eed50127f5ff3e360db007ad6c8e"
+                  }
+              ]
+}

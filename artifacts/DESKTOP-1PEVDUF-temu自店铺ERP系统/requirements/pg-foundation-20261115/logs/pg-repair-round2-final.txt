@@ -1,0 +1,53 @@
+﻿
+> @temu-analytics/server@1.0.0 test
+> vitest run --no-file-parallelism src/pg-foundation
+
+
+ RUN  v3.2.7 D:/Code/temuproductanlay-pg-foundation-20261115/apps/server
+
+stdout | src/pg-foundation/repair.test.ts > review repair real PG > M1 destroys failed transaction connection, preserves primary and rollback error
+FAULT_TARGET_VERIFIED {"target":{"address":"127.0.0.1","port":55441,"database":"repair_round2_final","pid":24104},"controller":{"address":"127.0.0.1","port":55441,"database":"repair_round2_final","pid":24120},"ownership":"target PID obtained on own transaction connection"}
+
+stdout | src/pg-foundation/repair.test.ts > review repair real PG > M1 migration disconnect preserves SQL error, releases pool and does not leak session settings
+MIGRATION_FAULT_TARGET_VERIFIED {"address":"127.0.0.1","port":55441,"database":"repair_round2_final","pid":4300}
+
+ ✓ src/pg-foundation/repair.test.ts (6 tests) 3247ms
+   ✓ review repair real PG > initializes repair fixture  431ms
+   ✓ review repair real PG > H2 preserves multiple same-balance sources, partial confirms, retries and reconstructs controls  1097ms
+   ✓ review repair real PG > M2 rejects cross-org run, same-org wrong snapshot and mismatched legacy opening  784ms
+   ✓ review repair real PG > M1 destroys failed transaction connection, preserves primary and rollback error  396ms
+   ✓ review repair real PG > M1 migration disconnect preserves SQL error, releases pool and does not leak session settings  522ms
+stdout | src/pg-foundation/foundation.test.ts > real isolated PostgreSQL foundation > reconciles full ledger and active reservations exactly; count uses version
+RECONCILIATION [{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"3","on_hand":"20","reserved":"3","version":"0","h":"20","r":"3","active":"3"},{"organization_id":"synthetic-org","warehouse_id":"legacy","item_id":"1","on_hand":"30","reserved":"17","version":"24","h":"30","r":"17","active":"17"}]
+
+ ✓ src/pg-foundation/foundation.test.ts (10 tests) 13900ms
+   ✓ real isolated PostgreSQL foundation > applies, repeats, rejects checksum and concurrent runner; rolls back failed DDL  645ms
+   ✓ real isolated PostgreSQL foundation > imports fixed snapshot, retries across run IDs without another opening, gates changes  381ms
+   ✓ real isolated PostgreSQL foundation > enforces cross-organization FK and immutable opening and direct-only mode  356ms
+   ✓ real isolated PostgreSQL foundation > handles idempotent retries, conflicts and partial ship/release  444ms
+   ✓ real isolated PostgreSQL foundation > 100 concurrent requests cannot oversell; 100 retries commit once  10842ms
+   ✓ real isolated PostgreSQL foundation > retains manual note, shared identity and explicit unbound after recrawl  332ms
+stdout | src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > valid
+UPGRADE_EVIDENCE {"mode":"valid","database":"upgrade_round2_final_valid","oldDataUnchanged":true,"trigger":"O","outcome":"applied-idempotent"}
+
+stdout | src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > history
+UPGRADE_EVIDENCE {"mode":"history","database":"upgrade_round2_final_history","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+stdout | src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-org
+UPGRADE_EVIDENCE {"mode":"wrong-org","database":"upgrade_round2_final_wrong_org","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+stdout | src/pg-foundation/upgrade.test.ts > 0001 nonempty upgrade > wrong-snapshot
+UPGRADE_EVIDENCE {"mode":"wrong-snapshot","database":"upgrade_round2_final_wrong_snapshot","oldDataUnchanged":true,"trigger":"O","outcome":"rolled-back-no-ddl"}
+
+ ✓ src/pg-foundation/upgrade.test.ts (4 tests) 2330ms
+   ✓ 0001 nonempty upgrade > valid  620ms
+   ✓ 0001 nonempty upgrade > history  480ms
+   ✓ 0001 nonempty upgrade > wrong-org  638ms
+   ✓ 0001 nonempty upgrade > wrong-snapshot  590ms
+ ✓ src/pg-foundation/boundary.test.ts (20 tests) 26ms
+
+ Test Files  4 passed (4)
+      Tests  40 passed (40)
+   Start at  17:38:47
+   Duration  24.38s (transform 378ms, setup 0ms, collect 2.99s, tests 19.50s, environment 1ms, prepare 602ms)
+

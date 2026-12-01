@@ -1,0 +1,10 @@
+{
+  "http_status": 200,
+  "accepted_observation_status": "accepted",
+  "task_count": 0,
+  "result_count": 0,
+  "results": [],
+  "http_pg_match": true,
+  "status": "awaiting_imagegen_callback",
+  "complete": false
+}

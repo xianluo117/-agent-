@@ -1,0 +1,23 @@
+{
+  "task": "pg-channel-20261116",
+  "attempt": "attempt19-reviewed-candidate",
+  "kind": "INDEPENDENT_STATIC_REVIEW",
+  "decision": "STATIC_ACCEPT",
+  "destinationRoot": "UNASSIGNED_REQUIRES_ROOT_APPROVAL",
+  "transferred": false,
+  "policy": "Exact listed public-only review files; no recursive copy, source, credentials or private material. Creation remains disabled. Allowlist seal reported externally to avoid self-hash recursion.",
+  "files": [
+    {
+      "source": "artifacts/requirements/pg-foundation-20261115/attempt19-reviewed-candidate/review/REPORT.md",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt19-reviewed-candidate/review/REPORT.md",
+      "sha256": "6302a4fe37af41ab17a52d4880c00066ebeb4d64d26c954b399780f52605efa0",
+      "bytes": 9827
+    },
+    {
+      "source": "artifacts/requirements/pg-foundation-20261115/attempt19-reviewed-candidate/review/findings.json",
+      "mirrorRelativePath": "artifacts/requirements/pg-foundation-20261115/attempt19-reviewed-candidate/review/findings.json",
+      "sha256": "5b9811bafb4643c6bc79c8531e265f7ceba6ce750d4a933a89410e55635d47b8",
+      "bytes": 4487
+    }
+  ]
+}

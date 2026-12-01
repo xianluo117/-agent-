@@ -1,0 +1,6 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B -X utf8 handoff_tool.py freeze D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\changed-producer\draft.json D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\conflicting-request
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T06:21:59.410407+00:00
+{"input_digest": "4ece1ad01be43dbcfdaf48a314e4a2a716bc9f744e092c2f4914b0a02eb3e0a1", "jobs": 6, "package": "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\conflicting-request"}
+
+EXIT: 0

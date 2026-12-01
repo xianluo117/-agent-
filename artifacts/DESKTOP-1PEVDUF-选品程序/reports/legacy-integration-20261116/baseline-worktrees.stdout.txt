@@ -1,0 +1,8 @@
+worktree D:/Code/xuanping
+HEAD d1ba56de982677c89e6f663ddb73643f85cfa91b
+branch refs/heads/main
+
+worktree D:/Code/xuanping-worktrees/selection-refactor-20261115
+HEAD d1ba56de982677c89e6f663ddb73643f85cfa91b
+branch refs/heads/refactor/selection-refactor-20261115
+

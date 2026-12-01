@@ -1,0 +1,1 @@
+恢复中；先诊断host能力,session-5a6fa776-c573-43c6-8dae-463872d35d4f,用户报告SHA匹配；不访问DB先诊断配置,完整性及FK仍未验,保留此前add-dir阻断；不改B隔离或ACL,pg-channel-20261116,attempt35-host-capability-recovery,resume,待续接,host-capability-diagnosis,SSH待连接；旧进程态待确认,req/pg-foundation-20261115,B-PC|DESKTOP-1PEVDUF|ERP|pg-foundation-20261115|B-C-channel

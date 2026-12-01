@@ -1,0 +1,46 @@
+﻿[
+    {
+        "reviewed_commit":  "uncommitted;base=d1bb65ea19f98e989b6ea630876cc6ce731bc40d",
+        "source_sha256":  "90ceaf35f19987fa8b188dfc4e4820264ba8e38735616b87cb69149451bd17fc",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "90ceaf35f19987fa8b188dfc4e4820264ba8e38735616b87cb69149451bd17fc",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-readme-cleanup-20261117\\attempt-01\\PLAN.md",
+        "task_id":  "imagegen-deployer-doc",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\deployer-readme-cleanup-20261117\\attempt-01\\PLAN.md",
+        "synced_at":  "2026-11-17T22:45:29.4335554+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted;base=d1bb65ea19f98e989b6ea630876cc6ce731bc40d",
+        "source_sha256":  "d5e5cb87c8904825ff897277053ab5c03f3b9f3e8bae0b9482a9f2fad37a68cc",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "d5e5cb87c8904825ff897277053ab5c03f3b9f3e8bae0b9482a9f2fad37a68cc",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-readme-cleanup-20261117\\attempt-01\\REPORT.md",
+        "task_id":  "imagegen-deployer-doc",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\deployer-readme-cleanup-20261117\\attempt-01\\REPORT.md",
+        "synced_at":  "2026-11-17T22:45:30.0929107+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted;base=d1bb65ea19f98e989b6ea630876cc6ce731bc40d",
+        "source_sha256":  "f22e9f19060ef328b36d1573fa3781dc3221372475e35f650a278b2609554fc4",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "f22e9f19060ef328b36d1573fa3781dc3221372475e35f650a278b2609554fc4",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-readme-cleanup-20261117\\attempt-01\\CHECKS.md",
+        "task_id":  "imagegen-deployer-doc",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\deployer-readme-cleanup-20261117\\attempt-01\\CHECKS.md",
+        "synced_at":  "2026-11-17T22:45:30.6839272+08:00",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "uncommitted;base=d1bb65ea19f98e989b6ea630876cc6ce731bc40d",
+        "source_sha256":  "4de5e2bc66a12ec700bc0ae3b6d456daf868f85722fb77b6a9a34a3b18f1a6d3",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "4de5e2bc66a12ec700bc0ae3b6d456daf868f85722fb77b6a9a34a3b18f1a6d3",
+        "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\deployer-readme-cleanup-20261117\\attempt-01\\commands.log",
+        "task_id":  "imagegen-deployer-doc",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\deployer-readme-cleanup-20261117\\attempt-01\\commands.log",
+        "synced_at":  "2026-11-17T22:45:31.2609310+08:00",
+        "verified":  true
+    }
+]

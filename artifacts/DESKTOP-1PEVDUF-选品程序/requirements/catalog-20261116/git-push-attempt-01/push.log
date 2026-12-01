@@ -1,0 +1,10 @@
+﻿COMMAND: git push origin refs/heads/main:refs/heads/main (normal initial push to verified unborn main)
+git : To github.com:xianluo117/1688xuanpin.git
+At line:1 char:1252
++ ... oding utf8; git push origin refs/heads/main:refs/heads/main 2>&1 | Ou ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To github.com:xianluo117/1688xuanpin.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ * [new branch]      main -> main
+push_exit=0

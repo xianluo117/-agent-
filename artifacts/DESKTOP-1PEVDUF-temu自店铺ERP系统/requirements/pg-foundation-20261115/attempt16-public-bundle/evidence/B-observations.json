@@ -1,0 +1,146 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt16-public-bundle",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "observedUtc":  "2026-11-16T05:05:20.9376135Z",
+    "identity":  {
+                     "profile":  "C:\\Users\\ED",
+                     "sid":  "S-1-5-21-533151087-2283670699-2648333728-1001",
+                     "name":  "DESKTOP-1PEVDUF\\ED",
+                     "hostname":  "DESKTOP-1PEVDUF"
+                 },
+    "metadata":  [
+                     {
+                         "path":  "C:\\Users\\ED\\.ssh",
+                         "directory":  true,
+                         "attributes":  "Directory",
+                         "reparse":  false,
+                         "ownerSid":  "S-1-5-21-533151087-2283670699-2648333728-1001",
+                         "inheritanceProtected":  false,
+                         "rules":  [
+                                       {
+                                           "inheritance":  "ContainerInherit, ObjectInherit",
+                                           "type":  "Allow",
+                                           "rights":  "FullControl",
+                                           "propagation":  "None",
+                                           "inherited":  true,
+                                           "sid":  "S-1-5-18"
+                                       },
+                                       {
+                                           "inheritance":  "ContainerInherit, ObjectInherit",
+                                           "type":  "Allow",
+                                           "rights":  "FullControl",
+                                           "propagation":  "None",
+                                           "inherited":  true,
+                                           "sid":  "S-1-5-32-544"
+                                       },
+                                       {
+                                           "inheritance":  "ContainerInherit, ObjectInherit",
+                                           "type":  "Allow",
+                                           "rights":  "FullControl",
+                                           "propagation":  "None",
+                                           "inherited":  true,
+                                           "sid":  "S-1-5-21-533151087-2283670699-2648333728-1001"
+                                       }
+                                   ]
+                     },
+                     {
+                         "path":  "C:\\Users\\ED\\.ssh\\temu-migration-b-c3f6f1de2d7647b2be2335ab35dc8ba6",
+                         "directory":  false,
+                         "attributes":  "Archive",
+                         "reparse":  false,
+                         "ownerSid":  "S-1-5-21-533151087-2283670699-2648333728-1001",
+                         "inheritanceProtected":  true,
+                         "rules":  [
+                                       {
+                                           "inheritance":  "None",
+                                           "type":  "Allow",
+                                           "rights":  "FullControl",
+                                           "propagation":  "None",
+                                           "inherited":  false,
+                                           "sid":  "S-1-5-18"
+                                       },
+                                       {
+                                           "inheritance":  "None",
+                                           "type":  "Allow",
+                                           "rights":  "FullControl",
+                                           "propagation":  "None",
+                                           "inherited":  false,
+                                           "sid":  "S-1-5-32-544"
+                                       },
+                                       {
+                                           "inheritance":  "None",
+                                           "type":  "Allow",
+                                           "rights":  "Modify, Synchronize",
+                                           "propagation":  "None",
+                                           "inherited":  false,
+                                           "sid":  "S-1-5-21-533151087-2283670699-2648333728-1001"
+                                       }
+                                   ]
+                     },
+                     {
+                         "path":  "C:\\Users\\ED\\.ssh\\temu-migration-b-c3f6f1de2d7647b2be2335ab35dc8ba6.pub",
+                         "directory":  false,
+                         "attributes":  "Archive",
+                         "reparse":  false,
+                         "ownerSid":  "S-1-5-21-533151087-2283670699-2648333728-1001",
+                         "inheritanceProtected":  true,
+                         "rules":  [
+                                       {
+                                           "inheritance":  "None",
+                                           "type":  "Allow",
+                                           "rights":  "ReadAndExecute, Synchronize",
+                                           "propagation":  "None",
+                                           "inherited":  false,
+                                           "sid":  "S-1-1-0"
+                                       },
+                                       {
+                                           "inheritance":  "None",
+                                           "type":  "Allow",
+                                           "rights":  "FullControl",
+                                           "propagation":  "None",
+                                           "inherited":  false,
+                                           "sid":  "S-1-5-18"
+                                       },
+                                       {
+                                           "inheritance":  "None",
+                                           "type":  "Allow",
+                                           "rights":  "FullControl",
+                                           "propagation":  "None",
+                                           "inherited":  false,
+                                           "sid":  "S-1-5-32-544"
+                                       },
+                                       {
+                                           "inheritance":  "None",
+                                           "type":  "Allow",
+                                           "rights":  "Modify, Synchronize",
+                                           "propagation":  "None",
+                                           "inherited":  false,
+                                           "sid":  "S-1-5-21-533151087-2283670699-2648333728-1001"
+                                       }
+                                   ]
+                     }
+                 ],
+    "privateBytesRead":  false,
+    "privateHashComputed":  false,
+    "publicFingerprint":  {
+                              "sha256":  "SHA256:o6WOIZEOEZmDiV30GLvHbTTA0ESdX3U6x8nrSAqgFgo",
+                              "expectedMatch":  true,
+                              "arguments":  "-lf \u003cexact-public-path\u003e -E sha256",
+                              "binary":  "C:\\Program Files\\OpenSSH\\ssh-keygen.exe",
+                              "type":  "ED25519",
+                              "exit":  0,
+                              "bits":  256
+                          },
+    "agent":  {
+                  "exit":  2,
+                  "binary":  "C:\\Program Files\\OpenSSH\\ssh-add.exe",
+                  "retry":  false,
+                  "mutations":  0,
+                  "boundary":  "sandbox file access denied under workspace-write",
+                  "arguments":  "-l -E sha256",
+                  "userReport":  "Manually reloaded without -t successfully; -t3600 failed; key remains loaded",
+                  "result":  "Error connecting to agent: Permission denied",
+                  "matchingIdentity":  "UNOBSERVABLE_NOT_MISSING_OR_UNLOADED"
+              }
+}

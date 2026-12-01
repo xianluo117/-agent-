@@ -1,0 +1,21 @@
+.\.venv\Scripts\python.exe : test_activation_cannot_bypass_registration (test_pg_api.PgApiTests.test_activation_cannot_
+bypass_registration) ... ok
+At line:1 char:379
++ ...  $env:TEMP; .\.venv\Scripts\python.exe -m unittest discover -s tests  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_activation...tration) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_auth_and_tenant_isolation (test_pg_api.PgApiTests.test_auth_and_tenant_isolation) ... ok
+test_config_has_no_default_credentials (test_pg_api.PgApiTests.test_config_has_no_default_credentials) ... ok
+test_idempotency_held_cancel_and_safe_summary (test_pg_api.PgApiTests.test_idempotency_held_cancel_and_safe_summary) ..
+. ok
+test_prepare_builds_valid_submittable_manifest (test_pg_api.PgApiTests.test_prepare_builds_valid_submittable_manifest) 
+... ok
+test_validation_and_body_limits (test_pg_api.PgApiTests.test_validation_and_body_limits) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.651s
+
+OK
+imagegen_service migration versions: [1]

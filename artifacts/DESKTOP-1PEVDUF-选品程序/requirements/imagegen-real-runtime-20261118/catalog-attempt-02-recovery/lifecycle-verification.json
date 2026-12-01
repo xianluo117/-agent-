@@ -1,0 +1,65 @@
+{
+    "last_run_time_utc":  "2026-11-17T18:40:40.0000000Z",
+    "state":  "Running",
+    "multiple_instances":  "IgnoreNew",
+    "observed_at_utc":  "2026-11-17T18:41:58.2769134Z",
+    "restart_count":  3,
+    "no_cross_agent_exit_observation_yet":  true,
+    "execution_time_limit":  "PT0S",
+    "logon_type":  "Interactive",
+    "task_name":  "DSH-Xuanping-OneProduct-20261118-Recovery",
+    "process_chains":  [
+                           {
+                               "port":  63211,
+                               "pid":  20244,
+                               "name":  "postgres.exe",
+                               "parent_pid":  18192,
+                               "executable":  "D:\\Program Files\\PostgreSQL\\18\\bin\\postgres.exe"
+                           },
+                           {
+                               "port":  63211,
+                               "pid":  18192,
+                               "name":  "cmd.exe",
+                               "parent_pid":  15600,
+                               "executable":  "C:\\Windows\\system32\\cmd.exe"
+                           },
+                           {
+                               "port":  63236,
+                               "pid":  4576,
+                               "name":  "python.exe",
+                               "parent_pid":  836,
+                               "executable":  "C:\\Users\\ED\\AppData\\Local\\Programs\\Python\\Python312\\python.exe"
+                           },
+                           {
+                               "port":  63236,
+                               "pid":  836,
+                               "name":  "python.exe",
+                               "parent_pid":  16264,
+                               "executable":  "D:\\Code\\xuanping\\.service-pg-20261117-venv\\Scripts\\python.exe"
+                           },
+                           {
+                               "port":  63236,
+                               "pid":  16264,
+                               "name":  "powershell.exe",
+                               "parent_pid":  2008,
+                               "executable":  "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+                           },
+                           {
+                               "port":  63236,
+                               "pid":  2008,
+                               "name":  "svchost.exe",
+                               "parent_pid":  784,
+                               "executable":  "C:\\Windows\\system32\\svchost.exe"
+                           },
+                           {
+                               "port":  63236,
+                               "pid":  784,
+                               "name":  "services.exe",
+                               "parent_pid":  1016,
+                               "executable":  null
+                           }
+                       ],
+    "restart_interval":  "PT1M",
+    "run_level":  "Limited",
+    "last_task_result":  267009
+}

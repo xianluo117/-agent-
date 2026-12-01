@@ -1,0 +1,59 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt25-backup-runbook",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "base":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "inheritedFullDiff":  "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "sourceManifestSha256":  "2a3a724e485bc00409acea22da741ad56bfc8b7650d7babbc51643995d6d07e1",
+    "source50Verified":  50,
+    "source50":  "UNCHANGED_HASH_BYTES",
+    "referenceMetadataOnly":  [
+                                  {
+                                      "path":  "apps/server/src/config.ts",
+                                      "sha256":  "20f269fe8f498d7a8615b17150b2c165bd81884464521195a0191be181b625b5",
+                                      "bytes":  3707
+                                  },
+                                  {
+                                      "path":  "apps/server/src/backup/backup-service.ts",
+                                      "sha256":  "8044423b659074fafaa4f1dc74d94cbc0349383bdf8a2bd4b76a4f1c7316d5d7",
+                                      "bytes":  8471
+                                  },
+                                  {
+                                      "path":  "apps/server/src/inventory/y2-inventory-service.ts",
+                                      "sha256":  "1f3c5edd24d87ca9226eb562405479ed76dd3b8d8293a7461b9b5f8bab431e26",
+                                      "bytes":  53080
+                                  },
+                                  {
+                                      "path":  "apps/server/src/pg-foundation/inventory-extract.py",
+                                      "sha256":  "465c8077a513887d81499cf4fb2a73e885a443fcf64f78e46dc2feeb3258183b",
+                                      "bytes":  10109
+                                  },
+                                  {
+                                      "path":  "apps/server/src/pg-foundation/inventory-import.ts",
+                                      "sha256":  "9ed34b4cde77f73dcf08475d59a1c4c49894f169612bf27b84691781cd6e51ac",
+                                      "bytes":  17287
+                                  },
+                                  {
+                                      "path":  "artifacts/requirements/pg-foundation-20261115/reports/attempt14-review02.md",
+                                      "sha256":  "9e325ff90f058d4e7f277ac6b2f2666cf0b2e6b7ae43cded1bb364a44814af45",
+                                      "bytes":  9852
+                                  },
+                                  {
+                                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt24-journal-repair/evidence/status.json",
+                                      "sha256":  "7be30acbb01784213a72a001cefa9ca9c26c6be69e02b525f651d37cee7d2928",
+                                      "bytes":  1290
+                                  }
+                              ],
+    "state":  "OFFLINE_RUNBOOK_ONLY_NO_EXPORT_NO_RUNTIME_VALIDATION",
+    "discoveryJSON":  "PENDING_USER",
+    "activeDatabaseAndDataDir":  "UNCONFIRMED",
+    "CConnections":  0,
+    "databaseOperations":  0,
+    "exports":  0,
+    "serviceActions":  0,
+    "authRetries":  0,
+    "privateAccess":  false,
+    "sourceEdits":  0,
+    "delegations":  0,
+    "backgroundJobs":  0
+}

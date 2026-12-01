@@ -1,0 +1,45 @@
+﻿{
+    "verified":  true,
+    "files":  [
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-c-rewrite-20261118\\attempt-01\\PLAN.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\readme-c-rewrite-20261118\\attempt-01\\PLAN.md",
+                      "source_sha256":  "407b7586bbda75e160b862a0697f91deeabfbe454b215e308bfb8f81e619c50e",
+                      "target_sha256":  "407b7586bbda75e160b862a0697f91deeabfbe454b215e308bfb8f81e619c50e",
+                      "synced_at":  "2026-11-18T11:00:28.6088104+08:00",
+                      "task_id":  "imagegen-readme-c",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-c-rewrite-20261118\\attempt-01\\REPORT.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\readme-c-rewrite-20261118\\attempt-01\\REPORT.md",
+                      "source_sha256":  "4ed7cabdf9650a02d47c934961e292d19972020dfe74f7604e69e5fb4323f9a2",
+                      "target_sha256":  "4ed7cabdf9650a02d47c934961e292d19972020dfe74f7604e69e5fb4323f9a2",
+                      "synced_at":  "2026-11-18T11:00:29.1209460+08:00",
+                      "task_id":  "imagegen-readme-c",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-c-rewrite-20261118\\attempt-01\\CHECKS.md",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\readme-c-rewrite-20261118\\attempt-01\\CHECKS.md",
+                      "source_sha256":  "79f595bf2a53dea8474433ae22f758a1177ef13e39726b6f5f8fa3c599c10ce6",
+                      "target_sha256":  "79f595bf2a53dea8474433ae22f758a1177ef13e39726b6f5f8fa3c599c10ce6",
+                      "synced_at":  "2026-11-18T11:00:29.6236047+08:00",
+                      "task_id":  "imagegen-readme-c",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\readme-c-rewrite-20261118\\attempt-01\\commands.log",
+                      "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\readme-c-rewrite-20261118\\attempt-01\\commands.log",
+                      "source_sha256":  "5429efd5c4138c9c9baba007657a7018fc38a04af87ea16600264461b90d94cd",
+                      "target_sha256":  "5429efd5c4138c9c9baba007657a7018fc38a04af87ea16600264461b90d94cd",
+                      "synced_at":  "2026-11-18T11:00:30.1266038+08:00",
+                      "task_id":  "imagegen-readme-c",
+                      "attempt_id":  "attempt-01",
+                      "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23"
+                  }
+              ]
+}

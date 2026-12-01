@@ -1,0 +1,16 @@
+﻿
+> temu-product-analytics@1.0.0 typecheck
+> npm run build -w @temu-analytics/shared && npm run typecheck -w @temu-analytics/server && npm run typecheck -w @temu-analytics/web
+
+
+> @temu-analytics/shared@1.0.0 build
+> tsc -p tsconfig.json
+
+
+> @temu-analytics/server@1.0.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> @temu-analytics/web@1.0.0 typecheck
+> tsc -b --pretty false
+

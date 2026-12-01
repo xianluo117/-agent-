@@ -1,0 +1,27 @@
+{
+  "name": "tracked-head-diff",
+  "cwd": "D:\\Code\\xuanping-worktrees\\selection-refactor-20261115",
+  "argv": [
+    "git",
+    "--no-optional-locks",
+    "-c",
+    "core.quotepath=false",
+    "diff",
+    "--binary",
+    "--no-ext-diff",
+    "--no-textconv",
+    "d1ba56de982677c89e6f663ddb73643f85cfa91b",
+    "--",
+    ".gitignore"
+  ],
+  "command": "git --no-optional-locks -c core.quotepath=false diff --binary --no-ext-diff --no-textconv d1ba56de982677c89e6f663ddb73643f85cfa91b -- .gitignore",
+  "started_at": "2026-11-17T00:05:40.210096+08:00",
+  "ended_at": "2026-11-17T00:05:40.385681+08:00",
+  "seconds": 0.1720000000204891,
+  "exit_code": 0,
+  "expected_exit_codes": [
+    0
+  ],
+  "stdout": "tracked-head-diff.stdout.txt",
+  "stderr": "tracked-head-diff.stderr.txt"
+}

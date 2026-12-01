@@ -1,0 +1,24 @@
+﻿{
+    "review":  "attempt29-review01-addendum",
+    "count":  3,
+    "files":  [
+                  {
+                      "path":  "REPORT.md",
+                      "bytes":  3613,
+                      "sha256":  "12a308fa1bebe3e4ae19b69ea6d07d773759f6b7800ac02ccd40fd4a091bb065",
+                      "verified":  true
+                  },
+                  {
+                      "path":  "findings-delta.json",
+                      "bytes":  1649,
+                      "sha256":  "80dda93f0ce31d10f5b5975e604e85c3683281b400b1c2d12e0a9eecd817f993",
+                      "verified":  true
+                  },
+                  {
+                      "path":  "command-results.json",
+                      "bytes":  1681,
+                      "sha256":  "f750fcc3f5b9a97457e791810e42b279419ba610df52015381869ff456287efe",
+                      "verified":  true
+                  }
+              ]
+}

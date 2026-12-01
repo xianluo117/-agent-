@@ -1,0 +1,54 @@
+[
+  {
+    "log": "tests-output-assets-clean.log",
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_output_assets.py",
+      "-v"
+    ],
+    "exit_code": 0
+  },
+  {
+    "log": "tests-self-hosted.log",
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_self_hosted.py",
+      "-v"
+    ],
+    "exit_code": 0
+  },
+  {
+    "log": "tests-full.log",
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "exit_code": 0
+  }
+]

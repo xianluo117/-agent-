@@ -1,0 +1,696 @@
+{
+  "method": "real TS parse; no source evaluation; fake IO only",
+  "results": [
+    {
+      "name": "noInitializer",
+      "thrown": {
+        "name": "TypeError",
+        "message": "Cannot read properties of undefined (reading 'kind')"
+      }
+    },
+    {
+      "name": "sideEffect",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 13
+      }
+    },
+    {
+      "name": "typeOnly",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 15
+      }
+    },
+    {
+      "name": "dynamic",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 16
+      }
+    },
+    {
+      "name": "reassigned",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 28
+      }
+    },
+    {
+      "name": "memberOverwrite",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 18
+      }
+    },
+    {
+      "name": "spread",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 13
+      }
+    },
+    {
+      "name": "functionCollision",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 22
+      }
+    },
+    {
+      "name": "classCollision",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 21
+      }
+    },
+    {
+      "name": "letExport",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 19
+      }
+    },
+    {
+      "name": "dead",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [],
+        "nodes": 11
+      }
+    },
+    {
+      "name": "logical",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          },
+          {
+            "exportName": "paths",
+            "field": "imports",
+            "line": 1,
+            "literal": "imports",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 20
+      }
+    },
+    {
+      "name": "multi",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          },
+          {
+            "exportName": "config",
+            "field": "dataDirectory",
+            "line": 1,
+            "literal": "data",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 17
+      }
+    },
+    {
+      "name": "asObject",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [],
+        "nodes": 13
+      }
+    },
+    {
+      "name": "wrappers",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          },
+          {
+            "exportName": "paths",
+            "field": "imports",
+            "line": 1,
+            "literal": "imports",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 18
+      }
+    },
+    {
+      "name": "parseError",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSE_ERROR",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [],
+        "reason": "PARSE_ERROR",
+        "diagnostics": [
+          1137
+        ]
+      }
+    },
+    {
+      "name": "sourceLimit",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "LIMIT",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [],
+        "reason": "SOURCE_LIMIT"
+      }
+    },
+    {
+      "name": "nodeLimit",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "LIMIT",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [],
+        "reason": "NODE_LIMIT"
+      }
+    },
+    {
+      "name": "depth",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "PARSE_ERROR",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [],
+        "reason": "PARSE_EXCEPTION"
+      }
+    },
+    {
+      "name": "observationLimit",
+      "result": {
+        "file": "review.ts",
+        "parseStatus": "LIMIT",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [],
+        "reason": "OBSERVATION_LIMIT"
+      }
+    },
+    {
+      "name": "filenameEcho",
+      "result": {
+        "file": "SYNTHETIC_SECRET_DO_NOT_ECHO",
+        "parseStatus": "PARSED",
+        "status": "UNKNOWN",
+        "dataDir": "UNKNOWN",
+        "activeRuntimeReference": "UNKNOWN",
+        "paths": [],
+        "literalObservations": [
+          {
+            "exportName": "paths",
+            "field": "images",
+            "line": 1,
+            "literal": "images",
+            "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+          }
+        ],
+        "nodes": 11
+      }
+    },
+    {
+      "name": "ioNormalEOF",
+      "result": {
+        "result": {
+          "file": "apps/server/src/config.ts",
+          "parseStatus": "PARSED",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [
+            {
+              "exportName": "paths",
+              "field": "images",
+              "line": 1,
+              "literal": "images",
+              "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+            }
+          ],
+          "nodes": 11
+        },
+        "exit": 0
+      },
+      "opens": 1,
+      "reads": 7,
+      "closes": 1,
+      "fstats": 2,
+      "requested": [
+        262145,
+        262138,
+        262131,
+        262124,
+        262117,
+        262110,
+        262108
+      ],
+      "totalRead": 37
+    },
+    {
+      "name": "ioPreOversize",
+      "result": {
+        "result": {
+          "file": "CONFIG_SOURCE",
+          "parseStatus": "LIMIT",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [],
+          "reason": "SOURCE_LIMIT"
+        },
+        "exit": 2
+      },
+      "opens": 0,
+      "reads": 0,
+      "closes": 0,
+      "fstats": 0,
+      "requested": [],
+      "totalRead": 0
+    },
+    {
+      "name": "ioGrowthMaxPlusOne",
+      "result": {
+        "result": {
+          "file": "CONFIG_SOURCE",
+          "parseStatus": "LIMIT",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [],
+          "reason": "SOURCE_LIMIT"
+        },
+        "exit": 2
+      },
+      "opens": 1,
+      "reads": 1,
+      "closes": 1,
+      "fstats": 1,
+      "requested": [
+        262145
+      ],
+      "totalRead": 262145
+    },
+    {
+      "name": "ioOpenedNonRegularSameIdentity",
+      "result": {
+        "result": {
+          "file": "apps/server/src/config.ts",
+          "parseStatus": "PARSED",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [
+            {
+              "exportName": "paths",
+              "field": "images",
+              "line": 1,
+              "literal": "images",
+              "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+            }
+          ],
+          "nodes": 11
+        },
+        "exit": 0
+      },
+      "opens": 1,
+      "reads": 7,
+      "closes": 1,
+      "fstats": 2,
+      "requested": [
+        262145,
+        262138,
+        262131,
+        262124,
+        262117,
+        262110,
+        262108
+      ],
+      "totalRead": 37
+    },
+    {
+      "name": "ioOpenedNonRegularNoNoFollow",
+      "result": {
+        "result": {
+          "file": "apps/server/src/config.ts",
+          "parseStatus": "PARSED",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [
+            {
+              "exportName": "paths",
+              "field": "images",
+              "line": 1,
+              "literal": "images",
+              "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+            }
+          ],
+          "nodes": 11
+        },
+        "exit": 0
+      },
+      "opens": 1,
+      "reads": 7,
+      "closes": 1,
+      "fstats": 2,
+      "requested": [
+        262145,
+        262138,
+        262131,
+        262124,
+        262117,
+        262110,
+        262108
+      ],
+      "totalRead": 37
+    },
+    {
+      "name": "ioOpenRace",
+      "result": {
+        "result": {
+          "file": "CONFIG_SOURCE",
+          "parseStatus": "LIMIT",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [],
+          "reason": "FILE_RACE"
+        },
+        "exit": 2
+      },
+      "opens": 1,
+      "reads": 0,
+      "closes": 1,
+      "fstats": 1,
+      "requested": [],
+      "totalRead": 0
+    },
+    {
+      "name": "ioFinalRace",
+      "result": {
+        "result": {
+          "file": "CONFIG_SOURCE",
+          "parseStatus": "LIMIT",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [],
+          "reason": "FILE_CHANGED"
+        },
+        "exit": 2
+      },
+      "opens": 1,
+      "reads": 7,
+      "closes": 1,
+      "fstats": 2,
+      "requested": [
+        262145,
+        262138,
+        262131,
+        262124,
+        262117,
+        262110,
+        262108
+      ],
+      "totalRead": 37
+    },
+    {
+      "name": "ioOpenError",
+      "result": {
+        "result": {
+          "file": "CONFIG_SOURCE",
+          "parseStatus": "LIMIT",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [],
+          "reason": "CONFIG_READ_FAILED"
+        },
+        "exit": 2
+      },
+      "opens": 1,
+      "reads": 0,
+      "closes": 0,
+      "fstats": 0,
+      "requested": [],
+      "totalRead": 0
+    },
+    {
+      "name": "ioReadError",
+      "result": {
+        "result": {
+          "file": "CONFIG_SOURCE",
+          "parseStatus": "LIMIT",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [],
+          "reason": "CONFIG_READ_FAILED"
+        },
+        "exit": 2
+      },
+      "opens": 1,
+      "reads": 1,
+      "closes": 1,
+      "fstats": 1,
+      "requested": [
+        262145
+      ],
+      "totalRead": 0
+    },
+    {
+      "name": "ioCloseError",
+      "result": {
+        "result": {
+          "file": "apps/server/src/config.ts",
+          "parseStatus": "PARSED",
+          "status": "UNKNOWN",
+          "dataDir": "UNKNOWN",
+          "activeRuntimeReference": "UNKNOWN",
+          "paths": [],
+          "literalObservations": [
+            {
+              "exportName": "paths",
+              "field": "images",
+              "line": 1,
+              "literal": "images",
+              "evidence": "SYNTAX_LITERAL_ONLY_NO_BINDING_OR_RUNTIME_INFERENCE"
+            }
+          ],
+          "nodes": 11
+        },
+        "exit": 0
+      },
+      "opens": 1,
+      "reads": 7,
+      "closes": 1,
+      "fstats": 2,
+      "requested": [
+        262145,
+        262138,
+        262131,
+        262124,
+        262117,
+        262110,
+        262108
+      ],
+      "totalRead": 37
+    }
+  ]
+}

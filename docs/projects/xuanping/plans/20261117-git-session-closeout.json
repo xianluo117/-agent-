@@ -1,0 +1,8 @@
+[
+  {"range":"G56:K56","cells":[[{"value":"已完成：Git推送及分支审计"},{"value":"session-33a9fda7-2014-437e-8d83-5894693d7e75"},{"value":"main=835c67cb10373c9d402d3446ef29eaf6f0a3a567；23路径提交，快进整合；push exit0与远端HEAD/main一致；4本地分支独有提交均0"},{"value":"新跑main专项50：30通过20跳过；本轮全量527 errors35 skipped54，缺fastapi/sqlalchemy/pypinyin；真实联调未执行"},{"value":"不强推/删分支/部署；untracked/ignored历史证据、环境及备份保留；A镜像27/27 SHA256一致"}]]},
+  {"range":"O56:R56","cells":[[{"value":"turn-1 completed"},{"value":"delivered：Git目标验收完成，业务测试缺口保留"},{"value":"SSH成功；远程Harness exit0；Git push exit0，ls-remote exit0"},{"value":"catalog/catalog-20261117 -> main（fast-forward）；两者835c67c"}]]},
+  {"range":"T56:U56","cells":[[{"value":"artifacts/DESKTOP-1PEVDUF-选品程序/requirements/catalog-20261116/git-push-attempt-01；27报告日志哈希全一致，sync-record.json"},{"value":"未合入独有commit=0；两项跨生图库测试未跑；SDK未安装，真实联调未执行"}]]},
+  {"range":"G57:K57","cells":[[{"value":"已完成：Git推送及分支审计"},{"value":"session-c3a83868-ae6c-4289-9da5-6473f3e0573a"},{"value":"main=02ea5c31bab8deb9f63aa2d702d8a1a6d03000cf；34文件首次发布；push exit0与远端HEAD/main一致；master保留且相同提交"},{"value":"本轮新跑离线72/72通过，44.747s；CLI help/input校验通过；真实联调未执行"},{"value":"不强推/删分支/部署；首次作者缺失失败后仅命令级Agent署名成功；A镜像11/11 SHA256一致"}]]},
+  {"range":"O57:R57","cells":[[{"value":"turn-1 completed"},{"value":"delivered：Git目标及离线验收完成"},{"value":"SSH成功；远程Harness exit0；Git push exit0，ls-remote exit0"},{"value":"main tracking origin/main；master保留；均02ea5c3"}]]},
+  {"range":"T57:U57","cells":[[{"value":"artifacts/DESKTOP-1PEVDUF-独立生图/requirements/imagegen-standalone-20261117/git-push-attempt-01；11报告日志哈希全一致，sync-record.json"},{"value":"未合入独有commit=0；模型仍fake；真实图床/桶联调未执行；环境数据库备份未推送"}]]}
+]

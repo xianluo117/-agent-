@@ -1,0 +1,572 @@
+[
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:17.716590+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "01.log",
+    "log_sha256": "4e65bdf37266cd162939c283cc809ed85d5749af32862ac471a7b912e08779ff"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "handoff_tool.py",
+      "freeze",
+      "examples/handoff/draft.json",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\external-request"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:53.049871+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "02.log",
+    "log_sha256": "8c8710133cafeee8eb26fd2ff51863e47b1c95d12d50bd2bcedc640521c67247"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "validate-input",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\external-request"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:53.677933+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "03.log",
+    "log_sha256": "985a2c5823ee18af0ef54b3fa8f8f560ab618d8fb2d752c5b77009ad1b34f020"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "submit",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\external-request"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:53.982728+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "04.log",
+    "log_sha256": "ddb0a9f4905ea92c5f3b62efede9f66742ae4fbc387f08317ec0886a9edf708e"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "status",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:54.365329+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "05.log",
+    "log_sha256": "58f79de1ad3e542b06dd0979ebd06b37d050e777771ea0b24ebae9f60722f59c"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "worker-once",
+      "--task-id",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:54.662663+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "06.log",
+    "log_sha256": "2a447b20a79c1f49292255885a61a5282bcff14d5b67ee075fd9ed7044be21e8"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "status",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:55.376124+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "07.log",
+    "log_sha256": "d2cbccaf658a6c8e8259cdba2151c9fe25edbfdeccb5176f588a8d3e637b068d"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "export",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\exported-result"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:55.678658+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "08.log",
+    "log_sha256": "2492ff6e1cd6994704f2e0adc272c38299395ca91e0bb82f197742c276d03850"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "verify-export",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\exported-result"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:56.307908+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "09.log",
+    "log_sha256": "2ea20f54db6548f10fe18c91cbf39bbe2e159af09e4b2482162a33d329babe64"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "handoff_tool.py",
+      "consume",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\exported-result",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\external-request",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\downstream-consumed.json"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:56.746723+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "10.log",
+    "log_sha256": "c70f320919265a39caa54b0308b01f6d582f5492d6d410835485dde2693c42a0"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "submit",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\external-request"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:57.765180+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "11.log",
+    "log_sha256": "6d784d533bafb2cc1f0a6b002d4dc64c2dfed65b29ad3824522c39c0d79cea0f"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "worker-once",
+      "--task-id",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:58.065184+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "12.log",
+    "log_sha256": "d826aeb87934f0dfd0c58a1d77d1f90e21bc7d36dece12e0c563c56c5cca08af"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "handoff_tool.py",
+      "consume",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\exported-result",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\external-request",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\downstream-consumed.json"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:58.345466+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "13.log",
+    "log_sha256": "dc7976480e767e4877e7fcb8cb5f9e346002547393727fd6900476dcf38272e7"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "handoff_tool.py",
+      "freeze",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\changed-producer\\draft.json",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\conflicting-request"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:21:59.410407+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "14.log",
+    "log_sha256": "5aefb6ef6f7ad4d841b7053fc4c03a96930a3064e1ff00d6a59227c0831b2546"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "submit",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\conflicting-request"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:00.084016+00:00",
+    "exit": 2,
+    "expected_exit": 2,
+    "log": "15.log",
+    "log_sha256": "8ccf056c5654ea3a5acc1779b83abcac34e8088993b55a96fa935f0bf9794b00"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "validate-input",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unsupported-input-version"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:00.412065+00:00",
+    "exit": 2,
+    "expected_exit": 2,
+    "log": "16.log",
+    "log_sha256": "dd5e1510c368a8a23ed2736d4f99127305a50674d56531cf40c3105dc121dd61"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "submit",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unsupported-input-version"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:00.763362+00:00",
+    "exit": 2,
+    "expected_exit": 2,
+    "log": "17.log",
+    "log_sha256": "60b033c1fc019226d9c9b179ebb44a559fe36791b368f3470911c591b40e8560"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "validate-input",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\invalid-content-hash"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:01.061634+00:00",
+    "exit": 2,
+    "expected_exit": 2,
+    "log": "18.log",
+    "log_sha256": "e3c9362d1656217365dc24bd8b5b72446b05ef772d9dc29ffd390b422ee92bb2"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "submit",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\invalid-content-hash"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:01.341882+00:00",
+    "exit": 2,
+    "expected_exit": 2,
+    "log": "19.log",
+    "log_sha256": "ac507eb3fe491ac4861d025c0cb21a054ead1592ab7910574e72cd25c1a4aa5f"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "verify-export",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unsupported-result-version"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:01.717353+00:00",
+    "exit": 2,
+    "expected_exit": 2,
+    "log": "20.log",
+    "log_sha256": "91901405c25b213f22f1d569d9d0d29d8435faea1deffaaeb0593e83dfceecf8"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "handoff_tool.py",
+      "consume",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unsupported-result-version",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\external-request",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\forbidden-consumption.json"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:01.991414+00:00",
+    "exit": 2,
+    "expected_exit": 2,
+    "log": "21.log",
+    "log_sha256": "42878bea60bff606cb789c6fa8d454071fb7fca1d1361073750042fa2874401d"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\private-imagegen-state",
+      "status",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:02.832221+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "22.log",
+    "log_sha256": "6c68dcf5e6e7cf4e6fdda4f370a5a1e976c0a19485b7ab6db6dc0a6d214559eb"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unknown-private-state",
+      "submit",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\external-request"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:03.110939+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "23.log",
+    "log_sha256": "fb833d4ac4d0728aed4f7ef38ed884ac782316a09af6f4119cbb40fdaf8537fa"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unknown-private-state",
+      "worker-once",
+      "--task-id",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194",
+      "--fault",
+      "storage"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:03.483080+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "24.log",
+    "log_sha256": "f1ed19c3dcb611afce6da36fba01ede76deffe4eee97df3ef89d87103b505070"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unknown-private-state",
+      "worker-once",
+      "--task-id",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:03.851839+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "25.log",
+    "log_sha256": "607a0c9ed39bdd3f9f0328eda92553ab01710bcea28f62992aef5b993be7dfce"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unknown-private-state",
+      "reconcile",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:04.118351+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "26.log",
+    "log_sha256": "d2d4b34fb2540d39ae42862446ba7a0dba8904c2d0697667df07c15893328b3a"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unknown-private-state",
+      "worker-once",
+      "--task-id",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:04.414124+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "27.log",
+    "log_sha256": "a2af199a06059b1b6a749d4b59604f9bd39ae5203af598694a66060c6d862ef4"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "--state",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\unknown-private-state",
+      "export",
+      "12c60e620c176befe8011d61cc1aac2cc16a12952e43366ab5c105aa80978194",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\recovered-result"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:05.088770+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "28.log",
+    "log_sha256": "2ee904983c2ac3aa2b935b8242032f350af992016142e10ac4c68d13ee690b98"
+  },
+  {
+    "command": [
+      "D:\\Code\\imagegen-standalone\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "imagegen_service",
+      "verify-export",
+      "D:\\Code\\imagegen-standalone\\reports\\imagegen-standalone-20261117\\attempt-06\\evidence\\recovered-result"
+    ],
+    "cwd": "D:\\Code\\imagegen-standalone",
+    "started_utc": "2026-11-17T06:22:05.760811+00:00",
+    "exit": 0,
+    "expected_exit": 0,
+    "log": "29.log",
+    "log_sha256": "11845563155302ddfdbe933a1990e10d0b0463116fa54fee1088cb48fd9b645b"
+  }
+]

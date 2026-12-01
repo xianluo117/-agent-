@@ -1,0 +1,116 @@
+# us-market-image-scoring-20261118 / catalog-us-market-scoring-plan
+# attempt-02-implementation / session-614c6d94-cdfe-47d3-af3e-5a91e973367c（用户声明连续）
+# cwd=D:\Code\xuanping。脱敏执行摘要；不含业务源码、完整API响应、env/db/真实凭据。
+
+[00] 授权/技能/目标
+用户2026-11-18 09:45明确转实施，OpenAI格式+四维权重+真实初筛店雷达类目已确认。
+load skill design-taste-frontend；现有业务表单增量不引营销页面脚手架/外部素材，不运行视觉gate/浏览器。
+create_goal记录本轮实施+离线验收+独立审查目标；没有将旧attempt-01暂停当当前授权。
+
+[01] 重读与只读基线
+read plan/B-PC-选品程序-美国市场图片批量潜力评分.md、artifacts/us-market-image-scoring-20261118/attempt-01/REPORT.md。
+glob **/AGENTS.md root=D:\Code\xuanping -> 无；根Test-Path .\AGENTS.md -> False。
+Get-Location; git -c core.quotepath=false status --short; git rev-parse HEAD; git branch --show-current; Get-Process python,node,postgres -ErrorAction SilentlyContinue | Select-Object Id,ProcessName; Get-Date -Format o; Test-Path .\AGENTS.md
+RESULT cwd=D:\Code\xuanping；main；HEAD=6c1d349a6bb2eed50127f5ff3e360db007ad6c8e；2026-11-18T09:51:19.0777324+08:00。
+初始tracked状态：
+ M .gitignore
+ M docs/catalog-service.md
+ M selection_pipeline/catalog_service.py
+ M selection_pipeline/catalog_service_runtime.py
+ D temuautoimage-main.zip
+初始untracked：catalog-title-rules.example.json、docs/catalog-real-supplier.md、plan下既有PG/产品库/本评分规划、billion-context-task、catalog审查/清单、catalog_supplier.py、tests/catalog下real_bridge及one_product_recovery、tools下one_product_*。
+可见python PID836/4576，另有node/PG进程。仅看名字/ID，不读命令行/环境，不探端口/停止任何旧服务。
+
+[02] 现场代码/测试入口核实
+read catalog_service.py:220-344；catalog_service_runtime.py:1-83；storage.py:87-146,218-277,330-464；catalog_service_schema.py/temu_schema.py；migrations/env.py与0006；templates/base.html；docs/development.md；requirements-read-web.txt及requirements-catalog-service.txt；tools/run_isolated_tests.py。
+glob migrations/versions/*.py -> 原0001..0006。
+glob *python.exe root项目 -> .venv与.service-pg-20261117-venv两处解释器。
+read既有测试test_temu_service.py；仅真实依赖接口/已有合同，不跑live工具。
+
+[03] 分工/写范围
+llm-audit task-1：仅新image_scoring_vision.py及test_image_scoring_vision.py，12项早期离线mock测试通过，未外呼。
+旧catalog-audit没有实施授权可见性，未写/未测试；lead另fork scoring-ui（继承当前直接用户授权）task-2。
+scoring-ui：仅image_scoring HTML/JS/CSS及test_image_scoring_ui.py；多选/配置/结果/历史及Node DOM/fetch合同。
+lead：schema/store/secrets/bridge/api、0007、真实catalog_products页面、catalog_service工厂、base导航及requirements增量接线；后续串行整合输入hash回调和审查修复。
+scoring-review：独立只读18项源码审查/hash，不参与实现/测试。所有写范围互斥；无Git写操作。
+
+[04] 依赖检查（无真实配置读取）
+.\.venv\Scripts\python.exe -B -c <importlib.util.find_spec检查PIL/sqlalchemy/fastapi/httpx/alembic>
+RESULT Python3.12.0，五项均False。
+.\.service-pg-20261117-venv\Scripts\python.exe -B -c <同上>
+RESULT PIL False，其余True。
+尝试python默认命令 -> CommandNotFound（没有默认python），后续始终显式解释器路径，不切换未知工程环境。
+glob **/PIL/__init__.py root项目 -> 无。未搜索其他工程/用户私有配置。
+
+[05] 本任务隔离小依赖安装过程
+仅装现有栈依赖到.image-scoring-deps，不动既有venv/服务配置。
+初次pip --isolated --disable-pip-version-check install --no-input --index-url https://pypi.org/simple --target .image-scoring-deps Pillow Jinja2 pypinyin
+job pwsh-fa15c72b94754a92长时间无输出，取消并收集killed；只取消本任务进程。
+限时--retries 0 --timeout10重试job pwsh-801f360a2f524e76，同样无输出取消；未并行重复运行安装。
+诊断尝试--use-deprecated=legacy-certs -> pip不支持选项exit1（非业务失败），不放宽TLS。
+runpy+platform.machine限定发现重试pwsh-7aee6b0d217a476e，无输出取消。
+加入faulthandler.dump_traceback_later(15)诊断job pwsh-197e709730664c15：明确栈位于pip global cache adjacent_tmp_file -> tempfile._mkstemp_inner。取消后不删除/修复用户cache。
+最终成功命令：
+$env:TEMP='D:\Code\xuanping\.test-tmp'; $env:TMP=$env:TEMP
+.\.service-pg-20261117-venv\Scripts\python.exe -u -B -c "import platform,runpy,sys; platform.machine=lambda:'AMD64'; sys.argv=['pip','--isolated','--disable-pip-version-check','--no-cache-dir','install','--keyring-provider','disabled','--no-input','--retries','0','--timeout','10','--index-url','https://pypi.org/simple','--target','.image-scoring-deps','Pillow','Jinja2','pypinyin']; runpy.run_module('pip',run_name='__main__')"
+job pwsh-3198ea004ccc4b70 exit0：Jinja2-3.1.6、MarkupSafe-3.0.4、Pillow-13.0.0、pypinyin-0.55.0安装成功；包下载不是业务API/模型调用。requirements-catalog-service追加Jinja2/Pillow涵盖实际验收版本。
+
+[06] 首轮关键测试与最小修复
+4项API/DPAPI/来源/页面测试：3通过、1 error ModuleNotFoundError jinja2；补依赖后真实模板渲染通过。
+新vision12+UI静态3 ->15项/0.014s OK；Node JS原独立入口1项/0.143s OK，仅早期版本证据。
+首次全30：29通过、1 error SQLite备份target contextmanager未close导致Windows WinError32清理失败；修显式target.close，不ignore清理错误。
+复跑30 /2.046s OK；后补实际Alembic0006→0007 offline SQL /1.393s OK，不把重复执行累加为更多用例。
+
+[07] 独立审查发现与修复回归
+R1：付费POST前持久实际图hash/input_digest/capture_basis，unknown保留；图片只证明评分时字节不证明导入当时URL图。
+R2：全canonical source digest＋snapshot.source_generation，导出确切flow代，不能旧筛套新源。
+R3：产品/批次next_offset分页，当前页选择翻页清空明确提示。
+R4：预览expected_config_version纳入幂等hash、提交CAS；读者可GET脱敏profile，PUT仍configure。
+R5：目录换token清DOM/next；JS json解析后重核epoch。
+R6（复核发现）：UI整数版本与后端UUID不兼容；改32hex字符串、Node fixture真实versionA/B，重新跑最终测试。
+审查者最终复读并两次hash一致，R1..R6全部闭合，无未解决P1/P2具体发现；绑定REVIEW和SOURCE-HASHES。
+
+[08] 最终新功能命令（job pwsh-c92f763372ab4d81）
+$env:PYTHONPATH='D:\Code\xuanping\.image-scoring-deps'
+.\.service-pg-20261117-venv\Scripts\python.exe -B tools/run_isolated_tests.py tests.catalog.test_image_scoring_integration tests.catalog.test_image_scoring_vision tests.catalog.test_image_scoring_ui
+RESULT Ran 30 tests in 2.300s / OK / exit0。
+.\.service-pg-20261117-venv\Scripts\python.exe -B -m unittest tests.catalog.test_image_scoring_ui.ImageScoringUIContracts.js_contract_with_offline_dom_and_fetch_fixtures -v
+RESULT Ran 1 test in 0.234s / OK / exit0。
+JS合同显式入口单独跑：默认guard禁止subprocess，不放宽guard/不加skip；Node缺失直接fail。浏览器未验。
+实际DPAPI合成secret、Pillow PNG解码、SQLAlchemy SQLite外部PG替身、真app lifespans/worker/API都走业务实现，mock只替模型/下载等外部依赖。无真实PG/模型联调。
+
+[09] 必要旧回归
+先小范围import/Temu/harness43项/0.090s OK（与最终旧回归重叠，不累加）。
+最终job pwsh-de56f60449d64a4a：
+$env:PYTHONPATH='D:\Code\xuanping\.image-scoring-deps'
+.\.service-pg-20261117-venv\Scripts\python.exe -B tools/run_isolated_tests.py tests.selection.test_text_business_rules tests.selection.test_size_mapping tests.selection.test_candidate tests.selection.test_reassess tests.selection.test_recovery tests.catalog.test_catalog_import tests.catalog.test_catalog_pg tests.catalog.test_catalog_runtime tests.catalog.test_temu_service tests.harness.test_service_pg_live_harness
+RESULT Ran 120 tests in 2.694s / OK / exit0。
+事前grep tests/selection源码外部路径/读取/子进程，限定本项目内fixture，未取消默认网络/PG守卫。
+
+[10] 广域失败/范围偏差保留
+首次job pwsh-a34ef28604d84be7：
+$env:PYTHONPATH='D:\Code\xuanping\.image-scoring-deps'; .\.service-pg-20261117-venv\Scripts\python.exe -B tools/run_isolated_tests.py
+RESULT Ran 670 tests in 94.236s / FAILED(errors=16) / exit1。
+分组：旧catalog_assets12 errors＋旧catalog_storage_bridge2 errors（sidecar subprocess被现runner禁止）；旧pg_read offline head1 error（0005在线inspect MockConnection）；本轮JS混入guard1 error（已改显式JS合同并实跑最终通过）。未改旧测试/放宽守卫/新增skip。
+发现旧测试test_catalog_assets.py setUp指向另工程并复制合成fixture（本轮起初未预知）；首次广域已触发该副作用。read本仓该测试:1-70确认后，取消重复广域job pwsh-2404e8ef47cd42a1（killed，未完成，不报通过或完整计数）。停止继续跟读外部工程，转[09]明确范围；没有外部env/私有checkpoint/真实凭据读取，没有让sidecar子进程越过守卫。
+不将此偏差隐藏为“完全没访问其他工程”，不把旧广域全库记通过。
+
+[11] 版本与最终保全命令
+$env:PYTHONPATH='D:\Code\xuanping\.image-scoring-deps'
+<显式Python> -B -c <importlib.metadata.version检查>
+RESULT Python3.12.0；SQLAlchemy2.0.58、fastapi0.163.1、starlette1.10.0、httpx0.28.1、alembic1.20.1、Pillow13.0.0、Jinja2 3.1.6、psycopg3.3.9、pypinyin0.55.0。
+node --version ->v26.13.1。
+git rev-parse HEAD ->6c1d349a6bb2eed50127f5ff3e360db007ad6c8e。
+git diff --cached --stat ->无输出；Test-Path .\temuautoimage-main.zip ->False。
+Get-Date ->2026-11-18T10:18:12.7141511+08:00。
+最终tracked变更是在初始dirty上增requirements-catalog-service/base导航/catalog_service评分挂载；catalog_service_runtime、docs/catalog-service和.gitignore原dirty保留，不恢复zip。
+
+[12] 交付生成与验证
+只新增本目录PLAN/REPORT/TESTS/REVIEW/STARTUP/commands.log/SOURCE-HASHES/SYNC-MANIFEST；正式本目标plan仅顶部更新当前授权/实际验收，attempt-01报告不改。
+SOURCE-HASHES只显式18项源码/模板/迁移/测试/依赖清单的path/hash/bytes/Git分类，包含untracked本需求实现，不含.image-scoring-deps/.test-tmp/env/db/秘密。
+与独立review的18项预期SHA256逐项核对；manifest.files只列前7份脱敏交付，字段仅source_path/sha256/bytes/reviewed_commit，HEAD仅基线。
+生成后read审阅JSON及文档，并逐项重算manifest哈希；不反写已哈希日志以免循环。源码不经scp交付。
+
+[13] 未执行
+没有commit/push/merge/branch/worktree/reset/clean/stash/fetch/deploy；无真实数据库迁移或PG连接、无5432连接、无模型/供应商/图床/存储/生图业务API；不读取A治理文件/真实env/私有checkpoint/前序临时凭据，不启停任何既有服务。
+仅新功能HTTPmock/fixture及明确旧回归通过；真实联调未执行、浏览器未验。广域范围偏差已在[10]披露，不能用此行否认已发生的遗留测试fixture复制。

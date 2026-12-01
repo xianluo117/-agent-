@@ -1,0 +1,118 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt32-db-source-preflight",
+    "fileCount":  18,
+    "transferred":  false,
+    "destinationRoot":  "UNASSIGNED_ROOT_APPROVAL_REQUIRED",
+    "policy":  "Only exact listed public infrastructure/docs/tests/sanitized evidence; no pycache, raw failure dumps, app source, DB/env/private",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/README.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/README.md",
+                      "sha256":  "c510022967342dcb1a975c065d0d363883027b974c998050870dbe6e83a2a93f",
+                      "bytes":  3335
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/REPORT.md",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/REPORT.md",
+                      "sha256":  "ccc59b19f3afdbc60b83b9ebbbfd85f4e73c3b7b1e765373b0c399d21efdfab7",
+                      "bytes":  8949
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/upgrade.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/upgrade.py",
+                      "sha256":  "cde305e4e4c9ad22f1a8e8c87d5c5706ccbe5dad720b294e3ca642a3c0e0290b",
+                      "bytes":  42429
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/restricted-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/restricted-wrapper.py",
+                      "sha256":  "3ac7f1a85066613067a2411b78ec3c18347d4d040585d8853f9e0a2f9237c4b6",
+                      "bytes":  13772
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/old-wrapper.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/old-wrapper.py",
+                      "sha256":  "50a379a28ae82501e3d8890c44f57131ab0ce431b21d28edbb6ebbe633db12a4",
+                      "bytes":  7522
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/old-receipt.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/old-receipt.json",
+                      "sha256":  "894424a45d9e1736812017df1358c8ae31bc73311a46a575ed91e075717b7e5a",
+                      "bytes":  569
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/new-receipt.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/new-receipt.json",
+                      "sha256":  "58a4cdc6e079ae851d953795d207c0070ebbc2ef06f784c7849f5b316dcb4d6c",
+                      "bytes":  570
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/authorized_keys.expected",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/scripts/authorized_keys.expected",
+                      "sha256":  "714b1f186601250ea46e32b3623347320bf24ccb3412081de3e7d31c488e4730",
+                      "bytes":  266
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/tests/preflight_mock.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/tests/preflight_mock.py",
+                      "sha256":  "ce153b410d9e618d6f5178bca9abf7c58317b31ae8c966d72b9da533dd5eea4e",
+                      "bytes":  9600
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/generate.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/generate.py",
+                      "sha256":  "9854d233a83c0528cab4a6b7a2d126b4f1bef98c9d42335c4ac42a83086a5478",
+                      "bytes":  2217
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/make-upgrade.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/make-upgrade.py",
+                      "sha256":  "2c0d3cca51022e94708bc6e6269b3e1878269f797d518c447f645e0bf8872031",
+                      "bytes":  1662
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/preflight.fragment.py",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/preflight.fragment.py",
+                      "sha256":  "0a791c1c418e956f7eea60888f9adc79fd8776196aaf6729656f236706c8db1f",
+                      "bytes":  6156
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/wrapper.diff",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/wrapper.diff",
+                      "sha256":  "7ccc95cf51661e8eb63f94b31833425feee622dbfa58b9eee168323bdf0fd3c5",
+                      "bytes":  7447
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/payload-pins.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/payload-pins.json",
+                      "sha256":  "2119c866812f516f0666c1c1d0bf825fa1cb701cd14991e05f93bf2561244b47",
+                      "bytes":  584
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/status.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/status.json",
+                      "sha256":  "3cb3513fb4183582766239ad9f8287117f42728d467d91aee7e780e43b71a4c8",
+                      "bytes":  1350
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/tests-final.utf8.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/tests-final.utf8.txt",
+                      "sha256":  "a3fa4e8648a70fb9096859f5d1f37ae0040abb1b7f4330465895a173690ca394",
+                      "bytes":  1085
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/syntax-final.utf8.txt",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/syntax-final.utf8.txt",
+                      "sha256":  "557c49f11b9e311322eab5c0ec70b8a9aac8b2f768713038ab75fde8a7c92dcc",
+                      "bytes":  66
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/exits-final.json",
+                      "mirrorRelativePath":  "artifacts/requirements/pg-foundation-20261115/attempt32-db-source-preflight/evidence/exits-final.json",
+                      "sha256":  "b911fa6622739f85f507ba594986bf6c793588ff3a6545dfcaaa1538d5bbe871",
+                      "bytes":  134
+                  }
+              ]
+}

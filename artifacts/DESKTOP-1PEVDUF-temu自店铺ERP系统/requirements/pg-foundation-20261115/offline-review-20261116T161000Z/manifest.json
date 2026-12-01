@@ -1,0 +1,24 @@
+{
+  "attempt": "offline-review-20261116T161000Z",
+  "host": "DESKTOP-1PEVDUF",
+  "whoami": "desktop-1pevduf\\ed",
+  "worktree": "D:\\Code\\temuproductanlay-pg-foundation-20261115",
+  "branch": "req/pg-foundation-20261115",
+  "base_commit": "dd1ca17d55643718161143865fdda061a3645a30",
+  "reviewed_commit": "dd1ca17d55643718161143865fdda061a3645a30",
+  "uncommitted": true,
+  "report_sha256": "DCF561BF58407C1122668674BFCDE06E3F9ADC94D6BA1631B63B0EAAB6B34450",
+  "commands": [
+    {"command":"npm exec vitest run apps/server/src/pg-foundation --no-file-parallelism","exit":1,"result":"npm.ps1 execution policy blocked"},
+    {"command":"npm.cmd exec vitest run apps/server/src/pg-foundation --no-file-parallelism","exit":1,"result":"Vitest host spawn EPERM; no tests"},
+    {"command":"npm.cmd run typecheck","exit":0,"result":"shared build, server typecheck, web typecheck passed"},
+    {"command":"npm.cmd exec -- vitest run \\\"apps/server/src/pg-foundation/*.test.ts\\\" --pool=threads --poolOptions.threads.singleThread","exit":1,"result":"no test files found for filter"},
+    {"command":"npm.cmd exec -- vitest run <explicit foundation test files> --pool=threads --poolOptions.threads.singleThread","exit":1,"result":"Vitest host spawn EPERM before collection"},
+    {"command":"npm.cmd run build","exit":1,"result":"shared/server/web TypeScript phases passed; Vite/esbuild host spawn EPERM"},
+    {"command":"node --input-type=module -e <synthetic shared validator assertions>","exit":0,"result":"synthetic validator checks passed"}
+  ],
+  "smoke_test": {"started":false,"safe":false,"reason":"current entrypoint defaults to 0.0.0.0, loads .env, and starts background workers/schedulers"},
+  "blockers": ["Node child-process spawn EPERM under host confinement","No safe loopback-only server harness","No isolated PostgreSQL service; production database intentionally not contacted"],
+  "prohibited_actions": ["ACL changes","production DATA_DIR","D:\\TemuData","C:","reset","commit","push","merge","deploy","production start","external credentials"],
+  "artifacts": {"report":"report.md","manifest":"manifest.json"}
+}

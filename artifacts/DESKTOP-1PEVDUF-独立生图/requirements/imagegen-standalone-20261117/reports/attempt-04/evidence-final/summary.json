@@ -1,0 +1,38 @@
+{
+  "commands": 41,
+  "unexpected_exits": 0,
+  "tests_run": 31,
+  "tests_passed": 30,
+  "tests_skipped": 1,
+  "sample_jobs": 6,
+  "sample_calls": {
+    "generation": 6,
+    "image_host": 6,
+    "storage": 6
+  },
+  "recovered_calls": {
+    "generation": {
+      "generation": 6,
+      "image_host": 6,
+      "storage": 6
+    },
+    "storage": {
+      "generation": 6,
+      "image_host": 6,
+      "storage": 6
+    },
+    "image_host": {
+      "generation": 6,
+      "image_host": 6,
+      "storage": 6
+    }
+  },
+  "cancel_before_calls": {},
+  "cancel_unknown_calls": {
+    "generation": 1
+  },
+  "source_hashes_unchanged": true,
+  "attempt03_preserved_files": 118,
+  "source_manifest_sha256": "f31793857ff9e76b21c284cc768732318f2176edb46af671449df371b242eb7d",
+  "completed_utc": "2026-11-17T04:36:01.732310+00:00"
+}

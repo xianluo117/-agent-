@@ -1,0 +1,259 @@
+# deployer-docs-git-release-20261118/attempt-01
+# B-PC DESKTOP-1PEVDUF; cwd D:\Code\xuanping; B newapi/gpt-6.1-sol
+# Commands before this UTF-8 log normalization are recorded from actual tool outputs.
+# Earlier PowerShell Tee-Object appended UTF-16 to UTF-8; replaced mixed-encoding log with this readable record, not a test rerun.
+
+2026-11-18T00:52+08:00
+> Get-Date -Format o; hostname; Get-Location
+DESKTOP-1PEVDUF; D:\Code\xuanping
+> git branch --show-current; git rev-parse HEAD
+exit=0; main; ab99a746082e8aecc49f37f3520c8d42ef85751e
+> git remote -v; git remote get-url --all origin; git remote get-url --push --all origin
+exit=0; fetch/push both git@github.com:xianluo117/1688xuanpin.git
+> git status --short --untracked-files=all; git diff --stat; git diff --cached --stat; git ls-files --others --ignored --exclude-standard --directory
+exit=0; 41 staged renames retained; 17 unstaged tracked modifications; docs/development.md + seven empty package markers untracked; unrelated plan/ excluded; ignored runtime/report/env/db/cache/venv excluded.
+> list_agents; team_task_list in_progress; process inventory
+lead only; task list empty; no active python/git writer observed; editor and DSH processes present (not proof all editors idle). User declares this agent sole repository writer.
+> read prior REPORT.md, CHECKS.md, SYSTEM-REPORT.md; README.md; docs/development.md
+Evidence verified at artifacts/deployer-readme-cleanup-20261117/attempt-01 and artifacts/deployer-readme-cleanup-20261117/jinja-retest-20261118/SYSTEM-REPORT.md.
+A-side docs/projects/xuanping/plans/B-PC-两程序-README编写与推送.md not present under local D:\Code; direct user latest-release instructions used. No remote A access configured or attempted.
+> git fetch origin
+exit=0
+> git rev-list --left-right --count HEAD...origin/main; git rev-parse origin/main
+exit=0; 0 0; ab99a746082e8aecc49f37f3520c8d42ef85751e
+> git log -5 --format='%h %an <%ae> %s'; git config user.name; git config user.email
+exit=0; existing identity present; no identity configuration changes needed.
+> git diff HEAD --find-renames=50% --stat; git diff HEAD -- README.md docs/catalog-service.md migrations/README.md tools/run_isolated_tests.py; git diff -- tests
+exit=0; documentation and all 13 migration-only test content edits reviewed; no business implementation changes.
+> git diff --check HEAD
+exit=0; LF/CRLF warnings only for README.md/docs/catalog-service.md
+> Test-Path .git/index.lock
+False
+
+# Authorized narrow retests (all actually executed, 2026-11-18):
+> .\.service-pg-20261117-venv\Scripts\python.exe -B -m unittest tests.harness.test_service_pg_live_harness tests.catalog.test_temu_service -v
+exit=0; Ran 31 tests in 0.040s; OK; all cases ok, no skips.
+Synthetic harness dispatch/default-denial and Temu contract tests only; fixture messages 'Task completed' are mocked harness paths, not real PG execution.
+> .\.service-pg-20261117-venv\Scripts\python.exe -B -m unittest tests.catalog.test_catalog_import -v
+exit=0; Ran 12 tests in 0.224s; OK; all cases ok, no skips.
+> py -3 -B tools/read_web_demo.py --help
+exit=0; usage: read_web_demo.py [-h] [--port PORT]; help only, no listener started.
+> py -3 -B -m unittest -v tests.web.test_web_read.WebReadTests.test_html_escapes_and_security_headers
+exit=0; Ran 1 test in 0.126s; OK; in-memory ASGI/repository, project HTML templates/escaping/security headers.
+# PowerShell formats native unittest stderr as NativeCommandError records despite exit=0; actual unittest summaries all OK. Not treated as failures or omitted test failures.
+# No package installation/environment modification; service venv's previously observed missing Jinja2 retained; system py -3 passes the two requested paths only.
+# Prior wide regression 31/50 errors and old skips retained, no full comparison rerun; no real PG, deployment, migration, suppliers, paid calls or load tests.
+
+> py -3 -B - [inline accepted-hash/link/AST/package integrity checker, then 53 individual git add -- literal paths]
+> git add -- README.md
+exit=0
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+> git add -- docs/catalog-service.md
+exit=0
+warning: in the working copy of 'docs/catalog-service.md', LF will be replaced by CRLF the next time Git touches it
+> git add -- migrations/README.md
+exit=0
+> git add -- docs/development.md
+exit=0
+warning: in the working copy of 'docs/development.md', LF will be replaced by CRLF the next time Git touches it
+> git add -- tools/run_isolated_tests.py
+exit=0
+> git add -- tests/catalog/test_catalog_assets.py
+exit=0
+> git add -- tests/catalog/test_catalog_import.py
+exit=0
+> git add -- tests/catalog/test_catalog_pg.py
+exit=0
+> git add -- tests/catalog/test_catalog_runtime.py
+exit=0
+> git add -- tests/catalog/test_catalog_storage.py
+exit=0
+> git add -- tests/catalog/test_catalog_storage_bridge.py
+exit=0
+> git add -- tests/catalog/test_temu_service.py
+exit=0
+> git add -- tests/delivery/test_autoexcel.py
+exit=0
+> git add -- tests/delivery/test_continuous_delivery.py
+exit=0
+> git add -- tests/delivery/test_delivery_manifest.py
+exit=0
+> git add -- tests/delivery/test_delivery_runner.py
+exit=0
+> git add -- tests/delivery/test_image_delivery.py
+exit=0
+> git add -- tests/delivery/test_image_executor.py
+exit=0
+> git add -- tests/delivery/test_image_smoke.py
+exit=0
+> git add -- tests/harness/test_catalog_pg_live_harness.py
+exit=0
+> git add -- tests/harness/test_password_file_preflight.py
+exit=0
+> git add -- tests/harness/test_pg_live_gate.py
+exit=0
+> git add -- tests/harness/test_service_pg_live_harness.py
+exit=0
+> git add -- tests/harness/test_task_pg_cluster.py
+exit=0
+> git add -- tests/harness/test_task_tmp_acl_plan.py
+exit=0
+> git add -- tests/pg/test_migration_audit.py
+exit=0
+> git add -- tests/pg/test_number_snapshot.py
+exit=0
+> git add -- tests/pg/test_pg_backup_receipt.py
+exit=0
+> git add -- tests/pg/test_pg_delivery_receipt.py
+exit=0
+> git add -- tests/pg/test_pg_product_number.py
+exit=0
+> git add -- tests/pg/test_pg_read.py
+exit=0
+> git add -- tests/selection/test_backup.py
+exit=0
+> git add -- tests/selection/test_batch_stop.py
+exit=0
+> git add -- tests/selection/test_candidate.py
+exit=0
+> git add -- tests/selection/test_feishu_incremental.py
+exit=0
+> git add -- tests/selection/test_guarded_resume.py
+exit=0
+> git add -- tests/selection/test_product_number.py
+exit=0
+> git add -- tests/selection/test_reassess.py
+exit=0
+> git add -- tests/selection/test_recovery.py
+exit=0
+> git add -- tests/selection/test_size_mapping.py
+exit=0
+> git add -- tests/selection/test_text_business_rules.py
+exit=0
+> git add -- tests/web/test_frontend_redesign.py
+exit=0
+> git add -- tests/web/test_read_bridge.py
+exit=0
+> git add -- tests/web/test_read_form.py
+exit=0
+> git add -- tests/web/test_read_http.py
+exit=0
+> git add -- tests/web/test_web_read.py
+exit=0
+> git add -- tests/__init__.py
+exit=0
+> git add -- tests/catalog/__init__.py
+exit=0
+> git add -- tests/delivery/__init__.py
+exit=0
+> git add -- tests/harness/__init__.py
+exit=0
+> git add -- tests/pg/__init__.py
+exit=0
+> git add -- tests/selection/__init__.py
+exit=0
+> git add -- tests/web/__init__.py
+exit=0
+Integrity PASS: 46 accepted file hashes unchanged; 41 tests in six groups; seven empty package markers; 23 local links/anchors publishable; AST imports resolved.
+Staged 53 exact whitelist destination paths, one git add per path; retained original staged renames.
+exit=0
+> py -3 -B - [staged whitelist and secret scan; staged diff SHA256 and tree]
+STAGED SCOPE PASS: 53 entries = 41 renames + 8 additions + 4 modifications; no excluded files; no unstaged tracked changes.
+HIGH-CONFIDENCE SECRET SCAN PASS: all 53 staged destination blobs; no private keys/provider tokens/AWS IDs.
+Changed-line credential candidates for manual classification (placeholders/env variable names only expected):
+README.md: +  "database_url": "postgresql+psycopg://SERVICE_USER:REPLACE_ME@127.0.0.1:65432/CATALOG_DB?sslmode=disable",
+README.md: +AUTOEXCEL_API_KEY=
+README.md: +IMAGEHOST_PASSWORD=
+README.md: +VISION_API_KEY=REPLACE_ME
+README.md: +SKU_API_KEY=REPLACE_ME
+README.md: +FEISHU_RAW_BASE_TOKEN=REPLACE_ME
+README.md: +FEISHU_ANALYSIS_BASE_TOKEN=REPLACE_ME
+README.md: +$headers = @{ Authorization = "Bearer $env:CATALOG_READ_TOKEN" }
+STAGED_DIFF_SHA256=45ee213e262dc7bf4ff7a8b28499d7c923a4b82deb44438ecf3e2f63c2f9bec3
+STAGED_TREE=5b08e772b641c44f42835126ce5b80f20836b3af
+exit=0
+> git diff --cached --check
+exit=0
+# Final staged manual review: 41 rename source/dest pairs, 13 import/path/docstring-only test edits, runner discovery-only change, four docs, seven empty markers. Eight changed credential candidates are placeholders/empty values/env references; no actual secrets. No business implementation or assertion/skip edits.
+> git diff --cached --find-renames=50%
+exit=0; reviewed exact staged patch. Patch body omitted from SCP handoff log to avoid shipping source content; staged binary diff SHA256=45ee213e262dc7bf4ff7a8b28499d7c923a4b82deb44438ecf3e2f63c2f9bec3; tree=5b08e772b641c44f42835126ce5b80f20836b3af
+> git commit -m "docs: publish deployer guide and organize offline tests"
+[main 6c1d349] docs: publish deployer guide and organize offline tests
+ 53 files changed, 258 insertions(+), 122 deletions(-)
+ create mode 100644 docs/development.md
+ create mode 100644 tests/__init__.py
+ create mode 100644 tests/catalog/__init__.py
+ rename test_catalog_assets.py => tests/catalog/test_catalog_assets.py (99%)
+ rename test_catalog_import.py => tests/catalog/test_catalog_import.py (100%)
+ rename test_catalog_pg.py => tests/catalog/test_catalog_pg.py (100%)
+ rename test_catalog_runtime.py => tests/catalog/test_catalog_runtime.py (100%)
+ rename test_catalog_storage.py => tests/catalog/test_catalog_storage.py (100%)
+ rename test_catalog_storage_bridge.py => tests/catalog/test_catalog_storage_bridge.py (100%)
+ rename test_temu_service.py => tests/catalog/test_temu_service.py (100%)
+ create mode 100644 tests/delivery/__init__.py
+ rename test_autoexcel.py => tests/delivery/test_autoexcel.py (100%)
+ rename test_continuous_delivery.py => tests/delivery/test_continuous_delivery.py (99%)
+ rename test_delivery_manifest.py => tests/delivery/test_delivery_manifest.py (99%)
+ rename test_delivery_runner.py => tests/delivery/test_delivery_runner.py (100%)
+ rename test_image_delivery.py => tests/delivery/test_image_delivery.py (99%)
+ rename test_image_executor.py => tests/delivery/test_image_executor.py (100%)
+ rename test_image_smoke.py => tests/delivery/test_image_smoke.py (99%)
+ create mode 100644 tests/harness/__init__.py
+ rename test_catalog_pg_live_harness.py => tests/harness/test_catalog_pg_live_harness.py (100%)
+ rename test_password_file_preflight.py => tests/harness/test_password_file_preflight.py (100%)
+ rename test_pg_live_gate.py => tests/harness/test_pg_live_gate.py (100%)
+ rename test_service_pg_live_harness.py => tests/harness/test_service_pg_live_harness.py (100%)
+ rename test_task_pg_cluster.py => tests/harness/test_task_pg_cluster.py (100%)
+ rename test_task_tmp_acl_plan.py => tests/harness/test_task_tmp_acl_plan.py (87%)
+ create mode 100644 tests/pg/__init__.py
+ rename test_migration_audit.py => tests/pg/test_migration_audit.py (100%)
+ rename test_number_snapshot.py => tests/pg/test_number_snapshot.py (100%)
+ rename test_pg_backup_receipt.py => tests/pg/test_pg_backup_receipt.py (98%)
+ rename test_pg_delivery_receipt.py => tests/pg/test_pg_delivery_receipt.py (98%)
+ rename test_pg_product_number.py => tests/pg/test_pg_product_number.py (100%)
+ rename test_pg_read.py => tests/pg/test_pg_read.py (97%)
+ create mode 100644 tests/selection/__init__.py
+ rename test_backup.py => tests/selection/test_backup.py (100%)
+ rename test_batch_stop.py => tests/selection/test_batch_stop.py (100%)
+ rename test_candidate.py => tests/selection/test_candidate.py (98%)
+ rename test_feishu_incremental.py => tests/selection/test_feishu_incremental.py (100%)
+ rename test_guarded_resume.py => tests/selection/test_guarded_resume.py (100%)
+ rename test_product_number.py => tests/selection/test_product_number.py (100%)
+ rename test_reassess.py => tests/selection/test_reassess.py (98%)
+ rename test_recovery.py => tests/selection/test_recovery.py (100%)
+ rename test_size_mapping.py => tests/selection/test_size_mapping.py (100%)
+ rename test_text_business_rules.py => tests/selection/test_text_business_rules.py (100%)
+ create mode 100644 tests/web/__init__.py
+ rename test_frontend_redesign.py => tests/web/test_frontend_redesign.py (99%)
+ rename test_read_bridge.py => tests/web/test_read_bridge.py (100%)
+ rename test_read_form.py => tests/web/test_read_form.py (98%)
+ rename test_read_http.py => tests/web/test_read_http.py (100%)
+ rename test_web_read.py => tests/web/test_web_read.py (100%)
+exit=0
+> git push origin main
+To github.com:xianluo117/1688xuanpin.git
+   ab99a74..6c1d349  main -> main
+exit=0
+> git ls-remote origin refs/heads/main
+6c1d349a6bb2eed50127f5ff3e360db007ad6c8e	refs/heads/main
+exit=0
+HEAD=6c1d349a6bb2eed50127f5ff3e360db007ad6c8e; remote_main=6c1d349a6bb2eed50127f5ff3e360db007ad6c8e; equal=True
+> git status --short --untracked-files=all; git status --porcelain=v1 -uno; git rev-list --left-right --count HEAD...origin/main
+?? plan/B-PC-选品-PG服务与生图结果入库.md
+?? plan/B-PC-选品程序-产品库导入与并发改造.md
+?? plan/billion-context-task/npm-cache/_cacache/content-v2/sha512/e0/0e/cec54e273242563038f981adb4c14d3af97e817461b469a202e944ed3b0d93daf5ab8a8500e58c7eb100e6db31f94344fc571c731ca5a525031f8e22d55b
+?? plan/billion-context-task/npm-cache/_cacache/index-v5/e8/56/c995d32238ea731746417b82bdca0e4c32042826c2654f83db68d39335a8
+?? plan/billion-context-task/npm-cache/_logs/2026-11-16T12_56_38_902Z-debug-0.log
+?? plan/billion-context-task/npm-cache/_update-notifier-last-checked
+?? plan/catalog-20261116-review.md
+?? plan/catalog-20261116-source-inventory.json
+
+# Final artifact/state verification: 2026-11-18T00:57:47.9435018+08:00
+> git rev-parse HEAD; git rev-parse HEAD^{tree}
+exit=0; commit=6c1d349a6bb2eed50127f5ff3e360db007ad6c8e; tree=5b08e772b641c44f42835126ce5b80f20836b3af
+> git diff --exit-code; git diff --cached --exit-code; git diff --check
+exit=0 for all; tracked worktree/index clean
+> git ls-files --others --exclude-standard
+exit=0; 8 original plan/ files only
+# REPORT.md finalized. Next generate manifest with only REPORT.md and commands.log source_path+sha256 and final reviewed_commit; verify both hashes. No source/env/db transfer; no scp executed.
+# End commands.log (manifest hash generation does not modify this file).

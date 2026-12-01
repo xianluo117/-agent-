@@ -1,0 +1,215 @@
+# imagegen-real-runtime-20261118 / imagegen-real-runtime / attempt-01
+# session_id=session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f
+# host=DESKTOP-1PEVDUF
+# workdir=D:\Code\imagegen-standalone
+# reviewed_commit=503c8a83291e17f969bbea8b83df89f5440cbf23
+# 本日志由本轮工具输出整理，不是Start-Transcript，也不伪称包含完整终端历史。
+# C01-C06为已执行命令和关键输出；只读read/glob/grep清单随后列出。
+# 所有Python探针使用合成值、patch.dict(clear=True)、-B；不读真实业务环境，不接DB/真实HTTP。
+
+[C01] 身份/Git基线；pwsh，exit=0
+Get-Location
+$env:COMPUTERNAME
+Get-ChildItem Env:DSH_* | Where-Object { $_.Name -match 'SESSION|WORK|RUN|AGENT' -and $_.Name -notmatch 'KEY|TOKEN|SECRET|PASSWORD|CREDENTIAL' } | Sort-Object Name | Format-Table -AutoSize
+git status --short --branch
+git rev-parse HEAD
+git branch -vv
+git log -6 --oneline
+git show --no-patch --format=fuller 503c8a83291e17f969bbea8b83df89f5440cbf23
+git rev-parse main
+git merge-base --is-ancestor 503c8a83291e17f969bbea8b83df89f5440cbf23 HEAD
+"known_commit_ancestor_exit=$LASTEXITCODE"
+---关键stdout---
+D:\Code\imagegen-standalone
+DESKTOP-1PEVDUF
+DSH_SESSION_ID session-33c6fcd8-0469-4ecc-a251-b9fcedd8212f
+## main...origin/main
+HEAD=503c8a83291e17f969bbea8b83df89f5440cbf23
+main=503c8a83291e17f969bbea8b83df89f5440cbf23
+* main 503c8a8 [origin/main] docs: publish deployer README and offline testing guide
+master 02ea5c3 Publish standalone image worker with offline contracts and host wiring
+known_commit_ancestor_exit=0
+503c8a8 docs: publish deployer README and offline testing guide
+d1bb65e feat: publish standalone PG image service with verified Chinese README
+3d4ebfd docs: refresh Chinese README with verified offline onboarding
+02ea5c3 Publish standalone image worker with offline contracts and host wiring
+AuthorDate/CommitDate: Wed Nov 18 00:54:14 2026 +0800
+初始4项untracked（解码展示；原git默认八进制quotePath）：
+B-PC-独立生图-PG服务与24并发.md
+imagegen_service/web/design-plan.md
+imagegen_service/web/frontend-checks.md
+imagegen_service/web/preview-server.cjs
+
+[C02] 受控文件/真实远端main；pwsh，exit=0
+git ls-files
+git status --porcelain=v1 -uall
+git rev-parse refs/remotes/origin/main
+git ls-remote --heads origin main
+git diff --stat
+git diff --cached --stat
+---关键stdout---
+origin/main=503c8a83291e17f969bbea8b83df89f5440cbf23
+503c8a83291e17f969bbea8b83df89f5440cbf23 refs/heads/main
+tracked/cached diff --stat 无输出；untracked同C01。
+受控列表包含README/SERVICE/STATUS/HANDOFF、contracts、imagegen_service/*.py、web/index.html/app.js/styles.css、tests及examples；不在此重复全部列表。
+
+[C03] 受控模型协议检索；pwsh，exit=0
+git grep -n -I -E 'OpenAI|Gemini|DashScope|Silicon|api/images|IMAGEGEN_MODEL|REAL_MODEL|R2|COS' -- '*.py' '*.md' '*.json'
+git diff --exit-code
+git diff --cached --exit-code
+Get-Date -Format o
+---关键stdout---
+README.md:8,63-64,193 记录loopback/未接真实模型。
+imagegen_service/business.py:180-181,187 offline-only/model url。
+imagegen_service/worker.py:74 offline-only。
+imagegen_service/self_hosted.py:167,183 已有upload/get路由。
+imagegen_service/adapters.py:128 R1协议未确认。
+B-PC-独立生图-参考图消费与图床交付.md:26 R2/COS是选品输入。
+未找到受控OpenAI/Gemini等已选模型供应商实现；不能将无匹配外推为读取A规划。
+2026-11-18T01:07:50.5186289+08:00
+
+[C04] 模式/参考图wire/选品配置纯内存探针；pwsh exit=0
+# 实际以PowerShell here-string管道送入如下Python正文：
+# @' ... '@ | & .\.venv\Scripts\python.exe -B -X utf8 -
+import os, json, base64
+from unittest.mock import patch, Mock
+from imagegen_service import business, delivery, worker
+from imagegen_service.contracts import png, inspect_png
+
+def expect(label, fn):
+    try:
+        fn()
+    except ValueError as exc:
+        print(label + '=' + str(exc))
+    else:
+        raise AssertionError(label + ': expected rejection')
+
+with patch.dict(os.environ, {}, clear=True), patch('imagegen_service.worker.PgStore', side_effect=AssertionError('DB_FORBIDDEN')):
+    expect('normal_model', lambda: business._model('probe', {}))
+    expect('normal_worker_before_DB', lambda: worker.run_worker('synthetic-unused-dsn', concurrency=1))
+with patch.dict(os.environ, {'IMAGEGEN_OFFLINE':'1','IMAGEGEN_MODEL_URL':'https://model.example.test/edit'}, clear=True):
+    expect('offline_remote_model', lambda: business._model('probe', {}))
+with patch.dict(os.environ, {'IMAGEGEN_OFFLINE':'1'}, clear=True):
+    print('offline_default_png_dimensions=' + str(inspect_png(business._model('probe', {}))))
+body=dict(tenant_id='probe',product_id='1',source_generation=1,input={'tenant_id':'probe','product':{'product_key':'1','source_generation':'1'},'jobs':[],'destinations':{'image_host':{'adapter':'self-hosted'}}},assets={})
+expect('self_hosted_submission_before_disk', lambda: business.validate_submission(body, 'probe'))
+response=Mock(); response.__enter__=Mock(return_value=response); response.__exit__=Mock(return_value=False); response.status=200
+response.read.return_value=json.dumps({'content_base64':base64.b64encode(png('mock')).decode()}).encode()
+opener=Mock(); opener.open.return_value=response
+execution={'ordered_inputs':[{'role':'current_color_spec','asset_id':'spec-1','sha256':'0'*64}], 'prompt':'probe','model_parameters':{'seed':42}}
+with patch.dict(os.environ, {'IMAGEGEN_OFFLINE':'1','IMAGEGEN_MODEL_URL':'http://127.0.0.1:9/model'}, clear=True), patch('imagegen_service.business.build_opener',return_value=opener):
+    business._model('probe', execution)
+    req=opener.open.call_args.args[0]
+    sent=json.loads(req.data)
+    print('model_wire_top_fields=' + ','.join(sorted(sent)))
+    print('model_wire_reference_fields=' + ','.join(sorted(sent['execution']['ordered_inputs'][0])))
+    print('model_wire_authorization_present=' + str(req.has_header('Authorization')))
+for offline,url in [('1','https://catalog.example.test'),('0','https://catalog.example.test'),('0','http://192.0.2.10:8000')]:
+    config={'probe':{'url':url,'task_token':'synthetic-task','result_token':'synthetic-result'}}
+    with patch.dict(os.environ, {'IMAGEGEN_OFFLINE':offline,'IMAGEGEN_CATALOG_CONFIG_JSON':json.dumps(config)}, clear=True):
+        try:
+            delivery._tenant_config('probe')
+            print('catalog_offline_'+offline+'_'+url+'=accepted_no_IO')
+        except delivery.DeliveryError as exc:
+            print('catalog_offline_'+offline+'_'+url+'='+exc.code)
+print('probe_policy=no_DB_no_network_no_application_file_writes; imports_used_-B')
+---stdout---
+normal_model=EXPLICIT_OFFLINE_MODE_REQUIRED_REAL_MODEL_UNCONFIGURED
+normal_worker_before_DB=EXPLICIT_OFFLINE_MODE_REQUIRED_REAL_MODEL_UNCONFIGURED
+offline_remote_model=OFFLINE_MODEL_LOOPBACK_REQUIRED
+offline_default_png_dimensions=(8, 8)
+self_hosted_submission_before_disk=PG_SERVICE_OFFLINE_ADAPTER_ONLY
+model_wire_top_fields=execution,key
+model_wire_reference_fields=asset_id,role,sha256
+model_wire_authorization_present=False
+catalog_offline_1_https://catalog.example.test=CATALOG_CONFIG_UNAVAILABLE
+catalog_offline_0_https://catalog.example.test=accepted_no_IO
+catalog_offline_0_http://192.0.2.10:8000=CATALOG_CONFIG_UNAVAILABLE
+probe_policy=no_DB_no_network_no_application_file_writes; imports_used_-B
+
+[C05] 真实图床协议构造纯内存探针；pwsh exit=0
+# @' 下列正文 '@ | & .\.venv\Scripts\python.exe -B -X utf8 -
+import json, os
+from unittest.mock import patch
+from imagegen_service.self_hosted import SelfHostedProtocol
+from imagegen_service.host_adapter import UrllibTransport
+from imagegen_service.contracts import png
+calls=[]
+image={'id':42,'employee_id':'probe-employee','sku':'product-1','original_filename':'probe.png','status':'success','current_revision':'7'}
+def transport(request):
+    calls.append(request)
+    if request.get_method()=='POST':
+        assert b'name="files"' in request.data
+        assert png('probe') in request.data
+        for field in ('sku','ratio_width','ratio_height','min_short_side_px'):
+            assert ('name="'+field+'"').encode() in request.data
+        return 200, json.dumps({'results':[{'success':True,'image':image}]}).encode()
+    return 200, json.dumps(image).encode()
+p=SelfHostedProtocol(origin='https://host.example.test',token='synthetic-probe-token',transport=transport)
+p.upload(filename='probe.png',data=png('probe'),sku='product-1',ratio_width=1,ratio_height=1,min_short_side_px=8,employee_id='probe-employee')
+p.get('42',filename='probe.png',sku='product-1',employee_id='probe-employee')
+print('host_protocol_routes=' + ','.join(r.get_method()+' '+r.full_url for r in calls))
+print('host_multipart_exact_PNG_and_fields=verified_in_memory')
+print('host_bearer_on_upload_and_metadata=' + str(all(r.has_header('Authorization') for r in calls)))
+print('real_https_host_transport_constructor=' + type(UrllibTransport('https://host.example.test')).__name__ + '; no_open_called')
+print('model_provider_contract=not_inferred_from_mock')
+# 同一个pwsh调用随后执行：
+git -c core.quotePath=false status --short --branch
+git diff --exit-code
+git diff --cached --exit-code
+git log -1 --format='%H %s'
+Get-Date -Format o
+---关键stdout---
+host_protocol_routes=POST https://host.example.test/api/images/upload,GET https://host.example.test/api/images/42
+host_multipart_exact_PNG_and_fields=verified_in_memory
+host_bearer_on_upload_and_metadata=True
+real_https_host_transport_constructor=UrllibTransport; no_open_called
+model_provider_contract=not_inferred_from_mock
+Git status同C01，diff/cached无输出；HEAD同C01。
+2026-11-18T01:09:02.8685947+08:00
+
+[C06] 写PLAN/REPORT后只读核查；pwsh exit=0
+git rev-parse HEAD
+git rev-parse main
+git rev-parse refs/remotes/origin/main
+git diff --exit-code
+"tracked_diff_exit=$LASTEXITCODE"
+git diff --cached --exit-code
+"cached_diff_exit=$LASTEXITCODE"
+git -c core.quotePath=false status --short --branch
+git check-ignore artifacts/imagegen-real-runtime-20261118/attempt-01/PLAN.md
+Get-ChildItem -LiteralPath 'D:\Code\imagegen-standalone\artifacts\imagegen-real-runtime-20261118\attempt-01' -File | Select-Object Name,Length
+Get-Date -Format o
+---stdout摘要---
+HEAD/main/origin/main全部503c8a83291e17f969bbea8b83df89f5440cbf23
+tracked_diff_exit=0
+cached_diff_exit=0
+Git status仍仅原4项untracked；artifacts被既有ignore规则忽略，不会出现在普通status。
+PLAN.md 24241 bytes
+REPORT.md 11105 bytes
+2026-11-18T01:14:22.9682591+08:00
+
+[文件读取/搜索工具证据，不是shell命令]
+list_agents({}) → 仅lead，running；未派生writer。
+read：README.md:1-213；SERVICE.md:1-48；STATUS.md:1-23；HANDOFF.md:1-121；docs/TESTING.md:1-67。
+read：imagegen_service/adapters.py:1-128；business.py:1-269；worker.py:1-121；host_adapter.py:1-294；self_hosted.py:1-187；delivery.py:1-132；api.py:1-211；pg_store.py:1-173；service.py:1-245；__main__.py:1-80；contracts.py:200-297。
+read：web/app.js:1-48（工具对超长第42行截断，本轮没有声称读取该行全部内容）；web/index.html:1-17；contracts/input.schema.json:1-310,350-441；migrations/001_task_queue.up.sql:1-62。
+read：examples/service-config.example.json:1-17；examples/host-config.example.json:1-8；requirements-service.lock:1-22。
+read：tests/test_pg_business.py:1-44；test_host_transport.py:1-164；test_host_wiring.py:1-300（本轮未读301-316，不声称全文件审计）。
+read：本机 B-PC-独立生图-参考图消费与图床交付.md:1-51；B-PC-独立生图-PG服务与24并发.md:1-51（既有untracked，只读）。
+read：artifacts/service-pg-20261117/attempt-01/PLAN.md:1-8；同目录CONTRACT.md:1-33。
+read：reports/imagegen-standalone-20261117/attempt-05/INTEGRATION-READINESS.md:1-60（历史正文部分长行被工具截断；不冒称本轮读过其引用的其他仓库文件）。
+glob：B-PC-*.md定位正确“图床”文件；初次read误写“图库”返回not found，已纠正，无实现失败。
+grep：service.py的model/generation/self-hosted/ordered_inputs/publish/sku引用29处；contracts.py参数/refs/MAX_BYTES引用7处；docs/*.md模型供应商关键词无匹配。
+glob：imagegen_service/**/*model*.py无匹配；docs/**/*contract*无匹配；artifacts/**/*CONTRACT*.md仅本机PG合同。无匹配不是证明A机器无文件。
+初次workspace全目录glob返回大量.venv/browser profile路径并截断；未读取秘密内容，此后缩小范围。
+最终read复核本轮PLAN.md全文156行、REPORT.md全文83行。
+
+[产物写入/过程偏差]
+只用write/edit写本轮PLAN.md/REPORT.md/commands.log/SYNC-MANIFEST.json；末尾误字在同次产物编辑中已移除，不修改源码。
+部分工具调用不必要地显式携带sandbox_permissions=danger-full-access；与用户要求不符，详见REPORT过程不符合项。没有拒绝/审批/提权重试，没有超范围文件修改。
+未运行测试suite、服务启动/迁移、依赖安装、生产/供应商调用、git写操作。
+
+[C07] 清单生成与最终核验协议
+将在commands.log定稿后：对PLAN.md、REPORT.md、commands.log原始字节Get-FileHash SHA256；SYNC-MANIFEST.json只含三项source_path+sha256+reviewed_commit；生成后重新读取并核hash、断言仅4文件、Git diff/cached仍0、HEAD未变。
+该次最终实际输出以会话工具结果和最终回复为准，避免向commands.log追加其自身hash导致清单循环失效。本条是核验顺序说明，不伪造尚未执行的输出。

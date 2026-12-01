@@ -1,0 +1,7 @@
+COMMAND: D:\Code\imagegen-standalone\.venv\Scripts\python.exe -B -X utf8 handoff_tool.py consume D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\unsupported-result-version D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\external-request D:\Code\imagegen-standalone\reports\imagegen-standalone-20261117\attempt-06\evidence\forbidden-consumption.json
+CWD: D:\Code\imagegen-standalone
+STARTED_UTC: 2026-11-17T06:22:01.991414+00:00
+{"error": "ValueError", "detail": "$.schema_version: wrong constant"}
+{"error": "ValueError", "detail": "CLI_VALIDATION_FAILED: verify-export"}
+
+EXIT: 2

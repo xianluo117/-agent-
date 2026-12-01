@@ -1,0 +1,28 @@
+{
+  "database_logical_name": "catalog_one_product_20261118_a01",
+  "database_owner": "catalog_one_product_owner",
+  "pg_port": 63211,
+  "data_directory": "D:\\Code\\xuanping\\.one-product-runtime-20261118\\catalog-pg-attempt-01",
+  "system_identifier": "7709202337123627192",
+  "tenant_id": "one-product-20261118",
+  "product_id": "803185127170",
+  "source_generation": 1,
+  "batch_id": "e9e6c4dd58639ab32bc2b3b0d7b1cbd75e2dfb61521fe0be9f66bfa9dac4506b",
+  "row_number": 1,
+  "accepted_observation_status": "accepted",
+  "org_id": "real-runtime-20261118",
+  "shop_id": "one-product",
+  "service_port": 63236,
+  "service_pid": 4576,
+  "service_parent_pid": 836,
+  "pg_pid": 20244,
+  "scheduled_task": "DSH-Xuanping-OneProduct-20261118-Recovery",
+  "lifecycle": "foreground_runtime_owned_by_windows_task_scheduler",
+  "status": "running_http_verified",
+  "result_limits": {
+    "max_body_bytes": 134217728,
+    "max_decoded_asset_bytes": 94371840
+  },
+  "production_deployment": false,
+  "observed_at_utc": "2026-11-17T18:40:54.527304+00:00"
+}

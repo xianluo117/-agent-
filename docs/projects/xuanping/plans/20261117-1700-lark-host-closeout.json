@@ -1,0 +1,63 @@
+﻿[
+    {
+        "range":  "H54",
+        "cells":  [
+                      {
+                          "value":  "turn1模型停滞已确认取消exit1；同session续接turn2，SDK确认已实送，PIL13.0.0可用；存储适配与桥接冻结后专项/审查进行中"
+                      }
+                  ]
+    },
+    {
+        "range":  "O54:Q54",
+        "cells":  [
+                      {
+                          "value":  "turn-2"
+                      },
+                      {
+                          "value":  "frozen-validation"
+                      },
+                      {
+                          "value":  "SSH成功；旧停滞进程已终止；新Harness turn2运行；业务待验收"
+                      }
+                  ]
+    },
+    {
+        "range":  "H55:K55",
+        "cells":  [
+                      {
+                          "value":  "turn1 completed，图床真实adapter及worker/export/consume已接线；A6报告hash一致"
+                      },
+                      {
+                          "value":  "冻结后15专项/72全量通过0skip；独立23源码hash匹配"
+                      },
+                      {
+                          "value":  "限定离线验收完成"
+                      },
+                      {
+                          "value":  "离线测试通过；真实联调未执行；模型fake/严格PNG/来源认证边界保留；不提交部署"
+                      }
+                  ]
+    },
+    {
+        "range":  "P55:Q55",
+        "cells":  [
+                      {
+                          "value":  "offline-accepted"
+                      },
+                      {
+                          "value":  "SSH成功；remote exit0；Harness completed；业务限定离线通过；非上线"
+                      }
+                  ]
+    },
+    {
+        "range":  "T55:U55",
+        "cells":  [
+                      {
+                          "value":  "artifacts/DESKTOP-1PEVDUF-独立生图/requirements/imagegen-standalone-20261117/host-wiring-attempt-01"
+                      },
+                      {
+                          "value":  "uncommitted; SOURCE-HASHES.json 005642dd4bf3dff7439f6b5ca98e6471c3d3303c39d271040360e98b8f9e4344"
+                      }
+                  ]
+    }
+]

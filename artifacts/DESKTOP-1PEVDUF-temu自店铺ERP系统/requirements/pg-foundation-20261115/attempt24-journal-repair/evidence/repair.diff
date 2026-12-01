@@ -1,0 +1,32 @@
+--- attempt23/upgrade.py
++++ attempt24/upgrade.py
+@@ -105,6 +105,10 @@
+     if 'journal.next' in names:
+         nxt = read_file(STAGE / 'journal.next', 0o600)
+         if nxt not in JOURNALS.values(): fail('UNKNOWN_JOURNAL_TEMP')
++        # R23-1: validated pending intent is NEVER a complete/admissible state.
++        # Check, upgrade, rollback and recover all stop before mutation.
++        print('PENDING_JOURNAL_NEXT_MANUAL_REVIEW_REQUIRED_PRESERVED', file=sys.stderr)
++        fail('PENDING_JOURNAL_NEXT_MANUAL_REVIEW_REQUIRED')
+     return states[0]
+ 
+ def tree_state(data, allow_temp=False):
+@@ -129,7 +133,8 @@
+     temp = STAGE / 'journal.next'
+     if not absent(temp):
+         if read_file(temp, 0o600) not in JOURNALS.values(): fail('FOREIGN_JOURNAL_TEMP')
+-        temp.unlink()  # fixed verified stage temp only
++        print('PENDING_JOURNAL_NEXT_MANUAL_REVIEW_REQUIRED_PRESERVED', file=sys.stderr)
++        fail('PENDING_JOURNAL_NEXT_MANUAL_REVIEW_REQUIRED')
+     create_file(temp, 0o600, JOURNALS[state])
+     os.replace(temp, STAGE / 'journal')
+     sync_dir(STAGE)
+@@ -208,7 +213,7 @@
+     digest = args.required_old_receipt_sha256
+     if len(digest) != 64 or any(c not in '0123456789abcdef' for c in digest): fail('REQUIRED_OLD_RECEIPT_SHA256_INVALID')
+     if digest != PIN['old-receipt.json'][0]: fail('RECEIPT_CONFIRMATION_MISMATCH')
+-    tokens = {'upgrade':'ROOT_APPROVED_A23_UPGRADE', 'rollback':'ROOT_APPROVED_A23_ROLLBACK'}
++    tokens = {'upgrade':'ROOT_APPROVED_A24_UPGRADE', 'rollback':'ROOT_APPROVED_A24_ROLLBACK'}
+     if args.mode != 'check' and args.approved != tokens[args.mode]: fail('APPROVAL_REQUIRED')
+     if args.recover_partial and args.mode != 'rollback': fail('RECOVERY_ONLY_VIA_APPROVED_ROLLBACK')
+     if os.geteuid() != 0 or os.getegid() != 0: fail('ROOT_UID_GID_REQUIRED')

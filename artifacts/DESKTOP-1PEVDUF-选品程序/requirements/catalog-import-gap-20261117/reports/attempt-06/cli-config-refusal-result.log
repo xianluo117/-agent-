@@ -1,0 +1,1 @@
+PASS: actual CLI explicit env-name injection rejects non-loopback configuration with exit 2; no credential/host value in stdout/stderr. No connection attempted by this invalid-config path.

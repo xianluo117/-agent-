@@ -1,0 +1,17 @@
+﻿[
+    {
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\selection_pipeline\\catalog_assets.py",
+        "sha256":  "b3b1ef1a70cf7b621cb13d99ef64d05865152672c4cad0058b1c956999f169c0",
+        "bytes":  8102
+    },
+    {
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\test_catalog_assets.py",
+        "sha256":  "14c6ac06ee98a9ac6ecfabd3e90366191de9ad9da9721b2797e051818ba86c13",
+        "bytes":  11413
+    },
+    {
+        "source_path":  "D:\\Code\\xuanping-worktrees\\catalog-20261117\\plan\\B-PC-选品程序-输入图片资产与生图交接.md",
+        "sha256":  "a3c99d4ae194f2bdc04649b1c1806b45d968f3b8c43289515257749ebb486f9f",
+        "bytes":  3604
+    }
+]

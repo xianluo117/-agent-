@@ -1,0 +1,20 @@
+﻿{
+    "task_id":  "imagegen-git-origin-20261117",
+    "attempt":  "attempt-01",
+    "requirement":  "imagegen-standalone-20261117",
+    "session_id":  "session-c9249bca-87bb-463b-b9ee-fc80f3940bf4",
+    "workspace":  "D:\\Code\\imagegen-standalone",
+    "scope":  "task reports/logs only; no source/config/database/env/secrets",
+    "files":  [
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-git-origin-20261117\\attempt-01\\REPORT.md",
+                      "sha256":  "5c77a4b87c4704be4dbcf5ae7fba35468f4c949f62f917efe7317e01b36f16b2",
+                      "bytes":  4185
+                  },
+                  {
+                      "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-git-origin-20261117\\attempt-01\\commands.log",
+                      "sha256":  "c0bdeac514f69ff31d9b537efce5aa552a6e60d5286bac779da817e644347a10",
+                      "bytes":  1258330
+                  }
+              ]
+}

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "range":  "A60:U60",
+        "cells":  [
+                      "2026-11-17 18:08",
+                      "B-PC",
+                      "选品程序",
+                      "D:\\Code\\xuanping",
+                      "20点PG独立服务/24并发/产品库结果闭环",
+                      "新建",
+                      "待启动",
+                      "",
+                      "",
+                      "",
+                      "离线验收；真实PG隔离测试；不生产部署",
+                      "catalog-service-pg-20261117",
+                      "attempt-01",
+                      "new",
+                      "0",
+                      "现场规划及实施",
+                      "尚未启动",
+                      "main",
+                      "B-PC|DESKTOP-1PEVDUF|选品程序|D:\\Code\\xuanping|service-pg-20261117|main|service-pg",
+                      "待回收",
+                      ""
+                  ]
+    },
+    {
+        "range":  "A61:U61",
+        "cells":  [
+                      "2026-11-17 18:08",
+                      "B-PC",
+                      "独立生图",
+                      "D:\\Code\\imagegen-standalone",
+                      "20点PG独立服务/24并发/产品库结果闭环",
+                      "新建",
+                      "待启动",
+                      "",
+                      "",
+                      "",
+                      "离线验收；真实PG隔离测试；不生产部署",
+                      "imagegen-service-pg-20261117",
+                      "attempt-01",
+                      "new",
+                      "0",
+                      "现场规划及实施",
+                      "尚未启动",
+                      "main",
+                      "B-PC|DESKTOP-1PEVDUF|独立生图|D:\\Code\\imagegen-standalone|service-pg-20261117|main|service-pg",
+                      "待回收",
+                      ""
+                  ]
+    }
+]

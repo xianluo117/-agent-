@@ -1,0 +1,68 @@
+{
+  "first_run": {
+    "status": "failed",
+    "error_code": "catalog-prepare_EXIT_1",
+    "cleanup": [
+      {
+        "name": "catalog-pg",
+        "pid": 18664,
+        "port": 63835,
+        "port_closed": true,
+        "stopped": true
+      },
+      {
+        "name": "imagegen-pg",
+        "pid": 20424,
+        "port": 25437,
+        "port_closed": true,
+        "stopped": true
+      }
+    ],
+    "cause": "acceptance fixture incorrectly used NullPool; corrected only own catalog_prepare.py to create_number_engine"
+  },
+  "second_run": {
+    "status": "cleanup_failed",
+    "business_chain_passed": true,
+    "task_id": "af792973-1138-49ae-b1d3-26472a2e7f74",
+    "cleanup": [
+      {
+        "name": "imagegen-worker",
+        "pid": 18680,
+        "stopped": true,
+        "port_closed": true
+      },
+      {
+        "name": "imagegen-api",
+        "pid": 7856,
+        "stopped": true,
+        "port_closed": false
+      },
+      {
+        "name": "catalog-api",
+        "pid": 19804,
+        "stopped": true,
+        "port_closed": false
+      },
+      {
+        "name": "catalog-pg",
+        "pid": 9480,
+        "port": 63948,
+        "port_closed": true,
+        "stopped": true
+      },
+      {
+        "name": "imagegen-pg",
+        "pid": 12336,
+        "port": 25437,
+        "port_closed": true,
+        "stopped": true
+      }
+    ],
+    "cause": "Windows venv launcher parent terminated before child HTTP process; corrected own orchestrator to stop live owned process tree"
+  },
+  "final_run": {
+    "status": "passed",
+    "process_exit_code": 0,
+    "cleanup_all_verified": true
+  }
+}

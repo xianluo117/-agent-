@@ -1,0 +1,23 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "artifact":  "attempt21-interactive-public",
+    "fileCount":  3,
+    "policy":  "Exact three public files only; no private content; no SSH or agent execution",
+    "files":  [
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/interactive/B-C-known_hosts",
+                      "sha256":  "6b30d391bfcf84463ce7c2c40196fa526adf279c4aba05186b1386dd36284e4c",
+                      "bytes":  103
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/interactive/B-C.ssh-config",
+                      "sha256":  "c7c2374b9436382f04c988334e25bb1ec789caa0c6b626cecb23160e0a9cbe83",
+                      "bytes":  655
+                  },
+                  {
+                      "path":  "artifacts/requirements/pg-foundation-20261115/attempt21-mail-parent-candidate/interactive/README.md",
+                      "sha256":  "88d43f82f96d198ca21e3abf216d4bef83b7ad2c7efc71ce5b7b08d9b082c547",
+                      "bytes":  3105
+                  }
+              ]
+}

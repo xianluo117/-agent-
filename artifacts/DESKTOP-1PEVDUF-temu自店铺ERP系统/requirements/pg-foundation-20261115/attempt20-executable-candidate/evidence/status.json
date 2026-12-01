@@ -1,0 +1,34 @@
+﻿{
+    "task":  "pg-channel-20261116",
+    "attempt":  "attempt20-executable-candidate",
+    "session":  "session-5a6fa776-c573-43c6-8dae-463872d35d4f",
+    "base":  "dd1ca17d55643718161143865fdda061a3645a30",
+    "fullDiff":  "dbf2a50940848a9e72a32abcae34e223cff552c78e07061dde9d8129cdf6c88f",
+    "original50Verified":  50,
+    "original50":  "UNCHANGED_HASH_BYTES",
+    "priorFilesVerified":  43,
+    "priorArtifacts":  "UNCHANGED_HASH_BYTES",
+    "reviewBoundary":  "c41 turn3 STATIC_ACCEPT applies to attempt19 only per user; ongoing review directory not written or sealed here",
+    "syntax":  "AST_PASS_REVERIFIED_AT_SEAL",
+    "mockTests":  {
+                      "realLinuxAccountTools":  0,
+                      "static":  14,
+                      "result":  "PASS_FINAL_LOGS_VERIFIED",
+                      "mail":  18,
+                      "total":  32
+                  },
+    "fourStates":  {
+                       "C":  "NO_EXECUTION_AUTHORIZATION_NO_CONNECTION",
+                       "business":  "NOT_VALIDATED_NOT_ACCEPTED",
+                       "candidate":  "PENDING_INDEPENDENT_REVIEW_ROOT_READ",
+                       "B":  "USER_REPORTED_LOADED_AGENT_BLOCKED_NO_RETRY"
+                   },
+    "testLogs":  "UTF8_VERIFIED",
+    "CConnections":  0,
+    "privateAccess":  false,
+    "agentRetries":  0,
+    "aclMutations":  0,
+    "mirrorTransfers":  0,
+    "backgroundJobs":  0,
+    "selfApproved":  false
+}

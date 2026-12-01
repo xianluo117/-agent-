@@ -1,0 +1,130 @@
+# UTF-8 normalized command/result log
+# task=imagegen-readme-release requirement=readme-release-20261117 attempt-01
+# session=session-040ba06e-b3d5-4051-8036-86db36e8c3a2
+# cwd=D:\Code\imagegen-standalone
+# This log is a redacted command/result transcription of actual tool execution, not a raw terminal capture.
+# PowerShell Set-Content/Tee-Object append produced mixed encodings; read tool rejected the original as binary.
+# Original preserved as commands.raw-mixed-encoding.log (ignored, excluded from sync). Rebuilt UTF-8 from tool results.
+
+[skill]
+skill readme-crafter-skill: loaded
+read C:\Users\ED\.agents\skills\readme-crafter-skill\references\repo-integrity.md 1..138: success
+read C:\Users\ED\.agents\skills\readme-crafter-skill\references\style-guide.md 1..400 and 401..480: success
+read C:\Users\ED\.agents\skills\readme-crafter-skill\references\quality-checklist.md 1..274: success
+list_agents: lead only
+
+[initial Git inventory]
+git status --short --branch; git remote -v; git branch -vv; git log -3 --oneline
+git diff --stat; git diff --cached --stat; git ls-files --others --exclude-standard
+git status --short --ignored; git ls-files; git status --porcelain=v2; git worktree list
+HEAD=3d4ebfd7965b80736031e7781c3752b7a7b805e7; branch=main; upstream=origin/main
+origin fetch/push=git@github.com:xianluo117/getimage.git
+other local branch master=02ea5c3; no branch changed/deleted
+tracked/staged initially clean; new service files untracked; private artifacts ignored
+one worktree D:/Code/imagegen-standalone; no Python/Git writer seen; node processes were harness
+Get-ChildItem Env:DSH*: session identity inspected; no private application environment enumerated
+Get-Process / Get-CimInstance: process identity inspection only; no service stopped
+git fetch origin: exit0
+git rev-list --left-right --count HEAD...origin/main: 0 0
+
+[source/document review]
+read README.md (old 131 lines), SERVICE.md, .gitignore, requirements.lock, requirements-service.lock,
+examples/service-config.example.json, imagegen_service/{api,business,delivery,pg_store,worker}.py,
+imagegen_service/web/{app.js,index.html,styles.css,.gitignore}, migrations/001_task_queue.{up,down}.sql,
+tests/{run_core_regression,run_service_core,test_pg_api,test_pg_business,test_pg_concurrency}.py
+read prior attempt-02-functional-cycle/REPORT.md and SOURCE-HASHES.json
+write PLAN.md before implementation; rewrite README.md and portable SERVICE.md
+
+[actual offline tests]
+.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s tests -p test_pg_business.py -v
+  test_ui_parameters_three_slots_and_exact_catalog_envelope ... ok
+  Ran 1 test in 0.107s; OK; exit0
+.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s tests -p test_service.py -v
+  test_cancel_before_claim ... ok
+  test_cancel_during_call_stops_following_effects ... ok
+  test_cancel_unknown_quarantines_late_receipt ... ok
+  test_consumer_detects_modified_file ... ok
+  test_corruption_blocks_export ... ok
+  test_digest_conflict ... ok
+  test_end_to_end_idempotent_and_parent_frozen ... ok
+  test_intent_without_receipt_never_reposts ... ok
+  test_lost_receipts_reconcile_without_repeat ... ok
+  test_real_mode_fails_closed ... ok
+  test_restart_preserves_unknown ... ok
+  test_second_writer_rejected ... ok
+  Ran 12 tests in 5.486s; OK; exit0
+.venv\Scripts\python.exe -B -X utf8 -m imagegen_service.worker --help: exit0
+  --concurrency --lease-seconds --poll-seconds --no-delivery present
+.venv\Scripts\python.exe -B -X utf8 -m imagegen_service validate-input fixtures\two-colors
+  {"valid": true}; exit0
+.venv\Scripts\python.exe -B -X utf8 -m pip check
+  No broken requirements found.; exit0
+node --check imagegen_service/web/app.js: exit0
+git diff --check: exit0
+Background job pwsh-2f91607363524485 completed exit0; collected with job_output.
+
+[explicit staging]
+git add -- README.md SERVICE.md examples/service-config.example.json requirements-service.lock imagegen_service/api.py imagegen_service/business.py imagegen_service/delivery.py imagegen_service/pg_store.py imagegen_service/worker.py imagegen_service/web/.gitignore imagegen_service/web/app.js imagegen_service/web/index.html imagegen_service/web/styles.css migrations/001_task_queue.up.sql migrations/001_task_queue.down.sql tests/run_core_regression.py tests/run_service_core.py tests/test_pg_api.py tests/test_pg_business.py tests/test_pg_concurrency.py
+exit0; no git add . used
+git diff --cached --check: exit0
+git diff --cached --stat: 20 files changed, 1773 insertions(+), 83 deletions(-)
+Git LF->CRLF warnings noted, not whitespace errors.
+
+[index hard-compare]
+.venv\Scripts\python.exe -B -X utf8 artifacts/readme-release-20261117/attempt-01/verify_release.py
+INDEX_TREE c75a155bb9a8861240ea34b6eecf00dedae392e7
+PASS 32 historical application files raw SHA256 unchanged
+HISTORICAL_SET 0dd63dbac3d7b781b1144b5e88f99bf4f289671f99798e3ad276cb628018cfed count32
+PASS README/SERVICE no private artifact or machine path
+PASS all README/SERVICE local links exist in index; no fragment references
+PASS README IMAGEGEN config names exactly match sample
+PASS runtime entries, static assets, SQL in index; relative imports closed
+PASS no cross-project import/process in business modules
+PASS all 19 service dependency versions match installed metadata
+PASS all index paths exclude secret/runtime extensions and private directories
+PASS all index text secret-signature scans; credential-related locations reviewed without copying values
+PASS docs_url disabled, prepare default image-host-only, concurrency suite still skipped
+AUDIT_PASS; exit0
+Background job pwsh-26a7916fb3cb4999 completed exit0; collected with job_output.
+git diff --cached -- README.md SERVICE.md: reviewed full staged document diff
+.venv\Scripts\python.exe -B -X utf8 -m uvicorn --help: success; factory/host/port verified
+.venv\Scripts\python.exe -B -X utf8 -m imagegen_service --help: success
+git diff --exit-code: exit0; no unstaged tracked differences
+
+[commit and push]
+git fetch origin: exit0
+git rev-list --left-right --count HEAD...origin/main: 0 0
+git write-tree: c75a155bb9a8861240ea34b6eecf00dedae392e7 (unchanged)
+git diff --cached --check: exit0
+git commit -m "feat: publish standalone PG image service with verified Chinese README"
+  FAILED exit128: Author identity unknown; no commit created
+Investigation: git log -3 --format author/committer; local/global user.name/email unset
+  latest history identity Agent <agent@users.noreply.github.com>
+Minimal repair uses command-local identity; no Git configuration persisted:
+git -c user.name=Agent -c user.email=agent@users.noreply.github.com commit -m "feat: publish standalone PG image service with verified Chinese README"
+  [main d1bb65e]; 20 files changed, 1773 insertions(+), 83 deletions(-); exit0
+git push origin HEAD:refs/heads/main
+  To github.com:xianluo117/getimage.git
+  3d4ebfd..d1bb65e HEAD -> main
+  push exit0
+git rev-parse HEAD: d1bb65ea19f98e989b6ea630876cc6ce731bc40d
+git ls-remote origin refs/heads/main: exit0
+  d1bb65ea19f98e989b6ea630876cc6ce731bc40d refs/heads/main
+Local commit equals remote target OID.
+git rev-parse HEAD^{tree}: c75a155bb9a8861240ea34b6eecf00dedae392e7 (reviewed tree)
+Background job pwsh-8fba324fc4fd485f completed exit0; collected with job_output.
+PowerShell NativeCommandError wrappers for unittest/push stderr were not process failures; actual exits checked.
+
+[final recheck]
+git diff --exit-code: exit0
+git diff --cached --exit-code: exit0
+git status --short --ignored: four preserved untracked paths:
+  B-PC-独立生图-PG服务与24并发.md
+  imagegen_service/web/design-plan.md
+  imagegen_service/web/frontend-checks.md
+  imagegen_service/web/preview-server.cjs
+ignored preserved: .venv, caches, artifacts, reports, browser profile/shots, historical one-off scripts
+Second git ls-remote confirms d1bb65ea19f98e989b6ea630876cc6ce731bc40d refs/heads/main
+No deletion, deployment, production migration, real supplier call or load test performed.
+Logs/reports exclude credentials and runtime DBs. Historical real local HTTP/PG evidence reused, not rerun.
+Final delivery hashes are generated over exactly PLAN.md, REPORT.md, CHECKS.md, commands.log.

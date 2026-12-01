@@ -1,0 +1,10 @@
+﻿{
+    "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-独立生图\\requirements\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\STARTUP.md",
+    "target_sha256":  "c55166ff9dc04a71171400f5ba45d4d0be00c7855d3da3ad4e568df3ef5ab060",
+    "task_id":  "imagegen-one-product-real",
+    "source_sha256":  "c55166ff9dc04a71171400f5ba45d4d0be00c7855d3da3ad4e568df3ef5ab060",
+    "reviewed_commit":  "503c8a83291e17f969bbea8b83df89f5440cbf23",
+    "attempt_id":  "attempt-04-startup",
+    "source_path":  "D:\\Code\\imagegen-standalone\\artifacts\\imagegen-real-runtime-20261118\\attempt-04-one-product-real\\STARTUP.md",
+    "synced_at":  "2026-11-18T02:55:56.7227482+08:00"
+}

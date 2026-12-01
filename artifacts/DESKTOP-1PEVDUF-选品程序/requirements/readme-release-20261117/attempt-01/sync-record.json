@@ -1,0 +1,46 @@
+﻿[
+    {
+        "reviewed_commit":  "ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "time":  "2026-11-17T20:53:01.6815981+08:00",
+        "source_sha256":  "1550884c5d6ab3e79e411cd87f11596a7c43a6d8832196f463c36b6ebe34720c",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "1550884c5d6ab3e79e411cd87f11596a7c43a6d8832196f463c36b6ebe34720c",
+        "source_path":  "D:\\Code\\xuanping\\artifacts\\readme-release-20261117\\attempt-01\\PLAN.md",
+        "task_id":  "xuanping-readme-release",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-release-20261117\\attempt-01\\PLAN.md",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "time":  "2026-11-17T20:53:02.2061548+08:00",
+        "source_sha256":  "e739bb7789947d5b965622ce39c60375833b8ba6cccca5729832fb977534b953",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "e739bb7789947d5b965622ce39c60375833b8ba6cccca5729832fb977534b953",
+        "source_path":  "D:\\Code\\xuanping\\artifacts\\readme-release-20261117\\attempt-01\\REPORT.md",
+        "task_id":  "xuanping-readme-release",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-release-20261117\\attempt-01\\REPORT.md",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "time":  "2026-11-17T20:53:02.7361401+08:00",
+        "source_sha256":  "aac7f0ade7111764f25e2ea9b3f5bba33385685be72f4e299ee16e6c3909722f",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "aac7f0ade7111764f25e2ea9b3f5bba33385685be72f4e299ee16e6c3909722f",
+        "source_path":  "D:\\Code\\xuanping\\artifacts\\readme-release-20261117\\attempt-01\\CHECKS.md",
+        "task_id":  "xuanping-readme-release",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-release-20261117\\attempt-01\\CHECKS.md",
+        "verified":  true
+    },
+    {
+        "reviewed_commit":  "ab99a746082e8aecc49f37f3520c8d42ef85751e",
+        "time":  "2026-11-17T20:53:03.2514580+08:00",
+        "source_sha256":  "d7d9565c2b9d067a03ecf0b6c30ffde4147fa51913247ccd504a1d9c5d627115",
+        "attempt_id":  "attempt-01",
+        "target_sha256":  "d7d9565c2b9d067a03ecf0b6c30ffde4147fa51913247ccd504a1d9c5d627115",
+        "source_path":  "D:\\Code\\xuanping\\artifacts\\readme-release-20261117\\attempt-01\\commands.log",
+        "task_id":  "xuanping-readme-release",
+        "target_path":  "D:\\agentcode\\多agent\\artifacts\\DESKTOP-1PEVDUF-选品程序\\requirements\\readme-release-20261117\\attempt-01\\commands.log",
+        "verified":  true
+    }
+]

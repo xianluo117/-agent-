@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "session_id": "session-d0e3b035-6d21-4974-aedd-905a188853e2",
+  "machine": "DESKTOP-1PEVDUF",
+  "workspace": "D:\\Code\\temuproductexcel",
+  "branch": "main",
+  "base_commit": "5078eccaf42c87fa71f1034e5001b108e99b119a",
+  "commit": "340342a270dffb2f03393c090dcd5e82615d2455",
+  "remote": "git@github.com:xianluo117/temuproductexcel.git",
+  "remote_ref": "refs/heads/main",
+  "remote_oid": "340342a270dffb2f03393c090dcd5e82615d2455",
+  "push_exit_code": 0,
+  "published_paths": ["README.md"],
+  "offline_result": "离线测试通过；真实联调未执行",
+  "scope": "README static integrity and 7 fast offline tests; previous accepted 108-module build evidence reused",
+  "transfer_policy": "A may scp only the four sanitized reports listed in files. No source, env, configuration, databases or runtime data. This session did not initiate scp.",
+  "reports_frozen": true,
+  "files": [
+    {
+      "source_path": "D:\\Code\\temuproductexcel\\artifacts\\readme-runtime-publish-20261118\\attempt-01\\PLAN.md",
+      "sha256": "a2b555e2ec40332a5b03f0ec2df376abfa2eeae6bdc5cf999fd0eba585c7673c",
+      "bytes": 3053,
+      "reviewed_commit": "340342a270dffb2f03393c090dcd5e82615d2455"
+    },
+    {
+      "source_path": "D:\\Code\\temuproductexcel\\artifacts\\readme-runtime-publish-20261118\\attempt-01\\REPORT.md",
+      "sha256": "01b3e00462e09e567390f3ed3ddf2cd26d6ec1cd5d014d4533e9a04e04696124",
+      "bytes": 4695,
+      "reviewed_commit": "340342a270dffb2f03393c090dcd5e82615d2455"
+    },
+    {
+      "source_path": "D:\\Code\\temuproductexcel\\artifacts\\readme-runtime-publish-20261118\\attempt-01\\CHECKS.md",
+      "sha256": "d5500e96451a39804998a556c5971b3f32042feb711b423aa35f47121163368c",
+      "bytes": 5046,
+      "reviewed_commit": "340342a270dffb2f03393c090dcd5e82615d2455"
+    },
+    {
+      "source_path": "D:\\Code\\temuproductexcel\\artifacts\\readme-runtime-publish-20261118\\attempt-01\\commands.log",
+      "sha256": "210a2cb2e62b040776059f9d98102739ad26d8db56f956cb97868665168ecba6",
+      "bytes": 7101,
+      "reviewed_commit": "340342a270dffb2f03393c090dcd5e82615d2455"
+    }
+  ]
+}

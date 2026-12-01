@@ -1,0 +1,26 @@
+{
+  "task":"pg-channel-20261116",
+  "review":"attempt29-review01",
+  "candidate":"attempt29-literal-observation-repair",
+  "decision":"REQUEST_CHANGES",
+  "findings":[
+    {"id":"R29-1","severity":"HIGH","lines":"scripts/literal-observation.mjs:25-28","issue":"Valid TS export declaration without initializer throws TypeError reading initializer.kind.","repro":"parseSourceObservations('export declare const config: any;') -> TypeError","acceptance":"Guard initializer; declare/no-value/non-object returns fixed UNKNOWN or empty observation, never throws; add regression."},
+    {"id":"R29-2","severity":"MEDIUM","lines":"tests/literal-observation.test.mjs:13; scripts/literal-observation.mjs:24-39","issue":"Type-only/side-effect import pure-syntax behavior conflicts with test/report contract; run02 fails reading absent literalObservations[0], not encoding.","repro":"type-only import case returns empty observations; test exit1 TypeError","acceptance":"Choose and document pure syntax observation (allow type-only/side-effect and test it) or reject as UNKNOWN; preserve failure logs."},
+    {"id":"R29-3","severity":"HIGH","lines":"scripts/literal-observation.mjs:45-64","issue":"Without O_NOFOLLOW, fstat identity compares dev/ino/size/mtime only, not opened regular/non-symlink/type; opened special/symlink mock with same identity is accepted.","repro":"mock readFixedConfig openedNonRegularSameIdentity -> exit0/PARSED","acceptance":"fstat/final type checks or reject unsupported no-O_NOFOLLOW platform; add opened type, swap/race and close tests."},
+    {"id":"R29-4","severity":"MEDIUM","lines":"scripts/literal-observation.mjs:63-64; tests:28-29","issue":"closeSync errors are swallowed and return success; close failure not asserted.","repro":"mock close throw -> exit0/PARSED","acceptance":"Define safe fixed close-error policy, preferably UNKNOWN/CONFIG_READ_FAILED exit2; test normal EOF, MAX+1, all IO failures and close execution."},
+    {"id":"R29-5","severity":"MEDIUM","lines":"scripts/literal-observation.mjs:12-13,17-22,41","issue":"safeFile echoes any caller fileName under256 chars, contrary to no arbitrary filename output claim.","repro":"fileName='SYNTHETIC_SECRET_DO_NOT_ECHO' appears in result.file","acceptance":"Use fixed approved label or constrained basename; add secret-like filename regression."}
+  ],
+  "closedOrLimited":{
+    "R28DynamicPaths":"CLOSED_FOR_PURE_OBSERVATION_DIRECTION; dynamic no paths, status UNKNOWN",
+    "R28BindingClaims":"No path/binding claims now, but R29-2/3/5 remain",
+    "capacityCollector":"NOT_IMPLEMENTED_NOT_VALIDATED",
+    "activeDB":"UNKNOWN",
+    "CDataDir":"UNKNOWN",
+    "runtime":"NOT_VALIDATED"
+  },
+  "integrity":{"manifestSha256":"140821cfc6c8fbb2d581d73c1ecbb20559e6ea4a744ffae89af3d99850c79714","manifestBytes":10136,"candidateMatches":20,"priorMatches":219,"source50Matches":50,"failures":0,"historyLimit":"Given inventory matches; baseline timing not independently certified"},
+  "validation":{"node":"v26.13.1","candidateReportedTests":"38 asserts PASS in run05; contract still has R29-1","targetedTS":"Run in review; repros stored targeted-results.json","cli":"Nonempty JSON exit0 status UNKNOWN paths[]","parseError":"UNKNOWN structured","sourceLimit":"UNKNOWN SOURCE_LIMIT","nodeLimit":"UNKNOWN NODE_LIMIT","targetConfigExecuted":false,"envRead":false},
+  "logs":{"run01Run02Run03":"Original sealed logs retained; UTF8 derivatives in review","run02Cause":"Type-only test absent literal observation, TypeError","run03Cause":"FILE_RACE actual vs FILE_CHANGED expected","run05":"38 assertions/pass stdout preserved","alternatePath":"Report says absent; no alternate artifact used"},
+  "operations":{"onlyReviewWrites":true,"candidatePriorSourceEdits":0,"CEnvDBNetworkAuthGitDependencyModel":0,"delegations":0,"backgroundJobs":0,"mirrorTransfers":0},
+  "report":"REPORT.md","stopped":true
+}

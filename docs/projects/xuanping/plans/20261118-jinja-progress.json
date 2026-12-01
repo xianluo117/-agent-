@@ -1,0 +1,33 @@
+﻿[
+    {
+        "range":  "G71:H71",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  "原测试环境失败；系统环境补测中"
+                          },
+                          {
+                              "value":  "session-7a321c59-1b71-4fd8-8660-c34a4a822a38"
+                          }
+                      ]
+                  ]
+    },
+    {
+        "range":  "O71:Q71",
+        "sheet_id":  "hMk8M3",
+        "cells":  [
+                      [
+                          {
+                              "value":  2
+                          },
+                          {
+                              "value":  "旧venv缺Jinja2；系统py3导入3.1.6通过；补测系统help/模板"
+                          },
+                          {
+                              "value":  "turn1 exit0但三检查exit1；turn2运行，非业务完成"
+                          }
+                      ]
+                  ]
+    }
+]
